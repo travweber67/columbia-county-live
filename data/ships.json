@@ -1,48 +1,6 @@
 {
- "fetched_at": "2026-11-28T13:49:32Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09332,
-   "lon": -122.92402,
-   "sog_kn": 0,
-   "cog": 234,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-11-28 13:49:51.913573351 +0000 UTC"
-  },
-  {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.64569,
-   "lon": -122.73485,
-   "type_code": 79,
-   "updated": "2026-11-28 13:49:59.859993922 +0000 UTC"
-  },
-  {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.5842,
-   "lon": -122.76615,
-   "sog_kn": 0,
-   "cog": 340.1,
-   "heading": 145,
-   "nav_status": 0,
-   "updated": "2026-11-28 13:50:00.67024092 +0000 UTC"
-  },
-  {
-   "mmsi": 440189000,
-   "name": "SM YANTIAN",
-   "lat": 46.04514,
-   "lon": -122.88,
-   "sog_kn": 9.2,
-   "cog": 355.8,
-   "heading": 357,
-   "nav_status": 0,
-   "updated": "2026-11-28 13:50:07.53265477 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-28T13:54:00Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
