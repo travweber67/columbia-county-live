@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-11-28T17:19:48Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-28T17:24:11Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.10333,
+   "lon": -122.91027,
+   "sog_kn": 0,
+   "cog": 83.4,
+   "heading": 91,
+   "nav_status": 3,
+   "updated": "2026-11-28 17:25:03.966262021 +0000 UTC"
+  },
+  {
+   "mmsi": 374590000,
+   "name": "BORACAY ISLAND",
+   "lat": 45.69106,
+   "lon": -122.77214,
+   "type_code": 70,
+   "destination": "MX ZLO >> US VAN",
+   "updated": "2026-11-28 17:25:10.901877901 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 45.86974,
+   "lon": -122.78722,
+   "sog_kn": 10.2,
+   "cog": 340,
+   "heading": 335,
+   "nav_status": 0,
+   "updated": "2026-11-28 17:25:11.131172995 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09341,
+   "lon": -122.92375,
+   "sog_kn": 0,
+   "cog": 257.7,
+   "heading": 121,
+   "nav_status": 0,
+   "updated": "2026-11-28 17:25:18.725952204 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64268,
+   "lon": -122.77133,
+   "type_code": 57,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-11-28 17:25:23.85690991 +0000 UTC"
+  }
+ ]
 }
