@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T21:55:40Z",
+ "fetched_at": "2026-11-28T22:25:04Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -10,17 +10,11 @@
    "wind_now": {
     "mph": 1,
     "gust_mph": 5,
-    "dir_deg": 30,
+    "dir_deg": 0,
     "src": "forecast",
-    "t": 1795899600000
+    "t": 1795903200000
    },
    "wind_series": [
-    {
-     "t": 1795899600000,
-     "mph": 1,
-     "gust_mph": 5,
-     "dir_deg": 30
-    },
     {
      "t": 1795903200000,
      "mph": 1,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1795989600000,
-     "mph": 2,
-     "gust_mph": 11,
-     "dir_deg": 187
+     "mph": 3,
+     "gust_mph": 8,
+     "dir_deg": 110
     },
     {
      "t": 1795993200000,
@@ -1460,6 +1454,12 @@
      "mph": 4,
      "gust_mph": 17,
      "dir_deg": 131
+    },
+    {
+     "t": 1796767200000,
+     "mph": 5,
+     "gust_mph": 19,
+     "dir_deg": 135
     }
    ],
    "wave_now": null,
@@ -1467,18 +1467,18 @@
    "tides": [
     {
      "label": "St. Helens",
-     "state": "falling",
+     "state": "rising",
      "cur_ft": 1.1,
      "next": {
-      "type": "L",
-      "v": 1.071,
-      "t": 1795903320000
+      "type": "H",
+      "v": 3.298,
+      "t": 1795920960000
      }
     },
     {
      "label": "Wauna",
      "state": "rising",
-     "cur_ft": 4.7,
+     "cur_ft": 5.5,
      "next": {
       "type": "H",
       "v": 7.427,
@@ -1488,8 +1488,8 @@
    ],
    "river": {
     "label": "Columbia River at Port Westward",
-    "ft": 3.61,
-    "t": 1795899000000
+    "ft": 5.08,
+    "t": 1795902600000
    },
    "zones": []
   },
@@ -1500,18 +1500,12 @@
    "status": "ok",
    "wind_now": {
     "mph": 18,
-    "gust_mph": 22,
-    "dir_deg": 90,
+    "gust_mph": 20,
+    "dir_deg": 100,
     "src": "buoy",
-    "t": 1795901400000
+    "t": 1795903200000
    },
    "wind_series": [
-    {
-     "t": 1795899600000,
-     "mph": 14,
-     "gust_mph": 17,
-     "dir_deg": 90
-    },
     {
      "t": 1795903200000,
      "mph": 14,
@@ -1658,9 +1652,9 @@
     },
     {
      "t": 1795989600000,
-     "mph": 16,
-     "gust_mph": 28,
-     "dir_deg": 104
+     "mph": 18,
+     "gust_mph": 23,
+     "dir_deg": 100
     },
     {
      "t": 1795993200000,
@@ -2951,14 +2945,20 @@
      "mph": 22,
      "gust_mph": 30,
      "dir_deg": 212
+    },
+    {
+     "t": 1796767200000,
+     "mph": 23,
+     "gust_mph": 32,
+     "dir_deg": 214
     }
    ],
    "wave_now": {
     "ft": 6.2,
-    "dir_deg": 272,
+    "dir_deg": 266,
     "period_s": 12.0,
     "src": "buoy",
-    "t": 1795900800000
+    "t": 1795902600000
    },
    "wave_series": [],
    "tides": [],
