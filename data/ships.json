@@ -1,38 +1,6 @@
 {
- "fetched_at": "2026-11-28T21:24:03Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 538012677,
-   "name": "GRAND PACE",
-   "lat": 45.64673,
-   "lon": -122.75639,
-   "type_code": 70,
-   "destination": "US TIW",
-   "updated": "2026-11-28 21:24:52.445149231 +0000 UTC"
-  },
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15168,
-   "lon": -123.37914,
-   "sog_kn": 7.7,
-   "cog": 37.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-11-28 21:24:56.713258113 +0000 UTC"
-  },
-  {
-   "mmsi": 636025785,
-   "name": "PAN SKY",
-   "lat": 46.10233,
-   "lon": -122.94704,
-   "sog_kn": 0,
-   "cog": 325,
-   "heading": 118,
-   "nav_status": 5,
-   "updated": "2026-11-28 21:25:22.057118235 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-28T21:30:05Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
