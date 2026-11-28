@@ -1,6 +1,100 @@
 {
- "fetched_at": "2026-11-28T23:30:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-28T23:35:14Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.612,
+   "lon": -122.64533,
+   "sog_kn": 0,
+   "cog": 272.3,
+   "heading": 296,
+   "nav_status": 5,
+   "updated": "2026-11-28 23:35:31.167473241 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 46.05367,
+   "lon": -122.88473,
+   "sog_kn": 2.1,
+   "cog": 169.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-28 23:35:31.692604832 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09068,
+   "lon": -122.93205,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-11-28 23:35:35.74493692 +0000 UTC"
+  },
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.09318,
+   "lon": -122.92384,
+   "type_code": 52,
+   "destination": "PORTLAND",
+   "updated": "2026-11-28 23:35:40.390050032 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.02811,
+   "lon": -122.8685,
+   "sog_kn": 0,
+   "cog": 36.3,
+   "heading": 329,
+   "nav_status": 0,
+   "updated": "2026-11-28 23:35:46.463297605 +0000 UTC"
+  },
+  {
+   "mmsi": 563309300,
+   "name": "LIGNUM GRID",
+   "lat": 45.68551,
+   "lon": -122.77183,
+   "sog_kn": 0,
+   "cog": 83.7,
+   "heading": 188,
+   "nav_status": 1,
+   "updated": "2026-11-28 23:35:49.780989965 +0000 UTC"
+  },
+  {
+   "mmsi": 538012677,
+   "name": "GRAND PACE",
+   "lat": 45.95381,
+   "lon": -122.80884,
+   "sog_kn": 14.4,
+   "cog": 340.9,
+   "heading": 342,
+   "nav_status": 0,
+   "updated": "2026-11-28 23:35:55.511160853 +0000 UTC"
+  },
+  {
+   "mmsi": 538012272,
+   "name": "PERSEUS I",
+   "lat": 46.02599,
+   "lon": -122.868,
+   "type_code": 70,
+   "destination": "US KAM",
+   "updated": "2026-11-28 23:35:56.141611965 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 46.1722,
+   "lon": -123.21199,
+   "sog_kn": 0.8,
+   "cog": 48.6,
+   "heading": 155,
+   "nav_status": 0,
+   "updated": "2026-11-28 23:35:57.372200363 +0000 UTC"
+  }
+ ]
 }
