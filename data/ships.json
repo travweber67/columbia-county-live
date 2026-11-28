@@ -1,6 +1,93 @@
 {
- "fetched_at": "2026-11-28T22:35:09Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-28T22:40:09Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00889,
+   "lon": -122.84885,
+   "sog_kn": 0.1,
+   "cog": 15.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-28 22:40:14.827981232 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20003,
+   "lon": -123.3854,
+   "sog_kn": 0,
+   "cog": 7.6,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-11-28 22:40:26.203159613 +0000 UTC"
+  },
+  {
+   "mmsi": 367353080,
+   "name": "EMPIRE STATE",
+   "lat": 46.1967,
+   "lon": -123.42885,
+   "sog_kn": 13.5,
+   "cog": 188.6,
+   "heading": 189,
+   "nav_status": 0,
+   "updated": "2026-11-28 22:40:26.555537158 +0000 UTC"
+  },
+  {
+   "mmsi": 538009597,
+   "name": "HONG QING",
+   "lat": 46.18441,
+   "lon": -123.17984,
+   "sog_kn": 13.2,
+   "cog": 63.5,
+   "heading": 63,
+   "nav_status": 0,
+   "updated": "2026-11-28 22:40:32.793018859 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09351,
+   "lon": -122.92419,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 303,
+   "nav_status": 3,
+   "updated": "2026-11-28 22:40:36.794325581 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64788,
+   "lon": -122.74099,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-11-28 22:40:37.989369787 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.10353,
+   "lon": -122.9101,
+   "sog_kn": 0,
+   "cog": 77.8,
+   "heading": 73,
+   "nav_status": 0,
+   "updated": "2026-11-28 22:40:44.982385473 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.02808,
+   "lon": -122.86851,
+   "sog_kn": 0,
+   "cog": 36.3,
+   "heading": 325,
+   "nav_status": 0,
+   "updated": "2026-11-28 22:40:46.360762711 +0000 UTC"
+  }
+ ]
 }
