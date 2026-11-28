@@ -1,6 +1,97 @@
 {
- "fetched_at": "2026-11-28T18:24:02Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-28T18:29:53Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 374590000,
+   "name": "BORACAY ISLAND",
+   "lat": 45.69109,
+   "lon": -122.77191,
+   "sog_kn": 0,
+   "cog": 60.2,
+   "heading": 186,
+   "nav_status": 1,
+   "updated": "2026-11-28 18:30:04.014824294 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09066,
+   "lon": -122.93208,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-11-28 18:30:04.324148451 +0000 UTC"
+  },
+  {
+   "mmsi": 563338800,
+   "name": "ISHIZUCHI STAR",
+   "lat": 45.64377,
+   "lon": -122.74086,
+   "sog_kn": 0,
+   "cog": 266.7,
+   "heading": 114,
+   "nav_status": 1,
+   "updated": "2026-11-28 18:30:04.564971682 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.79378,
+   "lon": -122.78193,
+   "sog_kn": 8.4,
+   "cog": 332.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-28 18:30:05.377088586 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.18353,
+   "lon": -123.18372,
+   "sog_kn": 28.8,
+   "cog": 66.8,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-11-28 18:30:06.052839528 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.6108,
+   "lon": -122.7872,
+   "sog_kn": 10.3,
+   "cog": 159.6,
+   "heading": 159,
+   "nav_status": 0,
+   "updated": "2026-11-28 18:30:06.345881228 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12458,
+   "lon": -122.98911,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-11-28 18:30:08.84515019 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.10787,
+   "lon": -122.95908,
+   "type_code": 31,
+   "destination": "HARBOROPPS-",
+   "updated": "2026-11-28 18:30:17.776050817 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37715,
+   "type_code": 99,
+   "updated": "2026-11-28 18:30:32.409106104 +0000 UTC"
+  }
+ ]
 }
