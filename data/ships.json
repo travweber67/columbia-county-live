@@ -1,6 +1,62 @@
 {
- "fetched_at": "2026-11-28T20:45:02Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-28T20:50:02Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.02808,
+   "lon": -122.86896,
+   "sog_kn": 0.4,
+   "cog": 2.2,
+   "heading": 340,
+   "nav_status": 0,
+   "updated": "2026-11-28 20:50:06.392828629 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 335.4,
+   "heading": 134,
+   "nav_status": 15,
+   "updated": "2026-11-28 20:50:07.263459966 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.10335,
+   "lon": -122.91027,
+   "sog_kn": 0,
+   "cog": 83.4,
+   "heading": 88,
+   "nav_status": 3,
+   "updated": "2026-11-28 20:50:23.205402053 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 46.15178,
+   "lon": -123.39156,
+   "sog_kn": 9.9,
+   "cog": 308.4,
+   "heading": 311,
+   "nav_status": 0,
+   "updated": "2026-11-28 20:50:44.784880208 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 46.14414,
+   "lon": -123.3183,
+   "sog_kn": 6.2,
+   "cog": 93.1,
+   "heading": 92,
+   "nav_status": 12,
+   "updated": "2026-11-28 20:50:47.514688288 +0000 UTC"
+  }
+ ]
 }
