@@ -1,6 +1,102 @@
 {
- "fetched_at": "2026-11-28T14:44:36Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-28T14:49:36Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 356334000,
+   "name": "LAUREL ISLAND",
+   "lat": 45.63915,
+   "lon": -122.77783,
+   "type_code": 70,
+   "destination": "US PDX>CA VAN",
+   "updated": "2026-11-28 14:49:51.359157617 +0000 UTC"
+  },
+  {
+   "mmsi": 432666000,
+   "name": "AEGEAN HIGHWAY",
+   "lat": 45.69904,
+   "lon": -122.77155,
+   "sog_kn": 12.8,
+   "cog": 13.9,
+   "heading": 14,
+   "nav_status": 0,
+   "updated": "2026-11-28 14:49:54.341140501 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 46.10235,
+   "lon": -122.94704,
+   "type_code": 70,
+   "destination": "LONGVIEW BERTH",
+   "updated": "2026-11-28 14:50:01.768735064 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.6129,
+   "sog_kn": 0,
+   "cog": 122.6,
+   "heading": 122,
+   "nav_status": 15,
+   "updated": "2026-11-28 14:50:02.47878226 +0000 UTC"
+  },
+  {
+   "mmsi": 367006570,
+   "name": "JEFFREY S",
+   "lat": 46.22772,
+   "lon": -123.42676,
+   "sog_kn": 8.7,
+   "cog": 350.5,
+   "heading": 352,
+   "nav_status": 0,
+   "updated": "2026-11-28 14:50:02.573037128 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.66693,
+   "lon": -122.76707,
+   "sog_kn": 0,
+   "cog": 144.3,
+   "heading": 160,
+   "nav_status": 1,
+   "updated": "2026-11-28 14:50:12.623578689 +0000 UTC"
+  },
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60833,
+   "lon": -122.68621,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 1,
+   "updated": "2026-11-28 14:50:13.387360841 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61209,
+   "lon": -122.646,
+   "sog_kn": 0,
+   "cog": 328,
+   "heading": 111,
+   "nav_status": 5,
+   "updated": "2026-11-28 14:50:16.620440601 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40235,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 133,
+   "nav_status": 0,
+   "updated": "2026-11-28 14:50:18.755106607 +0000 UTC"
+  }
+ ]
 }
