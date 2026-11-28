@@ -1,6 +1,93 @@
 {
- "fetched_at": "2026-11-28T23:20:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-28T23:24:04Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 352006955,
+   "name": "CENTURY COSMOS",
+   "lat": 45.6427,
+   "lon": -122.77201,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-11-28 23:24:51.173610945 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64725,
+   "lon": -122.74,
+   "sog_kn": 0,
+   "cog": 290.2,
+   "heading": 107,
+   "nav_status": 12,
+   "updated": "2026-11-28 23:24:54.761813948 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 46.07303,
+   "lon": -122.89372,
+   "sog_kn": 10.7,
+   "cog": 146.5,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-11-28 23:24:58.187322917 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 46.10688,
+   "lon": -122.96766,
+   "sog_kn": 7.3,
+   "cog": 125.4,
+   "heading": 125,
+   "nav_status": 12,
+   "updated": "2026-11-28 23:24:58.508264415 +0000 UTC"
+  },
+  {
+   "mmsi": 367353080,
+   "name": "EMPIRE STATE",
+   "lat": 46.15432,
+   "lon": -123.25555,
+   "sog_kn": 14.1,
+   "cog": 56.6,
+   "heading": 56,
+   "nav_status": 0,
+   "updated": "2026-11-28 23:25:00.106824037 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00882,
+   "lon": -122.84889,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-28 23:25:15.160254341 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.6473,
+   "lon": -122.73951,
+   "sog_kn": 0,
+   "cog": 352.3,
+   "heading": 287,
+   "nav_status": 5,
+   "updated": "2026-11-28 23:25:17.32255215 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.02818,
+   "lon": -122.86838,
+   "sog_kn": 0,
+   "cog": 316.4,
+   "heading": 326,
+   "nav_status": 0,
+   "updated": "2026-11-28 23:25:19.629185306 +0000 UTC"
+  }
+ ]
 }
