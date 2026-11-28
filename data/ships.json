@@ -1,6 +1,89 @@
 {
- "fetched_at": "2026-11-28T15:44:41Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-28T15:49:41Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.10353,
+   "lon": -122.9101,
+   "type_code": 52,
+   "destination": "US^0UDW>0T9B",
+   "updated": "2026-11-28 15:50:04.544082176 +0000 UTC"
+  },
+  {
+   "mmsi": 636017488,
+   "name": "KM VANCOUVER",
+   "lat": 46.16956,
+   "lon": -123.21276,
+   "sog_kn": 0.1,
+   "cog": 31.7,
+   "heading": 52,
+   "nav_status": 1,
+   "updated": "2026-11-28 15:50:05.573074296 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.64572,
+   "lon": -122.77179,
+   "sog_kn": 4.3,
+   "cog": 216.6,
+   "heading": 214,
+   "nav_status": 0,
+   "updated": "2026-11-28 15:50:06.830720516 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61206,
+   "lon": -122.64598,
+   "sog_kn": 0,
+   "cog": 285.3,
+   "heading": 111,
+   "nav_status": 5,
+   "updated": "2026-11-28 15:50:10.432862347 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.66695,
+   "lon": -122.76698,
+   "sog_kn": 0,
+   "cog": 144.3,
+   "heading": 162,
+   "nav_status": 1,
+   "updated": "2026-11-28 15:50:14.981251231 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.65812,
+   "lon": -122.76613,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-11-28 15:50:19.347434109 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 46.10236,
+   "lon": -122.94706,
+   "type_code": 70,
+   "destination": "LONGVIEW BERTH",
+   "updated": "2026-11-28 15:50:20.455031184 +0000 UTC"
+  },
+  {
+   "mmsi": 352006955,
+   "name": "CENTURY COSMOS",
+   "lat": 45.64271,
+   "lon": -122.77207,
+   "sog_kn": 0,
+   "cog": 1.7,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-11-28 15:50:24.340169156 +0000 UTC"
+  }
+ ]
 }
