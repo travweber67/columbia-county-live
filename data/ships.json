@@ -1,49 +1,6 @@
 {
- "fetched_at": "2026-11-28T19:34:57Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 355322000,
-   "name": "AMIS ACE",
-   "lat": 45.66695,
-   "lon": -122.76706,
-   "sog_kn": 0,
-   "cog": 144.3,
-   "heading": 161,
-   "nav_status": 1,
-   "updated": "2026-11-28 19:35:09.834737751 +0000 UTC"
-  },
-  {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15706,
-   "lon": -123.40233,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 137,
-   "nav_status": 0,
-   "updated": "2026-11-28 19:35:28.702428922 +0000 UTC"
-  },
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19999,
-   "lon": -123.3855,
-   "sog_kn": 0,
-   "cog": 9.6,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-11-28 19:35:32.325309088 +0000 UTC"
-  },
-  {
-   "mmsi": 636020172,
-   "name": "VITA OLYMPIC",
-   "lat": 46.17716,
-   "lon": -123.1122,
-   "type_code": 70,
-   "destination": "US VAN",
-   "updated": "2026-11-28 19:35:38.844209304 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-28T19:40:27Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
