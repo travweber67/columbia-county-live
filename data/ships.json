@@ -1,6 +1,86 @@
 {
- "fetched_at": "2026-11-29T11:21:10Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T11:24:09Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.92911,
+   "lon": -122.8075,
+   "type_code": 57,
+   "destination": "VANCOUVER",
+   "updated": "2026-11-29 11:25:15.878860439 +0000 UTC",
+   "sog_kn": 9.4,
+   "cog": 8.9,
+   "heading": 6,
+   "nav_status": 12
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20002,
+   "lon": -123.38539,
+   "sog_kn": 0,
+   "cog": 197.7,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-11-29 11:25:04.651200577 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.10355,
+   "lon": -122.9101,
+   "sog_kn": 0,
+   "cog": 78.7,
+   "heading": 74,
+   "nav_status": 0,
+   "updated": "2026-11-29 11:25:05.261655159 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.62536,
+   "lon": -122.78822,
+   "sog_kn": 0,
+   "cog": 213,
+   "heading": 5,
+   "nav_status": 5,
+   "updated": "2026-11-29 11:25:11.339289685 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.6421,
+   "lon": -122.77358,
+   "sog_kn": 0,
+   "cog": 314.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 11:25:11.767860384 +0000 UTC"
+  },
+  {
+   "mmsi": 256001000,
+   "name": "DOVER",
+   "lat": 45.6392,
+   "lon": -122.77793,
+   "sog_kn": 0,
+   "cog": 230.9,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-11-29 11:25:12.451929916 +0000 UTC"
+  },
+  {
+   "mmsi": 352002600,
+   "name": "SHARDANA",
+   "lat": 46.1888,
+   "lon": -123.16619,
+   "sog_kn": 12.1,
+   "cog": 256.3,
+   "heading": 255,
+   "nav_status": 0,
+   "updated": "2026-11-29 11:25:16.076043905 +0000 UTC"
+  }
+ ]
 }
