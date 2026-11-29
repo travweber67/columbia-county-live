@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-11-29T00:50:20Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T00:54:04Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.6572,
+   "lon": -122.7576,
+   "sog_kn": 1.3,
+   "cog": 358.9,
+   "heading": 6,
+   "nav_status": 0,
+   "updated": "2026-11-29 00:54:54.227663923 +0000 UTC"
+  },
+  {
+   "mmsi": 367047180,
+   "name": "SUNDIAL",
+   "lat": 45.65658,
+   "lon": -122.7568,
+   "sog_kn": 0,
+   "cog": 72.1,
+   "heading": 333,
+   "nav_status": 12,
+   "updated": "2026-11-29 00:54:58.497142827 +0000 UTC"
+  },
+  {
+   "mmsi": 636013613,
+   "name": "LONDON 2012",
+   "lat": 46.04439,
+   "lon": -122.8828,
+   "sog_kn": 0,
+   "cog": 143.2,
+   "heading": 174,
+   "nav_status": 1,
+   "updated": "2026-11-29 00:54:59.43579549 +0000 UTC"
+  },
+  {
+   "mmsi": 256001000,
+   "name": "DOVER",
+   "lat": 45.63921,
+   "lon": -122.77795,
+   "sog_kn": 0,
+   "cog": 230.9,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-11-29 00:55:10.361433318 +0000 UTC"
+  },
+  {
+   "mmsi": 369702000,
+   "name": "COASTAL RELIANCE",
+   "lat": 46.26688,
+   "lon": -123.51487,
+   "type_code": 89,
+   "destination": "USPDX",
+   "updated": "2026-11-29 00:55:20.147438679 +0000 UTC"
+  },
+  {
+   "mmsi": 352002600,
+   "name": "SHARDANA",
+   "lat": 45.63025,
+   "lon": -122.69557,
+   "sog_kn": 0,
+   "cog": 320.1,
+   "heading": 126,
+   "nav_status": 5,
+   "updated": "2026-11-29 00:55:20.441449494 +0000 UTC"
+  }
+ ]
 }
