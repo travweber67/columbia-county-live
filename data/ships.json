@@ -1,58 +1,6 @@
 {
- "fetched_at": "2026-11-29T20:54:13Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20167,
-   "lon": -123.38745,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-11-29 20:55:07.953115743 +0000 UTC"
-  },
-  {
-   "mmsi": 538010248,
-   "name": "SAFEEN AL AMAL",
-   "lat": 46.12466,
-   "lon": -122.98894,
-   "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-11-29 20:55:10.060080606 +0000 UTC"
-  },
-  {
-   "mmsi": 636025785,
-   "name": "PAN SKY",
-   "lat": 46.10236,
-   "lon": -122.94704,
-   "sog_kn": 0,
-   "cog": 325,
-   "heading": 118,
-   "nav_status": 5,
-   "updated": "2026-11-29 20:55:23.542042743 +0000 UTC"
-  },
-  {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 45.58748,
-   "lon": -122.77027,
-   "sog_kn": 0,
-   "cog": 74.6,
-   "heading": 139,
-   "nav_status": 0,
-   "updated": "2026-11-29 20:55:25.517826827 +0000 UTC"
-  },
-  {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00878,
-   "lon": -122.84884,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-11-29 20:55:27.1013853 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-29T20:56:57Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
