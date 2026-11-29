@@ -1,6 +1,89 @@
 {
- "fetched_at": "2026-11-29T10:01:04Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T10:06:04Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58079,
+   "lon": -122.75934,
+   "sog_kn": 0,
+   "cog": 179,
+   "heading": 121,
+   "nav_status": 0,
+   "updated": "2026-11-29 10:06:08.969197516 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12469,
+   "lon": -122.98894,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-11-29 10:06:09.961299496 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.6436,
+   "lon": -122.7529,
+   "type_code": 52,
+   "destination": "US^0UU4>02MR",
+   "updated": "2026-11-29 10:06:16.364198943 +0000 UTC"
+  },
+  {
+   "mmsi": 314085000,
+   "name": "SOLENT",
+   "lat": 45.82656,
+   "lon": -122.79524,
+   "sog_kn": 12.2,
+   "cog": 13.8,
+   "heading": 18,
+   "nav_status": 0,
+   "updated": "2026-11-29 10:06:16.372775604 +0000 UTC"
+  },
+  {
+   "mmsi": 538012272,
+   "name": "PERSEUS I",
+   "lat": 46.19004,
+   "lon": -123.15506,
+   "sog_kn": 12.8,
+   "cog": 277.8,
+   "heading": 268,
+   "nav_status": 0,
+   "updated": "2026-11-29 10:06:40.593257377 +0000 UTC",
+   "type_code": 70,
+   "destination": "CN QDG"
+  },
+  {
+   "mmsi": 367667060,
+   "name": "GRANITE POINT",
+   "lat": 45.64714,
+   "lon": -122.73953,
+   "type_code": 52,
+   "destination": "SRT PASCO",
+   "updated": "2026-11-29 10:06:21.409260181 +0000 UTC"
+  },
+  {
+   "mmsi": 636017002,
+   "name": "SYROS I",
+   "lat": 45.67858,
+   "lon": -122.77116,
+   "sog_kn": 1.1,
+   "cog": 168.5,
+   "heading": 172,
+   "nav_status": 0,
+   "updated": "2026-11-29 10:06:40.250820958 +0000 UTC"
+  },
+  {
+   "mmsi": 538012072,
+   "name": "DEVBULK ASLAN",
+   "lat": 46.18083,
+   "lon": -123.42826,
+   "type_code": 70,
+   "destination": "TW KHH",
+   "updated": "2026-11-29 10:06:44.108516478 +0000 UTC"
+  }
+ ]
 }
