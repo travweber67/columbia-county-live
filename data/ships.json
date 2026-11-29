@@ -1,6 +1,69 @@
 {
- "fetched_at": "2026-11-29T18:21:44Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T18:24:12Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58754,
+   "lon": -122.77066,
+   "sog_kn": 0,
+   "cog": 267,
+   "heading": 141,
+   "nav_status": 0,
+   "updated": "2026-11-29 18:24:59.621595703 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64204,
+   "lon": -122.74092,
+   "type_code": 90,
+   "destination": "VANCOUVER,WA,USA",
+   "updated": "2026-11-29 18:25:01.261470261 +0000 UTC"
+  },
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.09317,
+   "lon": -122.92383,
+   "type_code": 52,
+   "destination": "PORTLAND",
+   "updated": "2026-11-29 18:25:03.43214697 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 244.8,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-11-29 18:25:05.598696693 +0000 UTC"
+  },
+  {
+   "mmsi": 256001000,
+   "name": "DOVER",
+   "lat": 45.63919,
+   "lon": -122.77793,
+   "sog_kn": 0,
+   "cog": 230.9,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-11-29 18:25:09.914025493 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.11084,
+   "lon": -122.96589,
+   "sog_kn": 1.5,
+   "cog": 112.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 18:25:09.917178774 +0000 UTC"
+  }
+ ]
 }
