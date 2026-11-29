@@ -1,6 +1,90 @@
 {
- "fetched_at": "2026-11-29T13:51:22Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T13:54:10Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.09316,
+   "lon": -122.92381,
+   "type_code": 52,
+   "destination": "PORTLAND",
+   "updated": "2026-11-29 13:54:57.37559832 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58417,
+   "lon": -122.76612,
+   "sog_kn": 0,
+   "cog": 347,
+   "heading": 145,
+   "nav_status": 0,
+   "updated": "2026-11-29 13:55:00.446051988 +0000 UTC"
+  },
+  {
+   "mmsi": 352006955,
+   "name": "CENTURY COSMOS",
+   "lat": 46.18694,
+   "lon": -123.127,
+   "sog_kn": 10.3,
+   "cog": 278.8,
+   "heading": 278,
+   "nav_status": 0,
+   "updated": "2026-11-29 13:55:03.945658925 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00881,
+   "lon": -122.84893,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 13:55:16.088457777 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.6129,
+   "type_code": 0,
+   "updated": "2026-11-29 13:55:16.669128695 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64712,
+   "lon": -122.73961,
+   "sog_kn": 0,
+   "cog": 296,
+   "heading": 296,
+   "nav_status": 5,
+   "updated": "2026-11-29 13:55:17.275929749 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 46.10236,
+   "lon": -122.94705,
+   "sog_kn": 0,
+   "cog": 325,
+   "heading": 118,
+   "nav_status": 5,
+   "updated": "2026-11-29 13:55:22.506988017 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.1995,
+   "lon": -123.38498,
+   "sog_kn": 0,
+   "cog": 138,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-11-29 13:55:25.667005072 +0000 UTC"
+  }
+ ]
 }
