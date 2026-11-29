@@ -1,6 +1,84 @@
 {
- "fetched_at": "2026-11-29T12:51:17Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T12:54:10Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58072,
+   "lon": -122.75934,
+   "sog_kn": 0,
+   "cog": 261.2,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-11-29 12:54:58.285550431 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 46.16008,
+   "lon": -123.07051,
+   "sog_kn": 11.1,
+   "cog": 301.1,
+   "heading": 302,
+   "nav_status": 12,
+   "updated": "2026-11-29 12:55:05.607532535 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19997,
+   "lon": -123.38544,
+   "sog_kn": 0,
+   "cog": 9.5,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-11-29 12:55:05.712237965 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60761,
+   "lon": -122.67764,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 12:55:07.481685053 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.62534,
+   "lon": -122.78821,
+   "sog_kn": 0,
+   "cog": 213,
+   "heading": 5,
+   "nav_status": 5,
+   "updated": "2026-11-29 12:55:11.7499557 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58133,
+   "lon": -122.76063,
+   "sog_kn": 0,
+   "cog": 2.5,
+   "heading": 124,
+   "nav_status": 12,
+   "updated": "2026-11-29 12:55:14.747929138 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00894,
+   "lon": -122.84868,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 12:55:16.114153938 +0000 UTC"
+  }
+ ]
 }
