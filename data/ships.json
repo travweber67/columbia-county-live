@@ -1,6 +1,100 @@
 {
- "fetched_at": "2026-11-29T22:12:02Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T22:17:03Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60835,
+   "lon": -122.68619,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 1,
+   "updated": "2026-11-29 22:17:12.954094516 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64538,
+   "lon": -122.73504,
+   "sog_kn": 0,
+   "cog": 30.4,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-11-29 22:17:14.146579846 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64791,
+   "lon": -122.74099,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-11-29 22:17:14.317172132 +0000 UTC"
+  },
+  {
+   "mmsi": 636017002,
+   "name": "SYROS I",
+   "lat": 45.64295,
+   "lon": -122.77182,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-11-29 22:17:15.966779752 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.66691,
+   "lon": -122.76704,
+   "type_code": 70,
+   "destination": "US PDX",
+   "updated": "2026-11-29 22:17:16.454426055 +0000 UTC"
+  },
+  {
+   "mmsi": 209243000,
+   "name": "PLATANOS",
+   "lat": 45.984,
+   "lon": -122.83516,
+   "type_code": 70,
+   "destination": "US KAM",
+   "updated": "2026-11-29 22:17:37.700589605 +0000 UTC"
+  },
+  {
+   "mmsi": 636023742,
+   "name": "C-INSPIRATION",
+   "lat": 45.6909,
+   "lon": -122.77092,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-11-29 22:17:42.131058657 +0000 UTC",
+   "sog_kn": 0.1,
+   "cog": 295.6,
+   "heading": 186,
+   "nav_status": 1
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35745,
+   "sog_kn": 0,
+   "cog": 285.1,
+   "heading": 134,
+   "nav_status": 15,
+   "updated": "2026-11-29 22:17:46.322493461 +0000 UTC"
+  },
+  {
+   "mmsi": 367002210,
+   "name": "RACHELEBRUSCO",
+   "lat": 46.2012,
+   "lon": -123.38699,
+   "sog_kn": 0,
+   "cog": 45.6,
+   "heading": 228,
+   "nav_status": 0,
+   "updated": "2026-11-29 22:17:47.112212161 +0000 UTC"
+  }
+ ]
 }
