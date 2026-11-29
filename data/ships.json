@@ -1,6 +1,62 @@
 {
- "fetched_at": "2026-11-29T17:16:38Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T17:21:39Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.10332,
+   "lon": -122.91026,
+   "sog_kn": 0,
+   "cog": 83.4,
+   "heading": 90,
+   "nav_status": 3,
+   "updated": "2026-11-29 17:21:53.294502625 +0000 UTC"
+  },
+  {
+   "mmsi": 366892350,
+   "name": "NAT GEO SEA BIRD",
+   "lat": 46.0897,
+   "lon": -122.92971,
+   "sog_kn": 0,
+   "cog": 72.7,
+   "heading": 109,
+   "nav_status": 5,
+   "updated": "2026-11-29 17:21:56.73191429 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20002,
+   "lon": -123.38539,
+   "sog_kn": 0,
+   "cog": 164.9,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-11-29 17:22:03.107176243 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.62535,
+   "lon": -122.78826,
+   "sog_kn": 0,
+   "cog": 213,
+   "heading": 5,
+   "nav_status": 5,
+   "updated": "2026-11-29 17:22:13.650361367 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.58752,
+   "lon": -122.77029,
+   "sog_kn": 0,
+   "cog": 74.6,
+   "heading": 140,
+   "nav_status": 0,
+   "updated": "2026-11-29 17:22:15.310078065 +0000 UTC"
+  }
+ ]
 }
