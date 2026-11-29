@@ -1,6 +1,93 @@
 {
- "fetched_at": "2026-11-29T08:30:56Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T08:35:56Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58133,
+   "lon": -122.76065,
+   "sog_kn": 0,
+   "cog": 2.5,
+   "heading": 124,
+   "nav_status": 12,
+   "updated": "2026-11-29 08:36:15.951869639 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.64807,
+   "lon": -122.74828,
+   "sog_kn": 7.9,
+   "cog": 303.1,
+   "heading": 307,
+   "nav_status": 0,
+   "updated": "2026-11-29 08:36:35.749424166 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.61831,
+   "lon": -122.78787,
+   "sog_kn": 0,
+   "cog": 7,
+   "heading": 349,
+   "nav_status": 12,
+   "updated": "2026-11-29 08:36:36.702341483 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09341,
+   "lon": -122.92376,
+   "sog_kn": 0.1,
+   "cog": 118,
+   "heading": 121,
+   "nav_status": 0,
+   "updated": "2026-11-29 08:36:37.585184223 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19948,
+   "lon": -123.385,
+   "sog_kn": 0,
+   "cog": 186,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-11-29 08:36:37.890139255 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40235,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 131,
+   "nav_status": 0,
+   "updated": "2026-11-29 08:36:39.960562542 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12466,
+   "lon": -122.98899,
+   "sog_kn": 0,
+   "cog": 325.7,
+   "heading": 134,
+   "nav_status": 1,
+   "updated": "2026-11-29 08:36:40.368871842 +0000 UTC"
+  },
+  {
+   "mmsi": 367667060,
+   "name": "GRANITE POINT",
+   "lat": 45.64716,
+   "lon": -122.73952,
+   "type_code": 52,
+   "destination": "SRT PASCO",
+   "updated": "2026-11-29 08:36:40.904043348 +0000 UTC"
+  }
+ ]
 }
