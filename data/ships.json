@@ -1,65 +1,6 @@
 {
- "fetched_at": "2026-11-29T21:16:59Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64353,
-   "lon": -122.75297,
-   "sog_kn": 0,
-   "cog": 344.6,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-11-29 21:17:17.559949566 +0000 UTC"
-  },
-  {
-   "mmsi": 367002210,
-   "name": "RACHELEBRUSCO",
-   "lat": 46.20121,
-   "lon": -123.38698,
-   "type_code": 0,
-   "destination": "XX XXX>US^0UTK",
-   "updated": "2026-11-29 21:17:21.952657499 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20165,
-   "lon": -123.38746,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-11-29 21:17:25.206213217 +0000 UTC"
-  },
-  {
-   "mmsi": 636013613,
-   "name": "LONDON 2012",
-   "lat": 46.04436,
-   "lon": -122.88273,
-   "type_code": 70,
-   "destination": "KR INC>US KAM",
-   "updated": "2026-11-29 21:17:37.287447216 +0000 UTC"
-  },
-  {
-   "mmsi": 367667060,
-   "name": "GRANITE POINT",
-   "lat": 45.64716,
-   "lon": -122.73954,
-   "sog_kn": 0,
-   "cog": 160.6,
-   "heading": 287,
-   "nav_status": 5,
-   "updated": "2026-11-29 21:17:40.088714663 +0000 UTC"
-  },
-  {
-   "mmsi": 368442390,
-   "name": "COWLITZ",
-   "lat": 46.09317,
-   "lon": -122.92382,
-   "type_code": 52,
-   "destination": "PORTLAND",
-   "updated": "2026-11-29 21:17:41.405050544 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-29T21:21:59Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
