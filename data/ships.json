@@ -1,6 +1,68 @@
 {
- "fetched_at": "2026-11-29T11:11:09Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T11:16:10Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.90655,
+   "lon": -122.81037,
+   "sog_kn": 8.8,
+   "cog": 348.5,
+   "heading": 353,
+   "nav_status": 12,
+   "updated": "2026-11-29 11:16:05.289864958 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64349,
+   "lon": -122.75237,
+   "sog_kn": 0,
+   "cog": 260.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 11:16:08.448764799 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.13488,
+   "lon": -123.00947,
+   "sog_kn": 26,
+   "cog": 303.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 11:16:16.040798927 +0000 UTC"
+  },
+  {
+   "mmsi": 209243000,
+   "name": "PLATANOS",
+   "lat": 45.98393,
+   "lon": -122.83515,
+   "type_code": 70,
+   "destination": "US KAM",
+   "updated": "2026-11-29 11:16:20.225332181 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60757,
+   "lon": -122.67753,
+   "type_code": 50,
+   "updated": "2026-11-29 11:16:34.641082279 +0000 UTC"
+  },
+  {
+   "mmsi": 352006955,
+   "name": "CENTURY COSMOS",
+   "lat": 45.81086,
+   "lon": -122.79481,
+   "sog_kn": 12.1,
+   "cog": 347,
+   "heading": 349,
+   "nav_status": 0,
+   "updated": "2026-11-29 11:16:44.728823932 +0000 UTC"
+  }
+ ]
 }
