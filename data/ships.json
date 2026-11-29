@@ -1,6 +1,80 @@
 {
- "fetched_at": "2026-11-29T00:00:16Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T00:05:16Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19952,
+   "lon": -123.38502,
+   "sog_kn": 0,
+   "cog": 251,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-11-29 00:05:33.378273833 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58135,
+   "lon": -122.76068,
+   "sog_kn": 0,
+   "cog": 113,
+   "heading": 123,
+   "nav_status": 12,
+   "updated": "2026-11-29 00:05:34.019823881 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.01174,
+   "lon": -122.85417,
+   "sog_kn": 3.9,
+   "cog": 324.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 00:05:34.351458291 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.63821,
+   "lon": -122.72905,
+   "sog_kn": 0,
+   "cog": 188.9,
+   "heading": 116,
+   "nav_status": 0,
+   "updated": "2026-11-29 00:05:35.381934587 +0000 UTC"
+  },
+  {
+   "mmsi": 367047180,
+   "name": "SUNDIAL",
+   "lat": 45.61445,
+   "lon": -122.66134,
+   "type_code": 0,
+   "destination": "VANCOUVER",
+   "updated": "2026-11-29 00:05:47.743912495 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60767,
+   "lon": -122.67752,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 00:05:55.519276729 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.64353,
+   "lon": -122.75224,
+   "type_code": 52,
+   "destination": "US^01WD>0T67",
+   "updated": "2026-11-29 00:05:57.346749211 +0000 UTC"
+  }
+ ]
 }
