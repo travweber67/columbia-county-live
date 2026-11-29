@@ -1,6 +1,53 @@
 {
- "fetched_at": "2026-11-29T07:20:50Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T07:24:07Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19998,
+   "lon": -123.38553,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-11-29 07:24:57.340049264 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12475,
+   "lon": -122.98885,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-11-29 07:25:07.836994686 +0000 UTC"
+  },
+  {
+   "mmsi": 636013613,
+   "name": "LONDON 2012",
+   "lat": 46.04435,
+   "lon": -122.88282,
+   "type_code": 70,
+   "destination": "KR INC>US KAM",
+   "updated": "2026-11-29 07:25:09.115454233 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 46.01623,
+   "lon": -122.86192,
+   "type_code": 52,
+   "updated": "2026-11-29 07:25:14.737747184 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.57885,
+   "lon": -122.7518,
+   "sog_kn": 5.4,
+   "cog": 94.9,
+   "heading": 111,
+   "nav_status": 0,
+   "updated": "2026-11-29 07:25:15.93626348 +0000 UTC"
+  }
+ ]
 }
