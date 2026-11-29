@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-11-29T15:46:31Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T15:51:32Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 374553000,
+   "name": "WHISTLER",
+   "lat": 46.16889,
+   "lon": -123.10063,
+   "sog_kn": 0.2,
+   "cog": 290.6,
+   "heading": 37,
+   "nav_status": 1,
+   "updated": "2026-11-29 15:51:24.710387367 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.10334,
+   "lon": -122.9103,
+   "sog_kn": 0,
+   "cog": 83.4,
+   "heading": 90,
+   "nav_status": 3,
+   "updated": "2026-11-29 15:51:24.747675346 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 46.16243,
+   "lon": -123.40896,
+   "sog_kn": 0,
+   "cog": 241.6,
+   "heading": 316,
+   "nav_status": 12,
+   "updated": "2026-11-29 15:51:24.919560949 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58748,
+   "lon": -122.77074,
+   "sog_kn": 0,
+   "cog": 320.2,
+   "heading": 140,
+   "nav_status": 0,
+   "updated": "2026-11-29 15:51:30.364636402 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20006,
+   "lon": -123.38533,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-11-29 15:51:50.489036325 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.5873,
+   "lon": -122.77012,
+   "sog_kn": 0,
+   "cog": 1.2,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-11-29 15:51:59.265194383 +0000 UTC"
+  }
+ ]
 }
