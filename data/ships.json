@@ -1,35 +1,6 @@
 {
- "fetched_at": "2026-11-29T17:56:42Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 256001000,
-   "name": "DOVER",
-   "lat": 45.63921,
-   "lon": -122.77796,
-   "type_code": 70,
-   "destination": "KR USN",
-   "updated": "2026-11-29 17:57:04.699367327 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35743,
-   "sog_kn": 0,
-   "cog": 189.8,
-   "heading": 135,
-   "nav_status": 15,
-   "updated": "2026-11-29 17:57:25.558513703 +0000 UTC"
-  },
-  {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.64569,
-   "lon": -122.73486,
-   "type_code": 79,
-   "updated": "2026-11-29 17:57:26.970901675 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-29T18:01:43Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
