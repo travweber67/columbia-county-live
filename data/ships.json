@@ -1,40 +1,82 @@
 {
- "fetched_at": "2026-11-29T11:54:09Z",
+ "fetched_at": "2026-11-29T11:56:13Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 256001000,
-   "name": "DOVER",
-   "lat": 45.63924,
-   "lon": -122.77788,
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09341,
+   "lon": -122.92371,
+   "sog_kn": 0.1,
+   "cog": 324.6,
+   "heading": 121,
+   "nav_status": 0,
+   "updated": "2026-11-29 11:56:28.594688261 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61202,
+   "lon": -122.64537,
    "sog_kn": 0,
-   "cog": 230.9,
-   "heading": 229,
+   "cog": 200.1,
+   "heading": 297,
    "nav_status": 5,
-   "updated": "2026-11-29 11:55:11.964955227 +0000 UTC"
+   "updated": "2026-11-29 11:56:31.061432176 +0000 UTC"
   },
   {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61109,
-   "lon": -122.61288,
-   "sog_kn": 0,
-   "cog": 300.7,
-   "heading": 120,
-   "nav_status": 15,
-   "updated": "2026-11-29 11:55:13.407233008 +0000 UTC"
-  },
-  {
-   "mmsi": 636013613,
-   "name": "LONDON 2012",
-   "lat": 46.04433,
-   "lon": -122.88284,
-   "sog_kn": 0,
-   "cog": 33,
-   "heading": 173,
+   "mmsi": 636023742,
+   "name": "C-INSPIRATION",
+   "lat": 45.69097,
+   "lon": -122.77105,
+   "sog_kn": 0.1,
+   "cog": 139.3,
+   "heading": 184,
    "nav_status": 1,
-   "updated": "2026-11-29 11:55:16.320460806 +0000 UTC"
+   "updated": "2026-11-29 11:56:40.040920359 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58753,
+   "lon": -122.7705,
+   "sog_kn": 0,
+   "cog": 144.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 11:56:41.142707962 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09349,
+   "lon": -122.92421,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 303,
+   "nav_status": 3,
+   "updated": "2026-11-29 11:56:47.262767093 +0000 UTC"
+  },
+  {
+   "mmsi": 314085000,
+   "name": "SOLENT",
+   "lat": 46.11723,
+   "lon": -122.9837,
+   "sog_kn": 11.8,
+   "cog": 315.7,
+   "heading": 317,
+   "nav_status": 0,
+   "updated": "2026-11-29 11:56:47.289423034 +0000 UTC"
+  },
+  {
+   "mmsi": 311001605,
+   "name": "SAGA DISCOVERY",
+   "lat": 46.10645,
+   "lon": -122.95677,
+   "type_code": 79,
+   "destination": "US LOG",
+   "updated": "2026-11-29 11:56:52.565701296 +0000 UTC"
   }
  ]
 }
