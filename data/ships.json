@@ -1,6 +1,82 @@
 {
- "fetched_at": "2026-11-29T04:50:38Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T04:54:06Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.65081,
+   "lon": -122.75928,
+   "sog_kn": 0.2,
+   "cog": 65.5,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 04:54:36.400309283 +0000 UTC"
+  },
+  {
+   "mmsi": 352006955,
+   "name": "CENTURY COSMOS",
+   "lat": 45.64284,
+   "lon": -122.77189,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-11-29 04:54:51.330577143 +0000 UTC"
+  },
+  {
+   "mmsi": 369702000,
+   "name": "COASTAL RELIANCE",
+   "lat": 45.94505,
+   "lon": -122.80613,
+   "sog_kn": 10.3,
+   "cog": 168.9,
+   "heading": 170,
+   "nav_status": 0,
+   "updated": "2026-11-29 04:55:04.594463401 +0000 UTC",
+   "type_code": 89,
+   "destination": "USPDX"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.63171,
+   "lon": -122.70349,
+   "sog_kn": 1.5,
+   "cog": 109.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 04:55:00.41998218 +0000 UTC"
+  },
+  {
+   "mmsi": 256001000,
+   "name": "DOVER",
+   "lat": 45.63921,
+   "lon": -122.77795,
+   "sog_kn": 0,
+   "cog": 230.9,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-11-29 04:55:06.177627386 +0000 UTC"
+  },
+  {
+   "mmsi": 636013613,
+   "name": "LONDON 2012",
+   "lat": 46.04436,
+   "lon": -122.88276,
+   "type_code": 70,
+   "destination": "KR INC>US KAM",
+   "updated": "2026-11-29 04:55:07.721104091 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.16149,
+   "lon": -123.40803,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-11-29 04:55:09.352664377 +0000 UTC"
+  }
+ ]
 }
