@@ -1,6 +1,29 @@
 {
- "fetched_at": "2026-11-29T16:36:35Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T16:41:35Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 366396000,
+   "name": "NAT GEO SEA LION",
+   "lat": 46.08955,
+   "lon": -122.92972,
+   "sog_kn": 0,
+   "cog": 203.9,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-11-29 16:41:59.184021254 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.9857,
+   "lon": -122.842,
+   "sog_kn": 7.4,
+   "cog": 338.3,
+   "heading": 342,
+   "nav_status": 0,
+   "updated": "2026-11-29 16:42:09.340838813 +0000 UTC"
+  }
+ ]
 }
