@@ -1,6 +1,81 @@
 {
- "fetched_at": "2026-11-29T16:56:37Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T17:01:37Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40235,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-11-29 17:01:59.476758669 +0000 UTC"
+  },
+  {
+   "mmsi": 367353080,
+   "name": "EMPIRE STATE",
+   "lat": 45.63486,
+   "lon": -122.70369,
+   "type_code": 80,
+   "updated": "2026-11-29 17:02:03.338370989 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64785,
+   "lon": -122.74101,
+   "sog_kn": 0,
+   "cog": 112.1,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-11-29 17:02:03.920192882 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15158,
+   "lon": -123.37819,
+   "sog_kn": 7.2,
+   "cog": 211.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 17:02:08.186385168 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64171,
+   "lon": -122.73939,
+   "sog_kn": 0,
+   "cog": 210.5,
+   "heading": 210,
+   "nav_status": 0,
+   "updated": "2026-11-29 17:02:12.452120512 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.6669,
+   "lon": -122.76703,
+   "sog_kn": 0,
+   "cog": 300.5,
+   "heading": 161,
+   "nav_status": 1,
+   "updated": "2026-11-29 17:02:16.131240871 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00883,
+   "lon": -122.84882,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 17:02:16.549376181 +0000 UTC"
+  }
+ ]
 }
