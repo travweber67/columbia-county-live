@@ -1,67 +1,57 @@
 {
- "fetched_at": "2026-11-29T03:20:31Z",
+ "fetched_at": "2026-11-29T03:24:05Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
+  {
+   "hex": "ad2733",
+   "callsign": "ASA9716",
+   "type": "B39M",
+   "alt_ft": 39000,
+   "gs_kn": 427.1,
+   "track": 181.21,
+   "lat": 46.249509,
+   "lon": -123.243805
+  },
   {
    "hex": "a07602",
    "callsign": "RFS703",
    "type": "C172",
    "alt_ft": 5975,
-   "gs_kn": 109.4,
-   "track": 14.29,
-   "lat": 45.731964,
-   "lon": -123.033544
+   "gs_kn": 124.1,
+   "track": 2.31,
+   "lat": 45.92482,
+   "lon": -123.045535
   },
   {
    "hex": "a6eadb",
    "callsign": "N545DS",
    "type": "C172",
-   "alt_ft": 3450,
-   "gs_kn": 66.5,
-   "track": 167.85,
-   "lat": 46.105755,
-   "lon": -122.899246
+   "alt_ft": 3350,
+   "gs_kn": 73.2,
+   "track": 147.83,
+   "lat": 46.001804,
+   "lon": -122.850426
   },
   {
-   "hex": "a79d78",
-   "callsign": "ASA1490",
-   "type": "B738",
-   "alt_ft": 4125,
-   "gs_kn": 222.7,
-   "track": 33.83,
-   "lat": 45.624219,
-   "lon": -122.837311
+   "hex": "a61797",
+   "callsign": "ASA294",
+   "type": "B739",
+   "alt_ft": 2475,
+   "gs_kn": 177.2,
+   "track": 151.7,
+   "lat": 45.666023,
+   "lon": -122.775719
   },
   {
-   "hex": "acd71a",
-   "callsign": "N9262H",
-   "type": "C172",
-   "alt_ft": 700,
-   "gs_kn": 68.1,
-   "track": 169.85,
-   "lat": 45.637161,
-   "lon": -122.686805
-  },
-  {
-   "hex": "aa7bea",
-   "callsign": "DAL1837",
-   "type": "B738",
-   "alt_ft": 22325,
-   "gs_kn": 395.7,
-   "track": 352.16,
-   "lat": 46.139374,
-   "lon": -122.686604
-  },
-  {
-   "hex": "ad3098",
-   "callsign": "SWA162",
-   "type": "B737",
-   "alt_ft": 1200,
-   "gs_kn": 120.6,
-   "track": 120.39,
-   "lat": 45.623334,
-   "lon": -122.668808
+   "hex": "a762d3",
+   "callsign": "AAL2416",
+   "type": "A321",
+   "alt_ft": 4750,
+   "gs_kn": 230.3,
+   "track": 291.66,
+   "lat": 45.723236,
+   "lon": -122.691673
   }
  ]
 }
