@@ -1,6 +1,40 @@
 {
- "fetched_at": "2026-11-29T17:51:42Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T17:54:12Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 256001000,
+   "name": "DOVER",
+   "lat": 45.63921,
+   "lon": -122.77796,
+   "sog_kn": 0,
+   "cog": 230.9,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-11-29 17:55:12.174014702 +0000 UTC"
+  },
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 46.27123,
+   "lon": -123.4757,
+   "sog_kn": 12.6,
+   "cog": 293.1,
+   "heading": 290,
+   "nav_status": 12,
+   "updated": "2026-11-29 17:55:27.935706231 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15345,
+   "lon": -123.37715,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-29 17:55:28.847785042 +0000 UTC"
+  }
+ ]
 }
