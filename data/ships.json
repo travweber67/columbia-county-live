@@ -1,6 +1,82 @@
 {
- "fetched_at": "2026-11-30T07:24:18Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T07:27:48Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.15323,
+   "lon": -123.3925,
+   "sog_kn": 11.3,
+   "cog": 309.4,
+   "heading": 314,
+   "nav_status": 3,
+   "updated": "2026-11-30 07:28:02.742470546 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.09075,
+   "lon": -122.93205,
+   "sog_kn": 0,
+   "cog": 256.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 07:28:06.496909805 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20168,
+   "lon": -123.38743,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-11-30 07:28:09.614312554 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64358,
+   "lon": -122.75237,
+   "sog_kn": 0,
+   "cog": 255.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 07:28:08.370217171 +0000 UTC"
+  },
+  {
+   "mmsi": 636018831,
+   "name": "IOANNIS K",
+   "lat": 46.16323,
+   "lon": -123.07886,
+   "sog_kn": 12.2,
+   "cog": 128.7,
+   "heading": 130,
+   "nav_status": 0,
+   "updated": "2026-11-30 07:28:12.56567503 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09055,
+   "lon": -122.92146,
+   "sog_kn": 33,
+   "cog": 326.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 07:28:15.145735615 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.00987,
+   "lon": -122.84837,
+   "sog_kn": 0,
+   "cog": 162.6,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-11-30 07:28:24.520103098 +0000 UTC"
+  }
+ ]
 }
