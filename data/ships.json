@@ -1,6 +1,78 @@
 {
- "fetched_at": "2026-11-30T04:07:32Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T04:12:33Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.1372,
+   "lon": -123.37891,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 04:12:57.89826064 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.65088,
+   "lon": -122.75896,
+   "sog_kn": 3.6,
+   "cog": 152.7,
+   "heading": 172,
+   "nav_status": 0,
+   "updated": "2026-11-30 04:12:58.163558134 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 46.10235,
+   "lon": -122.94707,
+   "type_code": 70,
+   "destination": "LONGVIEW BERTH",
+   "updated": "2026-11-30 04:13:05.888807245 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58755,
+   "lon": -122.77048,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-11-30 04:13:09.162335505 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20168,
+   "lon": -123.38743,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-11-30 04:13:11.856047867 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58132,
+   "lon": -122.76064,
+   "sog_kn": 0,
+   "cog": 225.8,
+   "heading": 123,
+   "nav_status": 12,
+   "updated": "2026-11-30 04:13:15.905688872 +0000 UTC"
+  },
+  {
+   "mmsi": 256001000,
+   "name": "DOVER",
+   "lat": 45.63923,
+   "lon": -122.77793,
+   "sog_kn": 0,
+   "cog": 230.9,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-11-30 04:13:16.416238588 +0000 UTC"
+  }
+ ]
 }
