@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T20:55:41Z",
+ "fetched_at": "2026-11-30T21:25:47Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -8,19 +8,13 @@
    "sub": "The river \u2014 the downtown waterfront to the Westport ferry end",
    "status": "ok",
    "wind_now": {
-    "mph": 20,
-    "gust_mph": 39,
+    "mph": 18,
+    "gust_mph": 37,
     "dir_deg": 180,
     "src": "forecast",
-    "t": 1796068800000
+    "t": 1796072400000
    },
    "wind_series": [
-    {
-     "t": 1796068800000,
-     "mph": 20,
-     "gust_mph": 39,
-     "dir_deg": 180
-    },
     {
      "t": 1796072400000,
      "mph": 18,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1796158800000,
-     "mph": 2,
-     "gust_mph": 8,
-     "dir_deg": 11
+     "mph": 3,
+     "gust_mph": 7,
+     "dir_deg": 290
     },
     {
      "t": 1796162400000,
@@ -1460,6 +1454,12 @@
      "mph": 16,
      "gust_mph": 38,
      "dir_deg": 193
+    },
+    {
+     "t": 1796936400000,
+     "mph": 17,
+     "gust_mph": 38,
+     "dir_deg": 194
     }
    ],
    "wave_now": null,
@@ -1468,7 +1468,7 @@
     {
      "label": "St. Helens",
      "state": "falling",
-     "cur_ft": 1.9,
+     "cur_ft": 1.7,
      "next": {
       "type": "L",
       "v": 1.132,
@@ -1488,8 +1488,8 @@
    ],
    "river": {
     "label": "Columbia River at Port Westward",
-    "ft": 5.44,
-    "t": 1796068200000
+    "ft": 4.93,
+    "t": 1796071800000
    },
    "zones": []
   },
@@ -1500,52 +1500,46 @@
    "status": "ok",
    "wind_now": {
     "mph": 20,
-    "gust_mph": 22,
-    "dir_deg": 220,
+    "gust_mph": 25,
+    "dir_deg": 230,
     "src": "buoy",
-    "t": 1796070000000
+    "t": 1796071800000
    },
    "wind_series": [
     {
-     "t": 1796068800000,
-     "mph": 32,
-     "gust_mph": 45,
-     "dir_deg": 210
-    },
-    {
      "t": 1796072400000,
-     "mph": 33,
-     "gust_mph": 46,
+     "mph": 39,
+     "gust_mph": 51,
      "dir_deg": 210
     },
     {
      "t": 1796076000000,
-     "mph": 36,
-     "gust_mph": 49,
+     "mph": 39,
+     "gust_mph": 52,
      "dir_deg": 210
     },
     {
      "t": 1796079600000,
-     "mph": 37,
-     "gust_mph": 51,
+     "mph": 39,
+     "gust_mph": 52,
      "dir_deg": 210
     },
     {
      "t": 1796083200000,
      "mph": 38,
-     "gust_mph": 51,
+     "gust_mph": 48,
      "dir_deg": 220
     },
     {
      "t": 1796086800000,
-     "mph": 37,
-     "gust_mph": 45,
+     "mph": 38,
+     "gust_mph": 47,
      "dir_deg": 230
     },
     {
      "t": 1796090400000,
-     "mph": 36,
-     "gust_mph": 43,
+     "mph": 37,
+     "gust_mph": 45,
      "dir_deg": 230
     },
     {
@@ -1658,9 +1652,9 @@
     },
     {
      "t": 1796158800000,
-     "mph": 9,
-     "gust_mph": 15,
-     "dir_deg": 303
+     "mph": 14,
+     "gust_mph": 17,
+     "dir_deg": 300
     },
     {
      "t": 1796162400000,
@@ -2951,14 +2945,20 @@
      "mph": 2,
      "gust_mph": 9,
      "dir_deg": 319
+    },
+    {
+     "t": 1796936400000,
+     "mph": 3,
+     "gust_mph": 7,
+     "dir_deg": 212
     }
    ],
    "wave_now": {
-    "ft": 13.5,
-    "dir_deg": 191,
-    "period_s": 11.0,
+    "ft": 14.1,
+    "dir_deg": 205,
+    "period_s": 12.0,
     "src": "buoy",
-    "t": 1796070000000
+    "t": 1796071800000
    },
    "wave_series": [],
    "tides": [],
@@ -2966,15 +2966,15 @@
    "zones": [
     {
      "name": "General Seas",
-     "text": "11 ft building to 11 to 12 ft Tuesday morning."
+     "text": "12 to 16 ft subsiding to 9 ft Tuesday evening."
     },
     {
      "name": "First Ebb",
-     "text": "Ebb current of 3.41 kt at 920 AM Monday. Seas 11 ft."
+     "text": "Ebb current of 4.52 kt at 924 PM Monday. Seas 12 to 16 ft."
     },
     {
      "name": "Second Ebb",
-     "text": "Ebb current of 4.52 kt at 924 PM Monday. Seas 12 to 16 ft."
+     "text": "Ebb current of 3.7 kt at 1025 AM Tuesday. Seas 11 to 12 ft."
     }
    ]
   }
