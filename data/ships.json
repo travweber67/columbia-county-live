@@ -1,6 +1,73 @@
 {
- "fetched_at": "2026-11-30T15:24:21Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T15:28:25Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.62534,
+   "lon": -122.78824,
+   "sog_kn": 0,
+   "cog": 213,
+   "heading": 5,
+   "nav_status": 5,
+   "updated": "2026-11-30 15:28:20.86434465 +0000 UTC"
+  },
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59408,
+   "lon": -122.77215,
+   "sog_kn": 0,
+   "cog": 332.5,
+   "heading": 149,
+   "nav_status": 5,
+   "updated": "2026-11-30 15:28:47.578472512 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09398,
+   "lon": -122.93828,
+   "sog_kn": 22.8,
+   "cog": 90.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 15:28:48.798697195 +0000 UTC"
+  },
+  {
+   "mmsi": 636017002,
+   "name": "SYROS I",
+   "lat": 45.64295,
+   "lon": -122.77173,
+   "sog_kn": 0.1,
+   "cog": 115.2,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-11-30 15:28:52.682192505 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.88381,
+   "lon": -122.79844,
+   "sog_kn": 6.8,
+   "cog": 157.4,
+   "heading": 152,
+   "nav_status": 0,
+   "updated": "2026-11-30 15:28:59.205027307 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 46.09054,
+   "lon": -122.93232,
+   "sog_kn": 0,
+   "cog": 20.8,
+   "heading": 113,
+   "nav_status": 0,
+   "updated": "2026-11-30 15:29:00.367808616 +0000 UTC"
+  }
+ ]
 }
