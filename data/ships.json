@@ -1,6 +1,95 @@
 {
- "fetched_at": "2026-11-30T03:37:29Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T03:42:30Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.5842,
+   "lon": -122.76617,
+   "sog_kn": 0,
+   "cog": 126.6,
+   "heading": 145,
+   "nav_status": 0,
+   "updated": "2026-11-30 03:42:51.033678817 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61292,
+   "sog_kn": 0,
+   "cog": 209.5,
+   "heading": 119,
+   "nav_status": 15,
+   "updated": "2026-11-30 03:42:52.000748011 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.64355,
+   "lon": -122.75226,
+   "sog_kn": 0,
+   "cog": 270.2,
+   "heading": 135,
+   "nav_status": 5,
+   "updated": "2026-11-30 03:42:53.26608455 +0000 UTC"
+  },
+  {
+   "mmsi": 563309300,
+   "name": "LIGNUM GRID",
+   "lat": 45.60109,
+   "lon": -122.77408,
+   "sog_kn": 0,
+   "cog": 0.4,
+   "heading": 276,
+   "nav_status": 5,
+   "updated": "2026-11-30 03:42:54.46478867 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 46.02449,
+   "lon": -122.86907,
+   "sog_kn": 10.1,
+   "cog": 134.7,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-11-30 03:42:55.568957622 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.2,
+   "lon": -123.38545,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-11-30 03:43:04.274668003 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 270.5,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-11-30 03:43:06.409424228 +0000 UTC"
+  },
+  {
+   "mmsi": 563338800,
+   "name": "ISHIZUCHI STAR",
+   "lat": 45.64378,
+   "lon": -122.74088,
+   "sog_kn": 0,
+   "cog": 257.2,
+   "heading": 114,
+   "nav_status": 1,
+   "updated": "2026-11-30 03:43:07.952264758 +0000 UTC"
+  }
+ ]
 }
