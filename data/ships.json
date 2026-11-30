@@ -1,6 +1,87 @@
 {
- "fetched_at": "2026-11-30T22:28:59Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T22:33:59Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20168,
+   "lon": -123.38746,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-11-30 22:34:40.204632194 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58731,
+   "lon": -122.77012,
+   "sog_kn": 0,
+   "cog": 153.4,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-11-30 22:34:08.206776641 +0000 UTC"
+  },
+  {
+   "mmsi": 563077100,
+   "name": "SELINA H",
+   "lat": 46.09915,
+   "lon": -122.93949,
+   "type_code": 70,
+   "destination": "USLOG",
+   "updated": "2026-11-30 22:34:20.471376883 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.10794,
+   "lon": -122.959,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 22:34:22.305430898 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.65244,
+   "lon": -122.75428,
+   "type_code": 52,
+   "destination": "US^02SX>02A3",
+   "updated": "2026-11-30 22:34:32.778140392 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09327,
+   "lon": -122.92288,
+   "sog_kn": 0.1,
+   "cog": 110.2,
+   "heading": 179,
+   "nav_status": 0,
+   "updated": "2026-11-30 22:34:33.127028398 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.15631,
+   "lon": -123.05881,
+   "sog_kn": 10.2,
+   "cog": 293.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 22:34:35.165477938 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.66701,
+   "lon": -122.76672,
+   "type_code": 70,
+   "destination": "US PDX",
+   "updated": "2026-11-30 22:34:44.213384689 +0000 UTC"
+  }
+ ]
 }
