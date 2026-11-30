@@ -1,49 +1,6 @@
 {
- "fetched_at": "2026-11-30T01:54:15Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.2017,
-   "lon": -123.38745,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-11-30 01:55:28.848081343 +0000 UTC"
-  },
-  {
-   "mmsi": 256001000,
-   "name": "DOVER",
-   "lat": 45.6392,
-   "lon": -122.7779,
-   "sog_kn": 0,
-   "cog": 230.9,
-   "heading": 229,
-   "nav_status": 5,
-   "updated": "2026-11-30 01:55:14.637638083 +0000 UTC"
-  },
-  {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 45.66489,
-   "lon": -122.7646,
-   "sog_kn": 10.1,
-   "cog": 155.8,
-   "heading": 153,
-   "nav_status": 0,
-   "updated": "2026-11-30 01:55:19.584437134 +0000 UTC"
-  },
-  {
-   "mmsi": 368312940,
-   "name": "REBEKAH",
-   "lat": 45.58732,
-   "lon": -122.77046,
-   "sog_kn": 0,
-   "cog": 76.2,
-   "heading": 138,
-   "nav_status": 5,
-   "updated": "2026-11-30 01:55:29.075037625 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-30T01:57:21Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
