@@ -1,6 +1,69 @@
 {
- "fetched_at": "2026-11-30T11:24:19Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T11:28:07Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 636017488,
+   "name": "KM VANCOUVER",
+   "lat": 46.16973,
+   "lon": -123.21291,
+   "type_code": 70,
+   "destination": "KALAMA USA",
+   "updated": "2026-11-30 11:28:19.732602673 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.63767,
+   "lon": -122.71846,
+   "sog_kn": 0.1,
+   "cog": 222.5,
+   "heading": 112,
+   "nav_status": 0,
+   "updated": "2026-11-30 11:28:23.757310295 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60758,
+   "lon": -122.67758,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 11:28:29.297788459 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 46.08888,
+   "lon": -122.9237,
+   "sog_kn": 1.2,
+   "cog": 139.5,
+   "heading": 126,
+   "nav_status": 0,
+   "updated": "2026-11-30 11:28:35.704418568 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.94597,
+   "lon": -122.8102,
+   "sog_kn": 9.3,
+   "cog": 348.8,
+   "heading": 349,
+   "nav_status": 5,
+   "updated": "2026-11-30 11:28:36.285759799 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20003,
+   "lon": -123.3854,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-11-30 11:28:37.208458108 +0000 UTC"
+  }
+ ]
 }
