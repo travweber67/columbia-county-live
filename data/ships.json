@@ -1,42 +1,6 @@
 {
- "fetched_at": "2026-11-30T01:47:20Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 563077100,
-   "name": "SELINA H",
-   "lat": 46.09909,
-   "lon": -122.93953,
-   "sog_kn": 0,
-   "cog": 48.8,
-   "heading": 111,
-   "nav_status": 5,
-   "updated": "2026-11-30 01:47:26.75467079 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20167,
-   "lon": -123.38742,
-   "sog_kn": 0,
-   "cog": 144.7,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-11-30 01:47:52.63237039 +0000 UTC",
-   "type_code": 52,
-   "destination": "SEATTLE WA"
-  },
-  {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00888,
-   "lon": -122.84886,
-   "sog_kn": 0.1,
-   "cog": 327.8,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-11-30 01:47:56.967110326 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-30T01:52:21Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
