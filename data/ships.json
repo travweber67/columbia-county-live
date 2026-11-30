@@ -1,6 +1,89 @@
 {
- "fetched_at": "2026-11-30T07:54:18Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T07:57:50Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.10788,
+   "lon": -122.95904,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 07:58:12.782594536 +0000 UTC"
+  },
+  {
+   "mmsi": 563338800,
+   "name": "ISHIZUCHI STAR",
+   "lat": 45.64379,
+   "lon": -122.74086,
+   "type_code": 70,
+   "destination": "YOS KR",
+   "updated": "2026-11-30 07:58:13.513368826 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35743,
+   "type_code": 30,
+   "updated": "2026-11-30 07:58:16.502645141 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 301.7,
+   "heading": 135,
+   "nav_status": 15
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.62538,
+   "lon": -122.78824,
+   "sog_kn": 0,
+   "cog": 213,
+   "heading": 5,
+   "nav_status": 5,
+   "updated": "2026-11-30 07:58:14.024908538 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15341,
+   "lon": -123.37711,
+   "type_code": 99,
+   "updated": "2026-11-30 07:58:14.827010465 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.00985,
+   "lon": -122.84834,
+   "sog_kn": 0,
+   "cog": 162.6,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-11-30 07:58:14.716809593 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20169,
+   "lon": -123.38742,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-11-30 07:58:15.456085729 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00881,
+   "lon": -122.8488,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 07:58:16.078368998 +0000 UTC"
+  }
+ ]
 }
