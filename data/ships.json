@@ -1,62 +1,6 @@
 {
- "fetched_at": "2026-11-30T23:49:04Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 45.64356,
-   "lon": -122.75231,
-   "sog_kn": 0,
-   "cog": 57.5,
-   "heading": 134,
-   "nav_status": 5,
-   "updated": "2026-11-30 23:49:20.832945587 +0000 UTC"
-  },
-  {
-   "mmsi": 367310520,
-   "name": "JAMES T",
-   "lat": 46.26522,
-   "lon": -123.45932,
-   "sog_kn": 3.4,
-   "cog": 25.6,
-   "heading": 24,
-   "nav_status": 5,
-   "updated": "2026-11-30 23:49:23.871214086 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20169,
-   "lon": -123.38745,
-   "sog_kn": 0,
-   "cog": 144.7,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-11-30 23:49:33.937376835 +0000 UTC"
-  },
-  {
-   "mmsi": 368070380,
-   "name": "TOKITAE",
-   "lat": 45.61914,
-   "lon": -122.71148,
-   "sog_kn": 7.1,
-   "cog": 120.7,
-   "heading": 123,
-   "nav_status": 0,
-   "updated": "2026-11-30 23:49:36.597913248 +0000 UTC"
-  },
-  {
-   "mmsi": 368280980,
-   "name": "CHRISSY",
-   "lat": 45.85731,
-   "lon": -122.79452,
-   "sog_kn": 4.8,
-   "cog": 14.8,
-   "heading": 17,
-   "nav_status": 0,
-   "updated": "2026-11-30 23:49:40.187017443 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-30T23:54:04Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
