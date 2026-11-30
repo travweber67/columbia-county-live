@@ -1,57 +1,67 @@
 {
- "fetched_at": "2026-11-30T04:12:33Z",
+ "fetched_at": "2026-11-30T04:17:33Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "adca9b",
+   "callsign": "KOW988",
+   "type": "C750",
+   "alt_ft": 41000,
+   "gs_kn": 480.4,
+   "track": 175.58,
+   "lat": 45.865494,
+   "lon": -123.265128
+  },
+  {
    "hex": "a60814",
    "callsign": "UAL2478",
    "type": "A320",
-   "alt_ft": 31500,
-   "gs_kn": 416.1,
+   "alt_ft": 34950,
+   "gs_kn": 417.1,
    "track": 178.76,
-   "lat": 46.300437,
-   "lon": -123.193199
+   "lat": 45.72995,
+   "lon": -123.174625
   },
   {
-   "hex": "a82dfb",
-   "callsign": "QXE2105",
+   "hex": "a23eda",
+   "callsign": "N244",
+   "type": "PC12",
+   "alt_ft": 24000,
+   "gs_kn": 298.1,
+   "track": 1.73,
+   "lat": 45.740845,
+   "lon": -122.960324
+  },
+  {
+   "hex": "a871d4",
+   "callsign": "QXE2318",
    "type": "E75L",
-   "alt_ft": 3625,
-   "gs_kn": 195.1,
-   "track": 118.8,
-   "lat": 45.671997,
-   "lon": -122.820048
+   "alt_ft": 3675,
+   "gs_kn": 256.4,
+   "track": 53.09,
+   "lat": 45.655688,
+   "lon": -122.824814
   },
   {
-   "hex": "a72e69",
-   "callsign": "ASA584",
-   "type": "B738",
-   "alt_ft": 1975,
-   "gs_kn": 145.8,
-   "track": 117.8,
-   "lat": 45.631807,
-   "lon": -122.715843
-  },
-  {
-   "hex": "a37765",
-   "callsign": "SKW4031",
+   "hex": "a84a55",
+   "callsign": "QXE2078",
    "type": "E75L",
-   "alt_ft": 22400,
-   "gs_kn": 415.8,
-   "track": 352.26,
-   "lat": 46.227768,
-   "lon": -122.703887
+   "alt_ft": 20675,
+   "gs_kn": 397.4,
+   "track": 352.48,
+   "lat": 46.288559,
+   "lon": -122.715811
   },
   {
-   "hex": "a6f96c",
-   "callsign": "ASA358",
-   "type": "B738",
-   "alt_ft": 425,
-   "gs_kn": 133.8,
-   "track": 119.05,
-   "lat": 45.592796,
-   "lon": -122.615387
+   "hex": "8004df",
+   "callsign": "AIC184",
+   "type": "B77W",
+   "alt_ft": 30000,
+   "gs_kn": 513.6,
+   "track": 350.13,
+   "lat": 45.852127,
+   "lon": -122.617604
   }
  ]
 }
