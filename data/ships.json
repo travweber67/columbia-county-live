@@ -1,6 +1,98 @@
 {
- "fetched_at": "2026-11-30T22:54:24Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T22:59:02Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64727,
+   "lon": -122.73985,
+   "type_code": 52,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-11-30 22:59:14.152843885 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 46.09053,
+   "lon": -122.93233,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-11-30 22:59:18.94401198 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 118.7,
+   "heading": 118,
+   "nav_status": 15,
+   "updated": "2026-11-30 22:59:22.366699533 +0000 UTC"
+  },
+  {
+   "mmsi": 368389460,
+   "name": "HARVEY",
+   "lat": 45.5859,
+   "lon": -122.76858,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 22:59:23.208473075 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38552,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-11-30 22:59:23.809561169 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09318,
+   "lon": -122.92278,
+   "sog_kn": 0.1,
+   "cog": 172.1,
+   "heading": 230,
+   "nav_status": 0,
+   "updated": "2026-11-30 22:59:24.872983741 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.65233,
+   "lon": -122.75178,
+   "sog_kn": 0.5,
+   "cog": 226.8,
+   "heading": 136,
+   "nav_status": 12,
+   "updated": "2026-11-30 22:59:39.595188714 +0000 UTC"
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 46.17761,
+   "lon": -123.11157,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-11-30 22:59:27.357823455 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.79707,
+   "lon": -122.83767,
+   "sog_kn": 2.1,
+   "cog": 44.7,
+   "heading": 48,
+   "nav_status": 0,
+   "updated": "2026-11-30 22:59:29.583363483 +0000 UTC"
+  }
+ ]
 }
