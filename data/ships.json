@@ -1,6 +1,93 @@
 {
- "fetched_at": "2026-11-30T01:22:18Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T01:24:15Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 636013613,
+   "name": "LONDON 2012",
+   "lat": 46.04436,
+   "lon": -122.88275,
+   "sog_kn": 0,
+   "cog": 259.7,
+   "heading": 174,
+   "nav_status": 1,
+   "updated": "2026-11-30 01:25:05.175247755 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58762,
+   "lon": -122.7704,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-11-30 01:25:29.156899223 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 232,
+   "heading": 320,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.62533,
+   "lon": -122.78823,
+   "sog_kn": 0,
+   "cog": 213,
+   "heading": 5,
+   "nav_status": 5,
+   "updated": "2026-11-30 01:25:16.488271962 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20167,
+   "lon": -123.38741,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-11-30 01:25:18.551440291 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15239,
+   "lon": -123.37864,
+   "sog_kn": 5.5,
+   "cog": 37.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 01:25:27.622213401 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.6454,
+   "lon": -122.73504,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-11-30 01:25:30.318260905 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.74647,
+   "lon": -122.76134,
+   "sog_kn": 10.1,
+   "cog": 176.5,
+   "heading": 173,
+   "nav_status": 0,
+   "updated": "2026-11-30 01:25:30.580278103 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19998,
+   "lon": -123.3855,
+   "sog_kn": 0,
+   "cog": 220.9,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-11-30 01:25:30.707430844 +0000 UTC"
+  }
+ ]
 }
