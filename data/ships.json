@@ -1,6 +1,100 @@
 {
- "fetched_at": "2026-11-30T19:24:22Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T19:28:43Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368100840,
+   "name": "DEMON",
+   "lat": 45.60854,
+   "lon": -122.68656,
+   "sog_kn": 0,
+   "cog": 179.5,
+   "heading": 220,
+   "nav_status": 0,
+   "updated": "2026-11-30 19:28:56.701127032 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09357,
+   "lon": -122.9231,
+   "sog_kn": 0.4,
+   "cog": 263.6,
+   "heading": 353,
+   "nav_status": 3,
+   "updated": "2026-11-30 19:29:03.137443658 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20168,
+   "lon": -123.38745,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-11-30 19:29:04.306978134 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.68381,
+   "lon": -122.77351,
+   "sog_kn": 3.5,
+   "cog": 166.5,
+   "heading": 174,
+   "nav_status": 12,
+   "updated": "2026-11-30 19:29:04.566975752 +0000 UTC"
+  },
+  {
+   "mmsi": 311008600,
+   "name": "VIOLET RAY",
+   "lat": 45.63321,
+   "lon": -122.7381,
+   "sog_kn": 0,
+   "cog": 297.1,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-11-30 19:29:09.360108624 +0000 UTC"
+  },
+  {
+   "mmsi": 368136580,
+   "name": "ORIN L GREEN",
+   "lat": 46.09353,
+   "lon": -122.92319,
+   "type_code": 33,
+   "destination": "LOWER COLUMBIA RIVER",
+   "updated": "2026-11-30 19:29:13.108154168 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00883,
+   "lon": -122.84896,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-11-30 19:29:16.563357034 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09204,
+   "lon": -122.92051,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-11-30 19:29:18.676490038 +0000 UTC"
+  },
+  {
+   "mmsi": 367513120,
+   "name": "CASCADES",
+   "lat": 45.91616,
+   "lon": -122.8075,
+   "sog_kn": 4.7,
+   "cog": 185.5,
+   "heading": 186,
+   "nav_status": 0,
+   "updated": "2026-11-30 19:29:23.586234036 +0000 UTC"
+  }
+ ]
 }
