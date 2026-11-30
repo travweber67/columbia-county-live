@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-11-30T08:27:52Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T08:32:53Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 366892350,
+   "name": "NAT GEO SEA BIRD",
+   "lat": 46.0897,
+   "lon": -122.92972,
+   "type_code": 66,
+   "destination": "RAINIER",
+   "updated": "2026-11-30 08:33:13.998557902 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58763,
+   "lon": -122.77042,
+   "sog_kn": 0.1,
+   "cog": 224.8,
+   "heading": 321,
+   "nav_status": 0,
+   "updated": "2026-11-30 08:33:17.236446391 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.25949,
+   "lon": -123.46777,
+   "sog_kn": 0,
+   "cog": 161.3,
+   "heading": 122,
+   "nav_status": 5,
+   "updated": "2026-11-30 08:33:17.675709117 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 46.09052,
+   "lon": -122.93183,
+   "sog_kn": 0,
+   "cog": 224.4,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-11-30 08:33:25.938029763 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20167,
+   "lon": -123.38742,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-11-30 08:33:35.748978806 +0000 UTC"
+  }
+ ]
 }
