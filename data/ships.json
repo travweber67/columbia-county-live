@@ -1,6 +1,60 @@
 {
- "fetched_at": "2026-12-01T08:54:29Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T08:59:45Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20167,
+   "lon": -123.38747,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-01 09:00:32.272207835 +0000 UTC"
+  },
+  {
+   "mmsi": 563338800,
+   "name": "ISHIZUCHI STAR",
+   "lat": 45.64381,
+   "lon": -122.74084,
+   "type_code": 70,
+   "destination": "YOS KR",
+   "updated": "2026-12-01 09:00:12.956004947 +0000 UTC"
+  },
+  {
+   "mmsi": 366396000,
+   "name": "NAT GEO SEA LION",
+   "lat": 46.08954,
+   "lon": -122.92975,
+   "sog_kn": 0,
+   "cog": 354.8,
+   "heading": 111,
+   "nav_status": 5,
+   "updated": "2026-12-01 09:00:17.348710159 +0000 UTC",
+   "type_code": 68,
+   "destination": "RAINIER"
+  },
+  {
+   "mmsi": 367513120,
+   "name": "CASCADES",
+   "lat": 45.61473,
+   "lon": -122.66149,
+   "sog_kn": 7.3,
+   "cog": 106.2,
+   "heading": 109,
+   "nav_status": 0,
+   "updated": "2026-12-01 09:00:21.271759798 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20001,
+   "lon": -123.38535,
+   "sog_kn": 0,
+   "cog": 176.7,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-01 09:00:24.432575656 +0000 UTC"
+  }
+ ]
 }
