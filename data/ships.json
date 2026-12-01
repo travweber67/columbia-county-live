@@ -1,6 +1,87 @@
 {
- "fetched_at": "2026-12-01T23:10:49Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T23:15:50Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60841,
+   "lon": -122.68618,
+   "type_code": 52,
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-01 23:16:07.149905326 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60763,
+   "lon": -122.67752,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 23:16:07.15470189 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-01 23:16:30.613546226 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64342,
+   "lon": -122.75286,
+   "sog_kn": 0,
+   "cog": 297.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 23:16:13.879108054 +0000 UTC"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.79305,
+   "lon": -122.84329,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 51,
+   "nav_status": 3,
+   "updated": "2026-12-01 23:16:15.33137838 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 46.14651,
+   "lon": -123.28677,
+   "sog_kn": 8.6,
+   "cog": 256.4,
+   "heading": 257,
+   "nav_status": 0,
+   "updated": "2026-12-01 23:16:20.473282367 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.64728,
+   "lon": -122.7395,
+   "type_code": 0,
+   "destination": "PASCO",
+   "updated": "2026-12-01 23:16:21.393419727 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64541,
+   "lon": -122.73503,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-12-01 23:16:29.75637859 +0000 UTC"
+  }
+ ]
 }
