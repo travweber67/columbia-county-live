@@ -1,47 +1,87 @@
 {
- "fetched_at": "2026-12-01T17:54:37Z",
+ "fetched_at": "2026-12-01T18:00:26Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
-   "hex": "a9f760",
-   "callsign": "N741MM",
-   "type": "C25C",
-   "alt_ft": 6975,
-   "gs_kn": 250.0,
-   "track": 359.77,
-   "lat": 45.670898,
-   "lon": -123.065431
+   "hex": "a60bcb",
+   "callsign": "UAL1372",
+   "type": "A320",
+   "alt_ft": 33175,
+   "gs_kn": 491.1,
+   "track": 178.83,
+   "lat": 46.222137,
+   "lon": -123.379948
+  },
+  {
+   "hex": "c01e10",
+   "callsign": "JZA840",
+   "type": "CRJ7",
+   "alt_ft": 37000,
+   "gs_kn": 506.1,
+   "track": 178.75,
+   "lat": 45.576829,
+   "lon": -123.361702
   },
   {
    "hex": "a527d5",
    "callsign": "N431LF",
    "type": "B429",
-   "alt_ft": 1600,
-   "gs_kn": 119.4,
-   "track": 211.29,
-   "lat": 46.296799,
-   "lon": -122.930514
+   "alt_ft": 3350,
+   "gs_kn": 122.1,
+   "track": 250.38,
+   "lat": 46.171673,
+   "lon": -123.102287
+  },
+  {
+   "hex": "a9f760",
+   "callsign": "N741MM",
+   "type": "C25C",
+   "alt_ft": 15975,
+   "gs_kn": 358.5,
+   "track": 5.28,
+   "lat": 46.136899,
+   "lon": -123.012611
   },
   {
    "hex": "a89751",
    "callsign": "N65259",
    "type": "C172",
-   "alt_ft": 800,
-   "gs_kn": 82.6,
-   "track": 168.83,
-   "lat": 45.810242,
-   "lon": -122.873154
+   "alt_ft": 3300,
+   "gs_kn": 88.3,
+   "track": 105.77,
+   "lat": 45.813035,
+   "lon": -122.824265
   },
   {
    "hex": "a4fe6e",
    "callsign": "N4203P",
    "type": "C72R",
-   "alt_ft": 1900,
-   "gs_kn": 81.3,
-   "track": 163.57,
-   "lat": 45.72533,
-   "lon": -122.843559
+   "alt_ft": 4100,
+   "gs_kn": 105.5,
+   "track": 111.7,
+   "lat": 45.725424,
+   "lon": -122.67231
+  },
+  {
+   "hex": "a86ff5",
+   "callsign": "N64269",
+   "type": "C172",
+   "alt_ft": 825,
+   "gs_kn": 95.2,
+   "track": 93.61,
+   "lat": 45.629517,
+   "lon": -122.658736
+  },
+  {
+   "hex": "acd71a",
+   "callsign": "N9262H",
+   "type": "C172",
+   "alt_ft": "ground",
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.620413,
+   "lon": -122.650509
   }
  ]
 }
