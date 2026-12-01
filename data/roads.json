@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:10:26Z",
+ "fetched_at": "2026-12-01T18:15:27Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -150,9 +150,15 @@
  "odot_active_statewide": 140,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
-  "alerts": [],
+  "alerts": [
+   {
+    "title": "Maintenance on SR 432 eastbound from milepost 10 near Harry Morgan Bridge to milepost 8 near SR 411 / 3rd Avenue Overpass will have the right shoulder closed for signage work use caution beginning at 10:08 am on December 1, 2026 until further notice. ",
+    "desc": "Maintenance on SR 432 eastbound from milepost 10 near Harry Morgan Bridge to milepost 8 near SR 411 / 3rd Avenue Overpass will have the right shoulder closed for signage work use caution beginning at 10:08 am on December 1, 2026 until further notice.",
+    "updated": "/Date(1796148825640-0800)/"
+   }
+  ],
   "work_zones": [],
-  "status": "clear",
-  "note": "No WSDOT alerts or work zones found for the bridge in the latest snapshot."
+  "status": "alert",
+  "note": "WSDOT is reporting alert(s) affecting the bridge."
  }
 }
