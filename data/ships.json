@@ -1,6 +1,102 @@
 {
- "fetched_at": "2026-12-01T16:45:19Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T16:50:20Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.23421,
+   "lon": -123.43049,
+   "sog_kn": 12,
+   "cog": 163.4,
+   "heading": 162,
+   "nav_status": 0,
+   "updated": "2026-12-01 16:50:19.377321992 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58759,
+   "lon": -122.77041,
+   "sog_kn": 0,
+   "cog": 323.3,
+   "heading": 140,
+   "nav_status": 5,
+   "updated": "2026-12-01 16:50:24.310695365 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09134,
+   "lon": -122.91977,
+   "sog_kn": 1.5,
+   "cog": 327.4,
+   "heading": 281,
+   "nav_status": 0,
+   "updated": "2026-12-01 16:50:44.963642239 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00881,
+   "lon": -122.84887,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 16:50:47.177139246 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60757,
+   "lon": -122.67759,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 16:50:48.465164285 +0000 UTC"
+  },
+  {
+   "mmsi": 311001605,
+   "name": "SAGA DISCOVERY",
+   "lat": 46.1062,
+   "lon": -122.95627,
+   "type_code": 79,
+   "destination": "US LOG",
+   "updated": "2026-12-01 16:50:53.175042131 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.58755,
+   "lon": -122.77071,
+   "sog_kn": 0,
+   "cog": 168.3,
+   "heading": 130,
+   "nav_status": 0,
+   "updated": "2026-12-01 16:51:00.598317619 +0000 UTC"
+  },
+  {
+   "mmsi": 209243000,
+   "name": "PLATANOS",
+   "lat": 45.98417,
+   "lon": -122.83529,
+   "sog_kn": 0,
+   "cog": 37.9,
+   "heading": 152,
+   "nav_status": 5,
+   "updated": "2026-12-01 16:51:02.772691189 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.6454,
+   "lon": -122.73507,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-12-01 16:51:02.882268563 +0000 UTC"
+  }
+ ]
 }
