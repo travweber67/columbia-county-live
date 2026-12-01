@@ -1,56 +1,6 @@
 {
- "fetched_at": "2026-12-01T10:04:49Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20165,
-   "lon": -123.38744,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-01 10:05:02.826846307 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.1772,
-   "lon": -123.35744,
-   "sog_kn": 0,
-   "cog": 16.2,
-   "heading": 134,
-   "nav_status": 15,
-   "updated": "2026-12-01 10:04:45.163907118 +0000 UTC"
-  },
-  {
-   "mmsi": 636023742,
-   "name": "C-INSPIRATION",
-   "lat": 45.63922,
-   "lon": -122.77786,
-   "sog_kn": 0.1,
-   "cog": 308.6,
-   "heading": 231,
-   "nav_status": 5,
-   "updated": "2026-12-01 10:04:48.152493409 +0000 UTC"
-  },
-  {
-   "mmsi": 368329050,
-   "name": "TOIVO T",
-   "lat": 45.61201,
-   "lon": -122.64535,
-   "type_code": 52,
-   "destination": "US^0UUT>0T9D",
-   "updated": "2026-12-01 10:05:11.750981386 +0000 UTC"
-  },
-  {
-   "mmsi": 367419960,
-   "name": "PALOUSE",
-   "lat": 46.09054,
-   "lon": -122.93231,
-   "type_code": 52,
-   "destination": "LONGVIEW",
-   "updated": "2026-12-01 10:05:18.785198449 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-01T10:09:50Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
