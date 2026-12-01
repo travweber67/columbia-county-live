@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-01T14:54:34Z",
+ "fetched_at": "2026-12-01T15:24:34Z",
  "status": "ok",
  "sources": [
   {
    "name": "Fish Passage Center \u2014 7 Day and YTD Adult Counts (U.S. Army Corps of Engineers counts)",
    "status": "ok",
-   "note": "Page last updated 11-30-2026 05:55:34",
+   "note": "Page last updated 12-01-2026 06:56:06",
    "url": "https://www.fpc.org/currentdaily/HistFishTwo_7day-ytd_Adults.htm"
   },
   {
@@ -21,49 +21,33 @@
    "name": "Bonneville Dam",
    "rm": 146,
    "ytd": {
-    "chinook": 583980,
+    "chinook": 583979,
     "chinook_jack": 142449,
     "spring_chinook": 88712,
     "summer_chinook": 58510,
-    "fall_chinook": 436758,
-    "coho": 100003,
-    "coho_jack": 14422,
-    "steelhead": 63377,
+    "fall_chinook": 436757,
+    "coho": 100043,
+    "coho_jack": 14427,
+    "steelhead": 63378,
     "shad": 2800954,
     "sockeye": 74033,
-    "chum": 588
+    "chum": 589
    },
-   "latest_date": "2026-11-29",
+   "latest_date": "2026-11-30",
    "counts": {
     "chinook": -1,
-    "chinook_jack": 1,
+    "chinook_jack": 0,
     "spring_chinook": 0,
     "summer_chinook": 0,
     "fall_chinook": -1,
-    "coho": 72,
-    "coho_jack": 8,
+    "coho": 40,
+    "coho_jack": 5,
     "steelhead": 1,
     "shad": null,
     "sockeye": 0,
-    "chum": 0
+    "chum": 1
    },
    "recent_days": [
-    {
-     "date": "2026-11-23",
-     "counts": {
-      "chinook": 11,
-      "chinook_jack": 0,
-      "spring_chinook": 0,
-      "summer_chinook": 0,
-      "fall_chinook": 11,
-      "coho": 36,
-      "coho_jack": 1,
-      "steelhead": 4,
-      "shad": null,
-      "sockeye": 0,
-      "chum": 21
-     }
-    },
     {
      "date": "2026-11-24",
      "counts": {
@@ -159,6 +143,22 @@
       "sockeye": 0,
       "chum": 0
      }
+    },
+    {
+     "date": "2026-11-30",
+     "counts": {
+      "chinook": -1,
+      "chinook_jack": 0,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": -1,
+      "coho": 40,
+      "coho_jack": 5,
+      "steelhead": 1,
+      "shad": null,
+      "sockeye": 0,
+      "chum": 1
+     }
     }
    ]
   },
@@ -185,49 +185,33 @@
    "name": "John Day Dam",
    "rm": 216,
    "ytd": {
-    "chinook": 199829,
-    "chinook_jack": 29881,
+    "chinook": 199830,
+    "chinook_jack": 29884,
     "spring_chinook": 49517,
     "summer_chinook": 42605,
-    "fall_chinook": 107707,
-    "coho": 28042,
-    "coho_jack": 4700,
-    "steelhead": 40792,
+    "fall_chinook": 107708,
+    "coho": 28069,
+    "coho_jack": 4708,
+    "steelhead": 40942,
     "shad": null,
     "sockeye": 61654,
     "chum": 2
    },
-   "latest_date": "2026-11-28",
+   "latest_date": "2026-11-29",
    "counts": {
-    "chinook": 3,
-    "chinook_jack": 0,
+    "chinook": 1,
+    "chinook_jack": 3,
     "spring_chinook": 0,
     "summer_chinook": 0,
-    "fall_chinook": 3,
-    "coho": 24,
-    "coho_jack": 9,
-    "steelhead": 94,
+    "fall_chinook": 1,
+    "coho": 27,
+    "coho_jack": 8,
+    "steelhead": 150,
     "shad": null,
     "sockeye": 0,
     "chum": 0
    },
    "recent_days": [
-    {
-     "date": "2026-11-23",
-     "counts": {
-      "chinook": 0,
-      "chinook_jack": 0,
-      "spring_chinook": 0,
-      "summer_chinook": 0,
-      "fall_chinook": 0,
-      "coho": 2,
-      "coho_jack": 0,
-      "steelhead": 10,
-      "shad": null,
-      "sockeye": 0,
-      "chum": 0
-     }
-    },
     {
      "date": "2026-11-24",
      "counts": {
@@ -303,6 +287,22 @@
       "coho": 24,
       "coho_jack": 9,
       "steelhead": 94,
+      "shad": null,
+      "sockeye": 0,
+      "chum": 0
+     }
+    },
+    {
+     "date": "2026-11-29",
+     "counts": {
+      "chinook": 1,
+      "chinook_jack": 3,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 1,
+      "coho": 27,
+      "coho_jack": 8,
+      "steelhead": 150,
       "shad": null,
       "sockeye": 0,
       "chum": 0
@@ -1145,6 +1145,13 @@
     "steelhead": 1,
     "sockeye": null,
     "coho": 72
+   },
+   {
+    "date": "2026-11-30",
+    "chinook": -1,
+    "steelhead": 1,
+    "sockeye": null,
+    "coho": 40
    }
   ],
   "TDA": [
@@ -1555,6 +1562,13 @@
     "steelhead": 94,
     "sockeye": null,
     "coho": 24
+   },
+   {
+    "date": "2026-11-29",
+    "chinook": 1,
+    "steelhead": 150,
+    "sockeye": null,
+    "coho": 27
    }
   ]
  },
