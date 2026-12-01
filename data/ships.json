@@ -1,6 +1,126 @@
 {
- "fetched_at": "2026-12-01T17:30:23Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T17:35:23Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17717,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 207.6,
+   "heading": 136,
+   "nav_status": 15,
+   "updated": "2026-12-01 17:35:37.331976574 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20002,
+   "lon": -123.3855,
+   "sog_kn": 0.1,
+   "cog": 19.6,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-01 17:35:40.579701926 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.10791,
+   "lon": -122.95903,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 17:35:41.755046157 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.6111,
+   "lon": -122.61292,
+   "sog_kn": 0,
+   "cog": 208.2,
+   "heading": 118,
+   "nav_status": 15,
+   "updated": "2026-12-01 17:35:42.263675786 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20169,
+   "lon": -123.38745,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-01 17:35:50.279956785 +0000 UTC"
+  },
+  {
+   "mmsi": 368100840,
+   "name": "DEMON",
+   "lat": 45.60839,
+   "lon": -122.68632,
+   "sog_kn": 0.9,
+   "cog": 303.6,
+   "heading": 113,
+   "nav_status": 0,
+   "updated": "2026-12-01 17:35:51.680366047 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.093,
+   "lon": -122.92335,
+   "sog_kn": 0,
+   "cog": 212.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 17:35:53.099922479 +0000 UTC"
+  },
+  {
+   "mmsi": 366888830,
+   "name": "KAHU",
+   "lat": 45.6117,
+   "lon": -122.6438,
+   "sog_kn": 0,
+   "cog": 93.7,
+   "heading": 120,
+   "nav_status": 5,
+   "updated": "2026-12-01 17:35:55.079207241 +0000 UTC"
+  },
+  {
+   "mmsi": 367425980,
+   "name": "VIKING",
+   "lat": 45.58171,
+   "lon": -122.75608,
+   "sog_kn": 7.3,
+   "cog": 122,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 17:36:00.584938428 +0000 UTC"
+  },
+  {
+   "mmsi": 209243000,
+   "name": "PLATANOS",
+   "lat": 45.98415,
+   "lon": -122.83528,
+   "sog_kn": 0.1,
+   "cog": 21.8,
+   "heading": 151,
+   "nav_status": 5,
+   "updated": "2026-12-01 17:36:02.016670115 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.10353,
+   "lon": -122.9101,
+   "sog_kn": 0,
+   "cog": 6.6,
+   "heading": 74,
+   "nav_status": 0,
+   "updated": "2026-12-01 17:36:05.311836348 +0000 UTC"
+  }
+ ]
 }
