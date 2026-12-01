@@ -1,6 +1,116 @@
 {
- "fetched_at": "2026-12-01T08:24:29Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T08:29:43Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09324,
+   "lon": -122.9224,
+   "sog_kn": 0.6,
+   "cog": 343,
+   "heading": 78,
+   "nav_status": 3,
+   "updated": "2026-12-01 08:29:41.386222965 +0000 UTC"
+  },
+  {
+   "mmsi": 256001000,
+   "name": "DOVER",
+   "lat": 45.97308,
+   "lon": -122.8295,
+   "type_code": 70,
+   "destination": "KR USN",
+   "updated": "2026-12-01 08:29:46.671158109 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20166,
+   "lon": -123.38748,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-01 08:30:17.788279306 +0000 UTC"
+  },
+  {
+   "mmsi": 636018831,
+   "name": "IOANNIS K",
+   "lat": 45.63036,
+   "lon": -122.69578,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-01 08:29:50.310060798 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09334,
+   "lon": -122.92295,
+   "sog_kn": 0.3,
+   "cog": 279.6,
+   "heading": 244,
+   "nav_status": 0,
+   "updated": "2026-12-01 08:29:55.03640367 +0000 UTC"
+  },
+  {
+   "mmsi": 538009597,
+   "name": "HONG QING",
+   "lat": 46.11717,
+   "lon": -122.98321,
+   "sog_kn": 10.3,
+   "cog": 316.7,
+   "heading": 317,
+   "nav_status": 0,
+   "updated": "2026-12-01 08:30:02.955438533 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19999,
+   "lon": -123.38543,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-01 08:30:04.042295268 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38552,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-01 08:30:15.195182416 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37712,
+   "sog_kn": 0,
+   "cog": 177.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 08:30:16.388949227 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.10792,
+   "lon": -122.95893,
+   "type_code": 31,
+   "destination": "HARBOROPPS-",
+   "updated": "2026-12-01 08:30:17.322927071 +0000 UTC"
+  },
+  {
+   "mmsi": 366396000,
+   "name": "NAT GEO SEA LION",
+   "lat": 46.08952,
+   "lon": -122.92972,
+   "type_code": 68,
+   "destination": "RAINIER",
+   "updated": "2026-12-01 08:30:18.367678796 +0000 UTC"
+  }
+ ]
 }
