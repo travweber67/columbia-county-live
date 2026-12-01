@@ -1,6 +1,38 @@
 {
- "fetched_at": "2026-12-01T12:45:02Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T12:50:02Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 46.17263,
+   "lon": -123.0967,
+   "sog_kn": 9.8,
+   "cog": 308.3,
+   "heading": 308,
+   "nav_status": 12,
+   "updated": "2026-12-01 12:50:35.899724807 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.62893,
+   "lon": -122.69391,
+   "sog_kn": 2.5,
+   "cog": 100.4,
+   "heading": 128,
+   "nav_status": 12,
+   "updated": "2026-12-01 12:50:36.491589527 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.6454,
+   "lon": -122.73503,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-12-01 12:50:47.663035003 +0000 UTC"
+  }
+ ]
 }
