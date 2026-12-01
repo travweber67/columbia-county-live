@@ -1,6 +1,106 @@
 {
- "fetched_at": "2026-12-01T16:35:19Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T16:40:19Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 45.65016,
+   "lon": -122.74799,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-01 16:40:23.237176202 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20169,
+   "lon": -123.38744,
+   "sog_kn": 0,
+   "cog": 144.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 16:41:05.808407168 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38553,
+   "sog_kn": 0,
+   "cog": 39.3,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-01 16:40:51.132205654 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.2,
+   "lon": -123.3854,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-01 16:40:55.260161489 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.63313,
+   "lon": -122.7006,
+   "type_code": 31,
+   "destination": "VANCOUVER OP",
+   "updated": "2026-12-01 16:40:57.355043434 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.6457,
+   "lon": -122.73487,
+   "sog_kn": 0.2,
+   "cog": 8.9,
+   "heading": 113,
+   "nav_status": 5,
+   "updated": "2026-12-01 16:41:03.16223666 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 46.09087,
+   "lon": -122.92604,
+   "sog_kn": 2.5,
+   "cog": 310.7,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-01 16:41:04.532677432 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64351,
+   "lon": -122.75292,
+   "sog_kn": 0,
+   "cog": 334.3,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-01 16:41:04.865882101 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 216.1,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-01 16:41:05.122485211 +0000 UTC"
+  }
+ ]
 }
