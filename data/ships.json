@@ -1,6 +1,143 @@
 {
- "fetched_at": "2026-12-01T05:44:30Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T05:49:31Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 13 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59408,
+   "lon": -122.77212,
+   "sog_kn": 0,
+   "cog": 332.5,
+   "heading": 148,
+   "nav_status": 5,
+   "updated": "2026-12-01 05:49:47.765976949 +0000 UTC"
+  },
+  {
+   "mmsi": 538009597,
+   "name": "HONG QING",
+   "lat": 46.02769,
+   "lon": -122.87572,
+   "sog_kn": 0.1,
+   "cog": 216.1,
+   "heading": 140,
+   "nav_status": 1,
+   "updated": "2026-12-01 05:49:55.71911249 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09356,
+   "lon": -122.92271,
+   "type_code": 33,
+   "updated": "2026-12-01 05:49:56.425783568 +0000 UTC"
+  },
+  {
+   "mmsi": 366888830,
+   "name": "KAHU",
+   "lat": 45.61167,
+   "lon": -122.64382,
+   "type_code": 52,
+   "destination": "PDX",
+   "updated": "2026-12-01 05:49:57.802648444 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.08921,
+   "lon": -122.92103,
+   "sog_kn": 9.5,
+   "cog": 277.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 05:50:00.324084915 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2017,
+   "lon": -123.38748,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-01 05:50:08.096998849 +0000 UTC"
+  },
+  {
+   "mmsi": 636018831,
+   "name": "IOANNIS K",
+   "lat": 45.63035,
+   "lon": -122.69576,
+   "sog_kn": 0.1,
+   "cog": 6.4,
+   "heading": 129,
+   "nav_status": 5,
+   "updated": "2026-12-01 05:50:02.559063063 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 121.3,
+   "heading": 121,
+   "nav_status": 15,
+   "updated": "2026-12-01 05:50:02.718743575 +0000 UTC"
+  },
+  {
+   "mmsi": 374590000,
+   "name": "BORACAY ISLAND",
+   "lat": 46.08233,
+   "lon": -122.90081,
+   "sog_kn": 10.7,
+   "cog": 316,
+   "heading": 315,
+   "nav_status": 0,
+   "updated": "2026-12-01 05:50:03.325692579 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.64306,
+   "lon": -122.77437,
+   "sog_kn": 5.8,
+   "cog": 215.4,
+   "heading": 213,
+   "nav_status": 12,
+   "updated": "2026-12-01 05:50:04.102228165 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58754,
+   "lon": -122.77041,
+   "sog_kn": 0,
+   "cog": 5.4,
+   "heading": 141,
+   "nav_status": 5,
+   "updated": "2026-12-01 05:50:05.263031825 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.6192,
+   "lon": -122.78837,
+   "sog_kn": 2.5,
+   "cog": 161.8,
+   "heading": 168,
+   "nav_status": 12,
+   "updated": "2026-12-01 05:50:13.554158279 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64345,
+   "lon": -122.75288,
+   "sog_kn": 0,
+   "cog": 258.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 05:50:13.641985841 +0000 UTC"
+  }
+ ]
 }
