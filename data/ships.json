@@ -1,6 +1,91 @@
 {
- "fetched_at": "2026-12-01T19:40:34Z",
- "status": "error",
- "note": "AISStream error: AISStream handshake failed: HTTP/1.1 503 Service Unavailable",
- "ships": []
+ "fetched_at": "2026-12-01T19:45:34Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.00925,
+   "lon": -122.84863,
+   "sog_kn": 0,
+   "cog": 41.3,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-01 19:45:44.267017132 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-01 19:46:08.947651335 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.65028,
+   "lon": -122.74829,
+   "sog_kn": 0,
+   "cog": 144.1,
+   "heading": 122,
+   "nav_status": 0,
+   "updated": "2026-12-01 19:45:44.453645347 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 46.09311,
+   "lon": -122.92404,
+   "sog_kn": 0,
+   "cog": 200.5,
+   "heading": 125,
+   "nav_status": 0,
+   "updated": "2026-12-01 19:45:54.776321412 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.61063,
+   "lon": -122.6343,
+   "sog_kn": 1.8,
+   "cog": 6.3,
+   "heading": 8,
+   "nav_status": 0,
+   "updated": "2026-12-01 19:46:05.546034684 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58417,
+   "lon": -122.76618,
+   "sog_kn": 0,
+   "cog": 23.2,
+   "heading": 146,
+   "nav_status": 0,
+   "updated": "2026-12-01 19:46:07.593385828 +0000 UTC"
+  },
+  {
+   "mmsi": 366892350,
+   "name": "NAT GEO SEA BIRD",
+   "lat": 46.08966,
+   "lon": -122.92971,
+   "type_code": 66,
+   "destination": "RAINIER",
+   "updated": "2026-12-01 19:46:08.150986045 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.0931,
+   "lon": -122.92367,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 307,
+   "nav_status": 3,
+   "updated": "2026-12-01 19:46:10.153825672 +0000 UTC"
+  }
+ ]
 }
