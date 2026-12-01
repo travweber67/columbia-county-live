@@ -1,6 +1,78 @@
 {
- "fetched_at": "2026-12-01T20:40:40Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T20:45:40Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 37,
+   "heading": 134,
+   "nav_status": 15,
+   "updated": "2026-12-01 20:45:57.058360847 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-01 20:46:05.1944006 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60753,
+   "lon": -122.67759,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 20:46:07.590254233 +0000 UTC"
+  },
+  {
+   "mmsi": 352005664,
+   "name": "ARIES MIZUKI",
+   "lat": 46.17402,
+   "lon": -123.10586,
+   "type_code": 70,
+   "destination": "US LONGVIEW",
+   "updated": "2026-12-01 20:46:08.250855825 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09305,
+   "lon": -122.92281,
+   "sog_kn": 0.1,
+   "cog": 256.7,
+   "heading": 264,
+   "nav_status": 0,
+   "updated": "2026-12-01 20:46:08.251832417 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.62842,
+   "lon": -122.69146,
+   "sog_kn": 0.3,
+   "cog": 69.1,
+   "heading": 298,
+   "nav_status": 0,
+   "updated": "2026-12-01 20:46:11.308022223 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.64729,
+   "lon": -122.7395,
+   "type_code": 0,
+   "destination": "PASCO",
+   "updated": "2026-12-01 20:46:18.722692868 +0000 UTC"
+  }
+ ]
 }
