@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-01T03:54:45Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T03:59:23Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 338205428,
+   "name": "CLAIRE B",
+   "lat": 45.80089,
+   "lon": -122.82639,
+   "sog_kn": 5.5,
+   "cog": 187.5,
+   "heading": 202,
+   "nav_status": 0,
+   "updated": "2026-12-01 03:59:31.719875555 +0000 UTC"
+  },
+  {
+   "mmsi": 563338800,
+   "name": "ISHIZUCHI STAR",
+   "lat": 45.64385,
+   "lon": -122.74081,
+   "type_code": 70,
+   "destination": "YOS KR",
+   "updated": "2026-12-01 03:59:34.361817161 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.0693,
+   "lon": -122.89154,
+   "sog_kn": 10.3,
+   "cog": 162.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-01 03:59:43.921838354 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20167,
+   "lon": -123.38743,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-01 03:59:53.116485943 +0000 UTC"
+  }
+ ]
 }
