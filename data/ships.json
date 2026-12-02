@@ -1,6 +1,100 @@
 {
- "fetched_at": "2026-12-02T12:24:50Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T12:26:51Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-02 12:26:52.548141072 +0000 UTC"
+  },
+  {
+   "mmsi": 311001605,
+   "name": "SAGA DISCOVERY",
+   "lat": 46.10628,
+   "lon": -122.95619,
+   "type_code": 79,
+   "destination": "US LOG",
+   "updated": "2026-12-02 12:26:53.114585338 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09329,
+   "lon": -122.92311,
+   "sog_kn": 0.1,
+   "cog": 18.1,
+   "heading": 163,
+   "nav_status": 0,
+   "updated": "2026-12-02 12:26:54.305338412 +0000 UTC"
+  },
+  {
+   "mmsi": 367309370,
+   "name": "PACIFIC EAGLE",
+   "lat": 46.14783,
+   "lon": -123.37414,
+   "sog_kn": 8.8,
+   "cog": 282.9,
+   "heading": 282,
+   "nav_status": 5,
+   "updated": "2026-12-02 12:27:02.779628094 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60756,
+   "lon": -122.6775,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-02 12:27:15.207912645 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.84279,
+   "lon": -122.78689,
+   "sog_kn": 8.7,
+   "cog": 16.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-02 12:27:17.186493447 +0000 UTC"
+  },
+  {
+   "mmsi": 374553000,
+   "name": "WHISTLER",
+   "lat": 46.11015,
+   "lon": -122.9634,
+   "sog_kn": 0,
+   "cog": 22.7,
+   "heading": 130,
+   "nav_status": 5,
+   "updated": "2026-12-02 12:27:23.318116391 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19952,
+   "lon": -123.38498,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-02 12:27:26.412545771 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-02 12:27:30.11423595 +0000 UTC"
+  }
+ ]
 }
