@@ -1,6 +1,82 @@
 {
- "fetched_at": "2026-12-02T21:42:33Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T21:47:33Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.18759,
+   "lon": -123.12858,
+   "sog_kn": 3.7,
+   "cog": 275.6,
+   "heading": 218,
+   "nav_status": 0,
+   "updated": "2026-12-02 21:47:54.57944294 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58684,
+   "lon": -122.76773,
+   "sog_kn": 5.4,
+   "cog": 139.1,
+   "heading": 139,
+   "nav_status": 0,
+   "updated": "2026-12-02 21:47:48.355923027 +0000 UTC"
+  },
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.087,
+   "lon": -122.91805,
+   "sog_kn": 0,
+   "cog": 296.6,
+   "heading": 119,
+   "nav_status": 5,
+   "updated": "2026-12-02 21:47:48.521748576 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.612,
+   "lon": -122.64537,
+   "sog_kn": 0,
+   "cog": 201.7,
+   "heading": 295,
+   "nav_status": 5,
+   "updated": "2026-12-02 21:47:51.100590742 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09376,
+   "lon": -122.92266,
+   "sog_kn": 0.7,
+   "cog": 297.9,
+   "heading": 19,
+   "nav_status": 3,
+   "updated": "2026-12-02 21:47:56.88404977 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58082,
+   "lon": -122.75966,
+   "sog_kn": 0,
+   "cog": 214.7,
+   "heading": 119,
+   "nav_status": 12,
+   "updated": "2026-12-02 21:47:57.08611725 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38694,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-02 21:48:07.802722824 +0000 UTC"
+  }
+ ]
 }
