@@ -1,6 +1,68 @@
 {
- "fetched_at": "2026-12-02T02:16:05Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T02:21:04Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64335,
+   "lon": -122.75287,
+   "sog_kn": 0,
+   "cog": 286.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-02 02:21:23.706955093 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20001,
+   "lon": -123.38539,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-02 02:21:25.089963446 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61291,
+   "type_code": 0,
+   "updated": "2026-12-02 02:21:29.751158964 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-02 02:21:32.306817511 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.14526,
+   "lon": -123.38423,
+   "sog_kn": 7.2,
+   "cog": 2.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-02 02:21:38.181589063 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.79303,
+   "lon": -122.78384,
+   "sog_kn": 6.1,
+   "cog": 152.2,
+   "heading": 150,
+   "nav_status": 0,
+   "updated": "2026-12-02 02:21:49.916704481 +0000 UTC"
+  }
+ ]
 }
