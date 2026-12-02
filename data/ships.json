@@ -1,6 +1,109 @@
 {
- "fetched_at": "2026-12-02T21:52:33Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T21:54:57Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.18843,
+   "lon": -123.13037,
+   "sog_kn": 0.5,
+   "cog": 38.3,
+   "heading": 101,
+   "nav_status": 0,
+   "updated": "2026-12-02 21:55:27.362795824 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-02 21:56:02.174875436 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09064,
+   "lon": -122.93209,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-02 21:55:27.529156396 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.09055,
+   "lon": -122.93234,
+   "sog_kn": 0,
+   "cog": 267.2,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-02 21:55:38.971025779 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09372,
+   "lon": -122.92312,
+   "sog_kn": 0.6,
+   "cog": 242,
+   "heading": 335,
+   "nav_status": 3,
+   "updated": "2026-12-02 21:56:07.092613536 +0000 UTC",
+   "type_code": 33
+  },
+  {
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 46.27012,
+   "lon": -123.50519,
+   "sog_kn": 6.8,
+   "cog": 65.7,
+   "heading": 69,
+   "nav_status": 0,
+   "updated": "2026-12-02 21:55:43.208065307 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09348,
+   "lon": -122.9228,
+   "sog_kn": 0.1,
+   "cog": 89.9,
+   "heading": 156,
+   "nav_status": 0,
+   "updated": "2026-12-02 21:56:03.037268934 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.6435,
+   "lon": -122.75284,
+   "type_code": 52,
+   "destination": "US^02AK>0T67",
+   "updated": "2026-12-02 21:56:05.41743185 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09026,
+   "lon": -122.93171,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-02 21:56:10.645743776 +0000 UTC"
+  },
+  {
+   "mmsi": 368268040,
+   "name": "PAPA T",
+   "lat": 45.61886,
+   "lon": -122.66871,
+   "type_code": 52,
+   "updated": "2026-12-02 21:56:11.224860727 +0000 UTC"
+  }
+ ]
 }
