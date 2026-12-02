@@ -3138,7 +3138,7 @@ function mergeCommunityInto(events, cSnap) {
     seen.add(key);
     out.push({ date: ev.date, time: ev.time || '', title: ev.title, source: ev.source || 'Facebook',
                url: ev.url || '', location: ev.location || '', note: ev.note || '',
-               img: ev.img || '', community: true, kind: 'comm' });
+               img: ev.img || '', img_origin: ev.img_origin || '', img_credit: ev.img_credit || '', community: true, kind: 'comm' });
   });
   return out;
 }
@@ -11090,6 +11090,15 @@ var EVS_GENERIC = ['img/town-default.jpg', 'img/photo-river-bridge.jpg', 'img/to
   'img/town-st-helens.jpg', 'img/town-vernonia.jpg', 'img/town-scappoose.jpg',
   'img/card-heading-out.jpg', 'img/hero-events.jpg', 'img/town-clatskanie.jpg',
   'img/town-columbia-city.jpg', 'img/town-warren.jpg', 'img/card-courthouse.jpg'];
+/* REAL-PHOTO FILES (image swap, Dec 2026): these files are real photos of
+   one specific event/organizer, used with permission - never hand them to
+   another event through the generic title/category pools. An event shows
+   its own real photo only via its own img field (pinned in evsImgFor).
+   Grow this list as placeholders retire to real photos. */
+var REAL_EV_IMGS = {
+  'img/events/ev-santa-pictures.jpg': 1, /* Beaver Homes Grange Santa photo, Dec 2 2026 */
+  'img/events/ev-storytime.jpg': 1       /* Scappoose Public Library Story Time flier, Dec 2 2026 */
+};
 function evsCandidatesFor(ev) {
   var out = [], seen = {};
   function push(p) { if (p && !seen[p]) { seen[p] = 1; out.push(p); } }
@@ -11097,10 +11106,10 @@ function evsCandidatesFor(ev) {
   var t = tt + ' ' + (ev.note || '').toLowerCase();
   if (ev.img) push(ev.img);
   for (var i = 0; i < EVS_BY_TITLE.length; i++)
-    if (EVS_BY_TITLE[i][0].test(tt)) { push(EVS_DIR + EVS_BY_TITLE[i][1]); break; }
+    if (EVS_BY_TITLE[i][0].test(tt)) { var bp = EVS_DIR + EVS_BY_TITLE[i][1]; if (!REAL_EV_IMGS[bp]) push(bp); break; }
   for (var j = 0; j < EVS_CATS.length; j++)
-    if (EVS_CATS[j][0].test(t)) EVS_CATS[j][1].forEach(function (n) { push(EVS_DIR + n); });
-  if (/christmas|holiday|thanksgiving/.test(t) && !/closed|closure|cancel/.test(tt)) EVS_SEASONAL.forEach(push);
+    if (EVS_CATS[j][0].test(t)) EVS_CATS[j][1].forEach(function (n) { var cp = EVS_DIR + n; if (!REAL_EV_IMGS[cp]) push(cp); });
+  if (/christmas|holiday|thanksgiving/.test(t) && !/closed|closure|cancel/.test(tt)) EVS_SEASONAL.forEach(function (q) { if (!REAL_EV_IMGS[q]) push(q); });
   EVS_GENERIC.forEach(push);
   return out;
 }
@@ -11111,6 +11120,14 @@ function evsImgFor(ev, state) {
      the pool allows and never repeat the previous card's picture when
      the event has any other candidate). state = { last:{}, prev:null,
      n:0 }; last[p] is the hand-out index when p was last used. */
+  /* A real photo pinned to its own event always wins (image swap, Dec 2026):
+     an organizer/licensed photo is of THAT event, never pool art. The LRU
+     spacing below only applies to generated category art. */
+  if (ev.img && ev.img_origin && ev.img_origin !== 'generated') {
+    state.last[ev.img] = state.n++;
+    state.prev = ev.img;
+    return ev.img;
+  }
   var cands = evsCandidatesFor(ev);
   var best = null, bestLast = Infinity;
   for (var i = 0; i < cands.length; i++) {
