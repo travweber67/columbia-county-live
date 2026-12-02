@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T15:12:04Z",
+ "fetched_at": "2026-12-02T15:17:05Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -8,7 +8,8 @@
   },
   {
    "name": "WSDOT WZDx work zones (keyless)",
-   "status": "ok"
+   "status": "error",
+   "note": "HTTP 0"
   },
   {
    "name": "WSDOT Highway Alerts (free code)",
@@ -16,6 +17,19 @@
   }
  ],
  "incidents": [
+  {
+   "title": "An unconfirmed report of downed power lines has been received. Use caution.",
+   "desc": "",
+   "impact": "Unconfirmed",
+   "place": "US26, 3 miles East of Manning",
+   "route": "US26",
+   "milepost": 50.59,
+   "lat": 45.6374,
+   "lon": -123.11437,
+   "start": "2026-12-02T06:33:06.4-08:00",
+   "updated": "2026-12-02T07:15:02-08:00",
+   "source": "ODOT TripCheck"
+  },
   {
    "title": "A crash has occurred. Prepare to slow or move over for worker safety.",
    "desc": "",
@@ -27,19 +41,6 @@
    "lon": -122.83158,
    "start": "2026-12-02T05:50:37.57-08:00",
    "updated": "2026-12-02T06:04:16-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Road construction is occurring causing minimal delay to traffic. Use caution and watch for workers.",
-   "desc": "Timber felling is occurring, prepare to slow or stop. Watch for workers, use caution, and prepare to slow down in the work zone.",
-   "impact": "No to Minimum Delay",
-   "place": "ORE202, 5 miles North of Birkenfeld",
-   "route": "OR202",
-   "milepost": 36.0,
-   "lat": 45.98244,
-   "lon": -123.41492,
-   "start": "2026-11-03T15:57:01.297-08:00",
-   "updated": "2026-11-23T20:11:54-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -108,16 +109,16 @@
    "source": "ODOT TripCheck"
   },
   {
-   "title": "Traffic Impacts: No traffic impacts.",
-   "desc": "Project Description: This project improves system operations in the region by replacing and upgrading equipment that is beyond its service life. Link to Additional Information: https://www.oregon.gov/odot/projects/pages/project-details.aspx?project=22867",
+   "title": "Road construction is occurring causing minimal delay to traffic. Use caution and watch for workers.",
+   "desc": "Timber felling is occurring, prepare to slow or stop. Watch for workers, use caution, and prepare to slow down in the work zone.",
    "impact": "No to Minimum Delay",
-   "place": "I-5, 1 mile South of Portland, Intersection with Victory Blvd",
-   "route": "I5",
-   "milepost": 306.0,
-   "lat": 45.58519,
-   "lon": -122.67975,
-   "start": "2026-09-09T13:52:01.003-07:00",
-   "updated": "2026-11-25T11:06:16-08:00",
+   "place": "ORE202, 5 miles North of Birkenfeld",
+   "route": "OR202",
+   "milepost": 36.0,
+   "lat": 45.98244,
+   "lon": -123.41492,
+   "start": "2026-11-03T15:57:01.297-08:00",
+   "updated": "2026-11-23T20:11:54-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -134,6 +135,19 @@
    "source": "ODOT TripCheck"
   },
   {
+   "title": "Traffic Impacts: No traffic impacts.",
+   "desc": "Project Description: This project improves system operations in the region by replacing and upgrading equipment that is beyond its service life. Link to Additional Information: https://www.oregon.gov/odot/projects/pages/project-details.aspx?project=22867",
+   "impact": "No to Minimum Delay",
+   "place": "I-5, 1 mile South of Portland, Intersection with Victory Blvd",
+   "route": "I5",
+   "milepost": 306.0,
+   "lat": 45.58519,
+   "lon": -122.67975,
+   "start": "2026-09-09T13:52:01.003-07:00",
+   "updated": "2026-11-25T11:06:16-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
    "title": "Bridge work is occurring causing minimal delay to traffic. Use caution.",
    "desc": "Bridge construction is occurring. Prepare to slow. Watch for workers. 3/11/26 - 11/30/26: MP 38.5 to MP 38.63 (Bridge structure ID: 03113A) portable traffic signal in place with 24-hour lane closure. Link to Additional Information: https://www.oregon.gov/odot/projects/pages/project-details.aspx?project=23117",
    "impact": "No to Minimum Delay",
@@ -147,7 +161,7 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 113,
+ "odot_active_statewide": 114,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
   "alerts": [],
