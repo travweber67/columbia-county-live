@@ -1,6 +1,104 @@
 {
- "fetched_at": "2026-12-02T15:32:06Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T15:37:06Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.09348,
+   "lon": -122.92296,
+   "sog_kn": 0.3,
+   "cog": 304.3,
+   "heading": 145,
+   "nav_status": 5,
+   "updated": "2026-12-02 15:37:01.947562435 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-02 15:37:37.945600164 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 13.1,
+   "heading": 511,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 338205428,
+   "name": "CLAIRE B",
+   "lat": 45.79312,
+   "lon": -122.84344,
+   "sog_kn": 1,
+   "cog": 28.4,
+   "heading": 3,
+   "nav_status": 0,
+   "updated": "2026-12-02 15:37:11.667916673 +0000 UTC"
+  },
+  {
+   "mmsi": 366892350,
+   "name": "NAT GEO SEA BIRD",
+   "lat": 46.08969,
+   "lon": -122.92972,
+   "sog_kn": 0,
+   "cog": 72.7,
+   "heading": 109,
+   "nav_status": 5,
+   "updated": "2026-12-02 15:37:16.10211225 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64344,
+   "lon": -122.75252,
+   "type_code": 52,
+   "destination": "US^0UU4>02MR",
+   "updated": "2026-12-02 15:37:18.129573627 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19998,
+   "lon": -123.38551,
+   "sog_kn": 0,
+   "cog": 29.5,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-02 15:37:21.722954587 +0000 UTC"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.7872,
+   "lon": -122.78002,
+   "sog_kn": 5.4,
+   "cog": 152.4,
+   "heading": 156,
+   "nav_status": 3,
+   "updated": "2026-12-02 15:37:25.025838628 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64726,
+   "lon": -122.73985,
+   "sog_kn": 0,
+   "cog": 71.5,
+   "heading": 18,
+   "nav_status": 5,
+   "updated": "2026-12-02 15:37:34.104993479 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.10353,
+   "lon": -122.9101,
+   "type_code": 52,
+   "destination": "US^0UDW>0T9B",
+   "updated": "2026-12-02 15:37:35.787864267 +0000 UTC"
+  }
+ ]
 }
