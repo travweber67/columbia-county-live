@@ -1,6 +1,103 @@
 {
- "fetched_at": "2026-12-02T16:47:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T16:52:13Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 46.16425,
+   "lon": -123.40357,
+   "type_code": 52,
+   "updated": "2026-12-02 16:52:18.975485155 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09325,
+   "lon": -122.92234,
+   "sog_kn": 0.3,
+   "cog": 186.8,
+   "heading": 87,
+   "nav_status": 3,
+   "updated": "2026-12-02 16:52:19.568338879 +0000 UTC"
+  },
+  {
+   "mmsi": 636017488,
+   "name": "KM VANCOUVER",
+   "lat": 45.98396,
+   "lon": -122.83517,
+   "type_code": 70,
+   "destination": "KALAMA USA",
+   "updated": "2026-12-02 16:52:19.745515842 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.98551,
+   "lon": -122.8361,
+   "sog_kn": 0,
+   "cog": 10.9,
+   "heading": 331,
+   "nav_status": 12,
+   "updated": "2026-12-02 16:52:45.004205976 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.66695,
+   "lon": -122.7669,
+   "type_code": 70,
+   "destination": "US PDX",
+   "updated": "2026-12-02 16:52:46.370708681 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 46.10715,
+   "lon": -122.96698,
+   "type_code": 31,
+   "destination": "PTSI PDX",
+   "updated": "2026-12-02 16:52:46.653063747 +0000 UTC"
+  },
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59408,
+   "lon": -122.77212,
+   "sog_kn": 0,
+   "cog": 332.5,
+   "heading": 149,
+   "nav_status": 5,
+   "updated": "2026-12-02 16:52:48.339078376 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 46.10235,
+   "lon": -122.94708,
+   "sog_kn": 0,
+   "cog": 325,
+   "heading": 118,
+   "nav_status": 5,
+   "updated": "2026-12-02 16:52:48.588183687 +0000 UTC"
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 46.17531,
+   "lon": -123.10817,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-02 16:52:50.978577794 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15344,
+   "lon": -123.37715,
+   "type_code": 99,
+   "updated": "2026-12-02 16:52:56.48617366 +0000 UTC"
+  }
+ ]
 }
