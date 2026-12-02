@@ -1,51 +1,6 @@
 {
- "fetched_at": "2026-12-02T13:36:57Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 46.19598,
-   "lon": -123.42959,
-   "sog_kn": 6.8,
-   "cog": 182,
-   "heading": 180,
-   "nav_status": 0,
-   "updated": "2026-12-02 13:37:28.682103897 +0000 UTC"
-  },
-  {
-   "mmsi": 367645170,
-   "name": "CROWN POINT",
-   "lat": 45.64726,
-   "lon": -122.73986,
-   "sog_kn": 0,
-   "cog": 154.7,
-   "heading": 18,
-   "nav_status": 5,
-   "updated": "2026-12-02 13:37:30.181387945 +0000 UTC"
-  },
-  {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 45.5876,
-   "lon": -122.77045,
-   "sog_kn": 0,
-   "cog": 154.7,
-   "heading": 141,
-   "nav_status": 5,
-   "updated": "2026-12-02 13:37:41.443882603 +0000 UTC"
-  },
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 45.64362,
-   "lon": -122.75231,
-   "sog_kn": 0,
-   "cog": 312.1,
-   "heading": 140,
-   "nav_status": 0,
-   "updated": "2026-12-02 13:37:41.667666311 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-02T13:41:58Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
