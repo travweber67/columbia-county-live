@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T17:22:15Z",
+ "fetched_at": "2026-12-02T17:24:54Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -17,19 +17,6 @@
  ],
  "incidents": [
   {
-   "title": "Downed power lines are causing minimal delay to traffics. Use caution.",
-   "desc": "PGE is On Scene.",
-   "impact": "No to Minimum Delay",
-   "place": "US26, 5 miles East of Elsie",
-   "route": "US26",
-   "milepost": 25.0,
-   "lat": 45.83378,
-   "lon": -123.50769,
-   "start": "2026-12-02T08:33:00.353-08:00",
-   "updated": "2026-12-02T08:44:19-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
    "title": "An unconfirmed report of downed power lines has been received. Use caution.",
    "desc": "",
    "impact": "Unconfirmed",
@@ -40,6 +27,19 @@
    "lon": -123.11437,
    "start": "2026-12-02T06:33:06.4-08:00",
    "updated": "2026-12-02T07:15:02-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Downed power lines are causing minimal delay to traffics. Use caution.",
+   "desc": "PGE is On Scene.",
+   "impact": "No to Minimum Delay",
+   "place": "US26, 5 miles East of Elsie",
+   "route": "US26",
+   "milepost": 25.0,
+   "lat": 45.83378,
+   "lon": -123.50769,
+   "start": "2026-12-02T08:33:00.353-08:00",
+   "updated": "2026-12-02T08:44:19-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -95,6 +95,19 @@
    "source": "ODOT TripCheck"
   },
   {
+   "title": "Road construction is occurring causing minimal delay to traffic. Use caution and watch for workers.",
+   "desc": "Timber felling is occurring, prepare to slow or stop. Watch for workers, use caution, and prepare to slow down in the work zone.",
+   "impact": "No to Minimum Delay",
+   "place": "ORE202, 5 miles North of Birkenfeld",
+   "route": "OR202",
+   "milepost": 36.0,
+   "lat": 45.98244,
+   "lon": -123.41492,
+   "start": "2026-11-03T15:57:01.297-08:00",
+   "updated": "2026-11-23T20:11:54-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
    "title": "Traffic Impacts: No traffic impacts.",
    "desc": "Project Description: In partnership with Washington County, we are replacing the bridge over Rock Creek on Cornelius Pass Road, north of Germantown Road Link to Additional Information: https://www.washingtoncountyor.gov/lut/projects/cornelius-pass-road-bridge-rock-creek",
    "impact": "No to Minimum Delay",
@@ -118,19 +131,6 @@
    "lon": -122.85156,
    "start": "2026-03-31T13:51:51.35-07:00",
    "updated": "2026-11-25T11:02:34-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Road construction is occurring causing minimal delay to traffic. Use caution and watch for workers.",
-   "desc": "Timber felling is occurring, prepare to slow or stop. Watch for workers, use caution, and prepare to slow down in the work zone.",
-   "impact": "No to Minimum Delay",
-   "place": "ORE202, 5 miles North of Birkenfeld",
-   "route": "OR202",
-   "milepost": 36.0,
-   "lat": 45.98244,
-   "lon": -123.41492,
-   "start": "2026-11-03T15:57:01.297-08:00",
-   "updated": "2026-11-23T20:11:54-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -199,7 +199,7 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 132,
+ "odot_active_statewide": 133,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
   "alerts": [],
