@@ -11083,7 +11083,7 @@ var EVS_CATS = [
   [/bazaar|boutique|craft fair|holiday kick off|anniverday|minis on main/, ['ev-arts-bazaar.jpg', 'ev-church-bazaar.jpg', 'ev-lions-bazaar.jpg', 'ev-street-market.jpg', 'ev-band-bazaar.jpg', 'ev-wonderland-bazaar.jpg', 'ev-country-bazaar.jpg', 'ev-bazaar-gifts.jpg']],
   [/market|shop/, ['ev-street-market.jpg', 'ev-sip-shop.jpg', 'ev-arts-bazaar.jpg', 'ev-bazaar-gifts.jpg']],
   [/produce distribution|food bank/, ['ev-produce.jpg', 'ev-thanksgiving-meal.jpg', 'ev-community-meal.jpg']],
-  [/free|giveaway|giving tree/, ['ev-free-market.jpg', 'ev-free-shop.jpg', 'ev-thanksgiving-meal.jpg']],
+  [/free|giveaway|giving tree/, ['ev-free-shop.jpg', 'ev-thanksgiving-meal.jpg']], // ev-free-market.jpg removed Dec 2 2026: the flier leaked onto a Tap Takeover card (note says 'giveaways'); it stays in EVS_BY_TITLE so real Really Free Market events still get it
   [/tasting|whiskey|brew|wine/, ['ev-sip-shop.jpg', 'ev-community-meal.jpg']],
   [/lunch|soup|friendsgiving|breakfast|dinner|meal/, ['ev-community-meal.jpg', 'ev-thanksgiving-meal.jpg']],
   [/soccer|hoop|basketball|trot|fun run|shoot/, ['ev-soccer-shoot.jpg', 'ev-hoop-shoot.jpg', 'ev-turkey-trot.jpg']],
