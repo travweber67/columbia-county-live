@@ -3134,7 +3134,17 @@ function mergeCommunityInto(events, cSnap) {
       }
     }
     const key = ev.date + '|' + normalizeEventTitle(ev.title);
-    if (seen.has(key)) return; // a calendar or FB-event entry already covers it
+    if (seen.has(key)) {
+      /* A real photo pinned to this community event still belongs on the
+         surviving card (image swap, Dec 2026): the calendar/FB entry that
+         covers this date+title carries no image of its own, so lend it
+         the community entry's photo instead of leaving a generic behind. */
+      if (ev.img && ev.img_origin && ev.img_origin !== 'generated') {
+        const ex = out.find(o => (o.date + '|' + normalizeEventTitle(o.title)) === key);
+        if (ex && !ex.img) { ex.img = ev.img; ex.img_origin = ev.img_origin; ex.img_credit = ev.img_credit || ''; }
+      }
+      return; // a calendar or FB-event entry already covers it
+    }
     seen.add(key);
     out.push({ date: ev.date, time: ev.time || '', title: ev.title, source: ev.source || 'Facebook',
                url: ev.url || '', location: ev.location || '', note: ev.note || '',
@@ -11072,9 +11082,9 @@ var EVS_CATS = [
   [/bazaar|boutique|craft fair|holiday kick off|anniverday|minis on main/, ['ev-arts-bazaar.jpg', 'ev-church-bazaar.jpg', 'ev-lions-bazaar.jpg', 'ev-street-market.jpg', 'ev-band-bazaar.jpg', 'ev-wonderland-bazaar.jpg', 'ev-country-bazaar.jpg', 'ev-bazaar-gifts.jpg']],
   [/market|shop/, ['ev-street-market.jpg', 'ev-sip-shop.jpg', 'ev-arts-bazaar.jpg', 'ev-bazaar-gifts.jpg']],
   [/produce distribution|food bank/, ['ev-produce.jpg', 'ev-thanksgiving-meal.jpg', 'ev-community-meal.jpg']],
-  [/free|giveaway|giving tree/, ['ev-free-market.jpg', 'ev-free-shop.jpg', 'ev-produce.jpg', 'ev-thanksgiving-meal.jpg']],
+  [/free|giveaway|giving tree/, ['ev-free-market.jpg', 'ev-free-shop.jpg', 'ev-thanksgiving-meal.jpg']],
   [/tasting|whiskey|brew|wine/, ['ev-sip-shop.jpg', 'ev-community-meal.jpg']],
-  [/lunch|soup|friendsgiving|breakfast|dinner|meal/, ['ev-community-meal.jpg', 'ev-thanksgiving-meal.jpg', 'ev-produce.jpg']],
+  [/lunch|soup|friendsgiving|breakfast|dinner|meal/, ['ev-community-meal.jpg', 'ev-thanksgiving-meal.jpg']],
   [/soccer|hoop|basketball|trot|fun run|shoot/, ['ev-soccer-shoot.jpg', 'ev-hoop-shoot.jpg', 'ev-turkey-trot.jpg']],
   [/fiber|knit|crochet/, ['ev-fiber.jpg']],
   [/ukulele|open mic|karaoke|line dancing|jam|concert|holy night/, ['ev-open-mic.jpg', 'ev-kids-music.jpg']],
@@ -11097,7 +11107,9 @@ var EVS_GENERIC = ['img/town-default.jpg', 'img/photo-river-bridge.jpg', 'img/to
    Grow this list as placeholders retire to real photos. */
 var REAL_EV_IMGS = {
   'img/events/ev-santa-pictures.jpg': 1, /* Beaver Homes Grange Santa photo, Dec 2 2026 */
-  'img/events/ev-storytime.jpg': 1       /* Scappoose Public Library Story Time flier, Dec 2 2026 */
+  'img/events/ev-storytime.jpg': 1,      /* Scappoose Public Library Story Time flier, Dec 2 2026 */
+  'img/events/ev-kids-music.jpg': 1,     /* Scappoose Public Library Music and Movement flier, Dec 2 2026 */
+  'img/events/ev-lego.jpg': 1            /* Scappoose Public Library LEGO Open Play flier, Dec 2 2026 */
 };
 function evsCandidatesFor(ev) {
   var out = [], seen = {};
