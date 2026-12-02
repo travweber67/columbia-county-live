@@ -1,62 +1,6 @@
 {
- "fetched_at": "2026-12-02T07:11:24Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367047120,
-   "name": "REBEL",
-   "lat": 45.62185,
-   "lon": -122.78823,
-   "sog_kn": 0,
-   "cog": 307.2,
-   "heading": 176,
-   "nav_status": 12,
-   "updated": "2026-12-02 07:11:23.258492445 +0000 UTC"
-  },
-  {
-   "mmsi": 367309370,
-   "name": "PACIFIC EAGLE",
-   "lat": 46.10318,
-   "lon": -122.90994,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 77,
-   "nav_status": 5,
-   "updated": "2026-12-02 07:11:28.379392201 +0000 UTC"
-  },
-  {
-   "mmsi": 563338800,
-   "name": "ISHIZUCHI STAR",
-   "lat": 45.6438,
-   "lon": -122.74086,
-   "sog_kn": 0,
-   "cog": 293.8,
-   "heading": 113,
-   "nav_status": 1,
-   "updated": "2026-12-02 07:11:29.134208566 +0000 UTC"
-  },
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19998,
-   "lon": -123.38553,
-   "sog_kn": 0,
-   "cog": 52.1,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-02 07:11:51.467712194 +0000 UTC"
-  },
-  {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 45.64332,
-   "lon": -122.75277,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-02 07:11:59.194462728 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-02T07:16:25Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
