@@ -3263,6 +3263,7 @@ function cevCard(ev, today) {
   if (ev.location) h += '<p class="cev-place">' + esc(ev.location) + '</p>';
   if (ev.note && ev.community) h += '<p class="cev-note">' + esc(ev.note) + '</p>';
   if (ev.img) h += '<img class="cev-photo" src="' + esc(ev.img) + '" alt="' + esc(ev.title) + '" loading="lazy" decoding="async">';
+  if (ev.img && ev.img_credit) h += '<p class="cev-photo-credit">' + esc(ev.img_credit) + '</p>';
   h += '<div class="cev-actions">';
   if (!evcalIsCancelled(ev)) {
     h += '<button type="button" class="evcal-btn" data-evcal="' + esc(evcalKeyOf(ev))
