@@ -11297,6 +11297,7 @@ function renderNewsList() {
       + '<span class="news-row-arrow" aria-hidden="true">›</span></button>'
       + '<div class="news-row-detail" hidden>'
       + (st.summary ? '<p class="news-story-summary">' + esc(st.summary) + '</p>' : '')
+      + (st.img_credit ? '<p class="news-photo-credit">' + esc(st.img_credit) + '</p>' : '')
       + '<p class="news-story-credit">' + (es ? 'Historia de ' : 'Story from ') + esc(st.source || '') + (es ? ', reunida por Oregon Civic Newsstand.' : ', gathered by the Oregon Civic Newsstand.') + '</p>'
       + '<a class="news-readfull" href="' + esc(st.url || '') + '" target="_blank" rel="noopener">' + (es ? 'Leer la historia completa →' : 'Read the full story →') + '</a>'
       + '</div></div>';
