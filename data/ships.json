@@ -1,6 +1,115 @@
 {
- "fetched_at": "2026-12-03T00:55:00Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T00:57:48Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58078,
+   "lon": -122.76008,
+   "sog_kn": 0,
+   "cog": 2.4,
+   "heading": 124,
+   "nav_status": 0,
+   "updated": "2026-12-03 00:58:07.58413246 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20002,
+   "lon": -123.38543,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-12-03 00:58:14.576406186 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 199.1,
+   "heading": 511,
+   "nav_status": 8
+  },
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60838,
+   "lon": -122.68618,
+   "type_code": 52,
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-03 00:58:18.585694373 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35743,
+   "type_code": 30,
+   "updated": "2026-12-03 00:58:19.281999202 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 133,
+   "nav_status": 0,
+   "updated": "2026-12-03 00:58:19.545137951 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38689,
+   "sog_kn": 0,
+   "cog": 13.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-03 00:58:23.54137509 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15341,
+   "lon": -123.37714,
+   "type_code": 99,
+   "updated": "2026-12-03 00:58:28.956325405 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 192.1,
+   "heading": 511,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.62535,
+   "lon": -122.78823,
+   "sog_kn": 0,
+   "cog": 213,
+   "heading": 5,
+   "nav_status": 5,
+   "updated": "2026-12-03 00:58:31.607113256 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.64228,
+   "lon": -122.77455,
+   "sog_kn": 102.3,
+   "cog": 360,
+   "heading": 48,
+   "nav_status": 0,
+   "updated": "2026-12-03 00:58:32.750626757 +0000 UTC"
+  },
+  {
+   "mmsi": 311001605,
+   "name": "SAGA DISCOVERY",
+   "lat": 46.10611,
+   "lon": -122.95596,
+   "sog_kn": 0,
+   "cog": 107.7,
+   "heading": 124,
+   "nav_status": 5,
+   "updated": "2026-12-03 00:58:35.318831976 +0000 UTC"
+  }
+ ]
 }
