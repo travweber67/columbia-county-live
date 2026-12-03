@@ -1,6 +1,60 @@
 {
- "fetched_at": "2026-12-03T21:55:30Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T21:59:24Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.66688,
+   "lon": -122.76719,
+   "sog_kn": 0,
+   "cog": 249.6,
+   "heading": 162,
+   "nav_status": 1,
+   "updated": "2026-12-03 21:59:44.819748175 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 46.27118,
+   "lon": -123.50111,
+   "sog_kn": 4.1,
+   "cog": 73.2,
+   "heading": 76,
+   "nav_status": 11,
+   "updated": "2026-12-03 21:59:47.280388832 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-03 21:59:52.682353948 +0000 UTC"
+  },
+  {
+   "mmsi": 368049580,
+   "name": "NOLA GAIL",
+   "lat": 46.14225,
+   "lon": -123.3305,
+   "sog_kn": 12.2,
+   "cog": 269.6,
+   "heading": 267,
+   "nav_status": 11,
+   "updated": "2026-12-03 22:00:01.989693238 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.99043,
+   "lon": -122.84051,
+   "sog_kn": 0,
+   "cog": 251,
+   "heading": 330,
+   "nav_status": 0,
+   "updated": "2026-12-03 22:00:03.33182639 +0000 UTC"
+  }
+ ]
 }
