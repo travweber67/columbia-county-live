@@ -1,49 +1,6 @@
 {
- "fetched_at": "2026-12-03T18:44:09Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.10075,
-   "lon": -122.94294,
-   "sog_kn": 0,
-   "cog": 287.9,
-   "heading": 302,
-   "nav_status": 0,
-   "updated": "2026-12-03 18:44:24.467203406 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09349,
-   "lon": -122.92258,
-   "type_code": 52,
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-03 18:44:29.137964911 +0000 UTC"
-  },
-  {
-   "mmsi": 368070380,
-   "name": "TOKITAE",
-   "lat": 45.60751,
-   "lon": -122.67763,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-03 18:44:35.118415575 +0000 UTC"
-  },
-  {
-   "mmsi": 367047170,
-   "name": "MAVERICK",
-   "lat": 45.65071,
-   "lon": -122.75081,
-   "sog_kn": 6.8,
-   "cog": 130.4,
-   "heading": 130,
-   "nav_status": 0,
-   "updated": "2026-12-03 18:44:39.711799398 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-03T18:49:10Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
