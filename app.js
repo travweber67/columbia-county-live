@@ -7409,6 +7409,8 @@ const LANG_ES = {
   dirfh22desc: 'Distribución gratuita de frutas y verduras en la Biblioteca Pública de Scappoose, en la sala de reuniones de la biblioteca. Todos los miércoles, de 10 AM a 12 PM. Todos son bienvenidos, no es necesario registrarse.',
   dirfh23desc: 'Línea de ayuda, apoyo y crisis gratuita y confidencial entre jóvenes, para edades de 10 a 24 años, atendida por jóvenes voluntarios capacitados. Llama al 1-877-968-8491, envía teen2teen por texto al 839863, o chatea en línea en theyouthline.org.',
   dirfh24desc: 'Apoyo gratuito y confidencial para padres que enfrentan el estrés de la llegada de un bebé, incluida la depresión y la ansiedad posparto. Apoyo entre pares, recursos y grupos de apoyo dirigidos por facilitadores capacitados.',
+  dirfh25desc: 'Una vecina de la comunidad tiene suministros médicos gratuitos para regalar: pañales para adultos, suministros para catéteres y otros artículos médicos. Primero intentó donarlos al centro de adultos mayores y no logró comunicarse. Escríbale a través de la publicación de Facebook para coordinar la recogida.',
+  dirfh26desc: 'La tienda gratuita de este grupo de Rainier reparte ropa a adultos mayores y familias de bajos ingresos, y las donaciones la han llenado por completo. Ahora necesitan ganchos para ropa, estantes y percheros para poder exhibirlo todo. Son una organización 501(c)(3), así que los artículos donados incluyen recibo para impuestos.',
   dirinviteh: 'Tu servicio aquí',
   dirinvitep: '¿Limpias casas, cuidas niños, paseas perros, arreglas lo que se rompe? Sé uno de los primeros nombres del directorio — los anuncios son gratis.',
   dirlistcta: 'Anuncia tu servicio &rarr;',
