@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-12-03T11:18:36Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T11:23:36Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.10353,
+   "lon": -122.9101,
+   "sog_kn": 0,
+   "cog": 94.2,
+   "heading": 74,
+   "nav_status": 0,
+   "updated": "2026-12-03 11:24:05.611433801 +0000 UTC"
+  },
+  {
+   "mmsi": 441701000,
+   "name": "SM LONG BEACH",
+   "lat": 45.63992,
+   "lon": -122.74712,
+   "type_code": 70,
+   "destination": "KRPUS",
+   "updated": "2026-12-03 11:24:06.386675745 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-03 11:24:06.558549101 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.17075,
+   "lon": -123.21366,
+   "sog_kn": 2,
+   "cog": 246.4,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-03 11:24:13.905449291 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.57228,
+   "lon": -122.73969,
+   "sog_kn": 6.1,
+   "cog": 132.4,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-03 11:24:20.726253619 +0000 UTC"
+  }
+ ]
 }
