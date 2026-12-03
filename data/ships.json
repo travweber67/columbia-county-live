@@ -1,6 +1,108 @@
 {
- "fetched_at": "2026-12-03T10:48:33Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T10:53:33Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-03 10:54:07.321894189 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.6104,
+   "lon": -122.78607,
+   "sog_kn": 6.2,
+   "cog": 159,
+   "heading": 158,
+   "nav_status": 0,
+   "updated": "2026-12-03 10:53:51.354319072 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64568,
+   "lon": -122.73486,
+   "type_code": 79,
+   "updated": "2026-12-03 10:53:54.524279897 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61203,
+   "lon": -122.64535,
+   "sog_kn": 0,
+   "cog": 325.4,
+   "heading": 295,
+   "nav_status": 5,
+   "updated": "2026-12-03 10:53:54.769733102 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.1819,
+   "lon": -123.18924,
+   "sog_kn": 8.1,
+   "cog": 243.4,
+   "heading": 245,
+   "nav_status": 5,
+   "updated": "2026-12-03 10:54:04.500208704 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.1006,
+   "lon": -122.94247,
+   "sog_kn": 0,
+   "cog": 155,
+   "heading": 300,
+   "nav_status": 0,
+   "updated": "2026-12-03 10:54:05.093274908 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.17364,
+   "lon": -123.08505,
+   "sog_kn": 0.1,
+   "cog": 194.9,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-03 10:54:12.600229062 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64334,
+   "lon": -122.75277,
+   "type_code": 31,
+   "destination": "HARBOROPPS-",
+   "updated": "2026-12-03 10:54:13.724587347 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.64741,
+   "lon": -122.73945,
+   "type_code": 52,
+   "destination": "VANCOUVER",
+   "updated": "2026-12-03 10:54:15.350820325 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15971,
+   "lon": -123.40543,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-03 10:54:19.531749815 +0000 UTC"
+  }
+ ]
 }
