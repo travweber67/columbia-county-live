@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T20:26:38Z",
+ "fetched_at": "2026-12-03T20:56:53Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -1467,18 +1467,18 @@
    "tides": [
     {
      "label": "St. Helens",
-     "state": "rising",
+     "state": "falling",
      "cur_ft": 2.9,
      "next": {
-      "type": "H",
-      "v": 2.96,
-      "t": 1796330820000
+      "type": "L",
+      "v": 0.863,
+      "t": 1796357580000
      }
     },
     {
      "label": "Wauna",
      "state": "falling",
-     "cur_ft": 5.1,
+     "cur_ft": 4.5,
      "next": {
       "type": "L",
       "v": 0.866,
@@ -1486,7 +1486,11 @@
      }
     }
    ],
-   "river": null,
+   "river": {
+    "label": "Columbia River at Port Westward",
+    "ft": 6.94,
+    "t": 1796327400000
+   },
    "zones": []
   },
   {
@@ -1495,11 +1499,11 @@
    "sub": "Buoy 10 and the river mouth \u2014 out here, the bar decides",
    "status": "ok",
    "wind_now": {
-    "mph": 22,
-    "gust_mph": 27,
+    "mph": 20,
+    "gust_mph": 25,
     "dir_deg": 170,
     "src": "buoy",
-    "t": 1796327400000
+    "t": 1796329800000
    },
    "wind_series": [
     {
@@ -2951,10 +2955,10 @@
    ],
    "wave_now": {
     "ft": 9.8,
-    "dir_deg": 278,
+    "dir_deg": 270,
     "period_s": 14.0,
     "src": "buoy",
-    "t": 1796327400000
+    "t": 1796329200000
    },
    "wave_series": [],
    "tides": [],
