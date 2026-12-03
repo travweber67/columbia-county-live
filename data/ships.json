@@ -1,6 +1,91 @@
 {
- "fetched_at": "2026-12-03T21:49:23Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T21:54:23Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.99042,
+   "lon": -122.84051,
+   "sog_kn": 0,
+   "cog": 251,
+   "heading": 331,
+   "nav_status": 0,
+   "updated": "2026-12-03 21:54:54.334050394 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.63075,
+   "lon": -122.69661,
+   "sog_kn": 1.2,
+   "cog": 224,
+   "heading": 103,
+   "nav_status": 12,
+   "updated": "2026-12-03 21:54:54.891784691 +0000 UTC"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.798,
+   "lon": -122.83619,
+   "type_code": 52,
+   "destination": "VANCOUVER",
+   "updated": "2026-12-03 21:54:54.91285192 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58418,
+   "lon": -122.76615,
+   "sog_kn": 0,
+   "cog": 194.5,
+   "heading": 145,
+   "nav_status": 0,
+   "updated": "2026-12-03 21:54:57.352228548 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.1534,
+   "lon": -123.37714,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-03 21:54:58.675123794 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09335,
+   "lon": -122.92268,
+   "sog_kn": 0.4,
+   "cog": 14.6,
+   "heading": 222,
+   "nav_status": 0,
+   "updated": "2026-12-03 21:55:00.402643198 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-03 21:55:19.074569376 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.25936,
+   "lon": -123.46784,
+   "sog_kn": 0,
+   "cog": 21,
+   "heading": 121,
+   "nav_status": 5,
+   "updated": "2026-12-03 21:55:23.441873998 +0000 UTC"
+  }
+ ]
 }
