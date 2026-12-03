@@ -82,6 +82,22 @@ const SUPPORT_LINKS = {
   .fineprint{margin-top:1rem;font-size:.85rem;color:var(--muted);line-height:1.5}
   .pays-for{margin:.4rem 0 0;padding-left:1.1rem;line-height:1.55;font-size:.95rem}
   .secure-line{text-align:center;font-size:.8rem;color:var(--muted);margin-top:.8rem}
+  .board-card{margin-top:1.1rem}
+  .board-title{font-family:var(--display);font-size:1.3rem;margin:.1rem 0 .45rem;color:var(--accent-dark)}
+  .board-wall{display:flex;flex-wrap:wrap;gap:.55rem 1rem;margin:.2rem 0 .9rem}
+  .board-name{font-weight:600;font-size:1rem;line-height:1.9}
+  .board-empty{color:var(--muted);font-size:.95rem;line-height:1.5;margin:.1rem 0 .2rem}
+  .sup-badge{display:inline-block;vertical-align:2px;margin-left:6px;padding:2px 8px;border-radius:999px;
+    font-size:.62rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
+  .sup-badge.premium{background:linear-gradient(135deg,#ffd9a8,#ffb066);color:#42250a}
+  .sup-badge.monthly{background:linear-gradient(135deg,#f4f6f8,#c3c9d1);color:#39424c;border:1px solid #aeb5bd}
+  .sup-badge.onetime{background:var(--warm-fill);color:#42250a}
+  .board-verify{font-size:.88rem;color:var(--muted);line-height:1.5;margin:0 0 1rem}
+  .board-optin{background:#f3efdd;border:1px solid var(--border);border-radius:12px;padding:.95rem 1rem}
+  .board-optin h3{margin:0 0 .4rem;font-size:1rem}
+  .board-optin p{margin:0 0 .8rem;font-size:.93rem}
+  .board-btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:.95rem;
+    text-decoration:none;padding:.65rem 1.1rem;border-radius:12px;box-shadow:0 1px 4px rgba(30,66,40,.35)}
   @media (max-width:480px){ .amounts{grid-template-columns:repeat(2,1fr)} .support-head h2{font-size:1.32rem} }
 </style>
 </head>
@@ -144,6 +160,22 @@ const SUPPORT_LINKS = {
       </ul>
 
       <p class="fineprint">Supporters are thanked by name on the site, with their permission. Thank you for keeping local news free for the whole county.</p>
+    </div>
+  </section>
+
+  <section class="support-card board-card" aria-label="Community Supporters board">
+    <div class="support-body">
+      <h2 class="board-title">Community Supporters</h2>
+      <p>Neighbors who chip in to keep Columbia County Live free for everyone — listed here with their permission.</p>
+      <div class="board-wall" id="supporter-board">
+        <p class="board-empty">The first supporters will be honored here. Support the site and add your name.</p>
+      </div>
+      <p class="board-verify">Names are added after we match your request to a real support payment.</p>
+      <div class="board-optin">
+        <h3>Want your name on the Community Supporters board?</h3>
+        <p>If you've supported the site, tell us the name you'd like shown and the email you used for your support payment. Your email is only used to check your support — it never appears on the board.</p>
+        <a class="board-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc1q1g0r9ML9p84aj5hHhW9tLrPeJacKSU8gnExn3f6LBsSWg/viewform" target="_blank" rel="noopener">Add my name to the board</a>
+      </div>
     </div>
   </section>
 </main>
@@ -210,6 +242,37 @@ const SUPPORT_LINKS = {
     }
   });
   render();
+})();
+</script>
+<script>
+/* Community Supporters board: renders data/supporters.json — an array of
+   { "name": "...", "tier": "premium" | "monthly" | "onetime" } added ONLY
+   after an opt-in form request is matched to a real support payment.
+   Empty (or unreadable) data leaves the invitation text in place. */
+(function(){
+  var wall = document.getElementById('supporter-board');
+  if (!wall) return;
+  var LABELS = { premium: 'Premium Supporter', monthly: 'Monthly Supporter', onetime: 'Supporter' };
+  fetch('data/supporters.json', { cache: 'no-store' })
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(list){
+      if (!Array.isArray(list)) return;
+      var names = list.filter(function(s){ return s && s.name; });
+      if (!names.length) return;
+      wall.innerHTML = '';
+      names.forEach(function(s){
+        var tier = LABELS[s.tier] ? s.tier : 'onetime';
+        var item = document.createElement('span');
+        item.className = 'board-name';
+        item.textContent = s.name;
+        var badge = document.createElement('span');
+        badge.className = 'sup-badge ' + tier;
+        badge.textContent = LABELS[tier];
+        item.appendChild(badge);
+        wall.appendChild(item);
+      });
+    })
+    .catch(function(){});
 })();
 </script>
 </body>
