@@ -1,51 +1,6 @@
 {
- "fetched_at": "2026-12-03T06:55:04Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38693,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-03 06:56:17.514245383 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 13.1,
-   "heading": 511,
-   "nav_status": 0
-  },
-  {
-   "mmsi": 367047120,
-   "name": "REBEL",
-   "lat": 45.61895,
-   "lon": -122.78782,
-   "sog_kn": 0,
-   "cog": 205.4,
-   "heading": 168,
-   "nav_status": 12,
-   "updated": "2026-12-03 06:56:14.780969313 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35745,
-   "sog_kn": 0,
-   "cog": 66.5,
-   "heading": 134,
-   "nav_status": 15,
-   "updated": "2026-12-03 06:56:15.291742678 +0000 UTC"
-  },
-  {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19952,
-   "lon": -123.38503,
-   "type_code": 30,
-   "destination": "CATHLAMET WA",
-   "updated": "2026-12-03 06:56:15.98068749 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-03T07:03:16Z",
+ "status": "error",
+ "note": "AISStream error: timed out",
+ "ships": []
 }
