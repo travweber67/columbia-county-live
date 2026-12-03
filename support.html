@@ -6,13 +6,14 @@
 <title>Support Columbia County Live</title>
 <script>
 /* Payment links (live; registry: STRIPE-LINKS.md, created Dec 2 2026).
-   onetime = pay-what-you-want link; monthly["1"] / monthly["5"] = subscription
+   onetime = pay-what-you-want link; monthly["1"] / monthly["5"] / monthly["20"] (Premium) = subscription
    links; monthlyCustom falls back to the one-time link. */
 const SUPPORT_LINKS = {
   onetime: "https://buy.stripe.com/5kQ00lcsi00Uc17cQ7dwc0s",
   monthly: {
     "1": "https://buy.stripe.com/6oUfZj77YcNG8OVcQ7dwc0w",
-    "5": "https://buy.stripe.com/8x214p0JA14Y5CJeYfdwc0u"
+    "5": "https://buy.stripe.com/8x214p0JA14Y5CJeYfdwc0u",
+    "20": "https://buy.stripe.com/14AcN7boe5le2qxg2jdwc0y"
   },
   monthlyCustom: "https://buy.stripe.com/5kQ00lcsi00Uc17cQ7dwc0s"
 };
@@ -60,7 +61,7 @@ const SUPPORT_LINKS = {
     padding:.55rem .5rem;border-radius:999px;color:var(--muted);cursor:pointer}
   .freq-toggle button.active{background:var(--accent);color:#fff;box-shadow:0 1px 4px rgba(30,66,40,.35)}
   .amounts{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-bottom:.6rem}
-  .amounts.monthly-set{grid-template-columns:repeat(2,1fr)}
+  .amounts.monthly-set{grid-template-columns:repeat(3,1fr)}
   .amounts button{font:inherit;font-weight:700;font-size:1.05rem;padding:.7rem 0;border-radius:12px;
     border:2px solid var(--border);background:#fff;color:var(--accent-dark);cursor:pointer}
   .amounts button.active{border-color:var(--accent);background:#e7efe0;color:var(--accent-dark)}
@@ -115,6 +116,7 @@ const SUPPORT_LINKS = {
       <div class="amounts monthly-set" id="amounts-monthly">
         <button type="button" data-amt="1">$1<small>less than a coffee</small></button>
         <button type="button" data-amt="5" class="active">$5<small>Most popular</small></button>
+        <button type="button" data-amt="20">$20<small>Premium Supporter</small></button>
       </div>
 
       <div class="amounts" id="amounts-once" style="display:none">
