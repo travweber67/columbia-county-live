@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Support Columbia County Live</title>
+<script>
+/* Payment links (live; registry: STRIPE-LINKS.md, created Dec 2 2026).
+   onetime = pay-what-you-want link; monthly["1"] / monthly["5"] = subscription
+   links; monthlyCustom falls back to the one-time link. */
+const SUPPORT_LINKS = {
+  onetime: "https://buy.stripe.com/5kQ00lcsi00Uc17cQ7dwc0s",
+  monthly: {
+    "1": "https://buy.stripe.com/6oUfZj77YcNG8OVcQ7dwc0w",
+    "5": "https://buy.stripe.com/8x214p0JA14Y5CJeYfdwc0u"
+  },
+  monthlyCustom: "https://buy.stripe.com/5kQ00lcsi00Uc17cQ7dwc0s"
+};
+</script>
+<link rel="stylesheet" href="style.css?v=208">
+<style>
+  :root{
+    --bg:#f1ecdc; --panel:#fbf8ee; --border:#d9d1b6; --text:#1e2b1f;
+    --muted:#5d6b57; --accent:#2e5d3a; --accent-dark:#1e4228;
+    --warm:#b0511c; --warm-fill:#e9a44a; --radius:16px;
+    --shadow:0 1px 2px rgba(43,52,30,.06),0 10px 28px rgba(43,52,30,.07);
+    --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --display:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-text-size-adjust:100%}
+  .preview-banner{background:#7a1f16;color:#fff;text-align:center;font-size:.82rem;font-weight:600;
+    padding:.5rem .75rem;letter-spacing:.02em}
+  .sitebar{max-width:640px;margin:0 auto;padding:1rem 1rem .25rem;display:flex;align-items:baseline;gap:.5rem}
+  .sitebar .name{font-family:var(--display);font-weight:700;font-size:1.25rem;color:var(--accent-dark)}
+  .sitebar a.name{text-decoration:none}
+  .sitebar .tag{color:var(--muted);font-size:.85rem}
+  main{max-width:640px;margin:0 auto;padding:.75rem 1rem 2.5rem}
+  .support-card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden}
+  .support-head{position:relative;color:#f4f7ec;min-height:196px;display:flex;align-items:flex-end;
+    background:url('img/hero-bridge.jpg') center 38%/cover no-repeat var(--accent-dark)}
+  .support-head .shade{position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(20,38,24,.18) 0%,rgba(20,38,24,.55) 55%,rgba(20,38,24,.88) 100%)}
+  .support-head .head-text{position:relative;padding:3.2rem 1.4rem 1.15rem;width:100%}
+  .support-head h2{font-family:var(--display);margin:0 0 .4rem;font-size:1.5rem;line-height:1.2;
+    text-shadow:0 1px 6px rgba(0,0,0,.45)}
+  .support-head p{margin:0;font-size:.98rem;line-height:1.45;color:#eef3e4;text-shadow:0 1px 4px rgba(0,0,0,.4)}
+  .photo-cap{position:absolute;top:.55rem;right:.8rem;font-size:.68rem;color:rgba(255,255,255,.85);
+    text-shadow:0 1px 3px rgba(0,0,0,.6);letter-spacing:.02em}
+  .support-body{padding:1.2rem 1.4rem 1.4rem}
+  .support-body p{line-height:1.5;margin:.2rem 0 .9rem;font-size:.97rem}
+  .from-travis{background:#f3efdd;border:1px solid var(--border);border-radius:12px;
+    padding:.85rem 1rem;margin-bottom:1rem}
+  .from-travis p{margin:0 0 .35rem;font-size:.95rem}
+  .from-travis .sig{margin:0;color:var(--muted);font-size:.88rem}
+  .scale-line{font-size:.9rem;color:var(--muted);margin:-.35rem 0 .95rem}
+  .freq-toggle{display:flex;background:#efe9d3;border:1px solid var(--border);border-radius:999px;padding:4px;margin-bottom:1rem}
+  .freq-toggle button{flex:1;border:0;background:transparent;font:inherit;font-weight:600;font-size:.95rem;
+    padding:.55rem .5rem;border-radius:999px;color:var(--muted);cursor:pointer}
+  .freq-toggle button.active{background:var(--accent);color:#fff;box-shadow:0 1px 4px rgba(30,66,40,.35)}
+  .amounts{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-bottom:.6rem}
+  .amounts.monthly-set{grid-template-columns:repeat(2,1fr)}
+  .amounts button{font:inherit;font-weight:700;font-size:1.05rem;padding:.7rem 0;border-radius:12px;
+    border:2px solid var(--border);background:#fff;color:var(--accent-dark);cursor:pointer}
+  .amounts button.active{border-color:var(--accent);background:#e7efe0;color:var(--accent-dark)}
+  .amounts button small{display:block;font-weight:500;font-size:.7rem;color:var(--muted);margin-top:.15rem}
+  .custom-row{display:flex;align-items:center;gap:.5rem;margin-bottom:1.05rem}
+  .custom-row label{font-size:.9rem;color:var(--muted);white-space:nowrap}
+  .custom-wrap{position:relative;flex:1}
+  .custom-wrap span{position:absolute;left:.7rem;top:50%;transform:translateY(-50%);color:var(--muted);font-weight:600}
+  .custom-wrap input{width:100%;font:inherit;font-size:1rem;padding:.6rem .7rem .6rem 1.5rem;border-radius:12px;
+    border:2px solid var(--border);background:#fff;color:var(--text)}
+  .custom-wrap input:focus{outline:none;border-color:var(--accent)}
+  .go-btn{display:block;width:100%;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:1.05rem;
+    line-height:1.35;background:var(--warm-fill);color:#3a2403;padding:.85rem 1rem;border-radius:12px;
+    box-shadow:0 2px 8px rgba(176,81,28,.35)}
+  .go-btn:active{transform:translateY(1px)}
+  .disclosure{margin-top:.95rem;font-size:.95rem;line-height:1.5;color:var(--text);
+    border-left:3px solid var(--accent);padding:.15rem 0 .15rem .8rem}
+  .fineprint{margin-top:1rem;font-size:.85rem;color:var(--muted);line-height:1.5}
+  .pays-for{margin:.4rem 0 0;padding-left:1.1rem;line-height:1.55;font-size:.95rem}
+  .secure-line{text-align:center;font-size:.8rem;color:var(--muted);margin-top:.8rem}
+  @media (max-width:480px){ .amounts{grid-template-columns:repeat(2,1fr)} .support-head h2{font-size:1.32rem} }
+</style>
+</head>
+<body>
+
+<div class="sitebar"><a class="name" href="index.html">Columbia County Live</a><span class="tag">St. Helens · Scappoose · Rainier · Clatskanie · Vernonia</span></div>
+
+<main>
+  <section class="support-card" aria-label="Support Columbia County Live">
+    <div class="support-head">
+      <div class="shade"></div>
+      <span class="photo-cap">The Lewis &amp; Clark Bridge, Rainier</span>
+      <div class="head-text">
+        <h2>Powered by readers like you</h2>
+        <p>Columbia County Live is free for everyone — and it stays that way because neighbors chip in a few dollars to keep it running.</p>
+      </div>
+    </div>
+    <div class="support-body">
+      <div class="from-travis">
+        <p>I'm Travis Weber. I live in St. Helens, and I built Columbia County Live because this county deserved a front page of its own. I run it myself, every day — if it's been useful to you, your support is what keeps it free for the whole county.</p>
+        <p class="sig">— Travis Weber, St. Helens</p>
+      </div>
+
+      <p>There's no paywall and there never will be. If the events calendar, the river and tide info, or a heads-up about what's happening around the county has been worth something to you, this is how you can help keep it going:</p>
+      <p class="scale-line">Read about 1,500 times a month by neighbors across the county — free for every one of them.</p>
+
+      <div class="freq-toggle" role="tablist" aria-label="How often">
+        <button id="freq-monthly" class="active" type="button">Monthly Supporter</button>
+        <button id="freq-once" type="button">Give once</button>
+      </div>
+
+      <div class="amounts monthly-set" id="amounts-monthly">
+        <button type="button" data-amt="1">$1<small>less than a coffee</small></button>
+        <button type="button" data-amt="5" class="active">$5<small>Most popular</small></button>
+      </div>
+
+      <div class="amounts" id="amounts-once" style="display:none">
+        <button type="button" data-amt="3">$3<small>keeps listings free</small></button>
+        <button type="button" data-amt="5" class="active">$5<small>Most popular</small></button>
+        <button type="button" data-amt="10">$10<small>a week of updates</small></button>
+        <button type="button" data-amt="25">$25<small>a month of updates</small></button>
+      </div>
+
+      <div class="custom-row">
+        <label for="custom-amt">Or your amount:</label>
+        <div class="custom-wrap"><span>$</span><input id="custom-amt" type="number" min="1" max="10000" step="1" inputmode="numeric" placeholder="Any amount"></div>
+      </div>
+
+      <button class="go-btn" id="go-btn" type="button">Become a Monthly Supporter — $5/month</button>
+      <div class="secure-line">Secure payment by Stripe · Apple Pay &amp; cards welcome</div>
+
+      <p class="disclosure">Columbia County Live is run by Nomad Development Group, a for-profit business — not a charity. Your support helps keep the site free for everyone, and it isn't tax-deductible. Sent it by mistake? Email us within 30 days for a full refund.</p>
+
+      <p style="margin-top:1.1rem"><strong>What your support pays for:</strong></p>
+      <ul class="pays-for">
+        <li>Keeping every event listing free for local groups, churches, and teams</li>
+        <li>Daily river levels, tides, and road and weather updates for the county</li>
+        <li>Local news coverage written here, for the people who live here</li>
+      </ul>
+
+      <p class="fineprint">Supporters are thanked by name on the site, with their permission. Thank you for keeping local news free for the whole county.</p>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  var freq = "monthly";
+  var amt = { monthly: 5, onetime: 5 };
+  var custom = document.getElementById('custom-amt');
+  var goBtn = document.getElementById('go-btn');
+  var sets = {
+    monthly: Array.prototype.slice.call(document.querySelectorAll('#amounts-monthly button')),
+    onetime: Array.prototype.slice.call(document.querySelectorAll('#amounts-once button'))
+  };
+
+  function currentAmount(){
+    var c = parseFloat(custom.value);
+    if (!isNaN(c) && c > 0) return c;
+    return amt[freq];
+  }
+  function render(){
+    var a = currentAmount();
+    var label = "$" + (a % 1 === 0 ? a.toFixed(0) : a.toFixed(2));
+    goBtn.textContent = freq === "monthly"
+      ? "Become a Monthly Supporter — " + label + "/month. Renews automatically; cancel anytime in two clicks, no questions asked."
+      : "Support with " + label;
+  }
+  function pick(link){
+    window.location.href = link;
+  }
+  Object.keys(sets).forEach(function(k){
+    sets[k].forEach(function(b){
+      b.addEventListener('click', function(){
+        sets[k].forEach(function(x){ x.classList.remove('active'); });
+        b.classList.add('active');
+        amt[k] = parseFloat(b.getAttribute('data-amt'));
+        custom.value = "";
+        render();
+      });
+    });
+  });
+  custom.addEventListener('input', render);
+  function setFreq(f){
+    freq = f;
+    document.getElementById('freq-monthly').classList.toggle('active', f === "monthly");
+    document.getElementById('freq-once').classList.toggle('active', f === "onetime");
+    document.getElementById('amounts-monthly').style.display = f === "monthly" ? "" : "none";
+    document.getElementById('amounts-once').style.display = f === "onetime" ? "" : "none";
+    render();
+  }
+  document.getElementById('freq-monthly').addEventListener('click', function(){ setFreq("monthly"); });
+  document.getElementById('freq-once').addEventListener('click', function(){ setFreq("onetime"); });
+  goBtn.addEventListener('click', function(){
+    var a = currentAmount();
+    var key = String(a % 1 === 0 ? a.toFixed(0) : a);
+    if (freq === "onetime"){
+      /* The one-time Stripe link is "customer chooses what to pay":
+         the supporter confirms/adjusts the amount on Stripe's page. */
+      pick(SUPPORT_LINKS.onetime);
+    } else if (SUPPORT_LINKS.monthly[key]){
+      pick(SUPPORT_LINKS.monthly[key]);
+    } else {
+      pick(SUPPORT_LINKS.monthlyCustom);
+    }
+  });
+  render();
+})();
+</script>
+</body>
+</html>

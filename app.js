@@ -7124,6 +7124,12 @@ initAir();
    static chrome never does. No feed, no key, no library. */
 const LANG_KEY = 'ccl-lang-v1';
 const LANG_ES = {
+  supcap: 'El puente Lewis & Clark, Rainier',
+  suptitle: 'Impulsado por lectores como tú',
+  supline: 'Columbia County Live es gratis para todos: el calendario de eventos, los niveles del río y las mareas, y las noticias locales, sin muro de pago. Si te resulta útil, aporta unos dólares para que siga funcionando.',
+  suphook: 'Hazte Colaborador Mensual desde <strong>$1/mes</strong>: se renueva automáticamente, cancela cuando quieras.',
+  supbtn: 'Apoya a Columbia County Live &rarr;',
+  supfine: 'Columbia County Live lo gestiona Nomad Development Group, una empresa con fines de lucro, no una organización benéfica. Tu apoyo ayuda a que el sitio siga gratis para todos, y no es deducible de impuestos.',
   __title: 'Columbia County Live — Carreteras, ríos, clima y ferry para el condado de Columbia, Oregón',
   tabtoday: 'Hoy',
   helpview: 'Ayuda comunitaria',

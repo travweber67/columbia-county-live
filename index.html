@@ -35,7 +35,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="manifest" href="manifest.webmanifest?v=95">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=95">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=207">
+<link rel="stylesheet" href="style.css?v=208">
 <link rel="stylesheet" href="merch.css?v=3">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=95">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=95">
@@ -301,6 +301,20 @@ document.documentElement.setAttribute("data-theme",t);})();
      Pinned cards render here as live
      copies in pin order; the originals never move (pins are shortcuts,
      not moves). The zone is hidden while nothing is pinned. -->
+<!-- READER SUPPORT CARD (Dec 2 2026) — Today flow, directly below the
+     events scroller; button leads to the support page. -->
+<section class="card support-home-card" id="support-card" aria-label="Support Columbia County Live">
+  <div class="support-home-photo">
+    <img src="img/hero-bridge.jpg" alt="The Lewis and Clark Bridge over the Columbia River at Rainier, with Mount St. Helens behind it">
+    <span class="support-home-cap" data-i18n="supcap">The Lewis &amp; Clark Bridge, Rainier</span>
+    <h2 class="support-home-title" data-i18n="suptitle">Powered by readers like you</h2>
+  </div>
+  <p class="support-home-line" data-i18n="supline">Columbia County Live is free for everyone &mdash; the events calendar, river and tide levels, and local news, with no paywall. If it helps you, chip in a few dollars to keep it running.</p>
+  <p class="support-home-hook" data-i18n="suphook">Become a Monthly Supporter from <strong>$1/month</strong> &mdash; renews automatically, cancel anytime.</p>
+  <a class="support-home-btn" data-i18n="supbtn" href="support.html">Support Columbia County Live <span aria-hidden="true">&rarr;</span></a>
+  <p class="support-home-fine" data-i18n="supfine">Columbia County Live is run by Nomad Development Group, a for-profit business &mdash; not a charity. Your support helps keep the site free for everyone, and it isn&rsquo;t tax-deductible.</p>
+</section>
+
 <section class="frontpage" id="frontpage" hidden aria-label="Your pins — live copies of the cards you pinned, below the founding sponsors on Today">
   <div class="frontpage-head">
     <img class="card-ico" src="img/icons/icon-pin.png" alt="" aria-hidden="true"><h2 data-i18n="pinsh2">Your pins</h2>
@@ -3029,7 +3043,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=193"></script>
+<script src="app.js?v=194"></script>
 <script src="merch.js?v=3" defer></script>
 <script data-goatcounter="https://columbiacountylive.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
