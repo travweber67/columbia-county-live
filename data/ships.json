@@ -1,6 +1,103 @@
 {
- "fetched_at": "2026-12-03T22:55:17Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T22:59:29Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58748,
+   "lon": -122.7707,
+   "type_code": 52,
+   "destination": "US^0R88>0UJB",
+   "updated": "2026-12-03 22:59:29.762984526 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09347,
+   "lon": -122.92262,
+   "sog_kn": 0.3,
+   "cog": 155.9,
+   "heading": 205,
+   "nav_status": 0,
+   "updated": "2026-12-03 22:59:30.517930102 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64788,
+   "lon": -122.741,
+   "sog_kn": 0,
+   "cog": 112,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-03 22:59:30.608509461 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09405,
+   "lon": -122.94274,
+   "sog_kn": 0.1,
+   "cog": 281.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-03 22:59:32.925157019 +0000 UTC"
+  },
+  {
+   "mmsi": 368268040,
+   "name": "PAPA T",
+   "lat": 46.08953,
+   "lon": -122.92747,
+   "type_code": 52,
+   "updated": "2026-12-03 22:59:33.375674605 +0000 UTC"
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 46.17706,
+   "lon": -123.11239,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-03 22:59:59.186873302 +0000 UTC",
+   "sog_kn": 0.1,
+   "cog": 53.5,
+   "heading": 121,
+   "nav_status": 1
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40231,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 139,
+   "nav_status": 0,
+   "updated": "2026-12-03 22:59:40.289011671 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.99045,
+   "lon": -122.84051,
+   "sog_kn": 0.2,
+   "cog": 251,
+   "heading": 326,
+   "nav_status": 0,
+   "updated": "2026-12-03 22:59:56.710918468 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60757,
+   "lon": -122.6776,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-03 22:59:55.606828249 +0000 UTC"
+  }
+ ]
 }
