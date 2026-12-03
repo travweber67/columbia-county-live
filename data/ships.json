@@ -1,6 +1,91 @@
 {
- "fetched_at": "2026-12-03T16:29:01Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T16:34:02Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09354,
+   "lon": -122.9227,
+   "sog_kn": 0.1,
+   "cog": 83,
+   "heading": 173,
+   "nav_status": 0,
+   "updated": "2026-12-03 16:34:18.396315906 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58757,
+   "lon": -122.77039,
+   "sog_kn": 0,
+   "cog": 206.1,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-03 16:34:18.905675746 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-03 16:34:19.337946317 +0000 UTC"
+  },
+  {
+   "mmsi": 636017488,
+   "name": "KM VANCOUVER",
+   "lat": 45.99861,
+   "lon": -122.85172,
+   "type_code": 70,
+   "destination": "KALAMA USA",
+   "updated": "2026-12-03 16:34:20.780109111 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.58611,
+   "lon": -122.76784,
+   "sog_kn": 0,
+   "cog": 251.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-03 16:34:20.781358054 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00871,
+   "lon": -122.84899,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-03 16:34:23.190104845 +0000 UTC"
+  },
+  {
+   "mmsi": 352005664,
+   "name": "ARIES MIZUKI",
+   "lat": 46.09916,
+   "lon": -122.93938,
+   "sog_kn": 0,
+   "cog": 110,
+   "heading": 109,
+   "nav_status": 5,
+   "updated": "2026-12-03 16:34:23.430254787 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58078,
+   "lon": -122.76008,
+   "sog_kn": 0,
+   "cog": 298.6,
+   "heading": 123,
+   "nav_status": 0,
+   "updated": "2026-12-03 16:34:48.440970595 +0000 UTC"
+  }
+ ]
 }
