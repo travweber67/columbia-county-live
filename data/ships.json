@@ -1,6 +1,78 @@
 {
- "fetched_at": "2026-12-03T06:23:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T06:25:04Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-03 06:26:31.844352437 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20004,
+   "lon": -123.38537,
+   "sog_kn": 0,
+   "cog": 5.8,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-03 06:26:05.99583866 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.62535,
+   "lon": -122.78822,
+   "type_code": 70,
+   "destination": "PORTLAND,USA",
+   "updated": "2026-12-03 06:26:18.175872039 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.05949,
+   "lon": -122.88591,
+   "sog_kn": 10.2,
+   "cog": 346,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-03 06:26:28.073171113 +0000 UTC"
+  },
+  {
+   "mmsi": 563338800,
+   "name": "ISHIZUCHI STAR",
+   "lat": 45.64377,
+   "lon": -122.74086,
+   "type_code": 70,
+   "destination": "YOS KR",
+   "updated": "2026-12-03 06:26:33.108960821 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10064,
+   "lon": -122.94248,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-03 06:26:37.717387008 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.24959,
+   "lon": -123.43694,
+   "sog_kn": 1.9,
+   "cog": 109,
+   "heading": 120,
+   "nav_status": 5,
+   "updated": "2026-12-03 06:26:40.101898735 +0000 UTC"
+  }
+ ]
 }
