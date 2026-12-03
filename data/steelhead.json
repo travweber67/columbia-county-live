@@ -1,55 +1,55 @@
 {
- "fetched_at": "2026-12-03T13:55:10Z",
- "status": "partial",
- "note": "MRMS pull failed (HTTP Error 429: Too Many Requests) \u2014 showing the last good grids",
+ "fetched_at": "2026-12-03T14:25:11Z",
+ "status": "ok",
+ "note": "MRMS basin rainfall current",
  "source": "NOAA MRMS radar-gauge rainfall (QPE), archived grids served by Iowa State University's IEM, averaged over each creek's basin",
- "valid_time": "2026-12-03T11:00:00Z",
+ "valid_time": "2026-12-03T13:00:00Z",
  "basins": {
   "wilson": {
-   "p24_in": 0.17,
-   "p72_in": 1.71,
+   "p24_in": 0.3,
+   "p72_in": 1.66,
    "days_since_flush": 3,
    "first_flush": false
   },
   "nehalem": {
-   "p24_in": 0.2,
-   "p72_in": 1.6,
+   "p24_in": 0.35,
+   "p72_in": 1.49,
    "days_since_flush": 3,
    "first_flush": false
   },
   "nf_nehalem": {
-   "p24_in": 0.14,
-   "p72_in": 1.14,
+   "p24_in": 0.23,
+   "p72_in": 1.02,
    "days_since_flush": 3,
    "first_flush": false
   },
   "big_creek": {
-   "p24_in": 0.12,
-   "p72_in": 0.88,
+   "p24_in": 0.19,
+   "p72_in": 0.77,
    "days_since_flush": 3,
    "first_flush": false
   },
   "gnat_creek": {
-   "p24_in": 0.15,
-   "p72_in": 1.06,
-   "days_since_flush": 3,
-   "first_flush": false
-  },
-  "klaskanine": {
-   "p24_in": 0.11,
+   "p24_in": 0.24,
    "p72_in": 0.93,
    "days_since_flush": 3,
    "first_flush": false
   },
+  "klaskanine": {
+   "p24_in": 0.16,
+   "p72_in": 0.81,
+   "days_since_flush": 3,
+   "first_flush": false
+  },
   "clatskanie": {
-   "p24_in": 0.23,
-   "p72_in": 1.23,
+   "p24_in": 0.39,
+   "p72_in": 1.15,
    "days_since_flush": 3,
    "first_flush": false
   },
   "scappoose": {
-   "p24_in": 0.15,
-   "p72_in": 1.38,
+   "p24_in": 0.3,
+   "p72_in": 1.23,
    "days_since_flush": 3,
    "first_flush": false
   }
