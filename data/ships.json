@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-12-03T06:28:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T06:33:13Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 373079000,
+   "name": "PAN TOPAZ",
+   "lat": 46.02717,
+   "lon": -122.86933,
+   "sog_kn": 0.1,
+   "cog": 184,
+   "heading": 139,
+   "nav_status": 5,
+   "updated": "2026-12-03 06:34:24.836039952 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09406,
+   "lon": -122.94276,
+   "sog_kn": 0,
+   "cog": 220.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-03 06:34:27.13708076 +0000 UTC"
+  },
+  {
+   "mmsi": 368049580,
+   "name": "NOLA GAIL",
+   "lat": 46.15696,
+   "lon": -123.06179,
+   "sog_kn": 3.7,
+   "cog": 116.3,
+   "heading": 115,
+   "nav_status": 11,
+   "updated": "2026-12-03 06:34:32.12163984 +0000 UTC"
+  },
+  {
+   "mmsi": 311001605,
+   "name": "SAGA DISCOVERY",
+   "lat": 46.10607,
+   "lon": -122.95603,
+   "sog_kn": 0,
+   "cog": 107.7,
+   "heading": 48,
+   "nav_status": 5,
+   "updated": "2026-12-03 06:34:35.324508168 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61201,
+   "lon": -122.64536,
+   "type_code": 52,
+   "destination": "US^0UUT>0T9D",
+   "updated": "2026-12-03 06:34:35.630582902 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.0019,
+   "lon": -122.85418,
+   "sog_kn": 12.4,
+   "cog": 161.7,
+   "heading": 160,
+   "nav_status": 5,
+   "updated": "2026-12-03 06:34:40.017145236 +0000 UTC"
+  }
+ ]
 }
