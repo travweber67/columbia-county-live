@@ -1,54 +1,6 @@
 {
- "fetched_at": "2026-12-03T03:48:01Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367513150,
-   "name": "COLUMBIA",
-   "lat": 45.98963,
-   "lon": -122.84125,
-   "type_code": 52,
-   "destination": "COL RIVER OPS",
-   "updated": "2026-12-03 03:47:56.823721183 +0000 UTC"
-  },
-  {
-   "mmsi": 368280980,
-   "name": "CHRISSY",
-   "lat": 45.79316,
-   "lon": -122.84322,
-   "type_code": 52,
-   "destination": "US^0UX0>02A0",
-   "updated": "2026-12-03 03:48:01.766613361 +0000 UTC"
-  },
-  {
-   "mmsi": 441701000,
-   "name": "SM LONG BEACH",
-   "lat": 45.63978,
-   "lon": -122.74708,
-   "type_code": 70,
-   "destination": "USPDX",
-   "updated": "2026-12-03 03:48:05.794677109 +0000 UTC"
-  },
-  {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 45.90098,
-   "lon": -122.8061,
-   "sog_kn": 13,
-   "cog": 347.3,
-   "heading": 348,
-   "nav_status": 5,
-   "updated": "2026-12-03 03:48:06.990789152 +0000 UTC"
-  },
-  {
-   "mmsi": 374553000,
-   "name": "WHISTLER",
-   "lat": 46.11017,
-   "lon": -122.96336,
-   "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-12-03 03:48:41.787418422 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-03T03:53:02Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
