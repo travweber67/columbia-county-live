@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T01:19:39Z",
+ "fetched_at": "2026-12-04T01:24:39Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -12,7 +12,8 @@
   },
   {
    "name": "WSDOT Highway Alerts (free code)",
-   "status": "ok"
+   "status": "error",
+   "note": "HTTP 0"
   }
  ],
  "incidents": [
@@ -82,6 +83,19 @@
    "source": "ODOT TripCheck"
   },
   {
+   "title": "Traffic Impacts: No traffic impacts.",
+   "desc": "Project Description: This project improves system operations in the region by replacing and upgrading equipment that is beyond its service life. Link to Additional Information: https://www.oregon.gov/odot/projects/pages/project-details.aspx?project=22867",
+   "impact": "No to Minimum Delay",
+   "place": "I-5, 1 mile South of Portland, Intersection with Victory Blvd",
+   "route": "I5",
+   "milepost": 306.0,
+   "lat": 45.58519,
+   "lon": -122.67975,
+   "start": "2026-09-09T13:52:01.003-07:00",
+   "updated": "2026-11-25T11:06:16-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
    "title": "Road construction is occurring. Prepare to slow. Watch for workers.",
    "desc": "Expect crews working during the day with shoulder closures as needed. OR 6 traffic will use the roundabout. Traffic entering and exiting the north side of NW Aerts Road will use the roundabout. The south side of NW Aerts Road will temporarily close at the roundabout. Link to Additional Information: https://www.oregon.gov/odot/projects/pages/project-details.aspx?project=OR6-Aerts",
    "impact": "Estimated delay under 20 minutes",
@@ -95,31 +109,25 @@
    "source": "ODOT TripCheck"
   },
   {
-   "title": "Traffic Impacts: No traffic impacts.",
-   "desc": "Project Description: This project improves system operations in the region by replacing and upgrading equipment that is beyond its service life. Link to Additional Information: https://www.oregon.gov/odot/projects/pages/project-details.aspx?project=22867",
-   "impact": "No to Minimum Delay",
-   "place": "I-5, 1 mile South of Portland, Intersection with Victory Blvd",
-   "route": "I5",
-   "milepost": 306.0,
-   "lat": 45.58519,
-   "lon": -122.67975,
-   "start": "2026-09-09T13:52:01.003-07:00",
-   "updated": "2026-11-25T11:06:16-08:00",
+   "title": "An unconfirmed report of a crash has been received. Use caution.",
+   "desc": "",
+   "impact": "Unconfirmed",
+   "place": "ORE99W, Intersection with Pacific Highway I-5",
+   "route": "",
+   "milepost": -5.67,
+   "lat": 45.59729,
+   "lon": -122.68447,
+   "start": "2026-12-03T17:19:08.123-08:00",
+   "updated": "2026-12-03T17:21:16-08:00",
    "source": "ODOT TripCheck"
   }
  ],
  "odot_active_statewide": 113,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
-  "alerts": [
-   {
-    "title": "Starting Monday, Dec. 7 at 11 a.m. to 4 p.m. the right turn lane of westbound SR 432 will close between at Prudential Boulevard (milepost 3.8) for fiber-optic cable repair work. Travelers will be detoured to 38th Avenue.",
-    "desc": "Starting Monday, Dec. 7 at 11 a.m. to 4 p.m. the right turn lane of westbound SR 432 will close between at Prudential Boulevard (milepost 3.8) for fiber-optic cable repair work. Travelers will be detoured to 38th Avenue.",
-    "updated": "/Date(1796326832043-0800)/"
-   }
-  ],
+  "alerts": [],
   "work_zones": [],
-  "status": "alert",
-  "note": "WSDOT is reporting alert(s) affecting the bridge."
+  "status": "clear",
+  "note": "No WSDOT alerts or work zones found for the bridge in the latest snapshot."
  }
 }
