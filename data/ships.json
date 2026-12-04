@@ -1,6 +1,67 @@
 {
- "fetched_at": "2026-12-04T10:00:23Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-04T10:05:24Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10278,
+   "lon": -122.94809,
+   "type_code": 52,
+   "destination": "US^02SX>02A3",
+   "updated": "2026-12-04 10:05:35.723137419 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64727,
+   "lon": -122.73985,
+   "type_code": 52,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-12-04 10:05:36.028830626 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 45.7348,
+   "lon": -122.76076,
+   "sog_kn": 5.6,
+   "cog": 184,
+   "heading": 186,
+   "nav_status": 11,
+   "updated": "2026-12-04 10:05:36.493627792 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60755,
+   "lon": -122.67764,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 10:05:38.888489179 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19952,
+   "lon": -123.38508,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-04 10:05:51.338584308 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.62725,
+   "lon": -122.69879,
+   "sog_kn": 0,
+   "cog": 181.7,
+   "heading": 303,
+   "nav_status": 12,
+   "updated": "2026-12-04 10:05:54.274510575 +0000 UTC"
+  }
+ ]
 }
