@@ -1,6 +1,95 @@
 {
- "fetched_at": "2026-12-04T03:25:44Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-04T03:29:50Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.66692,
+   "lon": -122.76709,
+   "sog_kn": 0,
+   "cog": 314.8,
+   "heading": 160,
+   "nav_status": 1,
+   "updated": "2026-12-04 03:29:45.99685787 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64331,
+   "lon": -122.75278,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 03:29:47.210761009 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-04 03:30:22.948652061 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 13.1,
+   "heading": 511,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 538006893,
+   "name": "CHEM STELLAR",
+   "lat": 46.14824,
+   "lon": -123.27228,
+   "type_code": 80,
+   "destination": "USMRZ>USYCK",
+   "updated": "2026-12-04 03:29:52.817238084 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09265,
+   "lon": -122.92631,
+   "sog_kn": 6.1,
+   "cog": 75.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 03:30:11.187309925 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10129,
+   "lon": -122.94429,
+   "sog_kn": 0.1,
+   "cog": 223.2,
+   "heading": 298,
+   "nav_status": 0,
+   "updated": "2026-12-04 03:30:14.086207615 +0000 UTC"
+  },
+  {
+   "mmsi": 441701000,
+   "name": "SM LONG BEACH",
+   "lat": 45.83818,
+   "lon": -122.78898,
+   "sog_kn": 13.2,
+   "cog": 20,
+   "heading": 21,
+   "nav_status": 0,
+   "updated": "2026-12-04 03:30:15.005416285 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.61141,
+   "lon": -122.65453,
+   "sog_kn": 12.4,
+   "cog": 93.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 03:30:27.29478117 +0000 UTC"
+  }
+ ]
 }
