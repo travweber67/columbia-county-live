@@ -11180,11 +11180,16 @@ function evsSeriesKeyOf(ev) {
      several days gets ONE scroller card with a date-range line, not a
      card per day — "why would you need it that many times" in a strip
      that slides by. The CALENDAR still lists the event on each day it
-     runs; only the scroller groups. Deterministic key: exact title +
-     location (the data carries no series id, and title + venue are
-     what make two records the same event). */
-  return (ev.title || '').trim().toLowerCase() + '|' +
-    (ev.location || '').trim().toLowerCase();
+     runs; only the scroller groups. The data carries no series id, so
+     the key is normalized title + venue. The venue is the location's
+     name part (before the street address); the municipal feed leaves
+     location empty on its library series, so there the source — which
+     names the library — stands in. (v199 keyed on the raw location
+     string and split every library series in two: feed records with
+     no location vs community records with the full address.) */
+  var venue = normalizeEventTitle((ev.location || '').split(',')[0]);
+  if (!venue) venue = normalizeEventTitle(ev.source || '');
+  return normalizeEventTitle(ev.title) + '|' + venue;
 }
 var EVS_DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 function evsRangeWhen(dates, times) {
