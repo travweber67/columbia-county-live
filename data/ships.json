@@ -1,6 +1,113 @@
 {
- "fetched_at": "2026-12-04T20:51:08Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-04T20:55:33Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10093,
+   "lon": -122.94348,
+   "sog_kn": 0,
+   "cog": 120.7,
+   "heading": 117,
+   "nav_status": 0,
+   "updated": "2026-12-04 20:56:54.570441118 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 45.6227,
+   "lon": -122.78842,
+   "sog_kn": 0,
+   "cog": 305.6,
+   "heading": 2,
+   "nav_status": 11,
+   "updated": "2026-12-04 20:56:58.002104773 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 45.96379,
+   "lon": -122.82096,
+   "sog_kn": 10.7,
+   "cog": 147.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 20:56:58.167914129 +0000 UTC"
+  },
+  {
+   "mmsi": 367309370,
+   "name": "PACIFIC EAGLE",
+   "lat": 46.20025,
+   "lon": -123.42803,
+   "sog_kn": 7.4,
+   "cog": 186.5,
+   "heading": 188,
+   "nav_status": 5,
+   "updated": "2026-12-04 20:56:59.19818324 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 45.60407,
+   "lon": -122.78238,
+   "sog_kn": 8.2,
+   "cog": 169.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 20:57:01.491559056 +0000 UTC"
+  },
+  {
+   "mmsi": 352006947,
+   "name": "NORSE SEAGULL",
+   "lat": 45.60118,
+   "lon": -122.77479,
+   "sog_kn": 0,
+   "cog": 294.6,
+   "heading": 277,
+   "nav_status": 5,
+   "updated": "2026-12-04 20:57:05.416868451 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.26701,
+   "lon": -123.45771,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-04 20:57:05.798378884 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-04 20:57:08.28201712 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.16992,
+   "lon": -123.21291,
+   "sog_kn": 0.2,
+   "cog": 164,
+   "heading": 77,
+   "nav_status": 1,
+   "updated": "2026-12-04 20:57:16.004006927 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09025,
+   "lon": -122.93166,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 20:57:18.899861565 +0000 UTC"
+  }
+ ]
 }
