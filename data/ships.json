@@ -1,6 +1,102 @@
 {
- "fetched_at": "2026-12-04T18:51:01Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-04T18:55:30Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-04 18:57:03.118832471 +0000 UTC"
+  },
+  {
+   "mmsi": 368136580,
+   "name": "ORIN L GREEN",
+   "lat": 46.0939,
+   "lon": -122.92219,
+   "sog_kn": 0.7,
+   "cog": 332,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 18:56:54.326667175 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09381,
+   "lon": -122.92207,
+   "sog_kn": 0.7,
+   "cog": 335.4,
+   "heading": 68,
+   "nav_status": 3,
+   "updated": "2026-12-04 18:56:59.312287109 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.10353,
+   "lon": -122.9101,
+   "sog_kn": 0,
+   "cog": 334.6,
+   "heading": 74,
+   "nav_status": 0,
+   "updated": "2026-12-04 18:57:05.675175079 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.24779,
+   "lon": -123.43455,
+   "sog_kn": 1.1,
+   "cog": 142,
+   "heading": 146,
+   "nav_status": 5,
+   "updated": "2026-12-04 18:57:09.263994824 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.58714,
+   "lon": -122.76763,
+   "sog_kn": 0,
+   "cog": 15.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 18:57:13.78062574 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.17152,
+   "lon": -123.20883,
+   "type_code": 70,
+   "destination": "PORTLAND,USA",
+   "updated": "2026-12-04 18:57:16.434058941 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15342,
+   "lon": -123.37716,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 18:57:17.54000683 +0000 UTC"
+  },
+  {
+   "mmsi": 367575580,
+   "name": "DIANE B.",
+   "lat": 45.64631,
+   "lon": -122.74045,
+   "sog_kn": 8,
+   "cog": 298.2,
+   "heading": 295,
+   "nav_status": 5,
+   "updated": "2026-12-04 18:57:19.953963954 +0000 UTC"
+  }
+ ]
 }
