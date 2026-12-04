@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:00:33Z",
+ "fetched_at": "2026-12-04T12:05:33Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -12,8 +12,7 @@
   },
   {
    "name": "WSDOT Highway Alerts (free code)",
-   "status": "error",
-   "note": "HTTP 0"
+   "status": "ok"
   }
  ],
  "incidents": [
@@ -112,9 +111,15 @@
  "odot_active_statewide": 116,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
-  "alerts": [],
+  "alerts": [
+   {
+    "title": "Starting Monday, Dec. 7 at 11 a.m. to 4 p.m. the right turn lane of westbound SR 432 will close between at Prudential Boulevard (milepost 3.8) for fiber-optic cable repair work. Travelers will be detoured to 38th Avenue.",
+    "desc": "Starting Monday, Dec. 7 at 11 a.m. to 4 p.m. the right turn lane of westbound SR 432 will close between at Prudential Boulevard (milepost 3.8) for fiber-optic cable repair work. Travelers will be detoured to 38th Avenue.",
+    "updated": "/Date(1796326832043-0800)/"
+   }
+  ],
   "work_zones": [],
-  "status": "clear",
-  "note": "No WSDOT alerts or work zones found for the bridge in the latest snapshot."
+  "status": "alert",
+  "note": "WSDOT is reporting alert(s) affecting the bridge."
  }
 }
