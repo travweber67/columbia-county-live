@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-04T08:25:40Z",
- "status": "partial",
+ "fetched_at": "2026-12-04T08:55:42Z",
+ "status": "ok",
  "sources": [
   {
-   "name": "Fish Passage Center \u2014 7 Day and YTD Adult Counts",
-   "status": "error",
-   "note": "FPC counts page: HTTP 0",
+   "name": "Fish Passage Center \u2014 7 Day and YTD Adult Counts (U.S. Army Corps of Engineers counts)",
+   "status": "ok",
+   "note": "Page last updated 12-03-2026 05:55:33",
    "url": "https://www.fpc.org/currentdaily/HistFishTwo_7day-ytd_Adults.htm"
   },
   {
@@ -20,76 +20,128 @@
    "id": "BON",
    "name": "Bonneville Dam",
    "rm": 146,
+   "ytd": {
+    "chinook": 583989,
+    "chinook_jack": 142453,
+    "spring_chinook": 88712,
+    "summer_chinook": 58510,
+    "fall_chinook": 436767,
+    "coho": 100120,
+    "coho_jack": 14452,
+    "steelhead": 63379,
+    "shad": 2800954,
+    "sockeye": 74033,
+    "chum": 595
+   },
    "latest_date": "2026-12-01",
    "counts": {
     "chinook": 10,
+    "chinook_jack": 4,
+    "spring_chinook": 0,
+    "summer_chinook": 0,
+    "fall_chinook": 10,
+    "coho": 77,
+    "coho_jack": 25,
     "steelhead": 1,
-    "sockeye": null,
-    "coho": 77
+    "shad": null,
+    "sockeye": 0,
+    "chum": 6
    },
-   "ytd": null,
    "recent_days": [
-    {
-     "date": "2026-11-25",
-     "counts": {
-      "chinook": 7,
-      "steelhead": 2,
-      "sockeye": null,
-      "coho": 33
-     }
-    },
     {
      "date": "2026-11-26",
      "counts": {
       "chinook": 6,
+      "chinook_jack": 1,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 6,
+      "coho": 62,
+      "coho_jack": 2,
       "steelhead": 3,
-      "sockeye": null,
-      "coho": 62
+      "shad": null,
+      "sockeye": 0,
+      "chum": 15
      }
     },
     {
      "date": "2026-11-27",
      "counts": {
       "chinook": 2,
+      "chinook_jack": -1,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 2,
+      "coho": 62,
+      "coho_jack": 5,
       "steelhead": 2,
-      "sockeye": null,
-      "coho": 62
+      "shad": null,
+      "sockeye": 0,
+      "chum": 18
      }
     },
     {
      "date": "2026-11-28",
      "counts": {
       "chinook": 7,
+      "chinook_jack": 0,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 7,
+      "coho": 200,
+      "coho_jack": 48,
       "steelhead": 1,
-      "sockeye": null,
-      "coho": 200
+      "shad": null,
+      "sockeye": 0,
+      "chum": 6
      }
     },
     {
      "date": "2026-11-29",
      "counts": {
       "chinook": -1,
+      "chinook_jack": 1,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": -1,
+      "coho": 72,
+      "coho_jack": 8,
       "steelhead": 1,
-      "sockeye": null,
-      "coho": 72
+      "shad": null,
+      "sockeye": 0,
+      "chum": 0
      }
     },
     {
      "date": "2026-11-30",
      "counts": {
       "chinook": -1,
+      "chinook_jack": 0,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": -1,
+      "coho": 40,
+      "coho_jack": 5,
       "steelhead": 1,
-      "sockeye": null,
-      "coho": 40
+      "shad": null,
+      "sockeye": 0,
+      "chum": 1
      }
     },
     {
      "date": "2026-12-01",
      "counts": {
       "chinook": 10,
+      "chinook_jack": 4,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 10,
+      "coho": 77,
+      "coho_jack": 25,
       "steelhead": 1,
-      "sockeye": null,
-      "coho": 77
+      "shad": null,
+      "sockeye": 0,
+      "chum": 6
      }
     }
    ]
@@ -98,154 +150,146 @@
    "id": "TDA",
    "name": "The Dalles Dam",
    "rm": 192,
-   "latest_date": "2026-10-31",
-   "counts": {
-    "chinook": 206,
-    "steelhead": 42,
-    "sockeye": null,
-    "coho": 59
-   },
-   "ytd": null,
-   "recent_days": [
-    {
-     "date": "2026-10-25",
-     "counts": {
-      "chinook": 158,
-      "steelhead": 95,
-      "sockeye": null,
-      "coho": 159
-     }
-    },
-    {
-     "date": "2026-10-26",
-     "counts": {
-      "chinook": 97,
-      "steelhead": 39,
-      "sockeye": null,
-      "coho": 31
-     }
-    },
-    {
-     "date": "2026-10-27",
-     "counts": {
-      "chinook": 87,
-      "steelhead": 74,
-      "sockeye": null,
-      "coho": 45
-     }
-    },
-    {
-     "date": "2026-10-28",
-     "counts": {
-      "chinook": 270,
-      "steelhead": 249,
-      "sockeye": null,
-      "coho": 889
-     }
-    },
-    {
-     "date": "2026-10-29",
-     "counts": {
-      "chinook": 272,
-      "steelhead": 138,
-      "sockeye": null,
-      "coho": 257
-     }
-    },
-    {
-     "date": "2026-10-30",
-     "counts": {
-      "chinook": 309,
-      "steelhead": 85,
-      "sockeye": null,
-      "coho": 130
-     }
-    },
-    {
-     "date": "2026-10-31",
-     "counts": {
-      "chinook": 206,
-      "steelhead": 42,
-      "sockeye": null,
-      "coho": 59
-     }
-    }
-   ]
+   "ytd": {
+    "chinook": 261528,
+    "chinook_jack": 76592,
+    "spring_chinook": 57515,
+    "summer_chinook": 42995,
+    "fall_chinook": 161018,
+    "coho": 35841,
+    "coho_jack": 10222,
+    "steelhead": 48468,
+    "shad": null,
+    "sockeye": 68215,
+    "chum": 2
+   }
   },
   "JDA": {
    "id": "JDA",
    "name": "John Day Dam",
    "rm": 216,
+   "ytd": {
+    "chinook": 199835,
+    "chinook_jack": 29885,
+    "spring_chinook": 49517,
+    "summer_chinook": 42605,
+    "fall_chinook": 107713,
+    "coho": 28079,
+    "coho_jack": 4712,
+    "steelhead": 41127,
+    "shad": null,
+    "sockeye": 61654,
+    "chum": 2
+   },
    "latest_date": "2026-12-01",
    "counts": {
-    "chinook": null,
+    "chinook": 0,
+    "chinook_jack": 0,
+    "spring_chinook": 0,
+    "summer_chinook": 0,
+    "fall_chinook": 0,
+    "coho": 1,
+    "coho_jack": 1,
     "steelhead": 31,
-    "sockeye": null,
-    "coho": 1
+    "shad": null,
+    "sockeye": 0,
+    "chum": 0
    },
-   "ytd": null,
    "recent_days": [
-    {
-     "date": "2026-11-25",
-     "counts": {
-      "chinook": 3,
-      "steelhead": 10,
-      "sockeye": null,
-      "coho": 6
-     }
-    },
     {
      "date": "2026-11-26",
      "counts": {
       "chinook": 1,
+      "chinook_jack": 0,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 1,
+      "coho": 1,
+      "coho_jack": 0,
       "steelhead": 6,
-      "sockeye": null,
-      "coho": 1
+      "shad": null,
+      "sockeye": 0,
+      "chum": 0
      }
     },
     {
      "date": "2026-11-27",
      "counts": {
       "chinook": 1,
+      "chinook_jack": 0,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 1,
+      "coho": 12,
+      "coho_jack": 4,
       "steelhead": 40,
-      "sockeye": null,
-      "coho": 12
+      "shad": null,
+      "sockeye": 0,
+      "chum": 0
      }
     },
     {
      "date": "2026-11-28",
      "counts": {
       "chinook": 3,
+      "chinook_jack": 0,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 3,
+      "coho": 24,
+      "coho_jack": 9,
       "steelhead": 94,
-      "sockeye": null,
-      "coho": 24
+      "shad": null,
+      "sockeye": 0,
+      "chum": 0
      }
     },
     {
      "date": "2026-11-29",
      "counts": {
       "chinook": 1,
+      "chinook_jack": 3,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 1,
+      "coho": 27,
+      "coho_jack": 8,
       "steelhead": 150,
-      "sockeye": null,
-      "coho": 27
+      "shad": null,
+      "sockeye": 0,
+      "chum": 0
      }
     },
     {
      "date": "2026-11-30",
      "counts": {
       "chinook": 5,
+      "chinook_jack": 1,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 5,
+      "coho": 9,
+      "coho_jack": 3,
       "steelhead": 154,
-      "sockeye": null,
-      "coho": 9
+      "shad": null,
+      "sockeye": 0,
+      "chum": 0
      }
     },
     {
      "date": "2026-12-01",
      "counts": {
-      "chinook": null,
+      "chinook": 0,
+      "chinook_jack": 0,
+      "spring_chinook": 0,
+      "summer_chinook": 0,
+      "fall_chinook": 0,
+      "coho": 1,
+      "coho_jack": 1,
       "steelhead": 31,
-      "sockeye": null,
-      "coho": 1
+      "shad": null,
+      "sockeye": 0,
+      "chum": 0
      }
     }
    ]
