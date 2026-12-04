@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T15:26:54Z",
+ "fetched_at": "2026-12-04T15:56:43Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -1467,18 +1467,18 @@
    "tides": [
     {
      "label": "St. Helens",
-     "state": "falling",
+     "state": "rising",
      "cur_ft": 0.6,
      "next": {
-      "type": "L",
-      "v": 0.555,
-      "t": 1796399340000
+      "type": "H",
+      "v": 3.166,
+      "t": 1796419740000
      }
     },
     {
      "label": "Wauna",
      "state": "rising",
-     "cur_ft": 3.6,
+     "cur_ft": 4.4,
      "next": {
       "type": "H",
       "v": 7.24,
@@ -1499,11 +1499,11 @@
    "sub": "Buoy 10 and the river mouth \u2014 out here, the bar decides",
    "status": "ok",
    "wind_now": {
-    "mph": 13,
-    "gust_mph": 18,
-    "dir_deg": 330,
+    "mph": 16,
+    "gust_mph": 20,
+    "dir_deg": 340,
     "src": "buoy",
-    "t": 1796396400000
+    "t": 1796398200000
    },
    "wind_series": [
     {
@@ -2954,11 +2954,11 @@
     }
    ],
    "wave_now": {
-    "ft": 12.5,
-    "dir_deg": 300,
-    "period_s": null,
+    "ft": 12.8,
+    "dir_deg": 275,
+    "period_s": 12.0,
     "src": "buoy",
-    "t": 1796395800000
+    "t": 1796397600000
    },
    "wave_series": [],
    "tides": [],
