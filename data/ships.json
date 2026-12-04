@@ -1,51 +1,6 @@
 {
- "fetched_at": "2026-12-04T04:04:53Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19953,
-   "lon": -123.38502,
-   "sog_kn": 0,
-   "cog": 336,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-04 04:05:23.081573753 +0000 UTC"
-  },
-  {
-   "mmsi": 311000847,
-   "name": "ORMOS",
-   "lat": 46.15089,
-   "lon": -123.04679,
-   "sog_kn": 11.8,
-   "cog": 124.3,
-   "heading": 127,
-   "nav_status": 0,
-   "updated": "2026-12-04 04:05:27.274070426 +0000 UTC"
-  },
-  {
-   "mmsi": 352006947,
-   "name": "NORSE SEAGULL",
-   "lat": 45.8997,
-   "lon": -122.80584,
-   "sog_kn": 11.2,
-   "cog": 168,
-   "heading": 167,
-   "nav_status": 0,
-   "updated": "2026-12-04 04:05:35.71103677 +0000 UTC"
-  },
-  {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 45.63097,
-   "lon": -122.78892,
-   "sog_kn": 9.3,
-   "cog": 196.5,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-04 04:05:37.947134752 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-04T04:09:53Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
