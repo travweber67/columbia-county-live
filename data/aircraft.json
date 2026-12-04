@@ -1,47 +1,37 @@
 {
- "fetched_at": "2026-12-04T15:45:47Z",
+ "fetched_at": "2026-12-04T15:50:47Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
-   "hex": "a5d2f9",
-   "callsign": "UAL2328",
+   "hex": "a335fa",
+   "callsign": "DAL3034",
+   "type": "BCS3",
+   "alt_ft": 30125,
+   "gs_kn": 507.1,
+   "track": 178.76,
+   "lat": 45.95961,
+   "lon": -123.372244
+  },
+  {
+   "hex": "a12f07",
+   "callsign": "UAL499",
    "type": "B39M",
-   "alt_ft": 27000,
-   "gs_kn": 459.1,
-   "track": 178.75,
-   "lat": 45.959656,
-   "lon": -123.372311
+   "alt_ft": 28525,
+   "gs_kn": 451.1,
+   "track": 178.73,
+   "lat": 45.695677,
+   "lon": -123.364311
   },
   {
-   "hex": "ac134a",
-   "callsign": "SWA4519",
-   "type": "B38M",
-   "alt_ft": 33975,
-   "gs_kn": 400.0,
-   "track": 350.07,
-   "lat": 45.947291,
-   "lon": -122.64093
-  },
-  {
-   "hex": "aaaec0",
-   "callsign": "CFS8667",
-   "type": "C208",
-   "alt_ft": "ground",
-   "gs_kn": 0.0,
-   "track": 298.12,
-   "lat": 45.592884,
-   "lon": -122.621707
-  },
-  {
-   "hex": "a524c5",
-   "callsign": "SKW3110",
-   "type": "E75L",
-   "alt_ft": "ground",
-   "gs_kn": 9.8,
-   "track": null,
-   "lat": 45.595585,
-   "lon": -122.620954
+   "hex": "a007bd",
+   "callsign": "N1005B",
+   "type": "PA46",
+   "alt_ft": 2225,
+   "gs_kn": 153.2,
+   "track": 305.97,
+   "lat": 45.66568,
+   "lon": -122.639845
   },
   {
    "hex": "a8d365",
@@ -50,8 +40,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.596306,
-   "lon": -122.619882
+   "lat": 45.59594,
+   "lon": -122.620669
   },
   {
    "hex": "a8e49a",
@@ -60,8 +50,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.59609,
-   "lon": -122.619061
+   "lat": 45.596299,
+   "lon": -122.620125
   },
   {
    "hex": "a9873d",
@@ -70,18 +60,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.595779,
-   "lon": -122.618257
-  },
-  {
-   "hex": "a4b96d",
-   "callsign": "SKW3225",
-   "type": "E75L",
-   "alt_ft": -275,
-   "gs_kn": 115.5,
-   "track": 119.01,
-   "lat": 45.591385,
-   "lon": -122.611776
+   "lat": 45.596203,
+   "lon": -122.619346
   }
  ]
 }
