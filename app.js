@@ -11043,8 +11043,11 @@ function emWireCoords() {
 
 /* (b) The event-cards scroller. Selection: specials first (free /
    giveaways / bazaars / markets / limited-time items), then the
-   soonest upcoming; duplicates by event key removed; cap 10. Each
-   card links to its own event card in the Events view. */
+   soonest upcoming; duplicates by event key removed. Series
+   grouping (Travis, 2026-12-04): one event running on several
+   days collapses into ONE card with a date-range line; the
+   calendar still lists every date on its own day. Each card
+   links to its own event card in the Events view. */
 var glanceNextEvKey = null;
 function evsIsSpecial(ev) {
   return /free|giveaway|giving tree|bazaar|boutique|market|tree lighting|breakfast with santa|photos with santa/i
@@ -11172,36 +11175,109 @@ function evsImgFor(ev, state) {
   state.prev = best;
   return best;
 }
+function evsSeriesKeyOf(ev) {
+  /* SERIES GROUPING (Travis, 2026-12-04): one event that runs on
+     several days gets ONE scroller card with a date-range line, not a
+     card per day — "why would you need it that many times" in a strip
+     that slides by. The CALENDAR still lists the event on each day it
+     runs; only the scroller groups. Deterministic key: exact title +
+     location (the data carries no series id, and title + venue are
+     what make two records the same event). */
+  return (ev.title || '').trim().toLowerCase() + '|' +
+    (ev.location || '').trim().toLowerCase();
+}
+var EVS_DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+function evsRangeWhen(dates, times) {
+  /* The grouped card's when-line: "Dec 5–20 · Sat & Sun, 11:00 AM".
+     dates = the series' sorted unique dates, times = its members'
+     time strings. The day pattern appears only when the series does
+     NOT run every day inside its range (so nobody shows up on a day
+     it is not on); the time appears only when every date shares it —
+     differing times stay in the calendar's per-day cards. */
+  function md(ds) {
+    var d = new Date(ds + 'T12:00:00');
+    return d.toLocaleString('en-US', { month: 'short' }) + ' ' + d.getDate();
+  }
+  var first = dates[0], last = dates[dates.length - 1];
+  var fD = new Date(first + 'T12:00:00'), lD = new Date(last + 'T12:00:00');
+  var range;
+  if (fD.getMonth() === lD.getMonth() && fD.getFullYear() === lD.getFullYear())
+    range = fD.toLocaleString('en-US', { month: 'short' }) + ' ' + fD.getDate() + '\u2013' + lD.getDate();
+  else range = md(first) + ' \u2013 ' + md(last);
+  var tail = '';
+  var spanDays = Math.round((lD - fD) / 86400000) + 1;
+  if (spanDays !== dates.length) {
+    var dowSeen = {}, dows = [];
+    dates.forEach(function (ds) {
+      var w = new Date(ds + 'T12:00:00').getDay();
+      if (!dowSeen[w]) { dowSeen[w] = 1; dows.push(w); }
+    });
+    /* Monday-first order, so a weekend series reads "Sat & Sun". */
+    dows.sort(function (a, b) { return ((a + 6) % 7) - ((b + 6) % 7); });
+    if (dows.length < 7) {
+      var names = dows.map(function (w) { return EVS_DOW[w]; });
+      tail = names.length === 1 ? names[0]
+        : names.slice(0, -1).join(', ') + ' & ' + names[names.length - 1];
+    }
+  }
+  var t0 = times[0] || '';
+  var sameTime = times.every(function (t) { return (t || '') === t0; });
+  if (sameTime && t0) tail += (tail ? ', ' : '') + t0;
+  return tail ? range + ' \u00b7 ' + tail : range;
+}
 function buildEventScroller() {
   var track = document.getElementById('ev-scroll-track');
   if (!track || typeof eventsCache === 'undefined' || !eventsCache) return;
   var today = todayStrPT();
   var evs = (eventsCache.events || []).filter(function (ev) { return ev.date >= today; });
-  evs.sort(function (a, b) {
-    var sa = evsIsSpecial(a) ? 0 : 1, sb = evsIsSpecial(b) ? 0 : 1;
-    if (sa !== sb) return sa - sb;
-    if (a.date !== b.date) return a.date < b.date ? -1 : 1;
-    return parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time);
-  });
   var seen = {}, picked = [];
   evs.forEach(function (ev) {
     var k = evcalKeyOf(ev);
     if (seen[k]) return;
     seen[k] = 1;
-    picked.push(ev); /* EVERY upcoming event (Travis, 2026-11-21: the
-      home scroller carries the full set — no 10-card cap) */
+    picked.push(ev);
   });
-  if (!picked.length) {
+  /* Group the picked records into series (same title + location):
+     one scroller card per series, standing on its soonest date. The
+     per-date records stay in the data — the calendar needs them. */
+  var groups = {}, order = [];
+  picked.forEach(function (ev) {
+    var sk = evsSeriesKeyOf(ev);
+    if (!groups[sk]) { groups[sk] = []; order.push(sk); }
+    groups[sk].push(ev);
+  });
+  var items = order.map(function (sk) {
+    var members = groups[sk].slice().sort(function (a, b) {
+      if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+      return parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time);
+    });
+    var dateSet = {}, dates = [];
+    members.forEach(function (m) {
+      if (!dateSet[m.date]) { dateSet[m.date] = 1; dates.push(m.date); }
+    });
+    return { rep: members[0], members: members, dates: dates,
+             special: members.some(evsIsSpecial) };
+  });
+  items.sort(function (a, b) {
+    var sa = a.special ? 0 : 1, sb = b.special ? 0 : 1;
+    if (sa !== sb) return sa - sb;
+    if (a.dates[0] !== b.dates[0]) return a.dates[0] < b.dates[0] ? -1 : 1;
+    return parseTimeToMinutes(a.rep.time) - parseTimeToMinutes(b.rep.time);
+  });
+  if (!items.length) {
     track.innerHTML = '<p class="loading">Nothing coming up right now.</p>';
     return;
   }
   var evsUsed = { last: {}, prev: null, n: 0 };
-  var html = picked.map(function (ev, i) {
-    var when = fmtDay(new Date(ev.date + 'T12:00:00')) + (ev.time ? ' · ' + esc(ev.time) : '');
+  var html = items.map(function (it) {
+    var ev = it.rep;
+    var when = it.dates.length === 1
+      ? fmtDay(new Date(ev.date + 'T12:00:00')) + (ev.time ? ' \u00b7 ' + ev.time : '')
+      : evsRangeWhen(it.dates, it.members.map(function (m) { return m.time; }));
     return '<a class="evs-card" href="#events-card" data-evkey="' + esc(evcalKeyOf(ev)) + '">'
       + '<img class="evs-img" src="' + esc(evsImgFor(ev, evsUsed)) + '" alt="" loading="lazy" decoding="async">'
       + '<span class="evs-body"><span class="evs-when">' + when
-      + (evsIsSpecial(ev) ? ' <span class="evs-tag">Special</span>' : '') + '</span>'
+      + (it.special ? ' <span class="evs-tag">Special</span>' : '') + '</span>'
       + '<span class="evs-title">' + esc(ev.title || '') + '</span>'
       + (ev.note ? '<span class="evs-sum">' + esc(ev.note) + '</span>' : '')
       + (ev.location ? '<span class="evs-loc">' + esc(ev.location) + '</span>' : (ev.source ? '<span class="evs-loc">' + esc(ev.source) + '</span>' : ''))
@@ -11218,6 +11294,7 @@ function buildEventScroller() {
     });
   });
 }
+
 /* Item 2i: the briefing card's per-event cards ride the same
    deep-link path as the scroller's cards. */
 document.addEventListener('click', function (e) {
