@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T11:55:25Z",
+ "fetched_at": "2026-12-04T12:25:25Z",
  "sources": [
   {
    "name": "City of St. Helens calendar (CivicPlus)",
@@ -13,8 +13,8 @@
   },
   {
    "name": "Columbia County calendar (EvoGov)",
-   "status": "blocked_needs_browser",
-   "note": "The county calendar is an EvoGov cloud widget that renders only in a real browser \u2014 the raw page has no event data and no public JSON endpoint was found. This branch renders it with headless Chromium when one is available (it is, on Travis's computer); this machine has none, so the county source waits for the omarchy run. The rest of the snapshot is unaffected."
+   "status": "ok",
+   "note": "15 upcoming events extracted from the rendered December 2026 county calendar (headless Chromium); each event's time comes from its own event page."
   },
   {
    "name": "Scappoose Public Library events (Plone)",
@@ -29,6 +29,13 @@
    "title": "Grinch BINGO",
    "source": "Scappoose Public Library",
    "url": "https://www.scappooselibrary.org/news-events/grinch-bingo"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "12:00 PM",
+   "title": "LOCAL PUBLIC SAFETY COORDINATING COUNCIL (LPSCC)",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102369/"
   },
   {
    "date": "2026-12-04",
@@ -87,6 +94,13 @@
    "url": "https://www.sthelensoregon.gov/Calendar.aspx?EID=720"
   },
   {
+   "date": "2026-12-07",
+   "time": "6:30 PM",
+   "title": "Planning Commission Meeting",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102917/"
+  },
+  {
    "date": "2026-12-08",
    "time": "5:15 PM",
    "title": "Adults and Crafts",
@@ -134,6 +148,20 @@
    "title": "Wee Wigglers Storytime",
    "source": "City of St. Helens",
    "url": "https://www.sthelensoregon.gov/Calendar.aspx?EID=663"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:00 AM",
+   "title": "Board of Commissioners Meeting",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102887/"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "1:00 PM",
+   "title": "Board of County Commissioners Work Session",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102895/"
   },
   {
    "date": "2026-12-09",
@@ -284,6 +312,13 @@
   },
   {
    "date": "2026-12-15",
+   "time": "5:30 PM",
+   "title": "Parks Advisory Committee",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102511/"
+  },
+  {
+   "date": "2026-12-15",
    "time": "3:30 PM",
    "title": "Teen & Tween Drop-In",
    "source": "Scappoose Public Library",
@@ -295,6 +330,27 @@
    "title": "Toddler Time",
    "source": "City of St. Helens",
    "url": "https://www.sthelensoregon.gov/Calendar.aspx?EID=746"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "4:00 PM",
+   "title": "Transit Advisory Committee meeting",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/97452/"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "10:00 AM",
+   "title": "Board of Commissioners Meeting",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102888/"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "1:00 PM",
+   "title": "Board of County Commissioners Work Session",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102896/"
   },
   {
    "date": "2026-12-16",
@@ -340,10 +396,59 @@
   },
   {
    "date": "2026-12-17",
+   "time": "11:00 AM",
+   "title": "Crown Z Trail Advisory Committee",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102776/"
+  },
+  {
+   "date": "2026-12-17",
    "time": "10:00 AM",
    "title": "Ukulele Jam",
    "source": "Scappoose Public Library",
    "url": "https://www.scappooselibrary.org/news-events/ukulele-jam-2/2026-12-17"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "1:00 PM",
+   "title": "RESCHEUDLED Jail Operating Citizens Advisory Committee",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/101925/"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:00 AM",
+   "title": "Board of Commissioners Meeting",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102889/"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "1:00 PM",
+   "title": "Board of County Commissioners Work Session",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102897/"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "",
+   "title": "Non-Essential County Offices Closed-Furlough",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/100444/"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "10:00 AM",
+   "title": "Board of Commissioners Meeting",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102890/"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "1:00 PM",
+   "title": "Board of County Commissioners Work Session",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102898/"
   }
  ]
 }
