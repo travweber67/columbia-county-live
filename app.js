@@ -7421,6 +7421,7 @@ const LANG_ES = {
   dirfh24desc: 'Apoyo gratuito y confidencial para padres que enfrentan el estrés de la llegada de un bebé, incluida la depresión y la ansiedad posparto. Apoyo entre pares, recursos y grupos de apoyo dirigidos por facilitadores capacitados.',
   dirfh25desc: 'Una vecina de la comunidad tiene suministros médicos gratuitos para regalar: pañales para adultos, suministros para catéteres y otros artículos médicos. Primero intentó donarlos al centro de adultos mayores y no logró comunicarse. Escríbale a través de la publicación de Facebook para coordinar la recogida.',
   dirfh26desc: 'La tienda gratuita de este grupo de Rainier reparte ropa a adultos mayores y familias de bajos ingresos, y las donaciones la han llenado por completo. Ahora necesitan ganchos para ropa, estantes y percheros para poder exhibirlo todo. Son una organización 501(c)(3), así que los artículos donados incluyen recibo para impuestos.',
+  dirfh27desc: 'La pequeña despensa de alimentos de la Iglesia Bautista Columbia River está casi vacía: una vecina que pasó a dejar comida encontró solo dos latas en los estantes. Se necesitan y se agradecen donaciones de alimentos no perecederos. La iglesia está en la esquina de Columbia Blvd y N Vernonia Rd en St. Helens.',
   dirinviteh: 'Tu servicio aquí',
   dirinvitep: '¿Limpias casas, cuidas niños, paseas perros, arreglas lo que se rompe? Sé uno de los primeros nombres del directorio — los anuncios son gratis.',
   dirlistcta: 'Anuncia tu servicio &rarr;',
