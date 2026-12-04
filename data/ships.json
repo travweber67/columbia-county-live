@@ -1,6 +1,122 @@
 {
- "fetched_at": "2026-12-04T02:04:43Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-04T02:09:43Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 352005664,
+   "name": "ARIES MIZUKI",
+   "lat": 46.09916,
+   "lon": -122.93939,
+   "type_code": 70,
+   "destination": "US LONGVIEW",
+   "updated": "2026-12-04 02:10:09.371118319 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12473,
+   "lon": -122.98886,
+   "sog_kn": 0,
+   "cog": 132.7,
+   "heading": 135,
+   "nav_status": 1,
+   "updated": "2026-12-04 02:10:10.481778976 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09026,
+   "lon": -122.93171,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-04 02:10:12.542626995 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.14423,
+   "lon": -123.03267,
+   "sog_kn": 11.3,
+   "cog": 307.5,
+   "heading": 311,
+   "nav_status": 0,
+   "updated": "2026-12-04 02:10:17.412983074 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10133,
+   "lon": -122.9443,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-04 02:10:21.32379573 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.6474,
+   "lon": -122.73945,
+   "sog_kn": 0,
+   "cog": 339.1,
+   "heading": 286,
+   "nav_status": 12,
+   "updated": "2026-12-04 02:10:23.368886244 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58754,
+   "lon": -122.77074,
+   "type_code": 52,
+   "destination": "US^0R88>0UJB",
+   "updated": "2026-12-04 02:10:23.461035955 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09367,
+   "lon": -122.92266,
+   "sog_kn": 0,
+   "cog": 247.4,
+   "heading": 78,
+   "nav_status": 0,
+   "updated": "2026-12-04 02:10:24.785006498 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 272.7,
+   "heading": 133,
+   "nav_status": 15,
+   "updated": "2026-12-04 02:10:27.308862593 +0000 UTC"
+  },
+  {
+   "mmsi": 366396000,
+   "name": "NAT GEO SEA LION",
+   "lat": 46.08956,
+   "lon": -122.92972,
+   "type_code": 68,
+   "destination": "RAINIER",
+   "updated": "2026-12-04 02:10:32.159371732 +0000 UTC"
+  },
+  {
+   "mmsi": 311000304,
+   "name": "EVER GRACE",
+   "lat": 45.63028,
+   "lon": -122.69549,
+   "sog_kn": 0,
+   "cog": 195.8,
+   "heading": 128,
+   "nav_status": 5,
+   "updated": "2026-12-04 02:10:32.586213124 +0000 UTC"
+  }
+ ]
 }
