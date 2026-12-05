@@ -1,6 +1,124 @@
 {
- "fetched_at": "2026-12-05T22:37:53Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T22:42:53Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 22:43:29.393845309 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09327,
+   "lon": -122.92451,
+   "sog_kn": 0.1,
+   "cog": 212.8,
+   "heading": 211,
+   "nav_status": 0,
+   "updated": "2026-12-05 22:43:11.411719146 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 351.1,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-05 22:43:16.865258162 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09404,
+   "lon": -122.94279,
+   "sog_kn": 0,
+   "cog": 304.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 22:43:23.424994307 +0000 UTC"
+  },
+  {
+   "mmsi": 538012840,
+   "name": "PARADISE BAY",
+   "lat": 46.1934,
+   "lon": -123.42942,
+   "sog_kn": 12.4,
+   "cog": 9.7,
+   "heading": 12,
+   "nav_status": 0,
+   "updated": "2026-12-05 22:43:23.708656873 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 45.70524,
+   "lon": -122.76531,
+   "sog_kn": 0.2,
+   "cog": 358.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 22:43:24.356327019 +0000 UTC"
+  },
+  {
+   "mmsi": 311000304,
+   "name": "EVER GRACE",
+   "lat": 45.63041,
+   "lon": -122.69567,
+   "sog_kn": 0,
+   "cog": 204.8,
+   "heading": 127,
+   "nav_status": 5,
+   "updated": "2026-12-05 22:43:32.767756938 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.12578,
+   "lon": -122.99619,
+   "sog_kn": 10.6,
+   "cog": 136.9,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-05 22:43:35.623329669 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20002,
+   "lon": -123.38544,
+   "sog_kn": 0,
+   "cog": 356.6,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-05 22:43:37.235831213 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58732,
+   "lon": -122.77044,
+   "type_code": 38,
+   "destination": "HARBOR OPS",
+   "updated": "2026-12-05 22:43:39.202803262 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.98468,
+   "lon": -122.83769,
+   "sog_kn": 1,
+   "cog": 130.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 22:43:39.367736044 +0000 UTC"
+  }
+ ]
 }
