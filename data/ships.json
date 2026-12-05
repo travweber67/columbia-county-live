@@ -1,53 +1,74 @@
 {
- "fetched_at": "2026-12-05T17:17:30Z",
+ "fetched_at": "2026-12-05T17:22:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.58704,
-   "lon": -122.76761,
-   "sog_kn": 0,
-   "cog": 234.9,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-05 17:17:47.148842236 +0000 UTC"
-  },
   {
    "mmsi": 367669550,
    "name": "ALASKA CHALLENGER",
    "lat": 46.17719,
    "lon": -123.35743,
    "sog_kn": 0,
-   "cog": 225.7,
+   "cog": 196.5,
    "heading": 136,
    "nav_status": 15,
-   "updated": "2026-12-05 17:17:47.155415618 +0000 UTC"
+   "updated": "2026-12-05 17:22:56.557726824 +0000 UTC"
   },
   {
-   "mmsi": 367327440,
-   "name": "KATHRYN B.",
-   "lat": 46.16007,
-   "lon": -123.40598,
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.86817,
+   "lon": -122.78839,
+   "type_code": 52,
+   "destination": "VANCOUVER",
+   "updated": "2026-12-05 17:22:59.947920674 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 17:23:08.946238497 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09295,
+   "lon": -122.92376,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-05 17:23:08.241516537 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64344,
+   "lon": -122.7528,
    "sog_kn": 0,
-   "cog": 230.5,
+   "cog": 313.5,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-05 17:17:47.374024256 +0000 UTC"
+   "nav_status": 5,
+   "updated": "2026-12-05 17:23:08.241942001 +0000 UTC"
   },
   {
-   "mmsi": 355322000,
-   "name": "AMIS ACE",
-   "lat": 45.66692,
-   "lon": -122.76704,
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.59474,
+   "lon": -122.7783,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-05 17:23:10.139385123 +0000 UTC"
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 46.17613,
+   "lon": -123.11256,
    "type_code": 70,
-   "destination": "US PDX",
-   "updated": "2026-12-05 17:17:58.067383662 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 172.2,
-   "heading": 161,
-   "nav_status": 1
+   "destination": "US VAN",
+   "updated": "2026-12-05 17:23:14.258975092 +0000 UTC"
   }
  ]
 }
