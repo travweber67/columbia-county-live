@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-05T20:22:43Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T20:25:51Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58417,
+   "lon": -122.76618,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-05 20:26:54.74483753 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 20:27:07.979054894 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.63437,
+   "lon": -122.70236,
+   "sog_kn": 0,
+   "cog": 108.6,
+   "heading": 128,
+   "nav_status": 0,
+   "updated": "2026-12-05 20:27:08.309979085 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 45.65503,
+   "lon": -122.7652,
+   "sog_kn": 8.2,
+   "cog": 9.3,
+   "heading": 11,
+   "nav_status": 11,
+   "updated": "2026-12-05 20:27:12.409472387 +0000 UTC"
+  }
+ ]
 }
