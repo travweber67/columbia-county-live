@@ -1,47 +1,80 @@
 {
- "fetched_at": "2026-12-05T03:36:35Z",
+ "fetched_at": "2026-12-05T03:41:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19947,
+   "lon": -123.385,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-05 03:41:49.509452882 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.09048,
+   "lon": -122.9323,
+   "sog_kn": 0,
+   "cog": 249.3,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-05 03:41:51.125417477 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38692,
+   "lat": 46.20116,
+   "lon": -123.38689,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-05 03:37:07.876630592 +0000 UTC"
+   "updated": "2026-12-05 03:42:07.940787473 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.63229,
+   "lon": -122.70837,
+   "sog_kn": 7,
+   "cog": 120.1,
+   "heading": 119,
+   "nav_status": 0,
+   "updated": "2026-12-05 03:42:00.885213696 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.63827,
+   "lon": -122.72912,
+   "sog_kn": 0.1,
+   "cog": 100.9,
+   "heading": 116,
+   "nav_status": 12,
+   "updated": "2026-12-05 03:42:05.952117072 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.612,
+   "lon": -122.64535,
+   "sog_kn": 0,
+   "cog": 239,
+   "heading": 296,
+   "nav_status": 5,
+   "updated": "2026-12-05 03:42:05.9717395 +0000 UTC"
   },
   {
    "mmsi": 367327440,
    "name": "KATHRYN B.",
-   "lat": 45.65291,
+   "lat": 45.65292,
    "lon": -122.7522,
-   "type_code": 31,
-   "destination": "LONGVIEW",
-   "updated": "2026-12-05 03:37:11.914418168 +0000 UTC"
-  },
-  {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 45.64329,
-   "lon": -122.7528,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 249.9,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-05 03:37:13.756425465 +0000 UTC"
-  },
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 46.09079,
-   "lon": -122.93212,
-   "sog_kn": 0,
-   "cog": 284.8,
-   "heading": 110,
-   "nav_status": 0,
-   "updated": "2026-12-05 03:37:16.022430641 +0000 UTC"
+   "updated": "2026-12-05 03:42:07.425130936 +0000 UTC"
   }
  ]
 }
