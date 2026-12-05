@@ -1,6 +1,89 @@
 {
- "fetched_at": "2026-12-05T18:32:35Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T18:37:35Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 538004093,
+   "name": "PELLA",
+   "lat": 46.02719,
+   "lon": -122.86945,
+   "sog_kn": 0,
+   "cog": 313.3,
+   "heading": 138,
+   "nav_status": 5,
+   "updated": "2026-12-05 18:37:30.466072768 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.09842,
+   "lon": -122.93706,
+   "sog_kn": 0,
+   "cog": 348.4,
+   "heading": 113,
+   "nav_status": 0,
+   "updated": "2026-12-05 18:37:54.532584847 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63235,
+   "lon": -122.70647,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-05 18:37:56.152337449 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 18:38:06.997864554 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09312,
+   "lon": -122.9241,
+   "sog_kn": 0,
+   "cog": 280.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 18:38:06.73957145 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64341,
+   "lon": -122.75278,
+   "sog_kn": 0,
+   "cog": 261.9,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-05 18:38:07.615711536 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.14675,
+   "lon": -123.28323,
+   "type_code": 31,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-05 18:38:08.28774975 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.16834,
+   "lon": -123.04935,
+   "sog_kn": 0,
+   "cog": 223.3,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-05 18:38:09.609080266 +0000 UTC"
+  }
+ ]
 }
