@@ -1,38 +1,6 @@
 {
- "fetched_at": "2026-12-05T07:21:49Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.5844,
-   "lon": -122.76526,
-   "sog_kn": 0,
-   "cog": 59.8,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-05 07:22:23.270780253 +0000 UTC"
-  },
-  {
-   "mmsi": 311000304,
-   "name": "EVER GRACE",
-   "lat": 45.63034,
-   "lon": -122.69543,
-   "sog_kn": 0,
-   "cog": 90.8,
-   "heading": 127,
-   "nav_status": 5,
-   "updated": "2026-12-05 07:22:32.550723519 +0000 UTC"
-  },
-  {
-   "mmsi": 367645170,
-   "name": "CROWN POINT",
-   "lat": 45.64727,
-   "lon": -122.73986,
-   "type_code": 52,
-   "destination": "VANCOUVER WA.",
-   "updated": "2026-12-05 07:22:32.820873856 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-05T07:25:40Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
