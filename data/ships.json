@@ -1,6 +1,98 @@
 {
- "fetched_at": "2026-12-05T16:02:24Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T16:07:24Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10223,
+   "lon": -122.94661,
+   "sog_kn": 0,
+   "cog": 176.5,
+   "heading": 301,
+   "nav_status": 0,
+   "updated": "2026-12-05 16:07:44.751358195 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 16:07:47.128739901 +0000 UTC"
+  },
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59408,
+   "lon": -122.77213,
+   "sog_kn": 0,
+   "cog": 332.5,
+   "heading": 148,
+   "nav_status": 5,
+   "updated": "2026-12-05 16:07:48.492632664 +0000 UTC"
+  },
+  {
+   "mmsi": 338205428,
+   "name": "CLAIRE B",
+   "lat": 45.64387,
+   "lon": -122.7332,
+   "type_code": 52,
+   "destination": "",
+   "updated": "2026-12-05 16:07:54.995686754 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63238,
+   "lon": -122.70646,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-05 16:07:55.147612133 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.68623,
+   "lon": -122.77169,
+   "type_code": 70,
+   "destination": "SV AQJ>US PDX",
+   "updated": "2026-12-05 16:07:59.250598767 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09363,
+   "lon": -122.9252,
+   "sog_kn": 0.9,
+   "cog": 206.8,
+   "heading": 153,
+   "nav_status": 0,
+   "updated": "2026-12-05 16:08:04.536824041 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.14063,
+   "lon": -123.38287,
+   "sog_kn": 8.8,
+   "cog": 165.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 16:08:07.147603081 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.15918,
+   "lon": -123.40474,
+   "sog_kn": 0,
+   "cog": 306.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 16:08:07.52424155 +0000 UTC"
+  }
+ ]
 }
