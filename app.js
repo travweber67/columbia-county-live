@@ -7167,6 +7167,7 @@ const LANG_ES = {
   tabtravel: 'Viajes',
   taboutdoors: 'Aire libre',
   tabmore: 'Eventos y noticias',
+  tabnewsh2: 'Noticias locales',
   tabnews: 'Noticias',
   newsh2: 'Buenas noticias del condado',
   newsnote: 'Historias locales de los medios del condado, reunidas por Oregon Civic Newsstand. Toca una historia para leerla aquí.',

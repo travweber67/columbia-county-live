@@ -35,7 +35,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="manifest" href="manifest.webmanifest?v=95">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=95">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=217">
+<link rel="stylesheet" href="style.css?v=218">
 <link rel="stylesheet" href="merch.css?v=3">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=95">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=95">
@@ -1040,6 +1040,47 @@ document.documentElement.setAttribute("data-theme",t);})();
 <!-- REDESIGN ITEM 4k(5) (Travis, 2026-11-20 23:02): the Local news
      entry card that stood here is REMOVED — the News view is now
      entered from Today's "See all the news" row (item 4k(6)). -->
+
+<!-- LIVE (Dec 5, 2026): Local News section for the Events & News tab.
+     Travis approved the template from the ccl-previews build the same
+     day, with one change: the featured-story card is NOT mounted here
+     — it stays banked for the gated-woods launch. Structure per his
+     spec: (1) a top-stories scroller with the same edge arrows as the
+     home-screen events scroller, (2) below it the rest of the news as
+     picture cards in a grid, each with a See more expansion when the
+     story carries more text than its deck. Cards render from
+     data/news.json + data/news-extra.json by tab-news.js. -->
+<section class="card nwsx-card" id="tab-news-card" aria-label="Local news">
+  <div class="card-head">
+    <img class="card-ico" src="img/icons/icon-news.png" alt="" aria-hidden="true">
+    <h2 data-i18n="tabnewsh2">Local News</h2>
+    <span class="updated" id="tab-news-updated"></span>
+  </div>
+  <p class="card-note">The county&rsquo;s stories, from our own newsroom and the county&rsquo;s papers &mdash; newest first. Tap a top story to read it right here.</p>
+
+  <div class="sc-rail nwsx-rail">
+    <div class="news-scroll-viewport" id="tab-news-viewport">
+      <div class="news-scroll-track" id="tab-news-track"><p class="loading">Loading the news&hellip;</p></div>
+    </div>
+    <button class="sc-arrow sc-edge sc-edge-prev" type="button" data-for="tab-news-viewport" data-dir="-1" aria-label="Scroll top stories back">&#8249;</button>
+    <button class="sc-arrow sc-edge sc-edge-next" type="button" data-for="tab-news-viewport" data-dir="1" aria-label="Scroll top stories forward">&#8250;</button>
+  </div>
+
+  <div class="nwsx-reader" id="tab-news-reader" hidden>
+    <button class="news-back" id="tab-news-reader-close" type="button">&lsaquo; Back to the headlines</button>
+    <img class="news-story-img" id="tab-news-reader-img" src="" alt="" hidden>
+    <h3 class="news-story-title" id="tab-news-reader-title"></h3>
+    <p class="news-story-meta" id="tab-news-reader-meta"></p>
+    <div id="tab-news-reader-body"></div>
+    <p class="news-photo-credit" id="tab-news-reader-credit"></p>
+    <p class="news-story-credit" id="tab-news-reader-srcline"></p>
+    <a class="news-readfull" id="tab-news-reader-full" href="" target="_blank" rel="noopener" hidden>Read the full story &rarr;</a>
+  </div>
+
+  <h3 class="nwsx-sub">More local news</h3>
+  <div class="nwsx-grid" id="tab-news-grid"><p class="loading">Loading more stories&hellip;</p></div>
+  <p class="card-note small">Stories gathered by the Oregon Civic Newsstand. Photos are credited on each card; file photos are labeled as file photos.</p>
+</section>
 
 <div class="card photo-card" id="events-card">
       <div class="card-photo photo-courthouse"><img src="img/card-courthouse.jpg" alt="The historic Columbia County Courthouse in St. Helens, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/events-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
@@ -3087,7 +3128,8 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=207"></script>
+<script src="app.js?v=208"></script>
+<script src="tab-news.js?v=1" defer></script>
 <script src="merch.js?v=3" defer></script>
 <script data-goatcounter="https://columbiacountylive.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

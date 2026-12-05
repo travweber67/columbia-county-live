@@ -1,0 +1,172 @@
+/* LIVE renderer (Dec 5, 2026) for the Local News section in the
+   Events & News tab — Columbia County Live. Travis approved the template
+   from the ccl-previews build the same day; the featured-story card
+   is deliberately NOT part of this build (banked for the
+   gated-woods launch).
+   Data: merges data/news.json (the live feed) with data/news-extra.json
+   (Byline's chosen-story records), dedupes by headline, sorts newest
+   first. Top 5 go to the arrow scroller; the rest go to the grid.
+   A story "has the full story" when its summary carries more text than
+   the deck shows — multi-paragraph originals expand in place, exactly
+   like the News view's See more rows. Gathered stories also keep
+   their outbound "Read at …" link to the publisher. */
+(function () {
+  'use strict';
+  var TOP_N = 5;
+  var OWN_SOURCE = 'Columbia County Live';
+  var track = document.getElementById('tab-news-track');
+  var grid = document.getElementById('tab-news-grid');
+  if (!track || !grid) return;
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function whenLabel(dateStr) {
+    var d = new Date((dateStr || '') + 'T12:00:00');
+    if (isNaN(d.getTime())) return '';
+    var now = new Date();
+    var a = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var b = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+    var days = Math.round((a - b) / 86400000);
+    if (days <= 0) return 'Today';
+    if (days === 1) return 'Yesterday';
+    return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+  }
+  function splitStory(s) {
+    var text = (s.summary || '').trim();
+    var paras = text.split(/\n\s*\n/).map(function (t) { return t.trim(); }).filter(Boolean);
+    if (paras.length > 1) return { deck: paras[0], rest: paras.slice(1) };
+    if (text.length > 220) {
+      var cut = text.lastIndexOf(' ', 220);
+      if (cut < 80) cut = 220;
+      return { deck: text.slice(0, cut) + '…', rest: [text.slice(cut + 1)] };
+    }
+    return { deck: text, rest: [] };
+  }
+  function hasMore(sp) { return sp.rest.join(' ').length > 30; }
+  function isExternal(s) { return s.source && s.source !== OWN_SOURCE && s.url; }
+  function srcLine(s) {
+    return 'Story from ' + (s.source || '') + ', gathered by the Oregon Civic Newsstand.';
+  }
+
+  var stories = [];
+  function render() {
+    var upd = document.getElementById('tab-news-updated');
+    if (upd && stories.length) upd.textContent = 'Updated ' + whenLabel(stories[0].date);
+    var top = stories.slice(0, TOP_N);
+    var rest = stories.slice(TOP_N);
+
+    track.innerHTML = top.map(function (s, i) {
+      var sp = splitStory(s);
+      return '<article class="nws-card nwsx-topcard" data-top-idx="' + i + '" tabindex="0" role="button" aria-label="Read: ' + esc(s.title) + '">'
+        + (s.img ? '<img class="nws-img" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">' : '')
+        + '<span class="nws-body"><span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
+        + '<span class="nws-title nwsx-clamp3">' + esc(s.title) + '</span>'
+        + (sp.deck ? '<span class="nwsx-sum">' + esc(sp.deck) + '</span>' : '')
+        + '</span></article>';
+    }).join('');
+    track.querySelectorAll('.nwsx-topcard').forEach(function (card) {
+      var open = function () { openReader(top[parseInt(card.getAttribute('data-top-idx'), 10)]); };
+      card.addEventListener('click', open);
+      card.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    });
+
+    grid.innerHTML = rest.map(function (s, i) {
+      var sp = splitStory(s);
+      var more = hasMore(sp);
+      return '<article class="nwsx-gcard' + (s.img ? '' : ' nwsx-gcard-text') + '" data-gidx="' + i + '">'
+        + (s.img ? '<div class="nwsx-gmedia"><img class="nwsx-gimg" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
+          + (s.img_credit ? '<p class="news-photo-credit nwsx-gcredit">' + esc(s.img_credit) + '</p>' : '') + '</div>' : '')
+        + '<div class="nwsx-gbody">'
+        + '<p class="nwsx-meta">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</p>'
+        + '<h4 class="nwsx-gtitle">' + esc(s.title) + '</h4>'
+        + (sp.deck ? '<p class="nwsx-deck">' + esc(sp.deck) + '</p>' : '')
+        + (more ? '<div class="nwsx-rest" hidden>' + sp.rest.map(function (p) { return '<p class="news-story-summary">' + esc(p) + '</p>'; }).join('')
+          + '<p class="news-story-credit">' + esc(srcLine(s)) + '</p></div>' : '')
+        + '<div class="nwsx-actions">'
+        + (more ? '<button class="nwsx-morebtn" type="button" data-more="' + i + '" aria-expanded="false">See more</button>' : '')
+        + (isExternal(s) ? '<a class="nwsx-readlink" href="' + esc(s.url) + '" target="_blank" rel="noopener">Read at ' + esc(s.source) + ' &rarr;</a>' : '')
+        + '</div></div></article>';
+    }).join('');
+    grid.querySelectorAll('[data-more]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var card = btn.closest('.nwsx-gcard');
+        var restEl = card ? card.querySelector('.nwsx-rest') : null;
+        if (!restEl) return;
+        var openNow = restEl.hidden;
+        restEl.hidden = !openNow;
+        btn.setAttribute('aria-expanded', openNow ? 'true' : 'false');
+        btn.textContent = openNow ? 'See less' : 'See more';
+      });
+    });
+  }
+
+  function openReader(s) {
+    if (!s) return;
+    var box = document.getElementById('tab-news-reader');
+    if (!box) return;
+    var img = document.getElementById('tab-news-reader-img');
+    if (s.img) { img.src = s.img; img.hidden = false; } else { img.hidden = true; img.removeAttribute('src'); }
+    document.getElementById('tab-news-reader-title').textContent = s.title || '';
+    document.getElementById('tab-news-reader-meta').textContent =
+      whenLabel(s.date) + (s.source ? ' · ' + s.source : '');
+    var sp = splitStory(s);
+    var all = [sp.deck].concat(sp.rest).filter(Boolean);
+    document.getElementById('tab-news-reader-body').innerHTML =
+      all.map(function (p) { return '<p class="news-story-summary">' + esc(p) + '</p>'; }).join('');
+    var credit = document.getElementById('tab-news-reader-credit');
+    credit.textContent = s.img_credit || '';
+    credit.style.display = s.img_credit ? '' : 'none';
+    document.getElementById('tab-news-reader-srcline').textContent = srcLine(s);
+    var full = document.getElementById('tab-news-reader-full');
+    if (isExternal(s)) {
+      full.href = s.url;
+      full.textContent = 'Read the full story at ' + s.source + ' →';
+      full.hidden = false;
+    } else { full.hidden = true; }
+    box.hidden = false;
+    box.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
+  var closeBtn = document.getElementById('tab-news-reader-close');
+  if (closeBtn) closeBtn.addEventListener('click', function () {
+    var box = document.getElementById('tab-news-reader');
+    if (box) box.hidden = true;
+    var sec = document.getElementById('tab-news-card');
+    if (sec) sec.scrollIntoView({ block: 'start' });
+  });
+
+  function load(url) {
+    return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  }
+  Promise.all([load('data/news.json'), load('data/news-extra.json')]).then(function (res) {
+    var seen = {};
+    var merged = [];
+    [res[0], res[1]].forEach(function (d) {
+      ((d && d.stories) || []).forEach(function (s) {
+        var key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+        if (!key) return;
+        if (seen[key]) {
+          var prev = merged[seen[key]];
+          if ((s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
+          return;
+        }
+        seen[key] = merged.length;
+        merged.push(s);
+      });
+    });
+    merged.sort(function (a, b) {
+      var da = a.date || '', db = b.date || '';
+      if (da !== db) return da < db ? 1 : -1;
+      return (b.summary || '').length - (a.summary || '').length;
+    });
+    stories = merged;
+    if (!stories.length) {
+      track.innerHTML = '<p class="loading">No stories right now.</p>';
+      grid.innerHTML = '';
+      return;
+    }
+    render();
+  });
+})();
