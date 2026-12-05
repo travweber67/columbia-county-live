@@ -1,38 +1,6 @@
 {
- "fetched_at": "2026-12-05T20:12:42Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.3869,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-05 20:13:05.307364743 +0000 UTC"
-  },
-  {
-   "mmsi": 367047080,
-   "name": "THE CHIEF",
-   "lat": 45.6474,
-   "lon": -122.73948,
-   "sog_kn": 0,
-   "cog": 8.5,
-   "heading": 282,
-   "nav_status": 5,
-   "updated": "2026-12-05 20:13:14.773347652 +0000 UTC"
-  },
-  {
-   "mmsi": 538010248,
-   "name": "SAFEEN AL AMAL",
-   "lat": 46.12294,
-   "lon": -122.98561,
-   "sog_kn": 0.1,
-   "cog": 179.5,
-   "heading": 279,
-   "nav_status": 1,
-   "updated": "2026-12-05 20:13:16.036734769 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-05T20:17:42Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
