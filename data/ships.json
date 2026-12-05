@@ -1,6 +1,73 @@
 {
- "fetched_at": "2026-12-05T08:51:56Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T08:55:41Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367513120,
+   "name": "CASCADES",
+   "lat": 45.98994,
+   "lon": -122.8409,
+   "sog_kn": 0,
+   "cog": 251.2,
+   "heading": 333,
+   "nav_status": 12,
+   "updated": "2026-12-05 08:56:54.179641819 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61209,
+   "lon": -122.646,
+   "sog_kn": 0,
+   "cog": 186.1,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-05 08:57:15.229660517 +0000 UTC",
+   "type_code": 33,
+   "destination": "VANCOUVER WA"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 08:57:08.775269624 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.65101,
+   "lon": -122.75573,
+   "sog_kn": 8.1,
+   "cog": 307.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 08:57:01.517998815 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.6288,
+   "lon": -122.69233,
+   "sog_kn": 0.2,
+   "cog": 81.9,
+   "heading": 259,
+   "nav_status": 12,
+   "updated": "2026-12-05 08:57:04.342191183 +0000 UTC"
+  },
+  {
+   "mmsi": 352006947,
+   "name": "NORSE SEAGULL",
+   "lat": 45.60118,
+   "lon": -122.77479,
+   "sog_kn": 0,
+   "cog": 294.6,
+   "heading": 277,
+   "nav_status": 5,
+   "updated": "2026-12-05 08:57:08.959230739 +0000 UTC"
+  }
+ ]
 }
