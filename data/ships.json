@@ -1,58 +1,6 @@
 {
- "fetched_at": "2026-12-05T19:52:40Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19953,
-   "lon": -123.38502,
-   "type_code": 30,
-   "destination": "CATHLAMET WA",
-   "updated": "2026-12-05 19:52:54.766469781 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35745,
-   "sog_kn": 0,
-   "cog": 246.8,
-   "heading": 134,
-   "nav_status": 15,
-   "updated": "2026-12-05 19:52:56.447214133 +0000 UTC"
-  },
-  {
-   "mmsi": 367327440,
-   "name": "KATHRYN B.",
-   "lat": 46.16389,
-   "lon": -123.08394,
-   "sog_kn": 7.6,
-   "cog": 117.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-05 19:52:57.41770342 +0000 UTC"
-  },
-  {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.58761,
-   "lon": -122.77043,
-   "sog_kn": 0,
-   "cog": 186.4,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-05 19:53:03.131210025 +0000 UTC"
-  },
-  {
-   "mmsi": 367047270,
-   "name": "LIBERTY",
-   "lat": 45.6479,
-   "lon": -122.74098,
-   "type_code": 52,
-   "destination": "RIVERGATE",
-   "updated": "2026-12-05 19:53:27.351098343 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-05T19:55:50Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
