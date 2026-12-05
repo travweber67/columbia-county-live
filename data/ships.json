@@ -1,6 +1,29 @@
 {
- "fetched_at": "2026-12-05T21:32:47Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T21:37:48Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 338205428,
+   "name": "CLAIRE B",
+   "lat": 45.76899,
+   "lon": -122.81929,
+   "sog_kn": 6.2,
+   "cog": 18,
+   "heading": 21,
+   "nav_status": 0,
+   "updated": "2026-12-05 21:38:25.022016849 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.9827,
+   "lon": -122.83465,
+   "sog_kn": 0,
+   "cog": 314.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 21:38:18.318955917 +0000 UTC"
+  }
+ ]
 }
