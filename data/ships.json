@@ -1,6 +1,112 @@
 {
- "fetched_at": "2026-12-05T12:25:44Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T12:32:12Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64568,
+   "lon": -122.73485,
+   "type_code": 79,
+   "updated": "2026-12-05 12:32:28.505585809 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.1192,
+   "lon": -122.98186,
+   "sog_kn": 25.6,
+   "cog": 125.6,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-05 12:32:29.194123613 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09421,
+   "lon": -122.92238,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 14,
+   "nav_status": 3,
+   "updated": "2026-12-05 12:32:29.373794207 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.0717,
+   "lon": -122.89091,
+   "sog_kn": 4.3,
+   "cog": 158.6,
+   "heading": 159,
+   "nav_status": 0,
+   "updated": "2026-12-05 12:32:33.37025322 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.6588,
+   "lon": -122.76021,
+   "sog_kn": 11.8,
+   "cog": 342.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 12:32:33.456889046 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.6608,
+   "lon": -122.76643,
+   "sog_kn": 5.9,
+   "cog": 150.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 12:32:35.424725609 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.5876,
+   "lon": -122.77046,
+   "sog_kn": 0,
+   "cog": 186.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 12:32:41.649736341 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10163,
+   "lon": -122.9447,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-05 12:32:42.507168564 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09386,
+   "lon": -122.92276,
+   "sog_kn": 0.3,
+   "cog": 206.7,
+   "heading": 15,
+   "nav_status": 0,
+   "updated": "2026-12-05 12:32:49.925732295 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 12:32:51.340910863 +0000 UTC"
+  }
+ ]
 }
