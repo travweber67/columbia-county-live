@@ -2,7 +2,13 @@
    Events & News tab — Columbia County Live. Travis approved the template
    from the ccl-previews build the same day; the featured-story card
    is deliberately NOT part of this build (banked for the
-   gated-woods launch).
+   first featured exclusive (the Gable Road signal story, Dec 5, 2026):
+   the story flagged "featured" in the data is pulled out of the
+   scroller/grid pool and leads via the featured card, mounted up front
+   on the home screen (#home-news-feature) and at the head of this
+   section (#tab-news-feature); its button opens the in-place reader
+   with the full text. Ported from the approved ccl-news-tab-preview
+   template onto this live renderer (fix-pass machinery preserved).
    Data: merges data/news.json (the live feed) with data/news-extra.json
    (Byline's chosen-story records), dedupes by headline, sorts newest
    first. Top 5 go to the arrow scroller; the rest go to the grid.
@@ -57,6 +63,52 @@
     return 'Story from ' + (s.source || '') + ', gathered by the Oregon Civic Newsstand.';
   }
   function isOwn(s) { return !!s && s.source === OWN_SOURCE; }
+  function longDate(dateStr) {
+    var d = new Date((dateStr || '') + 'T12:00:00');
+    if (isNaN(d.getTime())) return '';
+    return d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+  }
+  function pickFeatured(list) {
+    /* THE featured story is the one flagged featured:true in the data
+       (set by hand for the lead exclusive); fall back to the strongest
+       own-source original with full text, then to nothing. */
+    for (var i = 0; i < list.length; i++) { if (list[i].featured) return list[i]; }
+    for (var j = 0; j < list.length; j++) {
+      var s = list[j];
+      if (isOwn(s) && (s.summary || '').length > 600) return s;
+    }
+    return null;
+  }
+  function featureHtml(s, onHome) {
+    var sp = splitStory(s);
+    var dek = s.dek || sp.deck;
+    if (dek.length > 320) dek = dek.slice(0, dek.lastIndexOf(' ', 320)) + '\u2026';
+    return '<article class="card nwsx-feature nwsx-exclusive' + (onHome ? ' nwsx-feature-home' : '') + '">'
+      + (s.img ? '<div class="nwsx-feature-media"><img src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
+        + badgeHTML()
+        + '</div>'
+        + (s.img_credit ? '<p class="news-photo-credit nwsx-feature-credit">' + esc(s.img_credit) + '</p>' : '') : '')
+      + '<div class="nwsx-feature-body">'
+      + (!s.img ? badgeHTML() : '')
+      + '<h3 class="nwsx-feature-title">' + esc(s.title) + '</h3>'
+      + (dek ? '<p class="nwsx-feature-dek">' + esc(dek) + '</p>' : '')
+      + '<p class="nwsx-feature-meta">' + esc(s.byline || (s.source ? 'By ' + s.source : '')) + (s.date ? ' &middot; ' + esc(longDate(s.date)) : '') + '</p>'
+      + '<button class="btn-gold nwsx-feature-btn" type="button" data-feature-open="' + (onHome ? 'home' : 'tab') + '">Read the story</button>'
+      + '</div></article>';
+  }
+  function wireFeature(root, s) {
+    if (!root) return;
+    var btn = root.querySelector('[data-feature-open]');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      if (btn.getAttribute('data-feature-open') === 'home' && typeof cclShowView === 'function') {
+        cclShowView('more');
+        setTimeout(function () { openReader(s); }, 500);
+      } else {
+        openReader(s);
+      }
+    });
+  }
   function badgeHTML() {
     return '<span class="nwsx-xbadge"><span class="nwsx-xlong">' + esc(OWN_SOURCE) + ' Exclusive</span><span class="nwsx-xshort">' + OWN_SHORT + ' Exclusive</span></span>';
   }
@@ -65,8 +117,15 @@
   function render() {
     var upd = document.getElementById('tab-news-updated');
     if (upd && stories.length) upd.textContent = 'Updated ' + whenLabel(stories[0].date);
-    var top = stories.slice(0, TOP_N);
-    var rest = stories.slice(TOP_N);
+    var featured = pickFeatured(stories);
+    var pool = featured ? stories.filter(function (s) { return s !== featured; }) : stories.slice();
+    var top = pool.slice(0, TOP_N);
+    var rest = pool.slice(TOP_N);
+
+    var fslot = document.getElementById('tab-news-feature');
+    if (fslot && featured) { fslot.innerHTML = featureHtml(featured, false); wireFeature(fslot, featured); }
+    var hslot = document.getElementById('home-news-feature');
+    if (hslot && featured) { hslot.innerHTML = featureHtml(featured, true); wireFeature(hslot, featured); }
 
     track.innerHTML = top.map(function (s, i) {
       var sp = splitStory(s);
@@ -139,7 +198,7 @@
     if (s.img) { img.src = s.img; img.hidden = false; } else { img.hidden = true; img.removeAttribute('src'); }
     document.getElementById('tab-news-reader-title').textContent = s.title || '';
     document.getElementById('tab-news-reader-meta').textContent =
-      whenLabel(s.date) + (s.source ? ' · ' + s.source : '');
+      whenLabel(s.date) + (s.source ? ' · ' + s.source : '') + (s.byline ? ' · ' + s.byline : '');
     var sp = splitStory(s);
     var all = [sp.deck].concat(sp.rest).filter(Boolean);
     document.getElementById('tab-news-reader-body').innerHTML =

@@ -5874,3 +5874,24 @@ html[data-theme="dark"] body.rd-home .news-row-more{color:#ffa04d}
 #tab-news-card .nwsx-gcard.nwsx-exclusive{
   box-shadow:0 6px 16px rgba(23,32,27,.12),0 20px 42px -6px rgba(255,122,26,.55),0 6px 18px rgba(232,93,4,.28);
 }
+
+/* ---- FEATURED EXCLUSIVE (Dec 5, 2026; ccl-v206): the featured-story
+   card from the approved template, mounted up front on the home screen
+   (#home-news-feature) and at the head of the Local News section
+   (#tab-news-feature). Big image, Exclusive badge (the .nwsx-xbadge
+   family from the fix pass), headline, dek, byline + date, gold read
+   button, and the same orange underglow the fix pass gave originals. */
+.nwsx-feature{padding:0;overflow:hidden;margin:0 0 14px;text-align:left}
+.nwsx-feature-media{position:relative}
+.nwsx-feature-media img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.nwsx-feature-media .nwsx-xbadge{position:absolute;top:10px;left:10px;z-index:3}
+.nwsx-feature-credit{padding:6px 14px 0;margin:0}
+.nwsx-feature-body{padding:10px 14px 14px}
+.nwsx-feature-title{font-size:21px;font-weight:800;line-height:1.25;margin:0 0 6px}
+.nwsx-feature-dek{font-size:14.5px;line-height:1.5;color:var(--ink2);margin:0 0 8px}
+.nwsx-feature-meta{font-size:12px;color:var(--ink3);margin:0 0 12px}
+.nwsx-feature-btn{cursor:pointer}
+.nwsx-feature.nwsx-exclusive{
+  box-shadow:0 6px 16px rgba(23,32,27,.12),0 20px 42px -6px rgba(255,122,26,.55),0 6px 18px rgba(232,93,4,.28);
+}
+@media (min-width:700px){ .nwsx-feature-title{font-size:25px} .nwsx-feature-dek{font-size:15.5px} }
