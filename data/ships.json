@@ -1,71 +1,78 @@
 {
- "fetched_at": "2026-12-05T06:21:46Z",
+ "fetched_at": "2026-12-05T06:25:41Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38691,
+   "lat": 46.20111,
+   "lon": -123.38687,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-05 06:22:07.782283857 +0000 UTC"
+   "updated": "2026-12-05 06:26:52.638411385 +0000 UTC"
   },
   {
-   "mmsi": 367327440,
-   "name": "KATHRYN B.",
-   "lat": 45.61992,
-   "lon": -122.78797,
+   "mmsi": 311001605,
+   "name": "SAGA DISCOVERY",
+   "lat": 46.10641,
+   "lon": -122.95666,
+   "type_code": 79,
+   "destination": "US LOG",
+   "updated": "2026-12-05 06:26:53.129709741 +0000 UTC"
+  },
+  {
+   "mmsi": 249190000,
+   "name": "SALINE",
+   "lat": 46.18651,
+   "lon": -123.17647,
+   "sog_kn": 10.9,
+   "cog": 64.5,
+   "heading": 71,
+   "nav_status": 0,
+   "updated": "2026-12-05 06:26:54.415258087 +0000 UTC"
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 46.17695,
+   "lon": -123.1123,
    "sog_kn": 0.1,
-   "cog": 139.8,
+   "cog": 180.4,
+   "heading": 121,
+   "nav_status": 1,
+   "updated": "2026-12-05 06:26:59.32903051 +0000 UTC"
+  },
+  {
+   "mmsi": 352006947,
+   "name": "NORSE SEAGULL",
+   "lat": 45.60118,
+   "lon": -122.77478,
+   "sog_kn": 0,
+   "cog": 294.6,
+   "heading": 277,
+   "nav_status": 5,
+   "updated": "2026-12-05 06:27:08.924120709 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64333,
+   "lon": -122.7528,
+   "type_code": 31,
+   "destination": "HARBOROPPS-",
+   "updated": "2026-12-05 06:27:15.321315171 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15324,
+   "lon": -123.37706,
+   "sog_kn": 0.6,
+   "cog": 312.6,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-05 06:22:07.953596056 +0000 UTC"
-  },
-  {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.62781,
-   "lon": -122.70009,
-   "sog_kn": 0.1,
-   "cog": 174.6,
-   "heading": 122,
-   "nav_status": 12,
-   "updated": "2026-12-05 06:22:14.435321152 +0000 UTC"
-  },
-  {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 45.89034,
-   "lon": -122.80382,
-   "sog_kn": 9.8,
-   "cog": 168.7,
-   "heading": 163,
-   "nav_status": 0,
-   "updated": "2026-12-05 06:22:17.169588547 +0000 UTC"
-  },
-  {
-   "mmsi": 538004093,
-   "name": "PELLA",
-   "lat": 46.02725,
-   "lon": -122.86944,
-   "sog_kn": 0,
-   "cog": 313.3,
-   "heading": 138,
-   "nav_status": 5,
-   "updated": "2026-12-05 06:22:22.365051254 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09379,
-   "lon": -122.92201,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 75,
-   "nav_status": 3,
-   "updated": "2026-12-05 06:22:23.397657025 +0000 UTC"
+   "updated": "2026-12-05 06:27:17.106783406 +0000 UTC"
   }
  ]
 }
