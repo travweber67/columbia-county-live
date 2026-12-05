@@ -5895,3 +5895,17 @@ html[data-theme="dark"] body.rd-home .news-row-more{color:#ffa04d}
   box-shadow:0 6px 16px rgba(23,32,27,.12),0 20px 42px -6px rgba(255,122,26,.55),0 6px 18px rgba(232,93,4,.28);
 }
 @media (min-width:700px){ .nwsx-feature-title{font-size:25px} .nwsx-feature-dek{font-size:15.5px} }
+
+/* v207: featured underglow + gold button, ID-scoped so they outrank the
+   view-scoped house .card shadow. Gold = the founding badge family. */
+#home-news-feature .nwsx-feature.nwsx-exclusive,
+#tab-news-card .nwsx-feature.nwsx-exclusive{
+  box-shadow:0 6px 16px rgba(23,32,27,.12),0 20px 42px -6px rgba(255,122,26,.55),0 6px 18px rgba(232,93,4,.28);
+}
+.nwsx-feature .nwsx-feature-btn{
+  display:inline-block;font:inherit;font-weight:800;color:#42250a;cursor:pointer;
+  background:linear-gradient(135deg,#ffd9a8,#ffb066);
+  border:1px solid #e85d04;border-radius:999px;padding:9px 20px;
+  box-shadow:0 4px 12px rgba(35,30,22,.18);
+}
+.nwsx-feature .nwsx-feature-btn:hover{filter:brightness(1.05)}
