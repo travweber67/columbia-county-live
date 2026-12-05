@@ -1,6 +1,115 @@
 {
- "fetched_at": "2026-12-05T23:02:55Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T23:07:55Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38696,
+   "sog_kn": 0,
+   "cog": 4.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 23:08:15.210827567 +0000 UTC"
+  },
+  {
+   "mmsi": 367047180,
+   "name": "SUNDIAL",
+   "lat": 45.64709,
+   "lon": -122.73961,
+   "sog_kn": 0,
+   "cog": 60.9,
+   "heading": 295,
+   "nav_status": 0,
+   "updated": "2026-12-05 23:08:19.57719734 +0000 UTC"
+  },
+  {
+   "mmsi": 636017488,
+   "name": "KM VANCOUVER",
+   "lat": 45.984,
+   "lon": -122.83521,
+   "sog_kn": 0,
+   "cog": 328.1,
+   "heading": 151,
+   "nav_status": 5,
+   "updated": "2026-12-05 23:08:19.739189045 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 119.9,
+   "heading": 119,
+   "nav_status": 15,
+   "updated": "2026-12-05 23:08:22.554385242 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09025,
+   "lon": -122.93166,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 23:08:23.485510927 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09333,
+   "lon": -122.92481,
+   "sog_kn": 0,
+   "cog": 200.2,
+   "heading": 213,
+   "nav_status": 0,
+   "updated": "2026-12-05 23:08:23.832255291 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.09842,
+   "lon": -122.93641,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-05 23:08:27.129930914 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64331,
+   "lon": -122.7528,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 23:08:37.571112056 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08973,
+   "lon": -122.92898,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-05 23:08:39.358303691 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58758,
+   "lon": -122.77041,
+   "sog_kn": 0,
+   "cog": 204.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 23:08:42.69481412 +0000 UTC"
+  }
+ ]
 }
