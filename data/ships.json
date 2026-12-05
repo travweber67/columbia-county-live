@@ -1,6 +1,100 @@
 {
- "fetched_at": "2026-12-05T20:37:44Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T20:42:44Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.59146,
+   "lon": -122.77432,
+   "type_code": 90,
+   "destination": "VANCOUVER,WA,USA",
+   "updated": "2026-12-05 20:43:22.152951203 +0000 UTC",
+   "sog_kn": 5.8,
+   "cog": 147.4,
+   "heading": 147,
+   "nav_status": 5
+  },
+  {
+   "mmsi": 367513120,
+   "name": "CASCADES",
+   "lat": 45.88405,
+   "lon": -122.79782,
+   "type_code": 57,
+   "destination": "US^11MS>?? ???",
+   "updated": "2026-12-05 20:43:02.152893985 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09269,
+   "lon": -122.92175,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-05 20:43:04.692642835 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 20:43:07.053136129 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.10153,
+   "lon": -122.95327,
+   "sog_kn": 9.5,
+   "cog": 302.9,
+   "heading": 306,
+   "nav_status": 0,
+   "updated": "2026-12-05 20:43:06.965213352 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60755,
+   "lon": -122.67764,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 20:43:17.441289413 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.09764,
+   "lon": -122.93764,
+   "sog_kn": 3,
+   "cog": 144.8,
+   "heading": 200,
+   "nav_status": 0,
+   "updated": "2026-12-05 20:43:18.305986087 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08983,
+   "lon": -122.92888,
+   "sog_kn": 0,
+   "cog": 307.7,
+   "heading": 109,
+   "nav_status": 0,
+   "updated": "2026-12-05 20:43:23.426230933 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09063,
+   "lon": -122.93205,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-05 20:43:27.764223834 +0000 UTC"
+  }
+ ]
 }
