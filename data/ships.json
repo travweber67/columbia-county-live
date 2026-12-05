@@ -1,6 +1,56 @@
 {
- "fetched_at": "2026-12-05T03:16:34Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T03:21:34Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 311001605,
+   "name": "SAGA DISCOVERY",
+   "lat": 46.10638,
+   "lon": -122.95669,
+   "type_code": 79,
+   "destination": "US LOG",
+   "updated": "2026-12-05 03:21:59.452379885 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 03:22:05.16301308 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.6525,
+   "lon": -122.75844,
+   "sog_kn": 7.5,
+   "cog": 139.6,
+   "heading": 139,
+   "nav_status": 0,
+   "updated": "2026-12-05 03:22:10.075364299 +0000 UTC"
+  },
+  {
+   "mmsi": 352005664,
+   "name": "ARIES MIZUKI",
+   "lat": 46.09918,
+   "lon": -122.93936,
+   "type_code": 70,
+   "destination": "JP KUSHIRO",
+   "updated": "2026-12-05 03:22:10.56741534 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58757,
+   "lon": -122.77049,
+   "sog_kn": 0,
+   "cog": 307.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 03:22:11.738255075 +0000 UTC"
+  }
+ ]
 }
