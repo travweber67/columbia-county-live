@@ -1,6 +1,68 @@
 {
- "fetched_at": "2026-12-05T18:07:33Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T18:12:33Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 45.62273,
+   "lon": -122.7884,
+   "sog_kn": 0,
+   "cog": 170.1,
+   "heading": 2,
+   "nav_status": 11,
+   "updated": "2026-12-05 18:12:56.760238101 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.16836,
+   "lon": -123.04932,
+   "type_code": 50,
+   "updated": "2026-12-05 18:13:00.584201682 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 18:13:08.317889393 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.08558,
+   "lon": -122.9142,
+   "sog_kn": 2,
+   "cog": 29.6,
+   "heading": 245,
+   "nav_status": 0,
+   "updated": "2026-12-05 18:13:15.531741739 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.5947,
+   "lon": -122.77831,
+   "sog_kn": 0,
+   "cog": 128,
+   "heading": 150,
+   "nav_status": 0,
+   "updated": "2026-12-05 18:13:17.673473908 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09328,
+   "lon": -122.92436,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 303,
+   "nav_status": 3,
+   "updated": "2026-12-05 18:13:19.89003895 +0000 UTC"
+  }
+ ]
 }
