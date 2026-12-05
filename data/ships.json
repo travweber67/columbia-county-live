@@ -1,6 +1,62 @@
 {
- "fetched_at": "2026-12-05T07:55:41Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T08:01:52Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08968,
+   "lon": -122.92899,
+   "sog_kn": 0,
+   "cog": 193.7,
+   "heading": 110,
+   "nav_status": 0,
+   "updated": "2026-12-05 08:02:07.753333609 +0000 UTC"
+  },
+  {
+   "mmsi": 367513120,
+   "name": "CASCADES",
+   "lat": 45.98994,
+   "lon": -122.84091,
+   "sog_kn": 0,
+   "cog": 233.4,
+   "heading": 333,
+   "nav_status": 12,
+   "updated": "2026-12-05 08:02:12.631959489 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.68607,
+   "lon": -122.77198,
+   "sog_kn": 0,
+   "cog": 231.9,
+   "heading": 190,
+   "nav_status": 1,
+   "updated": "2026-12-05 08:02:22.846470346 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20002,
+   "lon": -123.3854,
+   "sog_kn": 0,
+   "cog": 351.2,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-05 08:02:23.8868941 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 327,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-05 08:02:25.490344072 +0000 UTC"
+  }
+ ]
 }
