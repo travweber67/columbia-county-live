@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-12-05T09:21:58Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T09:25:43Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.16943,
+   "lon": -123.21258,
+   "sog_kn": 0,
+   "cog": 138.7,
+   "heading": 60,
+   "nav_status": 1,
+   "updated": "2026-12-05 09:27:19.974401143 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38689,
+   "sog_kn": 0,
+   "cog": 4.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 09:27:19.975386988 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10132,
+   "lon": -122.94398,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-05 09:27:22.845212547 +0000 UTC"
+  },
+  {
+   "mmsi": 374553000,
+   "name": "WHISTLER",
+   "lat": 46.1101,
+   "lon": -122.96343,
+   "sog_kn": 0,
+   "cog": 44.1,
+   "heading": 129,
+   "nav_status": 5,
+   "updated": "2026-12-05 09:27:23.423657261 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 45.81223,
+   "lon": -122.79227,
+   "sog_kn": 8.1,
+   "cog": 350.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 09:27:36.539228505 +0000 UTC"
+  },
+  {
+   "mmsi": 367513120,
+   "name": "CASCADES",
+   "lat": 45.98995,
+   "lon": -122.84091,
+   "type_code": 52,
+   "destination": "US^11MS>?? ???",
+   "updated": "2026-12-05 09:27:59.567618702 +0000 UTC"
+  }
+ ]
 }
