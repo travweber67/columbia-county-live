@@ -1,6 +1,104 @@
 {
- "fetched_at": "2026-12-05T19:55:50Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T19:57:41Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 45.62285,
+   "lon": -122.78882,
+   "sog_kn": 0.2,
+   "cog": 300.8,
+   "heading": 38,
+   "nav_status": 11,
+   "updated": "2026-12-05 19:58:06.606596136 +0000 UTC"
+  },
+  {
+   "mmsi": 338205428,
+   "name": "CLAIRE B",
+   "lat": 45.655,
+   "lon": -122.84328,
+   "sog_kn": 2.6,
+   "cog": 334.1,
+   "heading": 350,
+   "nav_status": 0,
+   "updated": "2026-12-05 19:58:01.992422178 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 119.8,
+   "heading": 119,
+   "nav_status": 15,
+   "updated": "2026-12-05 19:58:02.777810533 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 19:58:12.973098205 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09432,
+   "lon": -122.94046,
+   "sog_kn": 15.8,
+   "cog": 275.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 19:58:06.313836095 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64328,
+   "lon": -122.75281,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 19:58:07.770249994 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.15887,
+   "lon": -123.06997,
+   "sog_kn": 7.6,
+   "cog": 113,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 19:58:07.940031719 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.98619,
+   "lon": -122.83663,
+   "sog_kn": 0,
+   "cog": 269.9,
+   "heading": 332,
+   "nav_status": 12,
+   "updated": "2026-12-05 19:58:23.725509578 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.63438,
+   "lon": -122.70236,
+   "sog_kn": 0.1,
+   "cog": 213.6,
+   "heading": 128,
+   "nav_status": 0,
+   "updated": "2026-12-05 19:58:17.75948245 +0000 UTC"
+  }
+ ]
 }
