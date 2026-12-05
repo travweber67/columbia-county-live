@@ -117,7 +117,7 @@ document.documentElement.setAttribute("data-theme",t);})();
          toggle lives in the drawer too. -->
     <h1 class="hero-title" id="hero-title-today" data-i18n="herotitle">Everything happening in the county, <em>one live look.</em></h1>
     <!-- REDESIGN ITEM 2c (Travis, 2026-11-20): the header card changes
-         with the view. Travel / Outdoors / Events & More swap the Today
+         with the view. Travel / Outdoors / Events & News swap the Today
          headline for the section name + a short local tagline over
          their own photo; the logo button and wordmark up top never
          change. The finder stays on Today AND Travel; the status spots
@@ -154,7 +154,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <nav class="tabbar" id="tabbar" aria-label="Page sections">
   <button class="tab-btn active" type="button" data-view-btn="today" aria-pressed="true"><span class="tab-ico" aria-hidden="true"><img src="img/icons/icon-today.png" alt=""></span><span data-i18n="tabtoday">Today</span></button>
-  <button class="tab-btn" type="button" data-view-btn="more" aria-pressed="false"><span class="tab-ico" aria-hidden="true"><img src="img/icons/icon-events.png" alt=""></span><span data-i18n="tabmore">Events &amp; More</span></button>
+  <button class="tab-btn" type="button" data-view-btn="more" aria-pressed="false"><span class="tab-ico" aria-hidden="true"><img src="img/icons/icon-events.png" alt=""></span><span data-i18n="tabmore">Events &amp; News</span></button>
   <button class="tab-btn" type="button" data-view-btn="travel" aria-pressed="false"><span class="tab-ico" aria-hidden="true"><img src="img/icons/icon-travel.png" alt=""></span><span data-i18n="tabtravel">Travel</span></button>
   <button class="tab-btn" type="button" data-view-btn="outdoors" aria-pressed="false"><span class="tab-ico" aria-hidden="true"><img src="img/icons/icon-outdoors.png" alt=""></span><span data-i18n="taboutdoors">Outdoors</span></button>
 </nav>
@@ -552,7 +552,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 </section>
 
 <!-- REDESIGN ITEM 2j (Travis, 2026-11-20): the end-of-Today signpost
-     pill row (Ferry & roads / Outdoors / Events & More) is REMOVED —
+     pill row (Ferry & roads / Outdoors / Events & News) is REMOVED —
      redundant with the tab bar and the in-page links. The briefing
      card is the last card on Today again. (The signpost click wiring
      in app.js simply finds no buttons now.) -->
@@ -994,7 +994,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 </section>
 
-<section class="view" id="view-more" data-view="more" aria-label="Events and more" hidden>
+<section class="view" id="view-more" data-view="more" aria-label="Events and news" hidden>
 
 <!-- v4: sponsor rails (wide screens, sticky — same system as Today)
      plus ONE sponsor card at the very top of the view, all widths.
@@ -1022,17 +1022,17 @@ document.documentElement.setAttribute("data-theme",t);})();
     <span class="aec-arrow" aria-hidden="true">&rarr;</span>
   </a>
 
-<!-- REDESIGN ITEM 4k(4) (Travis, 2026-11-20 23:02): the Events & More
+<!-- REDESIGN ITEM 4k(4) (Travis, 2026-11-20 23:02): the Events & News
      Section Sponsor spot 1 MOVED up to here, directly under the
      Add-an-event card, and restyled on the Keep It Local demo's
      addstrip — a ribbon on one side, the pitch in the middle, the
      claim button on the other side. Inventory of record:
      SECTION_SPONSORS in app.js (more, spot 1). -->
-<article class="sponsor-strip section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot — Events and More, spot 1 of 4, open">
+<article class="sponsor-strip section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot — Events and News, spot 1 of 4, open">
   <span class="ss-ribbon">Open spot</span>
   <div class="ss-main">
     <h3 data-i18n="fs3h3">Your business here</h3>
-    <p data-i18n="ssmb">One of only four Section Sponsor spots in Events &amp; More — your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $49/mo, month to month, cancel anytime. Includes a Featured directory listing.</p>
+    <p data-i18n="ssmb">One of only four Section Sponsor spots in Events &amp; News — your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $49/mo, month to month, cancel anytime. Includes a Featured directory listing.</p>
   </div>
   <a class="founding-cta ss-btn" href="sponsor.html#section" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
@@ -1125,7 +1125,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     </article>
   </div>
 </section>
-<!-- v95: Section Sponsor (Slot B) — Events & More spot 1 of 4.
+<!-- v95: Section Sponsor (Slot B) — Events & News spot 1 of 4.
      REDESIGN ITEM 4k(4): this spot's invite MOVED up under the
      Add-an-event card as the KIL-style sponsor strip (same
      data-section-sponsor / data-spot attributes; inventory of
@@ -2106,14 +2106,14 @@ document.documentElement.setAttribute("data-theme",t);})();
   </a>
   <p class="sister-credit">Photo: Cape Meares Lighthouse, Tillamook County</p>
 </section>
-<!-- v95: Section Sponsor (Slot B) — Events &amp; More spot 2 of 4, open.
+<!-- v95: Section Sponsor (Slot B) — Events &amp; News spot 2 of 4, open.
      Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
      invite article for a taken cell, founding-panel style. -->
-<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="2" aria-label="Section sponsor spot — Events &amp; More, spot 2 of 4, open">
+<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="2" aria-label="Section sponsor spot — Events &amp; News, spot 2 of 4, open">
   <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-  <p class="cell-eyebrow" data-i18n="ssm2">Section Sponsor &middot; Events &amp; More &middot; Spot 2 of 4 &mdash; Open</p>
+  <p class="cell-eyebrow" data-i18n="ssm2">Section Sponsor &middot; Events &amp; News &middot; Spot 2 of 4 &mdash; Open</p>
   <h3 data-i18n="fs3h3">Your business here</h3>
-  <p data-i18n="ssmb">One of only four Section Sponsor spots in Events &amp; More &mdash; your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $49/mo, month to month, cancel anytime. Includes a Featured directory listing.</p>
+  <p data-i18n="ssmb">One of only four Section Sponsor spots in Events &amp; News &mdash; your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $49/mo, month to month, cancel anytime. Includes a Featured directory listing.</p>
   <a class="founding-cta" href="sponsor.html#section" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
 
@@ -2142,14 +2142,14 @@ document.documentElement.setAttribute("data-theme",t);})();
   <ul class="watch-log" id="watch-log"></ul>
   <p class="card-note small" data-i18n="watchlimits">Honest limits: the watch only runs while this page is open on this device — closing the tab stops it, and a phone may pause a background tab. It's a convenience, never a replacement for the National Weather Service, NOAA Weather Radio, or Columbia County emergency alerts.</p>
 </section>
-<!-- v95: Section Sponsor (Slot B) — Events &amp; More spot 3 of 4, open.
+<!-- v95: Section Sponsor (Slot B) — Events &amp; News spot 3 of 4, open.
      Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
      invite article for a taken cell, founding-panel style. -->
-<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="3" aria-label="Section sponsor spot — Events &amp; More, spot 3 of 4, open">
+<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="3" aria-label="Section sponsor spot — Events &amp; News, spot 3 of 4, open">
   <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-  <p class="cell-eyebrow" data-i18n="ssm3">Section Sponsor &middot; Events &amp; More &middot; Spot 3 of 4 &mdash; Open</p>
+  <p class="cell-eyebrow" data-i18n="ssm3">Section Sponsor &middot; Events &amp; News &middot; Spot 3 of 4 &mdash; Open</p>
   <h3 data-i18n="fs3h3">Your business here</h3>
-  <p data-i18n="ssmb">One of only four Section Sponsor spots in Events &amp; More &mdash; your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $49/mo, month to month, cancel anytime. Includes a Featured directory listing.</p>
+  <p data-i18n="ssmb">One of only four Section Sponsor spots in Events &amp; News &mdash; your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $49/mo, month to month, cancel anytime. Includes a Featured directory listing.</p>
   <a class="founding-cta" href="sponsor.html#section" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
 
@@ -2233,14 +2233,14 @@ document.documentElement.setAttribute("data-theme",t);})();
   </div>
   <p class="card-note small" data-i18n="aboutnote">That button opens a short interest form — your business or organization name, a contact name, your town, and what you&rsquo;re interested in: a founding sponsor spot, listing a business, or something else. We&rsquo;ll write back. Asking costs nothing and commits you to nothing.</p>
 </section>
-<!-- v95: Section Sponsor (Slot B) — Events &amp; More spot 4 of 4, open.
+<!-- v95: Section Sponsor (Slot B) — Events &amp; News spot 4 of 4, open.
      Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
      invite article for a taken cell, founding-panel style. -->
-<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="4" aria-label="Section sponsor spot — Events &amp; More, spot 4 of 4, open">
+<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="4" aria-label="Section sponsor spot — Events &amp; News, spot 4 of 4, open">
   <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-  <p class="cell-eyebrow" data-i18n="ssm4">Section Sponsor &middot; Events &amp; More &middot; Spot 4 of 4 &mdash; Open</p>
+  <p class="cell-eyebrow" data-i18n="ssm4">Section Sponsor &middot; Events &amp; News &middot; Spot 4 of 4 &mdash; Open</p>
   <h3 data-i18n="fs3h3">Your business here</h3>
-  <p data-i18n="ssmb">One of only four Section Sponsor spots in Events &amp; More &mdash; your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $49/mo, month to month, cancel anytime. Includes a Featured directory listing.</p>
+  <p data-i18n="ssmb">One of only four Section Sponsor spots in Events &amp; News &mdash; your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $49/mo, month to month, cancel anytime. Includes a Featured directory listing.</p>
   <a class="founding-cta" href="sponsor.html#section" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
 
@@ -2799,7 +2799,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <a class="drawer-link" href="#air-card" data-i18n="dwair">Air &amp; smoke</a>
     </div>
     <div class="drawer-group">
-      <button class="drawer-view" type="button" data-drawer-view="more"><img src="img/icons/icon-events.png" alt="" aria-hidden="true"><span data-i18n="tabmore">Events &amp; More</span></button>
+      <button class="drawer-view" type="button" data-drawer-view="more"><img src="img/icons/icon-events.png" alt="" aria-hidden="true"><span data-i18n="tabmore">Events &amp; News</span></button>
       <a class="drawer-link" href="#events-card" data-i18n="dwevents">Events</a>
       <a class="drawer-link" href="#featured-local" data-i18n="dwfeatured">Featured local</a>
       <a class="drawer-link" href="#services-card" data-i18n="dwservices">Local businesses</a>
@@ -3087,7 +3087,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=205"></script>
+<script src="app.js?v=206"></script>
 <script src="merch.js?v=3" defer></script>
 <script data-goatcounter="https://columbiacountylive.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
