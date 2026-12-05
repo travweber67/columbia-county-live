@@ -9,11 +9,17 @@
    A story "has the full story" when its summary carries more text than
    the deck shows — multi-paragraph originals expand in place, exactly
    like the News view's See more rows. Gathered stories also keep
-   their outbound "Read at …" link to the publisher. */
+   their outbound "Read at …" link to the publisher.
+   Fix pass (Travis review, Dec 5, 2026): the grid opens collapsed to
+   its first 3 rows behind a section-level See more button, and the
+   site's own originals (source === OWN_SOURCE) wear an Exclusive
+   badge — the marbled cards, desktop arrows and underglow live in
+   style.css. */
 (function () {
   'use strict';
   var TOP_N = 5;
   var OWN_SOURCE = 'Columbia County Live';
+  var OWN_SHORT = 'CCL';
   var track = document.getElementById('tab-news-track');
   var grid = document.getElementById('tab-news-grid');
   if (!track || !grid) return;
@@ -50,6 +56,10 @@
   function srcLine(s) {
     return 'Story from ' + (s.source || '') + ', gathered by the Oregon Civic Newsstand.';
   }
+  function isOwn(s) { return !!s && s.source === OWN_SOURCE; }
+  function badgeHTML() {
+    return '<span class="nwsx-xbadge"><span class="nwsx-xlong">' + esc(OWN_SOURCE) + ' Exclusive</span><span class="nwsx-xshort">' + OWN_SHORT + ' Exclusive</span></span>';
+  }
 
   var stories = [];
   function render() {
@@ -60,9 +70,9 @@
 
     track.innerHTML = top.map(function (s, i) {
       var sp = splitStory(s);
-      return '<article class="nws-card nwsx-topcard" data-top-idx="' + i + '" tabindex="0" role="button" aria-label="Read: ' + esc(s.title) + '">'
+      return '<article class="nws-card nwsx-topcard' + (isOwn(s) ? ' nwsx-exclusive' : '') + '" data-top-idx="' + i + '" tabindex="0" role="button" aria-label="Read: ' + esc(s.title) + '">'
         + (s.img ? '<img class="nws-img" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">' : '')
-        + '<span class="nws-body"><span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
+        + '<span class="nws-body">' + (isOwn(s) ? badgeHTML() : '') + '<span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
         + '<span class="nws-title nwsx-clamp3">' + esc(s.title) + '</span>'
         + (sp.deck ? '<span class="nwsx-sum">' + esc(sp.deck) + '</span>' : '')
         + '</span></article>';
@@ -76,10 +86,12 @@
     grid.innerHTML = rest.map(function (s, i) {
       var sp = splitStory(s);
       var more = hasMore(sp);
-      return '<article class="nwsx-gcard' + (s.img ? '' : ' nwsx-gcard-text') + '" data-gidx="' + i + '">'
+      return '<article class="nwsx-gcard' + (s.img ? '' : ' nwsx-gcard-text') + (isOwn(s) ? ' nwsx-exclusive' : '') + '" data-gidx="' + i + '">'
         + (s.img ? '<div class="nwsx-gmedia"><img class="nwsx-gimg" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
-          + (s.img_credit ? '<p class="news-photo-credit nwsx-gcredit">' + esc(s.img_credit) + '</p>' : '') + '</div>' : '')
+          + (s.img_credit ? '<p class="news-photo-credit nwsx-gcredit">' + esc(s.img_credit) + '</p>' : '')
+          + (isOwn(s) ? badgeHTML() : '') + '</div>' : '')
         + '<div class="nwsx-gbody">'
+        + (isOwn(s) && !s.img ? badgeHTML() : '')
         + '<p class="nwsx-meta">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</p>'
         + '<h4 class="nwsx-gtitle">' + esc(s.title) + '</h4>'
         + (sp.deck ? '<p class="nwsx-deck">' + esc(sp.deck) + '</p>' : '')
@@ -101,6 +113,22 @@
         btn.textContent = openNow ? 'See less' : 'See more';
       });
     });
+
+    /* Section-level collapse (Travis, Dec 5): the grid opens at its
+       first 3 rows (CSS .nwsx-collapsed) so the events below stay a
+       short scroll away; the button reveals the rest in place. */
+    var gridBtn = document.getElementById('tab-news-gridbtn');
+    if (gridBtn) {
+      if (rest.length > 9) {
+        grid.classList.add('nwsx-collapsed');
+        gridBtn.hidden = false;
+        gridBtn.textContent = 'See more';
+        gridBtn.setAttribute('aria-expanded', 'false');
+      } else {
+        grid.classList.remove('nwsx-collapsed');
+        gridBtn.hidden = true;
+      }
+    }
   }
 
   function openReader(s) {
@@ -135,6 +163,13 @@
     if (box) box.hidden = true;
     var sec = document.getElementById('tab-news-card');
     if (sec) sec.scrollIntoView({ block: 'start' });
+  });
+
+  var gridBtnEl = document.getElementById('tab-news-gridbtn');
+  if (gridBtnEl) gridBtnEl.addEventListener('click', function () {
+    var collapsed = grid.classList.toggle('nwsx-collapsed');
+    gridBtnEl.textContent = collapsed ? 'See more' : 'See less';
+    gridBtnEl.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
   });
 
   function load(url) {

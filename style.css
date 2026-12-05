@@ -5791,3 +5791,86 @@ html[data-theme="dark"] body.rd-home .news-row-more{color:#ffa04d}
 }
 .nwsx-readlink{font-weight:700;color:#b95e06;font-size:.85rem;text-decoration:none}
 .nwsx-readlink:hover{text-decoration:underline}
+
+/* ---- LIVE FIX PASS (Travis review, Dec 5, 2026; ccl-v205): Local
+   News section, Events & News tab. Four fixes: (1) on desktop the
+   top-stories arrows become the same always-visible round buttons
+   the phones have, set inside the rail — the v144 gutter glyphs sat
+   at -54px outside it and were clipped by the section card, so a
+   desktop visitor saw no arrows at all; (2) the More local news
+   grid opens at 3 rows with a See more button for the rest, so the
+   events below stay a short scroll away; (3) the section is no
+   longer one giant card — its surface and its whole-section hover
+   lift are gone, the story cards float on the page background and
+   each one carries the marbled paint itself (the .add-event-card /
+   .news-entry-card treatment); (4) the site's own originals wear an
+   Exclusive badge (the founding dir-badge family) and a soft
+   orange underglow. Scoped to #tab-news-card throughout: the Today
+   scrollers and the News view keep the house rules. ---- */
+/* (3) no slab, no section lift */
+#tab-news-card{
+  background:transparent;border:none;box-shadow:none;
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+  overflow:visible;transition:none;
+}
+#tab-news-card:hover{transform:none;box-shadow:none}
+/* (3) every story card wears the marble itself */
+#tab-news-card .nws-card,
+#tab-news-card .nwsx-gcard{
+  background:linear-gradient(rgba(255,252,246,.45),rgba(255,252,246,.45)),url("img/founding-paint.jpg") center/cover no-repeat;
+  color:#2c2418;border:1px solid rgba(232,93,4,.5);
+}
+#tab-news-card .nws-when,
+#tab-news-card .nwsx-meta{color:#8a4400}
+#tab-news-card .nwsx-topcard .nwsx-sum,
+#tab-news-card .nwsx-gcard .news-photo-credit,
+#tab-news-card .nwsx-gcard .news-story-credit{color:#5d5342}
+/* (1) desktop arrows: round, inside the rail, always visible */
+@media (min-width:900px){
+  #tab-news-card .sc-arrow.sc-edge{
+    width:40px;height:40px;border-radius:50%;font-size:1.35rem;
+    display:flex;align-items:center;justify-content:center;
+    background:rgba(255,255,255,.94);border:1px solid rgba(232,93,4,.55);
+    box-shadow:0 4px 12px rgba(35,30,22,.18);text-shadow:none;color:#b95e06;
+  }
+  #tab-news-card .sc-edge-prev{left:6px}
+  #tab-news-card .sc-edge-next{right:6px}
+  #tab-news-card .sc-arrow.sc-edge:hover{background:#fff;color:#e85d04}
+  html[data-theme="dark"] #tab-news-card .sc-arrow.sc-edge{
+    background:rgba(38,30,24,.95);color:#f0a35e;
+  }
+}
+/* (2) grid collapse: first 3 rows at every width, then the button */
+.nwsx-grid.nwsx-collapsed>.nwsx-gcard:nth-child(n+4){display:none}
+@media (min-width:720px){
+  .nwsx-grid.nwsx-collapsed>.nwsx-gcard:nth-child(n+4){display:flex}
+  .nwsx-grid.nwsx-collapsed>.nwsx-gcard:nth-child(n+7){display:none}
+}
+@media (min-width:1150px){
+  .nwsx-grid.nwsx-collapsed>.nwsx-gcard:nth-child(n+7){display:flex}
+  .nwsx-grid.nwsx-collapsed>.nwsx-gcard:nth-child(n+10){display:none}
+}
+.nwsx-gridbtn{
+  display:block;margin:16px auto 2px;font:inherit;font-weight:800;color:#b95e06;cursor:pointer;
+  background:linear-gradient(rgba(255,252,246,.45),rgba(255,252,246,.45)),url("img/founding-paint.jpg") center/cover no-repeat;
+  border:1px solid #e85d04;border-radius:999px;padding:9px 22px;
+}
+.nwsx-gridbtn[hidden]{display:none}
+/* (4) Exclusive badge + orange underglow for our own originals */
+.nwsx-xbadge{
+  display:inline-block;padding:2px 8px;border-radius:999px;
+  background:linear-gradient(135deg,#ffd9a8,#ffb066);color:#42250a;
+  font-size:.62rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  white-space:nowrap;box-shadow:0 2px 6px rgba(35,30,22,.25);
+}
+.nwsx-gmedia{position:relative}
+.nwsx-gmedia .nwsx-xbadge{position:absolute;top:8px;left:8px;z-index:3}
+.nwsx-xshort{display:none}
+@media (max-width:560px){
+  .nwsx-xlong{display:none}
+  .nwsx-xshort{display:inline}
+}
+#tab-news-card .nws-card.nwsx-exclusive,
+#tab-news-card .nwsx-gcard.nwsx-exclusive{
+  box-shadow:0 6px 16px rgba(23,32,27,.12),0 20px 42px -6px rgba(255,122,26,.55),0 6px 18px rgba(232,93,4,.28);
+}
