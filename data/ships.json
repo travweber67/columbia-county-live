@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-05T11:22:07Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T11:25:43Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 11:26:59.416092463 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58418,
+   "lon": -122.76613,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-05 11:26:54.807644196 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.63938,
+   "lon": -122.77805,
+   "sog_kn": 0,
+   "cog": 264.2,
+   "heading": 138,
+   "nav_status": 12,
+   "updated": "2026-12-05 11:26:55.490201073 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61204,
+   "lon": -122.64599,
+   "sog_kn": 0,
+   "cog": 133.7,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-05 11:26:55.58797038 +0000 UTC"
+  }
+ ]
 }
