@@ -1,58 +1,69 @@
 {
- "fetched_at": "2026-12-05T21:22:47Z",
+ "fetched_at": "2026-12-05T21:25:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19957,
+   "lon": -123.38515,
+   "sog_kn": 0,
+   "cog": 117.3,
+   "heading": 147,
+   "nav_status": 5,
+   "updated": "2026-12-05 21:26:55.047596793 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.10982,
+   "lon": -122.96351,
+   "sog_kn": 0.2,
+   "cog": 347.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 21:27:00.626013826 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.3869,
+   "lat": 46.20109,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-05 21:23:22.785770974 +0000 UTC"
+   "updated": "2026-12-05 21:27:09.550204204 +0000 UTC"
   },
   {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15706,
-   "lon": -123.40233,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 133,
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 45.64296,
+   "lon": -122.77151,
+   "type_code": 70,
+   "destination": "CNTXG=>USPDX",
+   "updated": "2026-12-05 21:27:10.62125921 +0000 UTC"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.79297,
+   "lon": -122.84326,
+   "sog_kn": 0.2,
+   "cog": 194.5,
+   "heading": 52,
+   "nav_status": 3,
+   "updated": "2026-12-05 21:27:13.559553761 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.1349,
+   "lon": -123.01488,
+   "sog_kn": 5.8,
+   "cog": 296.8,
+   "heading": 296,
    "nav_status": 0,
-   "updated": "2026-12-05 21:23:08.99886535 +0000 UTC"
-  },
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.57897,
-   "lon": -122.75179,
-   "sog_kn": 9.2,
-   "cog": 123.3,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-05 21:23:25.881262552 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.08863,
-   "lon": -122.91771,
-   "type_code": 52,
-   "destination": "US^03F8>02T9",
-   "updated": "2026-12-05 21:23:26.837774053 +0000 UTC"
-  },
-  {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19952,
-   "lon": -123.38505,
-   "sog_kn": 0,
-   "cog": 263,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-05 21:23:31.610698774 +0000 UTC"
+   "updated": "2026-12-05 21:27:15.535856058 +0000 UTC"
   }
  ]
 }
