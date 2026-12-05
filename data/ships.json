@@ -1,6 +1,69 @@
 {
- "fetched_at": "2026-12-05T04:06:37Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T04:11:38Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.64083,
+   "lon": -122.72887,
+   "sog_kn": 7.8,
+   "cog": 293.8,
+   "heading": 292,
+   "nav_status": 0,
+   "updated": "2026-12-05 04:12:00.279753114 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-05 04:12:04.744763732 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.0939,
+   "lon": -122.92251,
+   "sog_kn": 0.2,
+   "cog": 98.5,
+   "heading": 257,
+   "nav_status": 0,
+   "updated": "2026-12-05 04:12:07.10041399 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.63305,
+   "lon": -122.71294,
+   "sog_kn": 0,
+   "cog": 293.6,
+   "heading": 293,
+   "nav_status": 12,
+   "updated": "2026-12-05 04:12:11.380572387 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10095,
+   "lon": -122.9431,
+   "type_code": 52,
+   "destination": "US^02SX>02A3",
+   "updated": "2026-12-05 04:12:15.343873256 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.79712,
+   "lon": -122.78692,
+   "sog_kn": 5.5,
+   "cog": 163.2,
+   "heading": 157,
+   "nav_status": 5,
+   "updated": "2026-12-05 04:12:22.129009956 +0000 UTC"
+  }
+ ]
 }
