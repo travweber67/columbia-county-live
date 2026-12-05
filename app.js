@@ -7201,7 +7201,7 @@ const LANG_ES = {
   ssm4: 'Patrocinador de sección · Eventos y noticias · Lugar 4 de 4 — Disponible',
   sstb: 'Uno de solo cuatro lugares de Patrocinador de Sección en Viajes — tu nombre y logo entre el mapa, el puente y el ferri que todos revisan antes de manejar. $49/mes, mes a mes, cancela cuando quieras. Incluye un anuncio destacado en el directorio.',
   ssob: 'Uno de solo cuatro lugares de Patrocinador de Sección en Aire Libre — tu nombre y logo entre el clima, los ríos y la pesca que todos revisan antes de salir. $49/mes, mes a mes, cancela cuando quieras. Incluye un anuncio destacado en el directorio.',
-  ssmb: 'Uno de solo cuatro lugares de Patrocinador de Sección en Eventos y Más — tu nombre y logo entre los eventos, el directorio y el fin de semana que todos revisan antes de hacer planes. $49/mes, mes a mes, cancela cuando quieras. Incluye un anuncio destacado en el directorio.',
+  ssmb: 'Uno de solo cuatro lugares de Patrocinador de Sección en Eventos y noticias — tu nombre y logo entre los eventos, el directorio y el fin de semana que todos revisan antes de hacer planes. $49/mes, mes a mes, cancela cuando quieras. Incluye un anuncio destacado en el directorio.',
   driveh2: 'Tu viaje — ¿cuánto dura el manejo?',
   drivefrom: 'Desde',
   driveto: 'Hasta',
@@ -9833,7 +9833,7 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
     { en: 'Presented by Oregon Trail Lanes · Founding Sponsor · $49/mo',
       es: 'Presentado por Oregon Trail Lanes · Patrocinador Fundador · $49/mes' },
     { en: 'These photographs come from the county itself — share yours from the Events & News tab',
-      es: 'Estas fotografías vienen del propio condado — comparte la tuya desde la pestaña Eventos y Más' },
+      es: 'Estas fotografías vienen del propio condado — comparte la tuya desde la pestaña Eventos y noticias' },
     null /* a beat of nothing — the quiet line rests every third photo */
   ];
   /* v6: the quiet line is a rotation marched by the PHOTOS, not a
@@ -10107,7 +10107,7 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
       wrap.innerHTML = '<div class="saver-answer saver-answer-none"><div class="saver-answer-val">'
         + (langCur === 'es' ? 'Sin respuestas fijadas' : 'No answers pinned') + '</div>'
         + '<div class="saver-answer-sub">'
-        + (langCur === 'es' ? 'Fija las tuyas desde la pestaña Eventos y Más' : 'Pin yours from the Events &amp; More tab') + '</div></div>';
+        + (langCur === 'es' ? 'Fija las tuyas desde la pestaña Eventos y noticias' : 'Pin yours from the Events &amp; News tab') + '</div></div>';
       return;
     }
     var sig = shown.map(function (a) { return a.id; }).join(',') + '|' + langCur;
