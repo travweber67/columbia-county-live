@@ -3256,14 +3256,19 @@ function cevCard(ev, today) {
     + '" data-evkey="' + esc(evcalKeyOf(ev)) + '">';
   h += '<div class="cev-badge" aria-hidden="true"><span class="cev-mon">' + CEV_MON3[p.m - 1] + '</span>'
     + '<span class="cev-daynum">' + p.d + '</span><span class="cev-dow">' + CEV_DOW3[dow] + '</span></div>';
-  h += '<div class="cev-main">';
+  h += '<div class="cev-main' + (ev.img ? ' cev-hasmedia' : '') + '">';
+  h += '<div class="cev-text">';
   h += '<h3 class="cev-title">' + esc(ev.title) + '</h3>';
   h += '<p class="cev-when">' + esc(cevLongDate(ev.date)) + (ev.time ? ' · ' + esc(ev.time) : '')
     + (ev.date === today ? ' <span class="event-today-badge">Today</span>' : '') + '</p>';
   if (ev.location) h += '<p class="cev-place">' + esc(ev.location) + '</p>';
   if (ev.note && ev.community) h += '<p class="cev-note">' + esc(ev.note) + '</p>';
-  if (ev.img) h += '<img class="cev-photo" src="' + esc(ev.img) + '" alt="' + esc(ev.title) + '" loading="lazy" decoding="async">';
-  if (ev.img && ev.img_credit) h += '<p class="cev-photo-credit">' + esc(ev.img_credit) + '</p>';
+  h += '</div>';
+  if (ev.img) {
+    h += '<figure class="cev-media"><img class="cev-photo" src="' + esc(ev.img) + '" alt="' + esc(ev.title) + '" loading="lazy" decoding="async">';
+    if (ev.img_credit) h += '<figcaption class="cev-photo-credit">' + esc(ev.img_credit) + '</figcaption>';
+    h += '</figure>';
+  }
   h += '<div class="cev-actions">';
   if (!evcalIsCancelled(ev)) {
     h += '<button type="button" class="evcal-btn" data-evcal="' + esc(evcalKeyOf(ev))
@@ -3294,6 +3299,33 @@ function cevCard(ev, today) {
     h += '</div>';
   }
   h += '</div></article>';
+  return h;
+}
+/* CALENDAR COMPACT (Travis, 2026-12-05): the coming-up list is emitted
+   as DAY GROUPS - on desktop the groups flow two-across so a fortnight
+   of days takes about half the scrolling, each day wearing its own
+   date header; on phone the groups stack in one column and the headers
+   hide (every card already carries its date badge), so the phone list
+   renders exactly as before. A picked day gets no header of its own -
+   the list head above already names it. */
+function cevDayGroups(list, today, singleDay) {
+  const groups = [];
+  let cur = null;
+  list.forEach(ev => {
+    if (!cur || cur.date !== ev.date) { cur = { date: ev.date, evs: [] }; groups.push(cur); }
+    cur.evs.push(ev);
+  });
+  let h = '<div class="cev-days' + (groups.length === 1 ? ' cev-days-one' : '') + '">';
+  groups.forEach(g => {
+    h += '<section class="cev-day" data-date="' + esc(g.date) + '">';
+    if (!singleDay) {
+      h += '<h4 class="cev-day-h">' + esc(cevLongDate(g.date))
+        + (g.date === today ? ' <span class="event-today-badge">Today</span>' : '') + '</h4>';
+    }
+    h += g.evs.map(ev => cevCard(ev, today)).join('');
+    h += '</section>';
+  });
+  h += '</div>';
   return h;
 }
 function cevMiniMonth(baseList) {
@@ -3394,7 +3426,7 @@ function renderEvents() {
       ? '<h3 class="cev-list-h">' + esc(cevLongDate(cevDay)) + '</h3>'
         + '<button type="button" class="cev-reset" data-cev-reset="1">‹ Coming up</button>'
       : '<h3 class="cev-list-h">What&rsquo;s coming up</h3>') + '</div>';
-    if (visible.length) html += visible.map(ev => cevCard(ev, today)).join('');
+    if (visible.length) html += cevDayGroups(visible, today, !!cevDay);
     else html += '<p class="cev-none">Nothing listed for that day yet.</p>';
     if (!cevDay && list.length > CEV_FIRST) {
       html += '<div class="cev-more-wrap"><button type="button" class="cev-more" data-cev-more="1" aria-expanded="'
