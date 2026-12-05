@@ -1,6 +1,80 @@
 {
- "fetched_at": "2026-12-05T07:25:40Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T07:31:50Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10134,
+   "lon": -122.94396,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-05 07:32:12.690117447 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09437,
+   "lon": -122.92871,
+   "sog_kn": 28.2,
+   "cog": 297.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 07:32:16.336576869 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 298.7,
+   "heading": 136,
+   "nav_status": 15,
+   "updated": "2026-12-05 07:32:17.981903689 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 46.14393,
+   "lon": -123.29996,
+   "sog_kn": 10.3,
+   "cog": 82,
+   "heading": 78,
+   "nav_status": 12,
+   "updated": "2026-12-05 07:32:18.309181166 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.16979,
+   "lon": -123.2128,
+   "type_code": 70,
+   "destination": "PORTLAND,USA",
+   "updated": "2026-12-05 07:32:18.401305592 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.2,
+   "lon": -123.3854,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-12-05 07:32:33.996920532 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09381,
+   "lon": -122.92266,
+   "sog_kn": 0,
+   "cog": 319.6,
+   "heading": 220,
+   "nav_status": 0,
+   "updated": "2026-12-05 07:32:34.630243306 +0000 UTC"
+  }
+ ]
 }
