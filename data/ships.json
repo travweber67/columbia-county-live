@@ -1,51 +1,69 @@
 {
- "fetched_at": "2026-12-05T02:41:32Z",
+ "fetched_at": "2026-12-05T02:46:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 45.99039,
-   "lon": -122.84086,
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 46.17718,
+   "lon": -123.11226,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-05 02:46:51.198943188 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.0907,
+   "lon": -122.93205,
    "sog_kn": 0,
-   "cog": 291.4,
-   "heading": 151,
+   "cog": 256.6,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-05 02:46:56.760976438 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.10063,
+   "lon": -122.91775,
+   "sog_kn": 5.2,
+   "cog": 238.3,
+   "heading": 235,
    "nav_status": 0,
-   "updated": "2026-12-05 02:41:56.036716219 +0000 UTC"
+   "updated": "2026-12-05 02:47:09.474780694 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58079,
+   "lon": -122.76007,
+   "type_code": 31,
+   "destination": "PTSI PDX",
+   "updated": "2026-12-05 02:47:14.155925616 +0000 UTC"
+  },
+  {
+   "mmsi": 368380350,
+   "name": "TAYA T",
+   "lat": 45.61278,
+   "lon": -122.64687,
+   "sog_kn": 0,
+   "cog": 10.7,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-05 02:47:15.264292046 +0000 UTC"
   },
   {
    "mmsi": 367598950,
    "name": "LINCOLN",
-   "lat": 45.62799,
-   "lon": -122.69991,
-   "sog_kn": 0,
-   "cog": 173.1,
-   "heading": 121,
+   "lat": 45.62747,
+   "lon": -122.69879,
+   "sog_kn": 0.1,
+   "cog": 267.9,
+   "heading": 301,
    "nav_status": 0,
-   "updated": "2026-12-05 02:41:57.315830652 +0000 UTC"
-  },
-  {
-   "mmsi": 367707180,
-   "name": "DISPATCHER",
-   "lat": 45.61115,
-   "lon": -122.78091,
-   "sog_kn": 1.2,
-   "cog": 274.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-05 02:41:58.168613838 +0000 UTC"
-  },
-  {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 45.60271,
-   "lon": -122.62796,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-05 02:41:58.336203129 +0000 UTC"
+   "updated": "2026-12-05 02:47:17.407921017 +0000 UTC"
   }
  ]
 }
