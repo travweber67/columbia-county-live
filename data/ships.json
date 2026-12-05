@@ -1,6 +1,126 @@
 {
- "fetched_at": "2026-12-05T00:55:34Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T01:01:25Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20109,
+   "lon": -123.38689,
+   "sog_kn": 0,
+   "cog": 13.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 01:01:50.249911038 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.0938,
+   "lon": -122.9227,
+   "sog_kn": 0.5,
+   "cog": 257.3,
+   "heading": 72,
+   "nav_status": 0,
+   "updated": "2026-12-05 01:01:41.136271602 +0000 UTC"
+  },
+  {
+   "mmsi": 563338800,
+   "name": "ISHIZUCHI STAR",
+   "lat": 45.64377,
+   "lon": -122.74089,
+   "sog_kn": 0,
+   "cog": 79.7,
+   "heading": 112,
+   "nav_status": 1,
+   "updated": "2026-12-05 01:01:42.43903348 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58084,
+   "lon": -122.75973,
+   "type_code": 57,
+   "destination": "US^0UJV>0ZBM",
+   "updated": "2026-12-05 01:01:44.078304957 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64725,
+   "lon": -122.73983,
+   "sog_kn": 0,
+   "cog": 190.8,
+   "heading": 16,
+   "nav_status": 5,
+   "updated": "2026-12-05 01:01:47.290350083 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61292,
+   "sog_kn": 0,
+   "cog": 120.6,
+   "heading": 120,
+   "nav_status": 15,
+   "updated": "2026-12-05 01:01:52.325535781 +0000 UTC"
+  },
+  {
+   "mmsi": 368380350,
+   "name": "TAYA T",
+   "lat": 45.64857,
+   "lon": -122.74877,
+   "sog_kn": 8,
+   "cog": 305.3,
+   "heading": 308,
+   "nav_status": 0,
+   "updated": "2026-12-05 01:01:54.366000331 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.59434,
+   "lon": -122.77545,
+   "sog_kn": 4.2,
+   "cog": 343.4,
+   "heading": 338,
+   "nav_status": 12,
+   "updated": "2026-12-05 01:01:54.789771587 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63237,
+   "lon": -122.7065,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-05 01:01:54.972190061 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.58714,
+   "lon": -122.76762,
+   "sog_kn": 0,
+   "cog": 15.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-05 01:02:03.238400586 +0000 UTC"
+  },
+  {
+   "mmsi": 373079000,
+   "name": "PAN TOPAZ",
+   "lat": 46.13883,
+   "lon": -123.02033,
+   "sog_kn": 12.2,
+   "cog": 296,
+   "heading": 297,
+   "nav_status": 0,
+   "updated": "2026-12-05 01:02:05.154115656 +0000 UTC"
+  }
+ ]
 }
