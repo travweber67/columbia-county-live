@@ -1,6 +1,104 @@
 {
- "fetched_at": "2026-12-06T22:56:11Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T22:59:42Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19999,
+   "lon": -123.38541,
+   "sog_kn": 0,
+   "cog": 172.3,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-06 22:59:34.145646485 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64709,
+   "lon": -122.73959,
+   "sog_kn": 0,
+   "cog": 296,
+   "heading": 296,
+   "nav_status": 12,
+   "updated": "2026-12-06 22:59:44.793854943 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64333,
+   "lon": -122.75283,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 22:59:47.187198327 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08443,
+   "lon": -122.90859,
+   "sog_kn": 8.9,
+   "cog": 128.1,
+   "heading": 130,
+   "nav_status": 0,
+   "updated": "2026-12-06 22:59:52.227291381 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09355,
+   "lon": -122.92516,
+   "sog_kn": 0,
+   "cog": 156,
+   "heading": 116,
+   "nav_status": 0,
+   "updated": "2026-12-06 23:00:00.70794074 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58731,
+   "lon": -122.77012,
+   "sog_kn": 0,
+   "cog": 334,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 23:00:02.45727804 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-06 23:00:06.813649089 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-06 23:00:10.906694181 +0000 UTC"
+  },
+  {
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 45.64377,
+   "lon": -122.74103,
+   "sog_kn": 0,
+   "cog": 241.7,
+   "heading": 115,
+   "nav_status": 1,
+   "updated": "2026-12-06 23:00:12.442498498 +0000 UTC"
+  }
+ ]
 }
