@@ -1,38 +1,85 @@
 {
- "fetched_at": "2026-12-06T08:03:33Z",
+ "fetched_at": "2026-12-06T08:08:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 338725000,
-   "name": "CAPE HATTERAS",
-   "lat": 45.6769,
-   "lon": -122.77053,
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63238,
+   "lon": -122.70644,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-06 08:08:59.572911732 +0000 UTC"
+  },
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.65823,
+   "lon": -122.75759,
    "sog_kn": 0,
-   "cog": 273.6,
-   "heading": 168,
-   "nav_status": 1,
-   "updated": "2026-12-06 08:03:47.187496791 +0000 UTC"
+   "cog": 297.9,
+   "heading": 149,
+   "nav_status": 12,
+   "updated": "2026-12-06 08:09:00.763570894 +0000 UTC"
+  },
+  {
+   "mmsi": 367513120,
+   "name": "CASCADES",
+   "lat": 45.99092,
+   "lon": -122.84118,
+   "sog_kn": 0,
+   "cog": 191.7,
+   "heading": 155,
+   "nav_status": 12,
+   "updated": "2026-12-06 08:09:03.152679364 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.581,
+   "lon": -122.75972,
+   "sog_kn": 0,
+   "cog": 251.6,
+   "heading": 213,
+   "nav_status": 12,
+   "updated": "2026-12-06 08:09:05.374131448 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.10546,
+   "lon": -122.95516,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-06 08:09:07.944299505 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38688,
+   "lat": 46.20116,
+   "lon": -123.38689,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-06 08:04:05.594125207 +0000 UTC"
+   "updated": "2026-12-06 08:09:08.191474767 +0000 UTC"
   },
   {
-   "mmsi": 352001183,
-   "name": "PAN MAJESTY",
-   "lat": 45.64279,
-   "lon": -122.77176,
-   "sog_kn": 0.1,
-   "cog": 4.7,
-   "heading": 229,
-   "nav_status": 5,
-   "updated": "2026-12-06 08:04:04.65760954 +0000 UTC"
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59408,
+   "lon": -122.77212,
+   "type_code": 70,
+   "destination": "NOT AVAILABLE",
+   "updated": "2026-12-06 08:09:08.940108582 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.26735,
+   "lon": -123.45748,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-06 08:09:11.341818991 +0000 UTC"
   }
  ]
 }
