@@ -1,47 +1,6 @@
 {
- "fetched_at": "2026-12-06T20:49:32Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367513120,
-   "name": "CASCADES",
-   "lat": 45.64375,
-   "lon": -122.74525,
-   "type_code": 57,
-   "destination": "US^11MS>02MR",
-   "updated": "2026-12-06 20:49:23.996891588 +0000 UTC"
-  },
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.90043,
-   "lon": -122.80668,
-   "sog_kn": 9.6,
-   "cog": 170.3,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-06 20:49:45.925560174 +0000 UTC"
-  },
-  {
-   "mmsi": 368171270,
-   "name": "DR. RAY",
-   "lat": 45.58132,
-   "lon": -122.76064,
-   "sog_kn": 0,
-   "cog": 225.9,
-   "heading": 124,
-   "nav_status": 12,
-   "updated": "2026-12-06 20:49:56.764651453 +0000 UTC"
-  },
-  {
-   "mmsi": 352003736,
-   "name": "NORD HOUSTON",
-   "lat": 45.68439,
-   "lon": -122.77028,
-   "type_code": 70,
-   "destination": "SV AQJ>US PDX",
-   "updated": "2026-12-06 20:49:59.746210898 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-06T20:54:33Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
