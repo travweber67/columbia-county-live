@@ -1,82 +1,124 @@
 {
- "fetched_at": "2026-12-06T23:14:43Z",
+ "fetched_at": "2026-12-06T23:19:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63235,
+   "lon": -122.70648,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-06 23:19:55.334393878 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38691,
+   "lat": 46.20116,
+   "lon": -123.38688,
+   "sog_kn": 0,
+   "cog": 4.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 23:20:09.33638601 +0000 UTC",
    "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-06 23:15:10.544392456 +0000 UTC"
+   "destination": "SEATTLE WA"
   },
   {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.6111,
-   "lon": -122.6129,
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.68522,
+   "lon": -122.77021,
+   "type_code": 70,
+   "destination": "SV AQJ>US PDX",
+   "updated": "2026-12-06 23:19:58.921475331 +0000 UTC"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.7939,
+   "lon": -122.84305,
+   "sog_kn": 5.5,
+   "cog": 235.8,
+   "heading": 234,
+   "nav_status": 3,
+   "updated": "2026-12-06 23:20:02.824202254 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.64352,
+   "lon": -122.75245,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-06 23:20:06.441112621 +0000 UTC"
+  },
+  {
+   "mmsi": 372148000,
+   "name": "LONDON HIGHWAY",
+   "lat": 45.63486,
+   "lon": -122.78742,
+   "sog_kn": 7.2,
+   "cog": 34.5,
+   "heading": 36,
+   "nav_status": 0,
+   "updated": "2026-12-06 23:20:07.714858954 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58731,
+   "lon": -122.77045,
    "sog_kn": 0,
-   "cog": 299.7,
-   "heading": 119,
-   "nav_status": 15,
-   "updated": "2026-12-06 23:15:02.761604317 +0000 UTC"
+   "cog": 208.6,
+   "heading": 140,
+   "nav_status": 5,
+   "updated": "2026-12-06 23:20:11.219417435 +0000 UTC"
   },
   {
    "mmsi": 367669550,
    "name": "ALASKA CHALLENGER",
-   "lat": 46.1772,
-   "lon": -123.35745,
+   "lat": 46.17719,
+   "lon": -123.35744,
    "sog_kn": 0,
-   "cog": 266.6,
-   "heading": 134,
+   "cog": 261.4,
+   "heading": 133,
    "nav_status": 15,
-   "updated": "2026-12-06 23:15:06.707481847 +0000 UTC"
+   "updated": "2026-12-06 23:20:16.806057204 +0000 UTC"
   },
   {
-   "mmsi": 367327440,
-   "name": "KATHRYN B.",
-   "lat": 45.79853,
-   "lon": -122.78497,
-   "sog_kn": 5.7,
-   "cog": 158.5,
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64343,
+   "lon": -122.75284,
+   "sog_kn": 0,
+   "cog": 293.5,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-06 23:20:17.62161357 +0000 UTC"
+  },
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.09372,
+   "lon": -122.92496,
+   "sog_kn": 0,
+   "cog": 106.8,
+   "heading": 114,
+   "nav_status": 5,
+   "updated": "2026-12-06 23:20:25.723671003 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64333,
+   "lon": -122.75278,
+   "sog_kn": 0.1,
+   "cog": 176.2,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-06 23:15:07.93732709 +0000 UTC"
-  },
-  {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.9908,
-   "lon": -122.84154,
-   "sog_kn": 0,
-   "cog": 250.6,
-   "heading": 152,
-   "nav_status": 12,
-   "updated": "2026-12-06 23:15:15.516302501 +0000 UTC"
-  },
-  {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 46.04704,
-   "lon": -122.88337,
-   "sog_kn": 0.9,
-   "cog": 164.9,
-   "heading": 168,
-   "nav_status": 0,
-   "updated": "2026-12-06 23:15:16.125306497 +0000 UTC"
-  },
-  {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 45.58079,
-   "lon": -122.76008,
-   "sog_kn": 0,
-   "cog": 19.7,
-   "heading": 125,
-   "nav_status": 5,
-   "updated": "2026-12-06 23:15:26.794801096 +0000 UTC"
+   "updated": "2026-12-06 23:20:27.254685543 +0000 UTC"
   }
  ]
 }
