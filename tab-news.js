@@ -265,6 +265,23 @@
     }
   }
 
+  function docFigHtml(d) {
+    if (!d || !d.img) return '';
+    return '<figure class="news-doc-fig"><a href="' + esc(d.img) + '" target="_blank" rel="noopener">'
+      + '<img src="' + esc(d.img) + '" alt="' + esc(d.alt || '') + '" loading="lazy" decoding="async"></a>'
+      + '<figcaption>' + (d.caption ? '<span class="news-doc-cap">' + esc(d.caption) + '</span>' : '')
+      + (d.source ? '<span class="news-doc-src">' + esc(d.source) + ' Tap the image to see it full size.</span>' : '')
+      + '</figcaption></figure>';
+  }
+  function storyBodyHtml(s, paras) {
+    var docs = (s && s.docs) || [];
+    return paras.map(function (p) {
+      var h = '<p class="news-story-summary">' + esc(p) + '</p>';
+      docs.forEach(function (d) { if (d.after && p.indexOf(d.after) !== -1) h += docFigHtml(d); });
+      return h;
+    }).join('');
+  }
+
   function openReader(s) {
     if (!s) return;
     var box = document.getElementById('tab-news-reader');
@@ -276,8 +293,7 @@
       whenLabel(s.date) + (s.source ? ' · ' + s.source : '') + (s.byline ? ' · ' + s.byline : '');
     var sp = splitStory(s);
     var all = [sp.deck].concat(sp.rest).filter(Boolean);
-    document.getElementById('tab-news-reader-body').innerHTML =
-      all.map(function (p) { return '<p class="news-story-summary">' + esc(p) + '</p>'; }).join('');
+    document.getElementById('tab-news-reader-body').innerHTML = storyBodyHtml(s, all);
     var credit = document.getElementById('tab-news-reader-credit');
     credit.textContent = s.img_credit || '';
     credit.style.display = s.img_credit ? '' : 'none';
@@ -325,12 +341,14 @@
   Promise.all([load('data/news.json'), load('data/news-extra.json')]).then(function (res) {
     var seen = {};
     var slugMap = {};
+    var docsMap = {};
     var merged = [];
     [res[0], res[1]].forEach(function (d) {
       ((d && d.stories) || []).forEach(function (s) {
         var key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
         if (!key) return;
         if (s.slug) slugMap[key] = s.slug;
+        if (s.docs) docsMap[key] = s.docs;
         if (seen[key]) {
           var prev = merged[seen[key]];
           if ((s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
@@ -343,6 +361,7 @@
     merged.forEach(function (s) {
       var key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
       if (!s.slug && slugMap[key]) s.slug = slugMap[key];
+      if (!s.docs && docsMap[key]) s.docs = docsMap[key];
       if (!s.slug) s.slug = slugify(s.title);
     });
     merged.sort(function (a, b) {

@@ -54,7 +54,7 @@ def norm_key(title):
 
 def _richness(s):
     return sum(1 for k in ('slug', 'byline', 'dek', 'featured',
-                           'img_credit', 'img', 'url') if s.get(k))
+                           'img_credit', 'img', 'url', 'docs') if s.get(k))
 
 
 def load_stories(data_dir):
@@ -101,7 +101,7 @@ def load_stories(data_dir):
         twin = twins.get(key)
         if twin is not None and twin is not s:
             for field in ('byline', 'dek', 'featured',
-                          'img_credit', 'img_origin'):
+                          'img_credit', 'img_origin', 'docs'):
                 if not s.get(field) and twin.get(field):
                     s[field] = twin[field]
     merged.sort(key=lambda s: (s.get('date') or '',
@@ -288,6 +288,12 @@ h1{font-family:var(--display);font-weight:700;font-size:2.3rem;line-height:1.14;
 figure.hero{margin:20px 0 8px}
 figure.hero img{width:100%;height:auto;display:block;border-radius:16px;box-shadow:var(--shadow)}
 figure.hero figcaption{font-size:.8rem;color:var(--muted);margin-top:7px;line-height:1.45}
+figure.docfig{margin:20px 0 24px;padding:10px;background:#fff;
+  border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow)}
+figure.docfig img{width:100%;height:auto;display:block;border-radius:8px}
+figure.docfig figcaption{font-size:.86rem;line-height:1.5;color:var(--muted);margin-top:9px}
+figure.docfig .doccap{font-weight:600;color:var(--text)}
+figure.docfig .docsrc{display:block;margin-top:3px;font-size:.78rem}
 .body{margin-top:14px}
 .body p{font-size:1.07rem;line-height:1.68;margin:0 0 1.15em}
 .body p:first-of-type{margin-top:6px}
@@ -443,6 +449,28 @@ def related_cards(s, stories, cfg, today):
             % (esc(cfg['site_name']), ''.join(cards)))
 
 
+def docfig_html(d, base):
+    """One documentary-evidence figure (Dec 5, 2026): a genuine document
+    crop from the story record's `docs` list — {img, after, caption,
+    source, alt}. The image links to itself for tap-to-enlarge."""
+    img = absolutize((d.get('img') or '').strip(), base)
+    if not img:
+        return ''
+    cap = (d.get('caption') or '').strip()
+    src = (d.get('source') or '').strip()
+    fc = ''
+    if cap:
+        fc += '<span class="doccap">%s</span>' % esc(cap)
+    if src:
+        fc += ('<span class="docsrc">%s Tap the image to see it full '
+               'size.</span>' % esc(src))
+    return ('<figure class="docfig"><a href="%s" target="_blank" '
+            'rel="noopener"><img src="%s" alt="%s" loading="lazy"></a>%s'
+            '</figure>' % (
+                esc(img), esc(img), esc(d.get('alt') or ''),
+                ('<figcaption>%s</figcaption>' % fc) if fc else ''))
+
+
 def render_story(s, stories, cfg, today):
     base = cfg['base_url']
     page_url = '%s/stories/%s/' % (base, s['_slug'])
@@ -509,8 +537,12 @@ def render_story(s, stories, cfg, today):
             esc(absolutize(img_rel, base)), esc(s.get('title')),
             ('<figcaption>%s</figcaption>' % esc(cap)) if cap else ''))
     parts.append('<div class="body">')
+    docs = s.get('docs') or []
     for p in paras:
         parts.append('<p>%s</p>' % esc(p))
+        for d in docs:
+            if (d.get('after') or '') and d['after'] in p:
+                parts.append(docfig_html(d, base))
     parts.append('</div>')
     if not own and s.get('url'):
         parts.append(
