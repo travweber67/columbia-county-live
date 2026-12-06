@@ -1,16 +1,18 @@
 {
- "fetched_at": "2026-12-06T23:49:46Z",
+ "fetched_at": "2026-12-06T23:54:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 636025785,
-   "name": "PAN SKY",
-   "lat": 45.63238,
-   "lon": -122.70648,
-   "type_code": 70,
-   "destination": "VANCOUVER ANCHORAGE",
-   "updated": "2026-12-06 23:49:56.152055551 +0000 UTC"
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.63342,
+   "lon": -122.70105,
+   "sog_kn": 0.1,
+   "cog": 345.3,
+   "heading": 127,
+   "nav_status": 0,
+   "updated": "2026-12-06 23:55:01.738423874 +0000 UTC"
   },
   {
    "mmsi": 367669550,
@@ -18,50 +20,63 @@
    "lat": 46.17718,
    "lon": -123.35744,
    "sog_kn": 0,
-   "cog": 197.9,
+   "cog": 214.3,
    "heading": 134,
    "nav_status": 15,
-   "updated": "2026-12-06 23:49:56.576032212 +0000 UTC"
-  },
-  {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 45.64294,
-   "lon": -122.73373,
-   "sog_kn": 23.3,
-   "cog": 102.6,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-06 23:50:00.924134106 +0000 UTC"
-  },
-  {
-   "mmsi": 311000847,
-   "name": "ORMOS",
-   "lat": 45.64373,
-   "lon": -122.74104,
-   "type_code": 70,
-   "destination": "CNTXG=>USPDX",
-   "updated": "2026-12-06 23:50:03.720638324 +0000 UTC"
+   "updated": "2026-12-06 23:55:05.125335633 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20112,
-   "lon": -123.38692,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-06 23:50:04.58423754 +0000 UTC"
+   "updated": "2026-12-06 23:55:25.22582047 +0000 UTC"
   },
   {
-   "mmsi": 368312940,
-   "name": "REBEKAH",
-   "lat": 45.58729,
-   "lon": -122.77044,
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09387,
+   "lon": -122.92539,
    "sog_kn": 0,
-   "cog": 208.6,
-   "heading": 140,
-   "nav_status": 5,
-   "updated": "2026-12-06 23:50:15.157753406 +0000 UTC"
+   "cog": 38.1,
+   "heading": 116,
+   "nav_status": 0,
+   "updated": "2026-12-06 23:55:13.726074079 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.02583,
+   "lon": -122.8682,
+   "sog_kn": 0.1,
+   "cog": 250.5,
+   "heading": 54,
+   "nav_status": 0,
+   "updated": "2026-12-06 23:55:15.495437774 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20004,
+   "lon": -123.38541,
+   "sog_kn": 0,
+   "cog": 195.1,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-06 23:55:16.139775813 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40232,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 136,
+   "nav_status": 0,
+   "updated": "2026-12-06 23:55:25.601275494 +0000 UTC"
   }
  ]
 }
