@@ -1,79 +1,92 @@
 {
- "fetched_at": "2026-12-06T08:53:36Z",
+ "fetched_at": "2026-12-06T08:56:01Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
-  {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61109,
-   "lon": -122.61291,
-   "type_code": 0,
-   "updated": "2026-12-06 08:53:49.647070712 +0000 UTC"
-  },
   {
    "mmsi": 368331640,
    "name": "SCHWEIGER",
    "lat": 45.5842,
    "lon": -122.76617,
-   "sog_kn": 0,
-   "cog": 133.4,
-   "heading": 146,
-   "nav_status": 5,
-   "updated": "2026-12-06 08:54:04.769094542 +0000 UTC"
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-06 08:56:56.159002068 +0000 UTC"
   },
   {
-   "mmsi": 367310520,
-   "name": "JAMES T",
-   "lat": 46.25934,
-   "lon": -123.46784,
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.60125,
+   "lon": -122.77832,
+   "sog_kn": 0.4,
+   "cog": 135.2,
+   "heading": 224,
+   "nav_status": 0,
+   "updated": "2026-12-06 08:56:57.320767893 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.64143,
+   "lon": -122.73881,
    "sog_kn": 0,
-   "cog": 27.7,
-   "heading": 115,
+   "cog": 124.4,
+   "heading": 302,
    "nav_status": 5,
-   "updated": "2026-12-06 08:54:05.154225191 +0000 UTC"
+   "updated": "2026-12-06 08:57:15.343283602 +0000 UTC",
+   "type_code": 57,
+   "destination": "VANCOUER,WA"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20001,
+   "lon": -123.38554,
+   "sog_kn": 0,
+   "cog": 294.5,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-06 08:57:11.171586149 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09363,
+   "lon": -122.92422,
+   "type_code": 69,
+   "updated": "2026-12-06 08:57:14.932100854 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38687,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-06 08:54:12.008298944 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09345,
-   "lon": -122.9247,
-   "sog_kn": 0.4,
-   "cog": 70,
-   "heading": 212,
-   "nav_status": 0,
-   "updated": "2026-12-06 08:54:10.184216485 +0000 UTC"
-  },
-  {
-   "mmsi": 311000847,
-   "name": "ORMOS",
-   "lat": 45.64376,
-   "lon": -122.74098,
+   "lat": 46.20113,
+   "lon": -123.38691,
    "sog_kn": 0,
-   "cog": 316.1,
-   "heading": 116,
-   "nav_status": 1,
-   "updated": "2026-12-06 08:54:12.945823242 +0000 UTC"
+   "cog": 4.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 08:57:15.200824951 +0000 UTC"
   },
   {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35744,
-   "sog_kn": 0.1,
-   "cog": 136.9,
-   "heading": 134,
-   "nav_status": 15,
-   "updated": "2026-12-06 08:54:15.632431038 +0000 UTC"
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60754,
+   "lon": -122.67753,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 08:57:16.131073092 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58081,
+   "lon": -122.76007,
+   "sog_kn": 0,
+   "cog": 19.7,
+   "heading": 121,
+   "nav_status": 5,
+   "updated": "2026-12-06 08:57:18.378673703 +0000 UTC"
   }
  ]
 }
