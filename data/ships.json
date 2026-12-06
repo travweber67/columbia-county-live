@@ -1,6 +1,82 @@
 {
- "fetched_at": "2026-12-06T02:18:07Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T02:23:09Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 45.5717,
+   "lon": -122.7397,
+   "sog_kn": 8.2,
+   "cog": 313.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 02:23:32.176966328 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.63752,
+   "lon": -122.72842,
+   "sog_kn": 0,
+   "cog": 178.8,
+   "heading": 115,
+   "nav_status": 12,
+   "updated": "2026-12-06 02:23:33.244298792 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.0897,
+   "lon": -122.92902,
+   "sog_kn": 0,
+   "cog": 289.3,
+   "heading": 103,
+   "nav_status": 0,
+   "updated": "2026-12-06 02:23:33.458316019 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.26724,
+   "lon": -123.45752,
+   "sog_kn": 0,
+   "cog": 13.6,
+   "heading": 36,
+   "nav_status": 5,
+   "updated": "2026-12-06 02:23:39.770722358 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58101,
+   "lon": -122.75969,
+   "sog_kn": 0,
+   "cog": 251.6,
+   "heading": 213,
+   "nav_status": 12,
+   "updated": "2026-12-06 02:23:55.638032714 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58418,
+   "lon": -122.7661,
+   "sog_kn": 0,
+   "cog": 198.8,
+   "heading": 146,
+   "nav_status": 5,
+   "updated": "2026-12-06 02:23:57.020663673 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-06 02:24:03.927096217 +0000 UTC"
+  }
+ ]
 }
