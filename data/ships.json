@@ -1,6 +1,52 @@
 {
- "fetched_at": "2026-12-06T21:26:09Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T21:39:36Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-06 21:40:07.578702583 +0000 UTC"
+  },
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 45.59515,
+   "lon": -122.77865,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-06 21:40:17.139398569 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15341,
+   "lon": -123.37714,
+   "type_code": 99,
+   "updated": "2026-12-06 21:40:23.723009326 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.79656,
+   "lon": -122.78496,
+   "type_code": 52,
+   "updated": "2026-12-06 21:40:23.793456856 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64334,
+   "lon": -122.75281,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 21:40:26.11058806 +0000 UTC"
+  }
+ ]
 }
