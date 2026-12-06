@@ -5821,6 +5821,16 @@ html[data-theme="dark"] body.rd-home .news-row-more{color:#ffa04d}
   background:linear-gradient(rgba(255,252,246,.45),rgba(255,252,246,.45)),url("img/founding-paint.jpg") center/cover no-repeat;
   border:1px solid #e85d04;border-radius:999px;padding:8px 15px;
 }
+.nwsx-sharebtn{
+  display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:.85rem;font-weight:800;color:#b95e06;cursor:pointer;
+  background:linear-gradient(rgba(255,252,246,.45),rgba(255,252,246,.45)),url("img/founding-paint.jpg") center/cover no-repeat;
+  border:1px solid #e85d04;border-radius:999px;padding:7px 14px;
+}
+.nwsx-sharebtn svg{flex:none}
+.nwsx-sharebtn:active{transform:scale(.97)}
+.nwsx-topcard .nwsx-sharebtn{margin-top:10px}
+.nwsx-feature .nwsx-sharebtn{margin-left:10px;vertical-align:middle}
+
 .nwsx-readlink{font-weight:700;color:#b95e06;font-size:.85rem;text-decoration:none}
 .nwsx-readlink:hover{text-decoration:underline}
 

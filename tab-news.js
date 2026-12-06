@@ -16,6 +16,13 @@
    the deck shows — multi-paragraph originals expand in place, exactly
    like the News view's See more rows. Gathered stories also keep
    their outbound "Read at …" link to the publisher.
+   Share + deep links (Travis, Dec 5, 2026): every story carries a
+   stable slug (kept in data/news-extra.json, which the fetcher
+   preserves; headline slugify is the runtime fallback) and every card
+   wears a Share button - navigator.share where available, else the
+   deep link (/?s=<slug>) is copied to the clipboard. Loading the site
+   with ?s=<slug> switches to this tab and opens that story in the
+   reader; an unknown slug loads the site normally.
    Fix pass (Travis review, Dec 5, 2026): the grid opens collapsed to
    its first 3 rows behind a section-level See more button, and the
    site's own originals (source === OWN_SOURCE) wear an Exclusive
@@ -93,7 +100,7 @@
       + '<h3 class="nwsx-feature-title">' + esc(s.title) + '</h3>'
       + (dek ? '<p class="nwsx-feature-dek">' + esc(dek) + '</p>' : '')
       + '<p class="nwsx-feature-meta">' + esc(s.byline || (s.source ? 'By ' + s.source : '')) + (s.date ? ' &middot; ' + esc(longDate(s.date)) : '') + '</p>'
-      + '<button class="btn-gold nwsx-feature-btn" type="button" data-feature-open="' + (onHome ? 'home' : 'tab') + '">Read the story</button>'
+      + '<button class="btn-gold nwsx-feature-btn" type="button" data-feature-open="' + (onHome ? 'home' : 'tab') + '">Read the story</button>' + shareBtnHtml(s)
       + '</div></article>';
   }
   function wireFeature(root, s) {
@@ -113,6 +120,69 @@
     return '<span class="nwsx-xbadge"><span class="nwsx-xlong">' + esc(OWN_SOURCE) + ' Exclusive</span><span class="nwsx-xshort">' + OWN_SHORT + ' Exclusive</span></span>';
   }
 
+  function slugify(t) {
+    return String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 64).replace(/-+$/, '');
+  }
+  function storyUrl(s) {
+    return location.protocol + '//' + location.host + '/?s=' + encodeURIComponent(s.slug || slugify(s.title));
+  }
+  var SHARE_SVG = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.7" x2="15.4" y2="6.3"/><line x1="8.6" y1="13.3" x2="15.4" y2="17.7"/></svg>';
+  function shareBtnHtml(s) {
+    return '<button class="nwsx-sharebtn" type="button" data-share-slug="' + esc(s.slug || slugify(s.title)) + '" aria-label="Share this story">' + SHARE_SVG + '<span class="nwsx-share-label">Share</span></button>';
+  }
+  function legacyCopy(text, done) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta); done(!!ok);
+    } catch (e) { done(false); }
+  }
+  function copyText(text, done) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { legacyCopy(text, done); });
+    } else { legacyCopy(text, done); }
+  }
+  function doShare(s, btn) {
+    if (!s) return;
+    var url = storyUrl(s);
+    var text = splitStory(s).deck || '';
+    if (text.length > 160) {
+      var cut = text.lastIndexOf(' ', 160);
+      text = text.slice(0, cut > 40 ? cut : 160) + '\u2026';
+    }
+    if (navigator.share) {
+      navigator.share({ title: s.title || '', text: text, url: url }).catch(function () {});
+      return;
+    }
+    copyText(url, function (ok) {
+      if (!ok || !btn) return;
+      var label = btn.querySelector('.nwsx-share-label');
+      if (!label || label.getAttribute('data-busy')) return;
+      label.setAttribute('data-busy', '1');
+      var orig = label.textContent;
+      label.textContent = 'Link copied';
+      setTimeout(function () { label.textContent = orig; label.removeAttribute('data-busy'); }, 1600);
+    });
+  }
+  function wireShare(root) {
+    if (!root) return;
+    root.querySelectorAll('[data-share-slug]').forEach(function (btn) {
+      if (btn.getAttribute('data-share-wired')) return;
+      btn.setAttribute('data-share-wired', '1');
+      var slug = btn.getAttribute('data-share-slug');
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation(); e.preventDefault();
+        for (var i = 0; i < stories.length; i++) {
+          if ((stories[i].slug || slugify(stories[i].title)) === slug) { doShare(stories[i], btn); return; }
+        }
+      });
+      btn.addEventListener('keydown', function (e) { e.stopPropagation(); });
+    });
+  }
+
   var stories = [];
   function render() {
     var upd = document.getElementById('tab-news-updated');
@@ -126,6 +196,7 @@
     if (fslot && featured) { fslot.innerHTML = featureHtml(featured, false); wireFeature(fslot, featured); }
     var hslot = document.getElementById('home-news-feature');
     if (hslot && featured) { hslot.innerHTML = featureHtml(featured, true); wireFeature(hslot, featured); }
+    if (featured) { wireShare(fslot); wireShare(hslot); }
 
     track.innerHTML = top.map(function (s, i) {
       var sp = splitStory(s);
@@ -134,6 +205,7 @@
         + '<span class="nws-body">' + (isOwn(s) ? badgeHTML() : '') + '<span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
         + '<span class="nws-title nwsx-clamp3">' + esc(s.title) + '</span>'
         + (sp.deck ? '<span class="nwsx-sum">' + esc(sp.deck) + '</span>' : '')
+        + shareBtnHtml(s)
         + '</span></article>';
     }).join('');
     track.querySelectorAll('.nwsx-topcard').forEach(function (card) {
@@ -159,6 +231,7 @@
         + '<div class="nwsx-actions">'
         + (more ? '<button class="nwsx-morebtn" type="button" data-more="' + i + '" aria-expanded="false">See more</button>' : '')
         + (isExternal(s) ? '<a class="nwsx-readlink" href="' + esc(s.url) + '" target="_blank" rel="noopener">Read at ' + esc(s.source) + ' &rarr;</a>' : '')
+        + shareBtnHtml(s)
         + '</div></div></article>';
     }).join('');
     grid.querySelectorAll('[data-more]').forEach(function (btn) {
@@ -172,6 +245,8 @@
         btn.textContent = openNow ? 'See less' : 'See more';
       });
     });
+
+    wireShare(track); wireShare(grid);
 
     /* Section-level collapse (Travis, Dec 5): the grid opens at its
        first 3 rows (CSS .nwsx-collapsed) so the events below stay a
@@ -231,16 +306,36 @@
     gridBtnEl.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
   });
 
+  function openFromQuery() {
+    var slug = null;
+    try { slug = new URLSearchParams(location.search).get('s'); } catch (e) { slug = null; }
+    if (!slug) return;
+    var target = null;
+    for (var i = 0; i < stories.length; i++) { if (stories[i].slug === slug) { target = stories[i]; break; } }
+    if (!target) return;
+    if (typeof cclShowView === 'function') cclShowView('more');
+    setTimeout(function () {
+      if (grid.classList.contains('nwsx-collapsed')) {
+        grid.classList.remove('nwsx-collapsed');
+        var gb = document.getElementById('tab-news-gridbtn');
+        if (gb) { gb.textContent = 'See less'; gb.setAttribute('aria-expanded', 'true'); }
+      }
+      openReader(target);
+    }, 500);
+  }
+
   function load(url) {
     return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
   Promise.all([load('data/news.json'), load('data/news-extra.json')]).then(function (res) {
     var seen = {};
+    var slugMap = {};
     var merged = [];
     [res[0], res[1]].forEach(function (d) {
       ((d && d.stories) || []).forEach(function (s) {
         var key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
         if (!key) return;
+        if (s.slug) slugMap[key] = s.slug;
         if (seen[key]) {
           var prev = merged[seen[key]];
           if ((s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
@@ -249,6 +344,11 @@
         seen[key] = merged.length;
         merged.push(s);
       });
+    });
+    merged.forEach(function (s) {
+      var key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      if (!s.slug && slugMap[key]) s.slug = slugMap[key];
+      if (!s.slug) s.slug = slugify(s.title);
     });
     merged.sort(function (a, b) {
       var da = a.date || '', db = b.date || '';
@@ -262,5 +362,6 @@
       return;
     }
     render();
+    openFromQuery();
   });
 })();
