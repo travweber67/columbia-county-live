@@ -1,6 +1,111 @@
 {
- "fetched_at": "2026-12-06T20:54:33Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T20:56:08Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.6435,
+   "lon": -122.75244,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-06 20:57:03.533417709 +0000 UTC"
+  },
+  {
+   "mmsi": 209755000,
+   "name": "STAHLA",
+   "lat": 46.09911,
+   "lon": -122.93933,
+   "type_code": 79,
+   "destination": "US LOG",
+   "updated": "2026-12-06 20:57:04.664345997 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.65481,
+   "lon": -122.75536,
+   "sog_kn": 0,
+   "cog": 6.3,
+   "heading": 149,
+   "nav_status": 0,
+   "updated": "2026-12-06 20:57:06.576916522 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20003,
+   "lon": -123.38544,
+   "sog_kn": 0,
+   "cog": 2.9,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-06 20:57:14.432635883 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.9908,
+   "lon": -122.84155,
+   "sog_kn": 0,
+   "cog": 283,
+   "heading": 152,
+   "nav_status": 12,
+   "updated": "2026-12-06 20:57:15.632580678 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.612,
+   "lon": -122.64536,
+   "sog_kn": 0,
+   "cog": 249.4,
+   "heading": 296,
+   "nav_status": 5,
+   "updated": "2026-12-06 20:57:19.384891887 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 46.03683,
+   "lon": -122.87955,
+   "sog_kn": 12.4,
+   "cog": 174.8,
+   "heading": 174,
+   "nav_status": 0,
+   "updated": "2026-12-06 20:57:21.966903056 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64331,
+   "lon": -122.75282,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 20:57:27.235651971 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61289,
+   "sog_kn": 0,
+   "cog": 121.8,
+   "heading": 121,
+   "nav_status": 15,
+   "updated": "2026-12-06 20:57:31.455865072 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64347,
+   "lon": -122.75281,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-06 20:57:32.046791971 +0000 UTC"
+  }
+ ]
 }
