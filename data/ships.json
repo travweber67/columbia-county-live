@@ -1,6 +1,125 @@
 {
- "fetched_at": "2026-12-06T05:38:22Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T05:43:23Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-06 05:44:08.115843393 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.5808,
+   "lon": -122.7601,
+   "type_code": 31,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-06 05:44:07.946870749 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64544,
+   "lon": -122.73509,
+   "sog_kn": 0,
+   "cog": 269.9,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-06 05:44:13.618914174 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.17662,
+   "lon": -123.11184,
+   "type_code": 70,
+   "destination": "USLOG",
+   "updated": "2026-12-06 05:44:15.052620768 +0000 UTC"
+  },
+  {
+   "mmsi": 352006947,
+   "name": "NORSE SEAGULL",
+   "lat": 45.60114,
+   "lon": -122.77469,
+   "type_code": 70,
+   "destination": "GT PRQ",
+   "updated": "2026-12-06 05:44:15.071076905 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09066,
+   "lon": -122.93205,
+   "sog_kn": 0,
+   "cog": 245.1,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-06 05:44:19.723109049 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09356,
+   "lon": -122.92444,
+   "sog_kn": 0.1,
+   "cog": 243.1,
+   "heading": 29,
+   "nav_status": 3,
+   "updated": "2026-12-06 05:44:20.258597383 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.63017,
+   "lon": -122.69595,
+   "sog_kn": 0.1,
+   "cog": 346.3,
+   "heading": 35,
+   "nav_status": 12,
+   "updated": "2026-12-06 05:44:24.899098085 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.68622,
+   "lon": -122.77189,
+   "type_code": 70,
+   "destination": "SV AQJ>US PDX",
+   "updated": "2026-12-06 05:44:26.316933058 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09355,
+   "lon": -122.92453,
+   "sog_kn": 0.1,
+   "cog": 262.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 05:44:35.755896074 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08975,
+   "lon": -122.92897,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-06 05:44:27.483565296 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.64352,
+   "lon": -122.75244,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-06 05:44:35.744825324 +0000 UTC"
+  }
+ ]
 }
