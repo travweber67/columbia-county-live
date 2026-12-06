@@ -1,81 +1,87 @@
 {
- "fetched_at": "2026-12-06T10:48:46Z",
+ "fetched_at": "2026-12-06T10:53:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.99564,
+   "lon": -122.84648,
+   "sog_kn": 8.2,
+   "cog": 337.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 10:54:05.582378938 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20112,
-   "lon": -123.38692,
+   "lon": -123.38688,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-06 10:49:04.814661624 +0000 UTC"
+   "updated": "2026-12-06 10:54:12.083660654 +0000 UTC"
   },
   {
-   "mmsi": 338616000,
-   "name": "DUBLIN SEA",
-   "lat": 46.2586,
-   "lon": -123.45295,
-   "sog_kn": 9.8,
-   "cog": 138.1,
-   "heading": 137,
-   "nav_status": 12,
-   "updated": "2026-12-06 10:49:03.270488685 +0000 UTC"
-  },
-  {
-   "mmsi": 372148000,
-   "name": "LONDON HIGHWAY",
-   "lat": 45.59694,
-   "lon": -122.77762,
-   "type_code": 70,
-   "destination": "US PDX",
-   "updated": "2026-12-06 10:49:16.005316823 +0000 UTC",
-   "sog_kn": 0.5,
-   "cog": 261,
-   "heading": 178,
-   "nav_status": 0
-  },
-  {
-   "mmsi": 538010248,
-   "name": "SAFEEN AL AMAL",
-   "lat": 46.12496,
-   "lon": -122.98769,
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09026,
+   "lon": -122.93166,
    "sog_kn": 0,
-   "cog": 138,
-   "heading": 169,
-   "nav_status": 1,
-   "updated": "2026-12-06 10:49:19.962634833 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 10:54:14.073008969 +0000 UTC"
+  },
+  {
+   "mmsi": 367513120,
+   "name": "CASCADES",
+   "lat": 45.99092,
+   "lon": -122.84118,
+   "type_code": 52,
+   "destination": "US^11MS>?? ???",
+   "updated": "2026-12-06 10:54:16.425446115 +0000 UTC"
   },
   {
    "mmsi": 367061930,
    "name": "TEBENKOF",
-   "lat": 46.19996,
-   "lon": -123.3855,
+   "lat": 46.20001,
+   "lon": -123.38552,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-06 10:54:16.633355524 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08967,
+   "lon": -122.92892,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-06 10:54:18.861179972 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61199,
+   "lon": -122.64536,
    "sog_kn": 0,
-   "cog": 253,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-06 10:49:21.605712786 +0000 UTC"
+   "cog": 324.7,
+   "heading": 297,
+   "nav_status": 5,
+   "updated": "2026-12-06 10:54:18.982621135 +0000 UTC"
   },
   {
-   "mmsi": 368070380,
-   "name": "TOKITAE",
-   "lat": 45.60759,
-   "lon": -122.67757,
-   "type_code": 50,
-   "updated": "2026-12-06 10:49:22.843026456 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09349,
-   "lon": -122.92466,
-   "sog_kn": 0.2,
-   "cog": 226.8,
-   "heading": 215,
-   "nav_status": 0,
-   "updated": "2026-12-06 10:49:27.991599504 +0000 UTC"
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58077,
+   "lon": -122.76007,
+   "sog_kn": 0,
+   "cog": 19.7,
+   "heading": 123,
+   "nav_status": 5,
+   "updated": "2026-12-06 10:54:22.754331069 +0000 UTC"
   }
  ]
 }
