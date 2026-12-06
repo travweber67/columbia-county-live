@@ -139,10 +139,16 @@ def esc(s):
     return html.escape(str(s if s is not None else ''), quote=True)
 
 
+HR_LINE = re.compile(r'^\s*(?:-{3,}|\*{3,}|_{3,})\s*$')
+
+
 def paragraphs(summary):
     text = (summary or '').strip()
     if not text:
         return []
+    # Drop markdown horizontal-rule lines (---, ***, ___) so a rule in
+    # the source draft never renders as a literal paragraph of dashes.
+    text = '\n'.join(ln for ln in text.split('\n') if not HR_LINE.match(ln))
     return [p.strip() for p in re.split(r'\n\s*\n', text) if p.strip()]
 
 
