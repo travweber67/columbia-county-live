@@ -1,6 +1,110 @@
 {
- "fetched_at": "2026-12-06T14:14:03Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T14:19:03Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 46.04902,
+   "lon": -122.88157,
+   "sog_kn": 9.2,
+   "cog": 174.5,
+   "heading": 173,
+   "nav_status": 12,
+   "updated": "2026-12-06 14:19:23.387511266 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 46.18444,
+   "lon": -123.18085,
+   "sog_kn": 6.7,
+   "cog": 66.2,
+   "heading": 68,
+   "nav_status": 12,
+   "updated": "2026-12-06 14:19:24.896728165 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09355,
+   "lon": -122.92514,
+   "sog_kn": 0,
+   "cog": 34.8,
+   "heading": 121,
+   "nav_status": 0,
+   "updated": "2026-12-06 14:19:30.523713213 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12472,
+   "lon": -122.98878,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-12-06 14:19:32.428465657 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58726,
+   "lon": -122.77012,
+   "sog_kn": 0,
+   "cog": 272.5,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 14:19:33.353350264 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09381,
+   "lon": -122.92546,
+   "type_code": 33,
+   "updated": "2026-12-06 14:19:36.056220239 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15708,
+   "lon": -123.40235,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 132,
+   "nav_status": 0,
+   "updated": "2026-12-06 14:19:40.038274222 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.10028,
+   "lon": -122.94566,
+   "sog_kn": 3.5,
+   "cog": 111.9,
+   "heading": 114,
+   "nav_status": 0,
+   "updated": "2026-12-06 14:19:42.386028598 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58102,
+   "lon": -122.75968,
+   "type_code": 57,
+   "destination": "US^0UJV>0ZBM",
+   "updated": "2026-12-06 14:19:42.561997298 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 55.2,
+   "heading": 133,
+   "nav_status": 15,
+   "updated": "2026-12-06 14:19:46.399916226 +0000 UTC"
+  }
+ ]
 }
