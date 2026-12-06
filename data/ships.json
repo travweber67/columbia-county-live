@@ -1,6 +1,38 @@
 {
- "fetched_at": "2026-12-06T05:23:21Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T05:25:58Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 352006947,
+   "name": "NORSE SEAGULL",
+   "lat": 45.60114,
+   "lon": -122.77467,
+   "type_code": 70,
+   "destination": "GT PRQ",
+   "updated": "2026-12-06 05:26:59.333705689 +0000 UTC"
+  },
+  {
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 45.64376,
+   "lon": -122.74099,
+   "sog_kn": 0,
+   "cog": 12.2,
+   "heading": 117,
+   "nav_status": 1,
+   "updated": "2026-12-06 05:27:12.44706567 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.0936,
+   "lon": -122.92436,
+   "sog_kn": 0.7,
+   "cog": 124.7,
+   "heading": 32,
+   "nav_status": 3,
+   "updated": "2026-12-06 05:27:18.785481995 +0000 UTC"
+  }
+ ]
 }
