@@ -1,6 +1,66 @@
 {
- "fetched_at": "2026-12-06T03:23:12Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T03:25:57Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-06 03:27:13.207212477 +0000 UTC"
+  },
+  {
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 45.6527,
+   "lon": -122.76631,
+   "sog_kn": 4.8,
+   "cog": 28.3,
+   "heading": 57,
+   "nav_status": 0,
+   "updated": "2026-12-06 03:27:02.912203141 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09324,
+   "lon": -122.92496,
+   "sog_kn": 0.3,
+   "cog": 2.6,
+   "heading": 357,
+   "nav_status": 0,
+   "updated": "2026-12-06 03:27:10.229062574 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.64352,
+   "lon": -122.75245,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-06 03:27:11.349937162 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.17685,
+   "lon": -123.11164,
+   "sog_kn": 0.2,
+   "cog": 329,
+   "heading": 128,
+   "nav_status": 0,
+   "updated": "2026-12-06 03:27:11.136419174 +0000 UTC"
+  },
+  {
+   "mmsi": 367516730,
+   "name": "CRISTY T",
+   "lat": 45.61209,
+   "lon": -122.64533,
+   "type_code": 0,
+   "updated": "2026-12-06 03:27:11.265504637 +0000 UTC"
+  }
+ ]
 }
