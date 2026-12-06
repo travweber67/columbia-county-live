@@ -1,49 +1,109 @@
 {
- "fetched_at": "2026-12-06T08:26:00Z",
+ "fetched_at": "2026-12-06T08:33:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.58417,
-   "lon": -122.76617,
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.6582,
+   "lon": -122.75757,
+   "type_code": 57,
+   "destination": "SRT",
+   "updated": "2026-12-06 08:34:10.120373175 +0000 UTC",
    "sog_kn": 0,
-   "cog": 90.1,
-   "heading": 144,
+   "cog": 191,
+   "heading": 150,
+   "nav_status": 12
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 45.63025,
+   "lon": -122.69525,
+   "sog_kn": 0,
+   "cog": 296,
+   "heading": 128,
    "nav_status": 5,
-   "updated": "2026-12-06 08:26:58.013041542 +0000 UTC"
+   "updated": "2026-12-06 08:33:55.409768221 +0000 UTC"
+  },
+  {
+   "mmsi": 311001605,
+   "name": "SAGA DISCOVERY",
+   "lat": 46.10272,
+   "lon": -122.95174,
+   "type_code": 79,
+   "destination": "BR RIG",
+   "updated": "2026-12-06 08:33:57.647322799 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35744,
+   "type_code": 30,
+   "updated": "2026-12-06 08:34:00.025435332 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64332,
+   "lon": -122.75278,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 08:34:00.683914622 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64569,
+   "lon": -122.73488,
+   "type_code": 79,
+   "updated": "2026-12-06 08:34:02.896397034 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20001,
+   "lon": -123.38539,
+   "sog_kn": 0,
+   "cog": 357.3,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-06 08:34:05.696404298 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.61875,
+   "lon": -122.78863,
+   "sog_kn": 0.3,
+   "cog": 284.7,
+   "heading": 200,
+   "nav_status": 0,
+   "updated": "2026-12-06 08:34:07.707486187 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20115,
-   "lon": -123.38691,
+   "lat": 46.20113,
+   "lon": -123.38692,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-06 08:27:05.355121113 +0000 UTC"
+   "updated": "2026-12-06 08:34:08.180043886 +0000 UTC"
   },
   {
-   "mmsi": 367310520,
-   "name": "JAMES T",
-   "lat": 46.25916,
-   "lon": -123.46788,
-   "sog_kn": 0.3,
-   "cog": 88.2,
-   "heading": 101,
-   "nav_status": 5,
-   "updated": "2026-12-06 08:27:03.603201703 +0000 UTC"
-  },
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.09883,
-   "lon": -122.93827,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-06 08:27:23.184632994 +0000 UTC"
+   "mmsi": 311000304,
+   "name": "EVER GRACE",
+   "lat": 45.98515,
+   "lon": -122.84154,
+   "sog_kn": 9.4,
+   "cog": 329.5,
+   "heading": 330,
+   "nav_status": 0,
+   "updated": "2026-12-06 08:34:13.723424893 +0000 UTC"
   }
  ]
 }
