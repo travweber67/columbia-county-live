@@ -124,7 +124,7 @@
     return String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 64).replace(/-+$/, '');
   }
   function storyUrl(s) {
-    return location.protocol + '//' + location.host + '/?s=' + encodeURIComponent(s.slug || slugify(s.title));
+    return location.protocol + '//' + location.host + '/stories/' + encodeURIComponent(s.slug || slugify(s.title)) + '/';
   }
   var SHARE_SVG = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.7" x2="15.4" y2="6.3"/><line x1="8.6" y1="13.3" x2="15.4" y2="17.7"/></svg>';
   function shareBtnHtml(s) {
@@ -313,15 +313,10 @@
     var target = null;
     for (var i = 0; i < stories.length; i++) { if (stories[i].slug === slug) { target = stories[i]; break; } }
     if (!target) return;
-    if (typeof cclShowView === 'function') cclShowView('more');
-    setTimeout(function () {
-      if (grid.classList.contains('nwsx-collapsed')) {
-        grid.classList.remove('nwsx-collapsed');
-        var gb = document.getElementById('tab-news-gridbtn');
-        if (gb) { gb.textContent = 'See less'; gb.setAttribute('aria-expanded', 'true'); }
-      }
-      openReader(target);
-    }, 500);
+    /* Story pages (Dec 5, 2026): a ?s=<slug> deep link now forwards to
+       the story's own pre-rendered page at /stories/<slug>/, which
+       carries the full story. Unknown slugs load the site normally. */
+    location.replace('/stories/' + encodeURIComponent(target.slug) + '/');
   }
 
   function load(url) {
