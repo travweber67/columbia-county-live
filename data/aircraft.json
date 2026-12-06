@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T02:08:06Z",
+ "fetched_at": "2026-12-06T02:13:06Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
@@ -7,51 +7,41 @@
    "hex": "a53b06",
    "callsign": "N436SP",
    "type": "C172",
-   "alt_ft": 4175,
-   "gs_kn": 88.3,
-   "track": 184.55,
-   "lat": 46.248764,
-   "lon": -122.933922
+   "alt_ft": 4200,
+   "gs_kn": 88.0,
+   "track": 180.65,
+   "lat": 46.12298,
+   "lon": -122.934128
   },
   {
-   "hex": "a6f96c",
-   "callsign": "ASA1370",
+   "hex": "a3901d",
+   "callsign": "DAL2572",
+   "type": "BCS3",
+   "alt_ft": 30450,
+   "gs_kn": 449.5,
+   "track": 350.27,
+   "lat": 46.009735,
+   "lon": -122.656324
+  },
+  {
+   "hex": "a79d78",
+   "callsign": "ASA1406",
    "type": "B738",
-   "alt_ft": 6125,
-   "gs_kn": 263.8,
-   "track": 265.65,
-   "lat": 45.668257,
-   "lon": -122.819183
+   "alt_ft": 28250,
+   "gs_kn": 429.0,
+   "track": 343.34,
+   "lat": 46.158096,
+   "lon": -122.653511
   },
   {
-   "hex": "a37765",
-   "callsign": "SKW3918",
-   "type": "E75L",
-   "alt_ft": 16575,
-   "gs_kn": 357.0,
-   "track": 0.64,
-   "lat": 46.013168,
-   "lon": -122.678297
-  },
-  {
-   "hex": "a9d8ac",
-   "callsign": "N7331A",
+   "hex": "a6eadb",
+   "callsign": "N545DS",
    "type": "C172",
-   "alt_ft": 0,
-   "gs_kn": 60.8,
-   "track": 225.0,
-   "lat": 45.620309,
-   "lon": -122.637634
-  },
-  {
-   "hex": "a5dee3",
-   "callsign": "ASA531",
-   "type": "B739",
-   "alt_ft": -75,
-   "gs_kn": 163.0,
-   "track": 299.4,
-   "lat": 45.591888,
-   "lon": -122.613049
+   "alt_ft": "ground",
+   "gs_kn": 6.8,
+   "track": null,
+   "lat": 45.619878,
+   "lon": -122.650372
   },
   {
    "hex": "a1412e",
@@ -60,8 +50,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.57968,
-   "lon": -122.610821
+   "lat": 45.579678,
+   "lon": -122.610822
   }
  ]
 }
