@@ -1,6 +1,60 @@
 {
- "fetched_at": "2026-12-06T02:58:10Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T03:03:11Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70643,
+   "lon": -122.76647,
+   "sog_kn": 0,
+   "cog": 32.5,
+   "heading": 195,
+   "nav_status": 1,
+   "updated": "2026-12-06 03:03:40.110217079 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.64224,
+   "lon": -122.7734,
+   "sog_kn": 0,
+   "cog": 37.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 03:03:41.563020447 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19998,
+   "lon": -123.38552,
+   "sog_kn": 0,
+   "cog": 297.9,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-06 03:03:51.118331404 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09336,
+   "lon": -122.92477,
+   "sog_kn": 0.1,
+   "cog": 60.7,
+   "heading": 221,
+   "nav_status": 0,
+   "updated": "2026-12-06 03:03:54.360474791 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20117,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-06 03:04:02.411890702 +0000 UTC"
+  }
+ ]
 }
