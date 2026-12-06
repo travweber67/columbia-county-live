@@ -1,6 +1,102 @@
 {
- "fetched_at": "2026-12-06T01:23:03Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T01:25:55Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38688,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-06 01:27:07.243165927 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.08679,
+   "lon": -122.91848,
+   "sog_kn": 0,
+   "cog": 245.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 01:27:10.323834935 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61201,
+   "lon": -122.64536,
+   "sog_kn": 0,
+   "cog": 233.4,
+   "heading": 296,
+   "nav_status": 5,
+   "updated": "2026-12-06 01:27:16.474976848 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.09842,
+   "lon": -122.93638,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-06 01:27:17.327443538 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.16929,
+   "lon": -123.21256,
+   "type_code": 70,
+   "destination": "PORTLAND,USA",
+   "updated": "2026-12-06 01:27:19.796805127 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58757,
+   "lon": -122.77043,
+   "sog_kn": 0,
+   "cog": 204.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 01:27:21.9247248 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60752,
+   "lon": -122.6776,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 01:27:27.136103023 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19999,
+   "lon": -123.38536,
+   "sog_kn": 0,
+   "cog": 192.3,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-06 01:27:35.017259868 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.72878,
+   "lon": -122.76243,
+   "sog_kn": 10.2,
+   "cog": 189.3,
+   "heading": 187,
+   "nav_status": 0,
+   "updated": "2026-12-06 01:27:35.153583932 +0000 UTC"
+  }
+ ]
 }
