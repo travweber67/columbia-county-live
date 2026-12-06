@@ -1,6 +1,91 @@
 {
- "fetched_at": "2026-12-06T19:04:26Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T19:09:26Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 249190000,
+   "name": "SALINE",
+   "lat": 45.6393,
+   "lon": -122.77778,
+   "type_code": 70,
+   "destination": "PORTLAND OREGON USA",
+   "updated": "2026-12-06 19:09:39.142607451 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.09781,
+   "lon": -122.93664,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-06 19:09:42.390196335 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 46.09075,
+   "lon": -122.93209,
+   "sog_kn": 0,
+   "cog": 228.2,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-06 19:09:42.589911303 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63237,
+   "lon": -122.70646,
+   "sog_kn": 0,
+   "cog": 29,
+   "heading": 121,
+   "nav_status": 1,
+   "updated": "2026-12-06 19:09:43.696606928 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70641,
+   "lon": -122.76634,
+   "sog_kn": 0,
+   "cog": 11.4,
+   "heading": 195,
+   "nav_status": 1,
+   "updated": "2026-12-06 19:09:44.406915466 +0000 UTC",
+   "type_code": 57,
+   "destination": "US PDX"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40232,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-06 19:09:48.95613299 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-06 19:10:04.773695282 +0000 UTC"
+  },
+  {
+   "mmsi": 367513120,
+   "name": "CASCADES",
+   "lat": 45.63605,
+   "lon": -122.71865,
+   "sog_kn": 6.9,
+   "cog": 112.4,
+   "heading": 113,
+   "nav_status": 12,
+   "updated": "2026-12-06 19:10:02.627866143 +0000 UTC"
+  }
+ ]
 }
