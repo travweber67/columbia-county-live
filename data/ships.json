@@ -1,6 +1,40 @@
 {
- "fetched_at": "2026-12-06T16:39:15Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T16:44:15Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60757,
+   "lon": -122.67761,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-06 16:44:45.888578901 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38549,
+   "sog_kn": 0,
+   "cog": 15.9,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-06 16:44:51.481899007 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.6473,
+   "lon": -122.73946,
+   "sog_kn": 0,
+   "cog": 326.3,
+   "heading": 287,
+   "nav_status": 5,
+   "updated": "2026-12-06 16:45:01.769987847 +0000 UTC"
+  }
+ ]
 }
