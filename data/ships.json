@@ -1,6 +1,91 @@
 {
- "fetched_at": "2026-12-07T22:21:34Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-07T22:26:27Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.65273,
+   "lon": -122.75822,
+   "sog_kn": 7.8,
+   "cog": 294.8,
+   "heading": 296,
+   "nav_status": 0,
+   "updated": "2026-12-07 22:27:43.594901723 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38694,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-07 22:27:45.859969325 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.1997,
+   "lon": -123.38517,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-07 22:27:51.292950608 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64334,
+   "lon": -122.75278,
+   "sog_kn": 0.1,
+   "cog": 351.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-07 22:27:56.14208308 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.64871,
+   "lon": -122.74414,
+   "sog_kn": 0.1,
+   "cog": 281.8,
+   "heading": 101,
+   "nav_status": 0,
+   "updated": "2026-12-07 22:28:06.977775461 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09351,
+   "lon": -122.92478,
+   "sog_kn": 0.1,
+   "cog": 166.1,
+   "heading": 193,
+   "nav_status": 0,
+   "updated": "2026-12-07 22:27:59.983450839 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10462,
+   "lon": -122.9523,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-07 22:28:01.602832576 +0000 UTC"
+  },
+  {
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.64383,
+   "lon": -122.7258,
+   "sog_kn": 0,
+   "cog": 210.3,
+   "heading": 115,
+   "nav_status": 0,
+   "updated": "2026-12-07 22:28:07.561098571 +0000 UTC"
+  }
+ ]
 }
