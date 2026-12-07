@@ -1,6 +1,88 @@
 {
- "fetched_at": "2026-12-07T17:56:14Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-07T17:56:37Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09338,
+   "lon": -122.92492,
+   "sog_kn": 0.1,
+   "cog": 302.6,
+   "heading": 164,
+   "nav_status": 0,
+   "updated": "2026-12-07 17:57:49.785386064 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37714,
+   "type_code": 99,
+   "updated": "2026-12-07 17:57:51.908653658 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.14525,
+   "lon": -123.2896,
+   "sog_kn": 8.2,
+   "cog": 255.6,
+   "heading": 254,
+   "nav_status": 12,
+   "updated": "2026-12-07 17:58:04.116937624 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-07 17:58:08.224640395 +0000 UTC"
+  },
+  {
+   "mmsi": 368136580,
+   "name": "ORIN L GREEN",
+   "lat": 46.09365,
+   "lon": -122.92501,
+   "sog_kn": 0.1,
+   "cog": 238.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-07 17:58:06.797657592 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.0816,
+   "lon": -122.90915,
+   "sog_kn": 7.6,
+   "cog": 344.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-07 17:58:07.810187365 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 46.08837,
+   "lon": -122.92365,
+   "sog_kn": 0,
+   "cog": 218.9,
+   "heading": 111,
+   "nav_status": 12,
+   "updated": "2026-12-07 17:58:14.715477378 +0000 UTC"
+  },
+  {
+   "mmsi": 372548000,
+   "name": "WESTERN HIGHWAY",
+   "lat": 45.63293,
+   "lon": -122.7376,
+   "type_code": 90,
+   "destination": "JP THS",
+   "updated": "2026-12-07 17:58:16.068133044 +0000 UTC"
+  }
+ ]
 }
