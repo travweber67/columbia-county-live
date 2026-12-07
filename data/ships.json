@@ -1,6 +1,100 @@
 {
- "fetched_at": "2026-12-07T16:26:06Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-07T16:26:33Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.64359,
+   "lon": -122.75278,
+   "sog_kn": 0,
+   "cog": 120.8,
+   "heading": 233,
+   "nav_status": 5,
+   "updated": "2026-12-07 16:27:40.031769071 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-07 16:28:08.838358957 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.642,
+   "lon": -122.74081,
+   "sog_kn": 0,
+   "cog": 120.3,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-07 16:27:44.733421452 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.02724,
+   "lon": -122.86942,
+   "type_code": 70,
+   "destination": "US AST",
+   "updated": "2026-12-07 16:27:51.168401643 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.13992,
+   "lon": -123.02111,
+   "sog_kn": 9.9,
+   "cog": 293.2,
+   "heading": 292,
+   "nav_status": 12,
+   "updated": "2026-12-07 16:27:54.401887334 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.68624,
+   "lon": -122.77191,
+   "type_code": 70,
+   "destination": "SV AQJ>US PDX",
+   "updated": "2026-12-07 16:27:54.911666746 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58753,
+   "lon": -122.77068,
+   "sog_kn": 0,
+   "cog": 299.7,
+   "heading": 137,
+   "nav_status": 0,
+   "updated": "2026-12-07 16:27:56.09965992 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09336,
+   "lon": -122.92494,
+   "sog_kn": 0.1,
+   "cog": 168,
+   "heading": 166,
+   "nav_status": 0,
+   "updated": "2026-12-07 16:28:00.712492043 +0000 UTC"
+  },
+  {
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.64282,
+   "lon": -122.77183,
+   "sog_kn": 0,
+   "cog": 340.3,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-12-07 16:28:05.137028983 +0000 UTC"
+  }
+ ]
 }
