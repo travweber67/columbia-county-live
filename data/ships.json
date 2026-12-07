@@ -1,35 +1,87 @@
 {
- "fetched_at": "2026-12-07T00:34:49Z",
+ "fetched_at": "2026-12-07T00:39:49Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.1055,
-   "lon": -122.95434,
-   "type_code": 33,
-   "updated": "2026-12-07 00:35:05.85028691 +0000 UTC"
-  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38689,
+   "lat": 46.2011,
+   "lon": -123.38692,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-07 00:35:21.333886114 +0000 UTC"
+   "updated": "2026-12-07 00:40:15.357164086 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 45.64352,
+   "lon": -122.7525,
+   "type_code": 52,
+   "destination": "COL RIVER",
+   "updated": "2026-12-07 00:40:20.144101527 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 122.7,
+   "heading": 122,
+   "nav_status": 15,
+   "updated": "2026-12-07 00:40:21.794021909 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12471,
+   "lon": -122.98885,
+   "sog_kn": 0,
+   "cog": 222.6,
+   "heading": 133,
+   "nav_status": 1,
+   "updated": "2026-12-07 00:40:23.330260261 +0000 UTC"
   },
   {
    "mmsi": 367476050,
    "name": "CLACKAMAS",
-   "lat": 46.09388,
+   "lat": 46.09387,
    "lon": -122.9254,
    "sog_kn": 0,
-   "cog": 144.9,
-   "heading": 113,
+   "cog": 49.1,
+   "heading": 115,
    "nav_status": 0,
-   "updated": "2026-12-07 00:35:14.310115523 +0000 UTC"
+   "updated": "2026-12-07 00:40:24.993368118 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.2,
+   "lon": -123.38543,
+   "sog_kn": 0,
+   "cog": 199,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-07 00:40:25.130935619 +0000 UTC"
+  },
+  {
+   "mmsi": 249190000,
+   "name": "SALINE",
+   "lat": 45.63931,
+   "lon": -122.77777,
+   "type_code": 70,
+   "destination": "PORTLAND OREGON USA",
+   "updated": "2026-12-07 00:40:25.721959968 +0000 UTC"
+  },
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59407,
+   "lon": -122.77212,
+   "type_code": 70,
+   "destination": "NOT AVAILABLE",
+   "updated": "2026-12-07 00:40:28.134081293 +0000 UTC"
   }
  ]
 }
