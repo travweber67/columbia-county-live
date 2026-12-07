@@ -1,6 +1,85 @@
 {
- "fetched_at": "2026-12-07T01:26:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-07T01:29:53Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 45.59795,
+   "lon": -122.77511,
+   "type_code": 57,
+   "destination": "PDX",
+   "updated": "2026-12-07 01:30:05.139860896 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-07 01:30:07.951694473 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.64728,
+   "lon": -122.73946,
+   "sog_kn": 0,
+   "cog": 326.3,
+   "heading": 287,
+   "nav_status": 5,
+   "updated": "2026-12-07 01:30:08.724305625 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19997,
+   "lon": -123.38549,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-07 01:30:16.693834766 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61203,
+   "lon": -122.64538,
+   "sog_kn": 0,
+   "cog": 258.6,
+   "heading": 297,
+   "nav_status": 5,
+   "updated": "2026-12-07 01:30:19.468568978 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58079,
+   "lon": -122.76006,
+   "sog_kn": 0,
+   "cog": 19.7,
+   "heading": 123,
+   "nav_status": 5,
+   "updated": "2026-12-07 01:30:25.788589868 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12471,
+   "lon": -122.98882,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-12-07 01:30:26.214182102 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19956,
+   "lon": -123.38511,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-07 01:30:28.457821512 +0000 UTC"
+  }
+ ]
 }
