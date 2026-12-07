@@ -1,6 +1,131 @@
 {
- "fetched_at": "2026-12-07T19:01:20Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-07T19:06:19Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19968,
+   "lon": -123.38514,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-07 19:06:30.616932978 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09345,
+   "lon": -122.92405,
+   "sog_kn": 0.4,
+   "cog": 163.8,
+   "heading": 78,
+   "nav_status": 3,
+   "updated": "2026-12-07 19:06:30.629347092 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38551,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-07 19:06:31.578892482 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10734,
+   "lon": -122.95834,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-07 19:06:31.740047464 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09025,
+   "lon": -122.93167,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-07 19:06:31.745434718 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00883,
+   "lon": -122.84899,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-07 19:06:31.756299425 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.5808,
+   "lon": -122.76009,
+   "sog_kn": 0,
+   "cog": 19.7,
+   "heading": 124,
+   "nav_status": 5,
+   "updated": "2026-12-07 19:06:31.758451544 +0000 UTC"
+  },
+  {
+   "mmsi": 209755000,
+   "name": "STAHLA",
+   "lat": 46.09914,
+   "lon": -122.93936,
+   "sog_kn": 0,
+   "cog": 21.1,
+   "heading": 109,
+   "nav_status": 5,
+   "updated": "2026-12-07 19:06:44.870950305 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20002,
+   "lon": -123.38541,
+   "sog_kn": 0,
+   "cog": 10,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-07 19:06:55.205022926 +0000 UTC"
+  },
+  {
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.76831,
+   "lon": -122.76596,
+   "sog_kn": 5,
+   "cog": 164.2,
+   "heading": 170,
+   "nav_status": 0,
+   "updated": "2026-12-07 19:06:56.945985827 +0000 UTC"
+  },
+  {
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 45.59643,
+   "lon": -122.77375,
+   "type_code": 52,
+   "destination": "PDX",
+   "updated": "2026-12-07 19:07:00.336217657 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-07 19:07:04.629716459 +0000 UTC"
+  }
+ ]
 }
