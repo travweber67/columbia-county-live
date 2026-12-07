@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-12-07T05:40:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-07T05:45:14Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-07 05:45:56.144289995 +0000 UTC"
+  },
+  {
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 45.64374,
+   "lon": -122.74103,
+   "type_code": 70,
+   "destination": "CNTXG=>USPDX",
+   "updated": "2026-12-07 05:45:33.404848112 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00883,
+   "lon": -122.84887,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-07 05:45:34.021442526 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.25932,
+   "lon": -123.46782,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-07 05:45:49.174729254 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19972,
+   "lon": -123.38515,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-07 05:46:00.603853611 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 162.7,
+   "heading": 323,
+   "nav_status": 5
+  }
+ ]
 }
