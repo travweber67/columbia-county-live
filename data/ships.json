@@ -1,6 +1,95 @@
 {
- "fetched_at": "2026-12-08T00:01:41Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T00:06:42Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 372548000,
+   "name": "WESTERN HIGHWAY",
+   "lat": 45.84945,
+   "lon": -122.78478,
+   "sog_kn": 13,
+   "cog": 5,
+   "heading": 5,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:06:42.420958922 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38692,
+   "sog_kn": 0,
+   "cog": 4.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:07:06.393914206 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10507,
+   "lon": -122.95373,
+   "sog_kn": 0,
+   "cog": 16,
+   "heading": 129,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:06:43.614433186 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20004,
+   "lon": -123.38543,
+   "sog_kn": 0,
+   "cog": 11.8,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-08 00:06:43.616503904 +0000 UTC"
+  },
+  {
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 45.98399,
+   "lon": -122.83519,
+   "type_code": 70,
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-08 00:06:44.43978305 +0000 UTC"
+  },
+  {
+   "mmsi": 209755000,
+   "name": "STAHLA",
+   "lat": 46.09917,
+   "lon": -122.93947,
+   "sog_kn": 0,
+   "cog": 190.8,
+   "heading": 109,
+   "nav_status": 5,
+   "updated": "2026-12-08 00:06:44.992064277 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09379,
+   "lon": -122.9245,
+   "sog_kn": 0.7,
+   "cog": 100.3,
+   "heading": 17,
+   "nav_status": 3,
+   "updated": "2026-12-08 00:07:10.231466103 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58738,
+   "lon": -122.77007,
+   "sog_kn": 0,
+   "cog": 256.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:07:22.005492786 +0000 UTC"
+  }
+ ]
 }
