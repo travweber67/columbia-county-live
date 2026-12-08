@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-12-08T14:37:35Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T14:42:35Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59408,
+   "lon": -122.77212,
+   "type_code": 70,
+   "destination": "NOT AVAILABLE",
+   "updated": "2026-12-08 14:42:59.806281261 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.16291,
+   "lon": -123.40985,
+   "sog_kn": 0.1,
+   "cog": 328.5,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 14:43:06.362967196 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65028,
+   "lon": -122.74771,
+   "sog_kn": 0,
+   "cog": 334.4,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-08 14:43:20.38850186 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38547,
+   "sog_kn": 0,
+   "cog": 30.1,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-08 14:43:21.290461079 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 14:43:23.451497936 +0000 UTC"
+  }
+ ]
 }
