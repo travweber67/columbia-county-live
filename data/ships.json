@@ -1,6 +1,84 @@
 {
- "fetched_at": "2026-12-08T17:42:47Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T17:47:47Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20003,
+   "lon": -123.38542,
+   "sog_kn": 0,
+   "cog": 208,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-08 17:48:44.815654621 +0000 UTC"
+  },
+  {
+   "mmsi": 368380350,
+   "name": "TAYA T",
+   "lat": 45.61222,
+   "lon": -122.64518,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-08 17:48:45.663888021 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.5875,
+   "lon": -122.77068,
+   "sog_kn": 0,
+   "cog": 298.6,
+   "heading": 137,
+   "nav_status": 0,
+   "updated": "2026-12-08 17:48:55.784061691 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.0936,
+   "lon": -122.92483,
+   "sog_kn": 0.3,
+   "cog": 224.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 17:49:14.768454891 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.1006,
+   "lon": -122.94192,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-08 17:49:19.610017973 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 133,
+   "nav_status": 0,
+   "updated": "2026-12-08 17:49:20.106191647 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.60113,
+   "lon": -122.77512,
+   "sog_kn": 0,
+   "cog": 286.7,
+   "heading": 279,
+   "nav_status": 5,
+   "updated": "2026-12-08 17:49:20.261250004 +0000 UTC"
+  }
+ ]
 }
