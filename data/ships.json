@@ -1,6 +1,118 @@
 {
- "fetched_at": "2026-12-08T00:31:43Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T00:36:43Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09353,
+   "lon": -122.92477,
+   "sog_kn": 0.3,
+   "cog": 55.1,
+   "heading": 191,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:37:19.936886939 +0000 UTC"
+  },
+  {
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.64284,
+   "lon": -122.77166,
+   "sog_kn": 0,
+   "cog": 176.8,
+   "heading": 230,
+   "nav_status": 5,
+   "updated": "2026-12-08 00:37:04.818317056 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 00:37:09.343318334 +0000 UTC"
+  },
+  {
+   "mmsi": 368280990,
+   "name": "CINDY B",
+   "lat": 45.79726,
+   "lon": -122.78701,
+   "sog_kn": 5.6,
+   "cog": 154.7,
+   "heading": 152,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:37:07.665305095 +0000 UTC"
+  },
+  {
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.64384,
+   "lon": -122.72579,
+   "sog_kn": 0,
+   "cog": 269.2,
+   "heading": 117,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:37:07.963777505 +0000 UTC"
+  },
+  {
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 45.59643,
+   "lon": -122.77378,
+   "type_code": 52,
+   "destination": "PDX",
+   "updated": "2026-12-08 00:37:14.927828294 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65028,
+   "lon": -122.74774,
+   "sog_kn": 0,
+   "cog": 233.5,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-08 00:37:19.56172305 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 134,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:37:19.987011379 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 46.09049,
+   "lon": -122.93181,
+   "type_code": 52,
+   "destination": "PDX/VANC.OPS.",
+   "updated": "2026-12-08 00:37:21.345647729 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.64727,
+   "lon": -122.7395,
+   "type_code": 0,
+   "destination": "PASCO",
+   "updated": "2026-12-08 00:37:23.868544691 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.64352,
+   "lon": -122.75245,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-08 00:37:25.977923019 +0000 UTC"
+  }
+ ]
 }
