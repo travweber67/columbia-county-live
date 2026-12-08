@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T07:56:34Z",
+ "fetched_at": "2026-12-08T08:26:34Z",
  "sources": [
   {
    "name": "City of St. Helens calendar (CivicPlus)",
@@ -8,13 +8,13 @@
   },
   {
    "name": "City of Scappoose calendar (CivicPlus)",
-   "status": "ok",
-   "note": "3 events in the next 14 days."
+   "status": "error",
+   "note": "Every day request failed this run."
   },
   {
    "name": "Columbia County calendar (EvoGov)",
    "status": "ok",
-   "note": "16 upcoming events extracted from the rendered December 2026 county calendar (headless Chromium); each event's time comes from its own event page."
+   "note": "15 upcoming events extracted from the rendered December 2026 county calendar (headless Chromium); each event's time comes from its own event page."
   },
   {
    "name": "Scappoose Public Library events (Plone)",
@@ -23,27 +23,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-07",
-   "time": "All Day Event",
-   "title": "**No City Council meeting** It will be on 12/14/2026",
-   "source": "City of Scappoose",
-   "url": "https://www.scappoose.gov/Calendar.aspx?EID=417"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "6:00 PM",
-   "title": "Adult Craft Night: Ornaments",
-   "source": "Scappoose Public Library",
-   "url": "https://www.scappooselibrary.org/news-events/adult-craft-night-ornaments"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "6:30 PM",
-   "title": "Planning Commission Meeting",
-   "source": "Columbia County",
-   "url": "https://www.columbiacountyor.gov/events/102917/"
-  },
   {
    "date": "2026-12-08",
    "time": "6:00 PM",
@@ -130,13 +109,6 @@
   },
   {
    "date": "2026-12-12",
-   "time": "8:00 AM",
-   "title": "DOUGHNUT DAY ~ SATURDAY DECEMBER 12, 2026, 8am-12pm",
-   "source": "City of Scappoose",
-   "url": "https://www.scappoose.gov/Calendar.aspx?EID=418"
-  },
-  {
-   "date": "2026-12-12",
    "time": "10:00 AM",
    "title": "Saturday Book Sale",
    "source": "Scappoose Public Library",
@@ -155,13 +127,6 @@
    "title": "Building Columbia County's Ecosystem",
    "source": "Columbia County",
    "url": "https://www.columbiacountyor.gov/events/103289/"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "7:00 PM",
-   "title": "City Council meeting **Please note date**(Verify meetings, get virtual meeting details, and more meeting information can be found on our website at www.scappoose.gov.)",
-   "source": "City of Scappoose",
-   "url": "https://www.scappoose.gov/Calendar.aspx?EID=387"
   },
   {
    "date": "2026-12-14",
@@ -274,6 +239,13 @@
    "title": "Writing Group",
    "source": "Scappoose Public Library",
    "url": "https://www.scappooselibrary.org/news-events/writing-group-3/2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "6:00 PM",
+   "title": "True Crime Book Club: The Man From The Train",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/true-crime-book-club-the-man-from-the-train"
   },
   {
    "date": "2026-12-23",

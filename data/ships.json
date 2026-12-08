@@ -1,6 +1,122 @@
 {
- "fetched_at": "2026-12-08T08:22:12Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T08:26:34Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.99075,
+   "lon": -122.84144,
+   "sog_kn": 0,
+   "cog": 172.8,
+   "heading": 155,
+   "nav_status": 5,
+   "updated": "2026-12-08 08:27:45.112203224 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.0937,
+   "lon": -122.92408,
+   "sog_kn": 0.4,
+   "cog": 144.4,
+   "heading": 59,
+   "nav_status": 3,
+   "updated": "2026-12-08 08:27:49.08235108 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00881,
+   "lon": -122.84876,
+   "type_code": 50,
+   "destination": "CR HARBOR OPS",
+   "updated": "2026-12-08 08:27:53.807640003 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.25938,
+   "lon": -123.46747,
+   "sog_kn": 0,
+   "cog": 152.4,
+   "heading": 116,
+   "nav_status": 5,
+   "updated": "2026-12-08 08:27:54.054322681 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.66743,
+   "lon": -122.76718,
+   "sog_kn": 0.5,
+   "cog": 171.5,
+   "heading": 128,
+   "nav_status": 12,
+   "updated": "2026-12-08 08:27:54.757667127 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10037,
+   "lon": -122.9418,
+   "sog_kn": 0.1,
+   "cog": 353.2,
+   "heading": 119,
+   "nav_status": 0,
+   "updated": "2026-12-08 08:27:54.894144805 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58753,
+   "lon": -122.77071,
+   "sog_kn": 0,
+   "cog": 207.3,
+   "heading": 137,
+   "nav_status": 0,
+   "updated": "2026-12-08 08:27:55.948488524 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70644,
+   "lon": -122.7664,
+   "sog_kn": 0,
+   "cog": 173.3,
+   "heading": 191,
+   "nav_status": 1,
+   "updated": "2026-12-08 08:27:56.887423934 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 08:28:05.99048321 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08971,
+   "lon": -122.92897,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-08 08:28:06.358037285 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37712,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 08:28:06.876922647 +0000 UTC"
+  }
+ ]
 }
