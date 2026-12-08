@@ -1,62 +1,6 @@
 {
- "fetched_at": "2026-12-08T06:26:33Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09356,
-   "lon": -122.92455,
-   "sog_kn": 0.2,
-   "cog": 291.1,
-   "heading": 169,
-   "nav_status": 0,
-   "updated": "2026-12-08 06:27:27.492293291 +0000 UTC"
-  },
-  {
-   "mmsi": 368329050,
-   "name": "TOIVO T",
-   "lat": 45.61199,
-   "lon": -122.64536,
-   "sog_kn": 0,
-   "cog": 308.7,
-   "heading": 296,
-   "nav_status": 5,
-   "updated": "2026-12-08 06:27:28.640188345 +0000 UTC"
-  },
-  {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00887,
-   "lon": -122.84889,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-08 06:27:29.754166401 +0000 UTC"
-  },
-  {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08918,
-   "lon": -122.92832,
-   "sog_kn": 0,
-   "cog": 255.7,
-   "heading": 285,
-   "nav_status": 0,
-   "updated": "2026-12-08 06:27:31.552262062 +0000 UTC"
-  },
-  {
-   "mmsi": 367047170,
-   "name": "MAVERICK",
-   "lat": 45.63048,
-   "lon": -122.69827,
-   "sog_kn": 7.2,
-   "cog": 126,
-   "heading": 124,
-   "nav_status": 0,
-   "updated": "2026-12-08 06:28:04.413687037 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-08T06:32:06Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
