@@ -1,6 +1,78 @@
 {
- "fetched_at": "2026-12-08T00:21:42Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T00:26:29Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.7064,
+   "lon": -122.76647,
+   "sog_kn": 0,
+   "cog": 292.3,
+   "heading": 199,
+   "nav_status": 1,
+   "updated": "2026-12-08 00:27:52.204277636 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 00:28:05.327334542 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58736,
+   "lon": -122.76999,
+   "sog_kn": 0,
+   "cog": 213,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:27:53.273914935 +0000 UTC"
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 45.63022,
+   "lon": -122.69522,
+   "sog_kn": 0,
+   "cog": 185.9,
+   "heading": 127,
+   "nav_status": 5,
+   "updated": "2026-12-08 00:27:55.352460755 +0000 UTC"
+  },
+  {
+   "mmsi": 367719170,
+   "name": "RYAN POINT",
+   "lat": 45.63998,
+   "lon": -122.72915,
+   "type_code": 57,
+   "destination": "VANCOUVER WA",
+   "updated": "2026-12-08 00:27:58.250470973 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.98993,
+   "lon": -122.84091,
+   "type_code": 57,
+   "destination": "VANCOUER,WA",
+   "updated": "2026-12-08 00:28:04.55943491 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09025,
+   "lon": -122.93167,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 00:28:10.252026286 +0000 UTC"
+  }
+ ]
 }
