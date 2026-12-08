@@ -1,64 +1,6 @@
 {
- "fetched_at": "2026-12-08T12:47:28Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.19997,
-   "lon": -123.38536,
-   "sog_kn": 0,
-   "cog": 160.8,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-08 12:47:54.982710189 +0000 UTC"
-  },
-  {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 45.58773,
-   "lon": -122.77093,
-   "sog_kn": 0,
-   "cog": 228.1,
-   "heading": 139,
-   "nav_status": 0,
-   "updated": "2026-12-08 12:47:57.397093079 +0000 UTC"
-  },
-  {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 45.98417,
-   "lon": -122.83532,
-   "type_code": 70,
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-08 12:48:05.310561632 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 325.3,
-   "heading": 151,
-   "nav_status": 5
-  },
-  {
-   "mmsi": 311000847,
-   "name": "ORMOS",
-   "lat": 45.6438,
-   "lon": -122.741,
-   "sog_kn": 0,
-   "cog": 218.4,
-   "heading": 115,
-   "nav_status": 1,
-   "updated": "2026-12-08 12:48:12.451610852 +0000 UTC"
-  },
-  {
-   "mmsi": 338205428,
-   "name": "CLAIRE B",
-   "lat": 45.58796,
-   "lon": -122.76936,
-   "sog_kn": 5.7,
-   "cog": 139.1,
-   "heading": 133,
-   "nav_status": 0,
-   "updated": "2026-12-08 12:48:12.474592727 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-08T12:52:29Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
