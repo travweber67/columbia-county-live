@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-12-08T15:12:37Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T15:17:37Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368136580,
+   "name": "ORIN L GREEN",
+   "lat": 46.09382,
+   "lon": -122.92438,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 15:18:01.760629159 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20117,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 15:18:15.773107166 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.1629,
+   "lon": -123.40983,
+   "sog_kn": 0.1,
+   "cog": 261.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 15:18:08.289926991 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.0938,
+   "lon": -122.92426,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 40,
+   "nav_status": 3,
+   "updated": "2026-12-08 15:18:12.495847726 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.82108,
+   "lon": -122.82136,
+   "sog_kn": 7.8,
+   "cog": 233.5,
+   "heading": 235,
+   "nav_status": 0,
+   "updated": "2026-12-08 15:18:17.532788863 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10048,
+   "lon": -122.94229,
+   "sog_kn": 0,
+   "cog": 65.7,
+   "heading": 118,
+   "nav_status": 0,
+   "updated": "2026-12-08 15:18:24.520511187 +0000 UTC"
+  }
+ ]
 }
