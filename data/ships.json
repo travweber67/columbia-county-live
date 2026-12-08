@@ -1,62 +1,6 @@
 {
- "fetched_at": "2026-12-08T19:07:53Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.07178,
-   "lon": -122.89589,
-   "sog_kn": 7.9,
-   "cog": 332.1,
-   "heading": 333,
-   "nav_status": 0,
-   "updated": "2026-12-08 19:08:10.623959139 +0000 UTC"
-  },
-  {
-   "mmsi": 338931000,
-   "name": "US GOV VESSEL",
-   "lat": 45.64539,
-   "lon": -122.73506,
-   "sog_kn": 0,
-   "cog": 269.9,
-   "heading": 112,
-   "nav_status": 5,
-   "updated": "2026-12-08 19:08:15.070346219 +0000 UTC"
-  },
-  {
-   "mmsi": 367667060,
-   "name": "GRANITE POINT",
-   "lat": 45.74126,
-   "lon": -122.7619,
-   "sog_kn": 6.4,
-   "cog": 178.5,
-   "heading": 181,
-   "nav_status": 5,
-   "updated": "2026-12-08 19:08:25.93096897 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35744,
-   "sog_kn": 0,
-   "cog": 355.9,
-   "heading": 136,
-   "nav_status": 15,
-   "updated": "2026-12-08 19:08:25.931511386 +0000 UTC"
-  },
-  {
-   "mmsi": 367747140,
-   "name": "TRIUMPH VIII",
-   "lat": 45.60728,
-   "lon": -122.68379,
-   "sog_kn": 0.5,
-   "cog": 93,
-   "heading": 228,
-   "nav_status": 0,
-   "updated": "2026-12-08 19:08:26.686077963 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-08T19:12:55Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
