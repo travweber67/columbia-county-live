@@ -1,6 +1,80 @@
 {
- "fetched_at": "2026-12-08T05:52:03Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T05:56:32Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 209755000,
+   "name": "STAHLA",
+   "lat": 46.0992,
+   "lon": -122.93945,
+   "sog_kn": 0,
+   "cog": 2.5,
+   "heading": 109,
+   "nav_status": 5,
+   "updated": "2026-12-08 05:57:45.175941844 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58418,
+   "lon": -122.76613,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-08 05:57:49.26118741 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.5873,
+   "lon": -122.77016,
+   "sog_kn": 0,
+   "cog": 167.5,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 05:57:52.521421911 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70644,
+   "lon": -122.76645,
+   "sog_kn": 0,
+   "cog": 173.3,
+   "heading": 190,
+   "nav_status": 1,
+   "updated": "2026-12-08 05:57:53.389635627 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64333,
+   "lon": -122.75277,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 05:57:56.94795832 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 45.84221,
+   "lon": -122.78721,
+   "sog_kn": 7.9,
+   "cog": 14.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 05:57:58.138773665 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 05:58:01.237297182 +0000 UTC"
+  }
+ ]
 }
