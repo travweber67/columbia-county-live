@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-12-08T23:48:18Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T23:53:13Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.612,
+   "lon": -122.64536,
+   "type_code": 52,
+   "destination": "US^0UUT>0T9D",
+   "updated": "2026-12-08 23:53:33.168715474 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10431,
+   "lon": -122.95351,
+   "type_code": 52,
+   "destination": "US^02SX>02A3",
+   "updated": "2026-12-08 23:53:34.199691325 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.58773,
+   "lon": -122.77094,
+   "sog_kn": 0,
+   "cog": 349.1,
+   "heading": 138,
+   "nav_status": 0,
+   "updated": "2026-12-08 23:53:36.861725016 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08911,
+   "lon": -122.92832,
+   "sog_kn": 0.1,
+   "cog": 218.5,
+   "heading": 288,
+   "nav_status": 0,
+   "updated": "2026-12-08 23:53:50.041952149 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 45.64441,
+   "lon": -122.75282,
+   "sog_kn": 4,
+   "cog": 159.5,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 23:53:53.158250626 +0000 UTC"
+  }
+ ]
 }
