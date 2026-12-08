@@ -1,55 +1,6 @@
 {
- "fetched_at": "2026-12-08T22:33:08Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 45.58774,
-   "lon": -122.77094,
-   "sog_kn": 0,
-   "cog": 349.1,
-   "heading": 141,
-   "nav_status": 0,
-   "updated": "2026-12-08 22:33:27.9580849 +0000 UTC"
-  },
-  {
-   "mmsi": 352001183,
-   "name": "PAN MAJESTY",
-   "lat": 45.66711,
-   "lon": -122.7668,
-   "type_code": 70,
-   "destination": "USPDX",
-   "updated": "2026-12-08 22:33:35.137915827 +0000 UTC"
-  },
-  {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.64571,
-   "lon": -122.73487,
-   "type_code": 79,
-   "updated": "2026-12-08 22:33:39.465417817 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09379,
-   "lon": -122.92404,
-   "sog_kn": 0.7,
-   "cog": 140.1,
-   "heading": 58,
-   "nav_status": 3,
-   "updated": "2026-12-08 22:33:42.374245996 +0000 UTC"
-  },
-  {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 45.58757,
-   "lon": -122.77075,
-   "type_code": 52,
-   "destination": "CSR OPS",
-   "updated": "2026-12-08 22:33:47.745050868 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-08T22:38:08Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
