@@ -1,6 +1,60 @@
 {
- "fetched_at": "2026-12-08T05:22:02Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T05:26:32Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 209755000,
+   "name": "STAHLA",
+   "lat": 46.09916,
+   "lon": -122.93952,
+   "sog_kn": 0,
+   "cog": 343.5,
+   "heading": 109,
+   "nav_status": 5,
+   "updated": "2026-12-08 05:27:44.811962665 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 214.5,
+   "heading": 132,
+   "nav_status": 15,
+   "updated": "2026-12-08 05:27:47.20131412 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.58751,
+   "lon": -122.77038,
+   "type_code": 52,
+   "destination": "CSR OPS",
+   "updated": "2026-12-08 05:27:54.788577164 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 45.9,
+   "heading": 136,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20003,
+   "lon": -123.38542,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-12-08 05:27:54.030759044 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 05:28:02.727709621 +0000 UTC"
+  }
+ ]
 }
