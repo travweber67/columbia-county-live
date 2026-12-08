@@ -1,57 +1,47 @@
 {
- "fetched_at": "2026-12-08T22:56:46Z",
+ "fetched_at": "2026-12-08T23:03:10Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "a82523",
+   "callsign": "N624AK",
+   "type": "S22T",
+   "alt_ft": 7650,
+   "gs_kn": 169.7,
+   "track": 354.93,
+   "lat": 45.760617,
+   "lon": -123.029022
+  },
+  {
    "hex": "aa30c3",
    "callsign": "N756EM",
    "type": "C82R",
-   "alt_ft": 5700,
-   "gs_kn": 147.1,
-   "track": 2.34,
-   "lat": 45.963638,
-   "lon": -122.962937
+   "alt_ft": 5725,
+   "gs_kn": 152.6,
+   "track": 5.26,
+   "lat": 46.175125,
+   "lon": -122.950611
   },
   {
-   "hex": "a61cac",
-   "callsign": "EJA493",
-   "type": "E55P",
-   "alt_ft": 2625,
-   "gs_kn": 183.3,
-   "track": 223.01,
-   "lat": 45.726913,
-   "lon": -122.785812
-  },
-  {
-   "hex": "a871d4",
-   "callsign": "QXE2082",
+   "hex": "a8bd1b",
+   "callsign": "QXE2212",
    "type": "E75L",
-   "alt_ft": 30000,
-   "gs_kn": 361.4,
-   "track": 350.12,
-   "lat": 46.065301,
-   "lon": -122.670181
+   "alt_ft": 32525,
+   "gs_kn": 354.3,
+   "track": 350.09,
+   "lat": 45.921222,
+   "lon": -122.634338
   },
   {
-   "hex": "a7e151",
-   "callsign": "ASA677",
-   "type": "B737",
-   "alt_ft": 35750,
-   "gs_kn": 362.2,
-   "track": 350.3,
-   "lat": 45.869037,
-   "lon": -122.621567
-  },
-  {
-   "hex": "ac7e09",
-   "callsign": "AAL2496",
-   "type": "A321",
+   "hex": "a2f95c",
+   "callsign": "ASA649",
+   "type": "B39M",
    "alt_ft": "ground",
-   "gs_kn": 0.0,
+   "gs_kn": 21.5,
    "track": null,
-   "lat": 45.594967,
-   "lon": -122.620987
+   "lat": 45.594111,
+   "lon": -122.613997
   },
   {
    "hex": "a89fcf",
@@ -60,8 +50,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.580111,
-   "lon": -122.611353
+   "lat": 45.580064,
+   "lon": -122.611387
   }
  ]
 }
