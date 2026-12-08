@@ -1,6 +1,123 @@
 {
- "fetched_at": "2026-12-08T11:32:24Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T11:37:24Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00883,
+   "lon": -122.84882,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 11:37:41.081743581 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.6338,
+   "lon": -122.71491,
+   "sog_kn": 0,
+   "cog": 113.5,
+   "heading": 113,
+   "nav_status": 12,
+   "updated": "2026-12-08 11:37:43.520846919 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58753,
+   "lon": -122.77065,
+   "sog_kn": 0,
+   "cog": 213.7,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-08 11:37:46.506849006 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.58771,
+   "lon": -122.77096,
+   "sog_kn": 0,
+   "cog": 228.1,
+   "heading": 141,
+   "nav_status": 0,
+   "updated": "2026-12-08 11:37:47.328647482 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09429,
+   "lon": -122.9258,
+   "sog_kn": 0.9,
+   "cog": 111.3,
+   "heading": 140,
+   "nav_status": 0,
+   "updated": "2026-12-08 11:37:53.171481558 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 11:38:08.201680293 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15341,
+   "lon": -123.37713,
+   "sog_kn": 0,
+   "cog": 16,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 11:37:56.74872036 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 132,
+   "nav_status": 0,
+   "updated": "2026-12-08 11:37:58.456338373 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.65303,
+   "lon": -122.7601,
+   "sog_kn": 7.9,
+   "cog": 122.4,
+   "heading": 124,
+   "nav_status": 12,
+   "updated": "2026-12-08 11:38:00.769477957 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.6129,
+   "sog_kn": 0,
+   "cog": 45.1,
+   "heading": 121,
+   "nav_status": 15,
+   "updated": "2026-12-08 11:38:03.405545896 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64568,
+   "lon": -122.73486,
+   "type_code": 79,
+   "updated": "2026-12-08 11:38:07.353687108 +0000 UTC"
+  }
+ ]
 }
