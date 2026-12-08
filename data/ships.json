@@ -1,6 +1,78 @@
 {
- "fetched_at": "2026-12-08T13:02:29Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T13:07:29Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58731,
+   "lon": -122.77045,
+   "type_code": 38,
+   "destination": "HARBOR OPS",
+   "updated": "2026-12-08 13:07:41.136160198 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09378,
+   "lon": -122.92406,
+   "sog_kn": 0.3,
+   "cog": 143.4,
+   "heading": 56,
+   "nav_status": 3,
+   "updated": "2026-12-08 13:07:41.202207522 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.1995,
+   "lon": -123.38498,
+   "sog_kn": 0,
+   "cog": 148,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-08 13:07:51.433979961 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38694,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 13:08:04.040020135 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.58439,
+   "lon": -122.76532,
+   "sog_kn": 0,
+   "cog": 118,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-08 13:08:10.148013509 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64727,
+   "lon": -122.73984,
+   "sog_kn": 0,
+   "cog": 355.7,
+   "heading": 17,
+   "nav_status": 5,
+   "updated": "2026-12-08 13:08:11.759293992 +0000 UTC"
+  },
+  {
+   "mmsi": 367575580,
+   "name": "DIANE B.",
+   "lat": 46.09047,
+   "lon": -122.93275,
+   "type_code": 31,
+   "destination": "PORTLAND",
+   "updated": "2026-12-08 13:08:14.300942741 +0000 UTC"
+  }
+ ]
 }
