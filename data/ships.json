@@ -1,16 +1,83 @@
 {
- "fetched_at": "2026-12-08T09:47:17Z",
+ "fetched_at": "2026-12-08T09:52:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 1 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38689,
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09392,
+   "lon": -122.92468,
+   "sog_kn": 0.6,
+   "cog": 76.4,
+   "heading": 355,
+   "nav_status": 3,
+   "updated": "2026-12-08 09:52:18.873889167 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.58436,
+   "lon": -122.76524,
    "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-08 09:48:02.794909808 +0000 UTC"
+   "updated": "2026-12-08 09:52:22.201046799 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08912,
+   "lon": -122.92828,
+   "type_code": 52,
+   "updated": "2026-12-08 09:52:32.431097694 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61201,
+   "lon": -122.64536,
+   "type_code": 52,
+   "destination": "US^0UUT>0T9D",
+   "updated": "2026-12-08 09:52:39.173207675 +0000 UTC"
+  },
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60839,
+   "lon": -122.68619,
+   "type_code": 52,
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-08 09:52:38.758413034 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64792,
+   "lon": -122.741,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-08 09:52:42.250505694 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10043,
+   "lon": -122.94206,
+   "sog_kn": 0.3,
+   "cog": 300.3,
+   "heading": 117,
+   "nav_status": 0,
+   "updated": "2026-12-08 09:52:44.809784617 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00878,
+   "lon": -122.84898,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 09:52:52.154767336 +0000 UTC"
   }
  ]
 }
