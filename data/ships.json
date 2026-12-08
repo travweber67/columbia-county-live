@@ -1,6 +1,76 @@
 {
- "fetched_at": "2026-12-08T16:26:41Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T16:32:42Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10367,
+   "lon": -122.95076,
+   "type_code": 70,
+   "destination": "USLOG",
+   "updated": "2026-12-08 16:33:04.717275318 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.16942,
+   "lon": -123.21265,
+   "type_code": 70,
+   "destination": "PORTLAND,USA",
+   "updated": "2026-12-08 16:33:08.149950285 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09025,
+   "lon": -122.93167,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 16:33:11.483869223 +0000 UTC"
+  },
+  {
+   "mmsi": 368100840,
+   "name": "DEMON",
+   "lat": 45.60819,
+   "lon": -122.68434,
+   "type_code": 52,
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-08 16:33:14.157093634 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.63374,
+   "lon": -122.7119,
+   "sog_kn": 6.5,
+   "cog": 129.3,
+   "heading": 127,
+   "nav_status": 12,
+   "updated": "2026-12-08 16:33:14.626696385 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09378,
+   "lon": -122.92425,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 40,
+   "nav_status": 3,
+   "updated": "2026-12-08 16:33:24.930906236 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08973,
+   "lon": -122.92895,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-08 16:33:25.796889583 +0000 UTC"
+  }
+ ]
 }
