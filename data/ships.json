@@ -1,6 +1,91 @@
 {
- "fetched_at": "2026-12-08T20:38:00Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T20:43:02Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.05836,
+   "lon": -122.88496,
+   "sog_kn": 6.9,
+   "cog": 166.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 20:42:58.550029291 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.63352,
+   "lon": -122.70106,
+   "sog_kn": 0,
+   "cog": 125.8,
+   "heading": 128,
+   "nav_status": 5,
+   "updated": "2026-12-08 20:43:31.490359078 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.65106,
+   "lon": -122.76613,
+   "sog_kn": 1,
+   "cog": 29.9,
+   "heading": 214,
+   "nav_status": 0,
+   "updated": "2026-12-08 20:43:33.330643923 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12234,
+   "lon": -122.98559,
+   "sog_kn": 0.3,
+   "cog": 216.6,
+   "heading": 308,
+   "nav_status": 1,
+   "updated": "2026-12-08 20:43:35.184909885 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60762,
+   "lon": -122.6776,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 20:43:36.790021158 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.67827,
+   "lon": -122.86767,
+   "sog_kn": 7.8,
+   "cog": 12.5,
+   "heading": 9,
+   "nav_status": 0,
+   "updated": "2026-12-08 20:43:38.080201101 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58729,
+   "lon": -122.77044,
+   "type_code": 38,
+   "destination": "HARBOR OPS",
+   "updated": "2026-12-08 20:43:40.47422146 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.6454,
+   "lon": -122.73505,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-12-08 20:43:43.823040438 +0000 UTC"
+  }
+ ]
 }
