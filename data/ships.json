@@ -1,6 +1,112 @@
 {
- "fetched_at": "2026-12-08T01:31:48Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T01:36:47Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368280990,
+   "name": "CINDY B",
+   "lat": 45.7133,
+   "lon": -122.76673,
+   "sog_kn": 5.2,
+   "cog": 193.7,
+   "heading": 193,
+   "nav_status": 0,
+   "updated": "2026-12-08 01:37:08.941027628 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60759,
+   "lon": -122.67755,
+   "type_code": 50,
+   "updated": "2026-12-08 01:37:09.483392489 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.58099,
+   "lon": -122.75504,
+   "sog_kn": 7.6,
+   "cog": 120.9,
+   "heading": 119,
+   "nav_status": 5,
+   "updated": "2026-12-08 01:37:12.438195145 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09355,
+   "lon": -122.92476,
+   "sog_kn": 0.1,
+   "cog": 61.2,
+   "heading": 189,
+   "nav_status": 0,
+   "updated": "2026-12-08 01:37:13.542978428 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.64153,
+   "lon": -122.77353,
+   "sog_kn": 0,
+   "cog": 93.9,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-08 01:37:15.171962496 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12484,
+   "lon": -122.98869,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-12-08 01:37:23.843257758 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08976,
+   "lon": -122.92903,
+   "sog_kn": 0,
+   "cog": 274.6,
+   "heading": 106,
+   "nav_status": 0,
+   "updated": "2026-12-08 01:37:27.338821354 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08946,
+   "lon": -122.92799,
+   "sog_kn": 0,
+   "cog": 268,
+   "heading": 115,
+   "nav_status": 0,
+   "updated": "2026-12-08 01:37:30.354779742 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 45.62979,
+   "lon": -122.78941,
+   "sog_kn": 5.8,
+   "cog": 193.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 01:37:36.893778411 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.0935,
+   "lon": -122.92445,
+   "sog_kn": 0.1,
+   "cog": 143,
+   "heading": 201,
+   "nav_status": 0,
+   "updated": "2026-12-08 01:37:38.067901038 +0000 UTC"
+  }
+ ]
 }
