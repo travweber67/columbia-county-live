@@ -1,40 +1,6 @@
 {
- "fetched_at": "2026-12-08T16:52:43Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 338616000,
-   "name": "DUBLIN SEA",
-   "lat": 45.63878,
-   "lon": -122.7241,
-   "sog_kn": 0,
-   "cog": 305.7,
-   "heading": 114,
-   "nav_status": 12,
-   "updated": "2026-12-08 16:53:01.686361239 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09378,
-   "lon": -122.92425,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 40,
-   "nav_status": 3,
-   "updated": "2026-12-08 16:53:01.983218831 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09349,
-   "lon": -122.92442,
-   "sog_kn": 0,
-   "cog": 263.7,
-   "heading": 220,
-   "nav_status": 0,
-   "updated": "2026-12-08 16:53:16.152830889 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-08T16:56:41Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
