@@ -1,40 +1,6 @@
 {
- "fetched_at": "2026-12-08T17:17:45Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.58694,
-   "lon": -122.76743,
-   "sog_kn": 0,
-   "cog": 260.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-08 17:18:00.317264729 +0000 UTC"
-  },
-  {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 45.98414,
-   "lon": -122.83532,
-   "sog_kn": 0,
-   "cog": 325.3,
-   "heading": 151,
-   "nav_status": 5,
-   "updated": "2026-12-08 17:18:06.79672607 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.1772,
-   "lon": -123.35744,
-   "sog_kn": 0,
-   "cog": 14.4,
-   "heading": 132,
-   "nav_status": 15,
-   "updated": "2026-12-08 17:18:15.33084239 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-08T17:22:45Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
