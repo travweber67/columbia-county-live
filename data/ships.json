@@ -1,6 +1,103 @@
 {
- "fetched_at": "2026-12-08T03:21:54Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T03:26:30Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.3869,
+   "sog_kn": 0,
+   "cog": 4.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 03:27:45.14382449 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63237,
+   "lon": -122.70648,
+   "sog_kn": 0,
+   "cog": 29,
+   "heading": 120,
+   "nav_status": 1,
+   "updated": "2026-12-08 03:27:51.810333283 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70643,
+   "lon": -122.76649,
+   "sog_kn": 0,
+   "cog": 292.3,
+   "heading": 190,
+   "nav_status": 1,
+   "updated": "2026-12-08 03:27:52.575159779 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.58752,
+   "lon": -122.77035,
+   "sog_kn": 0,
+   "cog": 45.9,
+   "heading": 134,
+   "nav_status": 0,
+   "updated": "2026-12-08 03:27:55.677026395 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35744,
+   "type_code": 30,
+   "updated": "2026-12-08 03:27:56.20357209 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09387,
+   "lon": -122.92457,
+   "sog_kn": 0.8,
+   "cog": 88.8,
+   "heading": 7,
+   "nav_status": 3,
+   "updated": "2026-12-08 03:27:59.154764637 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09352,
+   "lon": -122.92479,
+   "sog_kn": 0.2,
+   "cog": 2.7,
+   "heading": 14,
+   "nav_status": 0,
+   "updated": "2026-12-08 03:28:01.829177736 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.65139,
+   "lon": -122.75943,
+   "sog_kn": 10,
+   "cog": 139.5,
+   "heading": 140,
+   "nav_status": 0,
+   "updated": "2026-12-08 03:28:10.15763943 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09025,
+   "lon": -122.93167,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 03:28:10.578791948 +0000 UTC"
+  }
+ ]
 }
