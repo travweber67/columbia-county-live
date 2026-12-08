@@ -1,6 +1,93 @@
 {
- "fetched_at": "2026-12-08T03:41:56Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T03:46:56Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.63073,
+   "lon": -122.70524,
+   "sog_kn": 0,
+   "cog": 148.7,
+   "heading": 148,
+   "nav_status": 0,
+   "updated": "2026-12-08 03:46:49.760339059 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09385,
+   "lon": -122.92479,
+   "sog_kn": 0.1,
+   "cog": 64.2,
+   "heading": 346,
+   "nav_status": 3,
+   "updated": "2026-12-08 03:46:49.808482761 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 136,
+   "nav_status": 0,
+   "updated": "2026-12-08 03:46:49.808809097 +0000 UTC"
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 45.63017,
+   "lon": -122.69524,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-08 03:46:50.06293234 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09365,
+   "lon": -122.92469,
+   "sog_kn": 0.2,
+   "cog": 210.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-08 03:46:59.193834181 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64344,
+   "lon": -122.75287,
+   "sog_kn": 0,
+   "cog": 286.2,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-08 03:47:00.647978656 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.68626,
+   "lon": -122.77205,
+   "sog_kn": 0.1,
+   "cog": 302.2,
+   "heading": 186,
+   "nav_status": 1,
+   "updated": "2026-12-08 03:47:22.832199221 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09351,
+   "lon": -122.92478,
+   "sog_kn": 0.2,
+   "cog": 35.2,
+   "heading": 5,
+   "nav_status": 0,
+   "updated": "2026-12-08 03:47:29.744755801 +0000 UTC"
+  }
+ ]
 }
