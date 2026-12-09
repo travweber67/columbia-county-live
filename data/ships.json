@@ -1,6 +1,59 @@
 {
- "fetched_at": "2026-12-09T00:33:16Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T00:38:16Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09362,
+   "lon": -122.92419,
+   "type_code": 69,
+   "updated": "2026-12-09 00:38:36.344308206 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.081,
+   "lon": -122.90658,
+   "sog_kn": 6.8,
+   "cog": 132.1,
+   "heading": 131,
+   "nav_status": 0,
+   "updated": "2026-12-09 00:38:43.68190533 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58756,
+   "lon": -122.77041,
+   "sog_kn": 0,
+   "cog": 228.2,
+   "heading": 138,
+   "nav_status": 0,
+   "updated": "2026-12-09 00:38:46.095188913 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.63069,
+   "lon": -122.7008,
+   "sog_kn": 6.2,
+   "cog": 92.9,
+   "heading": 110,
+   "nav_status": 0,
+   "updated": "2026-12-09 00:38:46.15536473 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08972,
+   "lon": -122.929,
+   "sog_kn": 0,
+   "cog": 228.8,
+   "heading": 107,
+   "nav_status": 0,
+   "updated": "2026-12-09 00:39:02.733742014 +0000 UTC"
+  }
+ ]
 }
