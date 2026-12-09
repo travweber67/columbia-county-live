@@ -1,6 +1,108 @@
 {
- "fetched_at": "2026-12-09T03:03:27Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T03:08:27Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.62093,
+   "lon": -122.68213,
+   "sog_kn": 5.8,
+   "cog": 136.8,
+   "heading": 133,
+   "nav_status": 0,
+   "updated": "2026-12-09 03:08:46.117233634 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64901,
+   "lon": -122.74554,
+   "sog_kn": 0,
+   "cog": 108.9,
+   "heading": 108,
+   "nav_status": 12,
+   "updated": "2026-12-09 03:08:53.429206255 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60745,
+   "lon": -122.67757,
+   "type_code": 50,
+   "updated": "2026-12-09 03:09:04.350981899 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 03:09:16.127252203 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.17028,
+   "lon": -123.21235,
+   "type_code": 70,
+   "destination": "PORTLAND,USA",
+   "updated": "2026-12-09 03:09:07.019168641 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58755,
+   "lon": -122.7704,
+   "type_code": 31,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-09 03:09:09.369491235 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.6435,
+   "lon": -122.75241,
+   "sog_kn": 0,
+   "cog": 302.9,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-09 03:09:10.042153012 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 138,
+   "nav_status": 0,
+   "updated": "2026-12-09 03:09:10.921769795 +0000 UTC"
+  },
+  {
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 45.64376,
+   "lon": -122.74101,
+   "sog_kn": 0,
+   "cog": 28.1,
+   "heading": 115,
+   "nav_status": 1,
+   "updated": "2026-12-09 03:09:12.443575502 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.58767,
+   "lon": -122.77038,
+   "sog_kn": 0,
+   "cog": 284.1,
+   "heading": 134,
+   "nav_status": 0,
+   "updated": "2026-12-09 03:09:15.954637195 +0000 UTC"
+  }
+ ]
 }
