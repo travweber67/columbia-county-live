@@ -1,6 +1,136 @@
 {
- "fetched_at": "2026-12-09T17:34:34Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T17:39:34Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 13 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64539,
+   "lon": -122.73505,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-12-09 17:40:00.920031138 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.17293,
+   "lon": -123.08444,
+   "sog_kn": 4,
+   "cog": 50.4,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-09 17:40:02.256422161 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19952,
+   "lon": -123.385,
+   "sog_kn": 0,
+   "cog": 148,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-09 17:40:02.840512773 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10374,
+   "lon": -122.95074,
+   "type_code": 70,
+   "destination": "USLOG",
+   "updated": "2026-12-09 17:40:05.857072333 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19956,
+   "lon": -123.38515,
+   "sog_kn": 0,
+   "cog": 117.3,
+   "heading": 145,
+   "nav_status": 5,
+   "updated": "2026-12-09 17:40:06.007776339 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.58752,
+   "lon": -122.77068,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-09 17:40:09.346143728 +0000 UTC"
+  },
+  {
+   "mmsi": 367516730,
+   "name": "CRISTY T",
+   "lat": 45.61211,
+   "lon": -122.6453,
+   "type_code": 0,
+   "updated": "2026-12-09 17:40:10.606450087 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.60105,
+   "lon": -122.77394,
+   "type_code": 70,
+   "destination": "US PDX",
+   "updated": "2026-12-09 17:40:11.406065376 +0000 UTC"
+  },
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60842,
+   "lon": -122.68617,
+   "type_code": 52,
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-09 17:40:12.891456154 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.01758,
+   "lon": -122.86332,
+   "sog_kn": 11.8,
+   "cog": 316.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 17:40:14.007784902 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37716,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 17:40:16.031669011 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 17:40:19.629735966 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.58671,
+   "lon": -122.76761,
+   "type_code": 52,
+   "updated": "2026-12-09 17:40:22.584182763 +0000 UTC"
+  }
+ ]
 }
