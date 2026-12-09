@@ -1,6 +1,118 @@
 {
- "fetched_at": "2026-12-09T09:53:57Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T09:56:54Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 09:58:08.806925675 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09367,
+   "lon": -122.9243,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-09 09:58:09.345957542 +0000 UTC"
+  },
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60839,
+   "lon": -122.68619,
+   "type_code": 52,
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-09 09:58:10.126775487 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.60105,
+   "lon": -122.77393,
+   "type_code": 70,
+   "destination": "US PDX",
+   "updated": "2026-12-09 09:58:11.270042497 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09026,
+   "lon": -122.93168,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 09:58:11.668176196 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.58839,
+   "lon": -122.76872,
+   "type_code": 57,
+   "destination": "PDX/VANC.OPS.",
+   "updated": "2026-12-09 09:58:15.097700081 +0000 UTC",
+   "sog_kn": 7.9,
+   "cog": 323.3,
+   "heading": 324,
+   "nav_status": 12
+  },
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 45.63873,
+   "lon": -122.72414,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-09 09:58:18.541753499 +0000 UTC"
+  },
+  {
+   "mmsi": 563324400,
+   "name": "MAIPO RIVER",
+   "lat": 45.63183,
+   "lon": -122.69757,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-09 09:58:21.33486338 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08967,
+   "lon": -122.92895,
+   "sog_kn": 0,
+   "cog": 241.7,
+   "heading": 103,
+   "nav_status": 0,
+   "updated": "2026-12-09 09:58:26.027549029 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15344,
+   "lon": -123.37716,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 09:58:28.230771232 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.58753,
+   "lon": -122.77068,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 141,
+   "nav_status": 0,
+   "updated": "2026-12-09 09:58:28.239827028 +0000 UTC"
+  }
+ ]
 }
