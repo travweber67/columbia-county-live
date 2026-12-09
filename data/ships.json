@@ -1,6 +1,113 @@
 {
- "fetched_at": "2026-12-09T23:15:01Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T23:20:01Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 45.67634,
+   "lon": -122.76993,
+   "sog_kn": 0,
+   "cog": 104.6,
+   "heading": 235,
+   "nav_status": 1,
+   "updated": "2026-12-09 23:20:39.482761054 +0000 UTC",
+   "type_code": 57,
+   "destination": "PDX"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.6555,
+   "lon": -122.75563,
+   "sog_kn": 0,
+   "cog": 95.9,
+   "heading": 151,
+   "nav_status": 0,
+   "updated": "2026-12-09 23:20:20.098817502 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64352,
+   "lon": -122.75281,
+   "sog_kn": 0,
+   "cog": 275.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 23:20:21.006618969 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.17193,
+   "lon": -123.20882,
+   "type_code": 70,
+   "destination": "PORTLAND,USA",
+   "updated": "2026-12-09 23:20:21.210342594 +0000 UTC"
+  },
+  {
+   "mmsi": 367516730,
+   "name": "CRISTY T",
+   "lat": 45.61296,
+   "lon": -122.64775,
+   "sog_kn": 1.9,
+   "cog": 291.3,
+   "heading": 114,
+   "nav_status": 0,
+   "updated": "2026-12-09 23:20:22.30421829 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09061,
+   "lon": -122.93208,
+   "sog_kn": 0,
+   "cog": 229.3,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-09 23:20:35.534926301 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60765,
+   "lon": -122.67752,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 23:20:37.584326839 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.65607,
+   "lon": -122.75844,
+   "type_code": 31,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-09 23:20:37.930835504 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.02727,
+   "lon": -122.86949,
+   "type_code": 70,
+   "destination": "US AST",
+   "updated": "2026-12-09 23:20:39.060666592 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.3869,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 23:20:39.957715664 +0000 UTC"
+  }
+ ]
 }
