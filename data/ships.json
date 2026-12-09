@@ -1,6 +1,106 @@
 {
- "fetched_at": "2026-12-09T12:59:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T13:04:13Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.64189,
+   "lon": -122.74126,
+   "sog_kn": 0.1,
+   "cog": 25.4,
+   "heading": 120,
+   "nav_status": 12,
+   "updated": "2026-12-09 13:04:31.56927151 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.63353,
+   "lon": -122.70109,
+   "type_code": 70,
+   "destination": "US VAN (VANCOUVER)",
+   "updated": "2026-12-09 13:04:35.717168396 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.6862,
+   "lon": -122.77232,
+   "type_code": 70,
+   "destination": "SV AQJ>US PDX",
+   "updated": "2026-12-09 13:04:36.789904294 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64788,
+   "lon": -122.741,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-09 13:04:45.163409588 +0000 UTC"
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 45.6304,
+   "lon": -122.69562,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-09 13:04:51.152195427 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10015,
+   "lon": -122.94174,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-09 13:04:50.156316186 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 46.09026,
+   "lon": -122.93168,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 13:04:52.133602396 +0000 UTC",
+   "type_code": 50,
+   "destination": "--"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09402,
+   "lon": -122.92426,
+   "sog_kn": 0.5,
+   "cog": 105.2,
+   "heading": 23,
+   "nav_status": 3,
+   "updated": "2026-12-09 13:04:59.670713122 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.6129,
+   "type_code": 0,
+   "updated": "2026-12-09 13:04:59.726140646 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 13:05:01.166979555 +0000 UTC"
+  }
+ ]
 }
