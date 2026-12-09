@@ -1,62 +1,6 @@
 {
- "fetched_at": "2026-12-09T09:03:54Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 355322000,
-   "name": "AMIS ACE",
-   "lat": 45.60105,
-   "lon": -122.77394,
-   "type_code": 70,
-   "destination": "US PDX",
-   "updated": "2026-12-09 09:04:21.88430961 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 95.2,
-   "heading": 279,
-   "nav_status": 5
-  },
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.82543,
-   "lon": -122.79468,
-   "sog_kn": 9.8,
-   "cog": 189.6,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-09 09:04:16.280779701 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09356,
-   "lon": -122.92431,
-   "sog_kn": 0,
-   "cog": 0.9,
-   "heading": 258,
-   "nav_status": 0,
-   "updated": "2026-12-09 09:04:17.367131028 +0000 UTC"
-  },
-  {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 46.08974,
-   "lon": -122.92886,
-   "sog_kn": 0,
-   "cog": 273.8,
-   "heading": 103,
-   "nav_status": 0,
-   "updated": "2026-12-09 09:04:22.770890739 +0000 UTC"
-  },
-  {
-   "mmsi": 367667060,
-   "name": "GRANITE POINT",
-   "lat": 45.64717,
-   "lon": -122.73951,
-   "type_code": 57,
-   "destination": "SRT PASCO",
-   "updated": "2026-12-09 09:04:29.752288263 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-09T09:08:53Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
