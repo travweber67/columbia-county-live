@@ -1,6 +1,100 @@
 {
- "fetched_at": "2026-12-09T02:48:25Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T02:53:26Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09393,
+   "lon": -122.9247,
+   "sog_kn": 0.3,
+   "cog": 253.5,
+   "heading": 347,
+   "nav_status": 3,
+   "updated": "2026-12-09 02:53:52.130312847 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.6129,
+   "sog_kn": 0,
+   "cog": 122.1,
+   "heading": 122,
+   "nav_status": 15,
+   "updated": "2026-12-09 02:53:52.473289068 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 02:54:06.947086656 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10372,
+   "lon": -122.95078,
+   "sog_kn": 0,
+   "cog": 24.6,
+   "heading": 118,
+   "nav_status": 5,
+   "updated": "2026-12-09 02:53:59.561147052 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.60659,
+   "lon": -122.78446,
+   "sog_kn": 0.3,
+   "cog": 109.6,
+   "heading": 357,
+   "nav_status": 0,
+   "updated": "2026-12-09 02:54:02.977540984 +0000 UTC"
+  },
+  {
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 45.59642,
+   "lon": -122.77373,
+   "type_code": 52,
+   "destination": "PDX",
+   "updated": "2026-12-09 02:54:04.01557839 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 45.65825,
+   "lon": -122.76416,
+   "sog_kn": 6.9,
+   "cog": 355.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 02:54:06.408037093 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.60754,
+   "lon": -122.78456,
+   "type_code": 57,
+   "destination": "PDX/VANC.OPS.",
+   "updated": "2026-12-09 02:54:07.259168715 +0000 UTC"
+  },
+  {
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 45.98415,
+   "lon": -122.83532,
+   "sog_kn": 0,
+   "cog": 325.3,
+   "heading": 151,
+   "nav_status": 5,
+   "updated": "2026-12-09 02:54:07.882368662 +0000 UTC"
+  }
+ ]
 }
