@@ -1,6 +1,98 @@
 {
- "fetched_at": "2026-12-09T09:43:57Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T09:48:57Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12466,
+   "lon": -122.98778,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-12-09 09:49:15.359542023 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 09:49:32.970398567 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.64712,
+   "lon": -122.73962,
+   "sog_kn": 0.1,
+   "cog": 349.1,
+   "heading": 298,
+   "nav_status": 12,
+   "updated": "2026-12-09 09:49:23.367229724 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10045,
+   "lon": -122.94233,
+   "sog_kn": 0.1,
+   "cog": 7,
+   "heading": 118,
+   "nav_status": 0,
+   "updated": "2026-12-09 09:49:24.423988924 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10028,
+   "lon": -122.94205,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-09 09:49:29.272075935 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.08312,
+   "lon": -122.91144,
+   "sog_kn": 0,
+   "cog": 259.9,
+   "heading": 86,
+   "nav_status": 0,
+   "updated": "2026-12-09 09:49:30.478092973 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58081,
+   "lon": -122.76006,
+   "type_code": 31,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-09 09:49:36.926384091 +0000 UTC"
+  },
+  {
+   "mmsi": 367575580,
+   "name": "DIANE B.",
+   "lat": 46.14578,
+   "lon": -123.35189,
+   "sog_kn": 6.5,
+   "cog": 100.1,
+   "heading": 101,
+   "nav_status": 5,
+   "updated": "2026-12-09 09:49:38.10591953 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.64352,
+   "lon": -122.75243,
+   "type_code": 52,
+   "destination": "US^02AK>0T67",
+   "updated": "2026-12-09 09:49:42.962921547 +0000 UTC"
+  }
+ ]
 }
