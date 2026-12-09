@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-12-09T16:04:27Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T16:09:27Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.58749,
+   "lon": -122.76679,
+   "sog_kn": 0.9,
+   "cog": 48.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 16:09:45.742826767 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70646,
+   "lon": -122.76644,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-09 16:09:46.127173866 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.16978,
+   "lon": -123.21233,
+   "sog_kn": 0,
+   "cog": 314.1,
+   "heading": 61,
+   "nav_status": 1,
+   "updated": "2026-12-09 16:09:52.30131926 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 16:10:07.936777683 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.64922,
+   "lon": -122.74651,
+   "sog_kn": 0,
+   "cog": 290.3,
+   "heading": 108,
+   "nav_status": 12,
+   "updated": "2026-12-09 16:10:07.822787024 +0000 UTC"
+  }
+ ]
 }
