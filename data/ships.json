@@ -1,6 +1,98 @@
 {
- "fetched_at": "2026-12-09T17:24:33Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T17:27:00Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367684980,
+   "name": "CHRISTIE",
+   "lat": 45.6022,
+   "lon": -122.77903,
+   "sog_kn": 9.5,
+   "cog": 159.7,
+   "heading": 160,
+   "nav_status": 0,
+   "updated": "2026-12-09 17:27:56.886412083 +0000 UTC"
+  },
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.04479,
+   "lon": -122.88268,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-09 17:27:59.742466429 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 17:28:07.619272759 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.04848,
+   "lon": -122.88169,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-09 17:28:09.342574275 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09277,
+   "lon": -122.92317,
+   "sog_kn": 0.1,
+   "cog": 223.1,
+   "heading": 109,
+   "nav_status": 0,
+   "updated": "2026-12-09 17:28:10.076132271 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65038,
+   "lon": -122.74778,
+   "sog_kn": 0,
+   "cog": 239.4,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-09 17:28:10.129091942 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10022,
+   "lon": -122.94156,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-09 17:28:10.194828712 +0000 UTC"
+  },
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 45.63868,
+   "lon": -122.72413,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-09 17:28:18.958606843 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.79319,
+   "lon": -122.8431,
+   "sog_kn": 0,
+   "cog": 245.7,
+   "heading": 35,
+   "nav_status": 0,
+   "updated": "2026-12-09 17:28:21.390806489 +0000 UTC"
+  }
+ ]
 }
