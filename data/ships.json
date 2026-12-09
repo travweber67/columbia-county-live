@@ -1,6 +1,93 @@
 {
- "fetched_at": "2026-12-09T12:49:12Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T12:54:13Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64203,
+   "lon": -122.74076,
+   "sog_kn": 0,
+   "cog": 120.5,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-09 12:54:24.34125408 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08971,
+   "lon": -122.92892,
+   "sog_kn": 0,
+   "cog": 204.1,
+   "heading": 104,
+   "nav_status": 0,
+   "updated": "2026-12-09 12:54:24.602539471 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.26782,
+   "lon": -123.45704,
+   "sog_kn": 0,
+   "cog": 132.4,
+   "heading": 37,
+   "nav_status": 5,
+   "updated": "2026-12-09 12:54:24.922714591 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19997,
+   "lon": -123.38541,
+   "sog_kn": 0,
+   "cog": 167.7,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-09 12:54:25.055361126 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 12:54:25.792691409 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.612,
+   "lon": -122.64536,
+   "sog_kn": 0,
+   "cog": 157.2,
+   "heading": 297,
+   "nav_status": 5,
+   "updated": "2026-12-09 12:54:40.309272381 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09403,
+   "lon": -122.92425,
+   "sog_kn": 0.9,
+   "cog": 109.3,
+   "heading": 25,
+   "nav_status": 3,
+   "updated": "2026-12-09 12:54:48.845268205 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09373,
+   "lon": -122.92458,
+   "sog_kn": 0.2,
+   "cog": 42,
+   "heading": 32,
+   "nav_status": 0,
+   "updated": "2026-12-09 12:54:58.086837697 +0000 UTC"
+  }
+ ]
 }
