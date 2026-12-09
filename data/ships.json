@@ -1,6 +1,108 @@
 {
- "fetched_at": "2026-12-09T02:03:22Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T02:08:22Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.63248,
+   "lon": -122.70946,
+   "type_code": 57,
+   "destination": "VANCOUER,WA",
+   "updated": "2026-12-09 02:08:39.350734449 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 46.09074,
+   "lon": -122.93206,
+   "sog_kn": 0,
+   "cog": 141.7,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-09 02:08:42.75556056 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.69415,
+   "lon": -122.77154,
+   "type_code": 52,
+   "destination": "US^0UX0>02A0",
+   "updated": "2026-12-09 02:09:06.619998642 +0000 UTC",
+   "sog_kn": 6.3,
+   "cog": 193.7,
+   "heading": 190,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38688,
+   "sog_kn": 0,
+   "cog": 311,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 02:09:07.363103102 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.58751,
+   "lon": -122.77064,
+   "sog_kn": 0,
+   "cog": 260,
+   "heading": 137,
+   "nav_status": 0,
+   "updated": "2026-12-09 02:08:47.245357951 +0000 UTC"
+  },
+  {
+   "mmsi": 368317740,
+   "name": "BEAVER",
+   "lat": 45.61122,
+   "lon": -122.77992,
+   "sog_kn": 1.5,
+   "cog": 110.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 02:08:49.546977468 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.65762,
+   "lon": -122.7571,
+   "sog_kn": 0,
+   "cog": 152.7,
+   "heading": 152,
+   "nav_status": 12,
+   "updated": "2026-12-09 02:08:53.294170695 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09358,
+   "lon": -122.92436,
+   "sog_kn": 0.1,
+   "cog": 321.5,
+   "heading": 206,
+   "nav_status": 0,
+   "updated": "2026-12-09 02:08:56.995257547 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10371,
+   "lon": -122.95077,
+   "sog_kn": 0,
+   "cog": 131.7,
+   "heading": 118,
+   "nav_status": 5,
+   "updated": "2026-12-09 02:08:59.41746537 +0000 UTC"
+  }
+ ]
 }
