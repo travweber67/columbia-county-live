@@ -1,6 +1,82 @@
 {
- "fetched_at": "2026-12-09T15:54:26Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T15:56:59Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368380350,
+   "name": "TAYA T",
+   "lat": 45.61278,
+   "lon": -122.64687,
+   "sog_kn": 0,
+   "cog": 284.1,
+   "heading": 118,
+   "nav_status": 0,
+   "updated": "2026-12-09 15:58:03.906938463 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 15:58:17.783032085 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60753,
+   "lon": -122.67758,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 15:58:08.070883653 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.98608,
+   "lon": -122.8419,
+   "sog_kn": 3.1,
+   "cog": 339.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 15:58:10.009922305 +0000 UTC"
+  },
+  {
+   "mmsi": 367684980,
+   "name": "CHRISTIE",
+   "lat": 45.62764,
+   "lon": -122.69944,
+   "sog_kn": 0,
+   "cog": 17.6,
+   "heading": 123,
+   "nav_status": 0,
+   "updated": "2026-12-09 15:58:10.196895748 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.62878,
+   "lon": -122.69201,
+   "sog_kn": 0.1,
+   "cog": 336.8,
+   "heading": 37,
+   "nav_status": 12,
+   "updated": "2026-12-09 15:58:14.094937644 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.63796,
+   "lon": -122.71722,
+   "sog_kn": 0,
+   "cog": 22.9,
+   "heading": 125,
+   "nav_status": 0,
+   "updated": "2026-12-09 15:58:14.262439671 +0000 UTC"
+  }
+ ]
 }
