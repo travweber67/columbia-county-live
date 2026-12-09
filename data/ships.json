@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-12-09T02:18:23Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T02:23:23Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60753,
+   "lon": -122.67767,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 02:23:46.471832846 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10373,
+   "lon": -122.95079,
+   "sog_kn": 0,
+   "cog": 184.1,
+   "heading": 118,
+   "nav_status": 5,
+   "updated": "2026-12-09 02:23:59.535746988 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 02:24:08.470610862 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.6111,
+   "lon": -122.78566,
+   "sog_kn": 2.5,
+   "cog": 21.9,
+   "heading": 81,
+   "nav_status": 12,
+   "updated": "2026-12-09 02:24:05.294311354 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58759,
+   "lon": -122.77041,
+   "sog_kn": 0,
+   "cog": 235.4,
+   "heading": 136,
+   "nav_status": 0,
+   "updated": "2026-12-09 02:24:06.468175199 +0000 UTC"
+  },
+  {
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 45.98417,
+   "lon": -122.83535,
+   "sog_kn": 0,
+   "cog": 325.3,
+   "heading": 151,
+   "nav_status": 5,
+   "updated": "2026-12-09 02:24:11.140807158 +0000 UTC"
+  }
+ ]
 }
