@@ -1,6 +1,59 @@
 {
- "fetched_at": "2026-12-09T00:43:17Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T00:48:16Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60751,
+   "lon": -122.67768,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 00:48:38.68409345 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40232,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 136,
+   "nav_status": 0,
+   "updated": "2026-12-09 00:48:39.230241479 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.17011,
+   "lon": -123.20816,
+   "sog_kn": 0.2,
+   "cog": 264.3,
+   "heading": 341,
+   "nav_status": 1,
+   "updated": "2026-12-09 00:48:42.606935214 +0000 UTC"
+  },
+  {
+   "mmsi": 367575580,
+   "name": "DIANE B.",
+   "lat": 46.17039,
+   "lon": -123.41549,
+   "sog_kn": 9.4,
+   "cog": 304.9,
+   "heading": 302,
+   "nav_status": 5,
+   "updated": "2026-12-09 00:48:52.064188307 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09393,
+   "lon": -122.92422,
+   "type_code": 33,
+   "updated": "2026-12-09 00:48:52.189696599 +0000 UTC"
+  }
+ ]
 }
