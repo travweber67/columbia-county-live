@@ -1,6 +1,100 @@
 {
- "fetched_at": "2026-12-09T08:33:53Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T08:38:52Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.6503,
+   "lon": -122.74771,
+   "sog_kn": 0,
+   "cog": 185.2,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-09 08:39:09.353151995 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.66118,
+   "lon": -122.75976,
+   "sog_kn": 3.8,
+   "cog": 155.3,
+   "heading": 155,
+   "nav_status": 0,
+   "updated": "2026-12-09 08:39:09.976559035 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64735,
+   "lon": -122.73982,
+   "type_code": 52,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-12-09 08:39:16.098589611 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.08985,
+   "lon": -122.92898,
+   "sog_kn": 0,
+   "cog": 252.8,
+   "heading": 95,
+   "nav_status": 0,
+   "updated": "2026-12-09 08:39:16.664726944 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09401,
+   "lon": -122.92437,
+   "sog_kn": 0.3,
+   "cog": 107.8,
+   "heading": 16,
+   "nav_status": 3,
+   "updated": "2026-12-09 08:39:23.084659321 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20107,
+   "lon": -123.38694,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 08:39:33.3168973 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10042,
+   "lon": -122.94231,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 117,
+   "nav_status": 0,
+   "updated": "2026-12-09 08:39:24.913629341 +0000 UTC"
+  },
+  {
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.66714,
+   "lon": -122.7668,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-09 08:39:34.854032121 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.68622,
+   "lon": -122.77194,
+   "sog_kn": 0,
+   "cog": 133.1,
+   "heading": 190,
+   "nav_status": 1,
+   "updated": "2026-12-09 08:39:38.710852793 +0000 UTC"
+  }
+ ]
 }
