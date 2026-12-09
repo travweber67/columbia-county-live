@@ -1,72 +1,91 @@
 {
- "fetched_at": "2026-12-09T08:56:54Z",
+ "fetched_at": "2026-12-09T08:58:53Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
-  {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.64567,
-   "lon": -122.73487,
-   "type_code": 79,
-   "updated": "2026-12-09 08:57:49.987824099 +0000 UTC"
-  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38692,
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 08:59:28.363309998 +0000 UTC",
    "sog_kn": 0,
    "cog": 46.1,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-09 08:58:14.147687375 +0000 UTC",
-   "type_code": 52,
-   "destination": "SEATTLE WA"
-  },
-  {
-   "mmsi": 636016100,
-   "name": "KONSTANTINOS II",
-   "lat": 45.79651,
-   "lon": -122.78488,
-   "sog_kn": 12,
-   "cog": 149.1,
-   "heading": 150,
-   "nav_status": 0,
-   "updated": "2026-12-09 08:58:02.272353616 +0000 UTC"
+   "nav_status": 0
   },
   {
    "mmsi": 367309480,
    "name": "W E IVANOFF",
-   "lat": 46.07798,
-   "lon": -122.90317,
-   "sog_kn": 9.1,
-   "cog": 332.9,
-   "heading": 334,
+   "lat": 46.07957,
+   "lon": -122.90439,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-09 08:59:09.616284126 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64539,
+   "lon": -122.73509,
+   "sog_kn": 0,
+   "cog": 269.9,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-09 08:59:15.142378818 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.6335,
+   "lon": -122.70106,
+   "type_code": 70,
+   "destination": "US VAN (VANCOUVER)",
+   "updated": "2026-12-09 08:59:15.465979604 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.14402,
+   "lon": -123.34477,
+   "sog_kn": 7.3,
+   "cog": 273.8,
+   "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-09 08:58:07.907260761 +0000 UTC"
+   "updated": "2026-12-09 08:59:17.39285949 +0000 UTC"
   },
   {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61109,
-   "lon": -122.61292,
-   "sog_kn": 0,
-   "cog": 211.6,
-   "heading": 121,
-   "nav_status": 15,
-   "updated": "2026-12-09 08:58:12.515011951 +0000 UTC"
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19997,
+   "lon": -123.3855,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-09 08:59:23.75196076 +0000 UTC"
   },
   {
-   "mmsi": 367363590,
-   "name": "CLARKSTON",
-   "lat": 45.64711,
-   "lon": -122.73962,
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 45.59644,
+   "lon": -122.77371,
    "sog_kn": 0,
-   "cog": 211.5,
-   "heading": 298,
-   "nav_status": 12,
-   "updated": "2026-12-09 08:58:12.763248423 +0000 UTC"
+   "cog": 339.3,
+   "heading": 153,
+   "nav_status": 5,
+   "updated": "2026-12-09 08:59:31.808612703 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10042,
+   "lon": -122.94232,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 117,
+   "nav_status": 0,
+   "updated": "2026-12-09 08:59:34.063439182 +0000 UTC"
   }
  ]
 }
