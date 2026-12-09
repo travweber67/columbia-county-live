@@ -1,78 +1,85 @@
 {
- "fetched_at": "2026-12-09T04:23:32Z",
+ "fetched_at": "2026-12-09T04:26:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 04:28:07.951318201 +0000 UTC"
+  },
   {
    "mmsi": 367309480,
    "name": "W E IVANOFF",
    "lat": 46.09375,
-   "lon": -122.9246,
-   "sog_kn": 0.2,
-   "cog": 49.7,
-   "heading": 201,
+   "lon": -122.92463,
+   "sog_kn": 0.1,
+   "cog": 34.3,
+   "heading": 196,
    "nav_status": 0,
-   "updated": "2026-12-09 04:23:47.263472506 +0000 UTC"
+   "updated": "2026-12-09 04:27:50.874599142 +0000 UTC"
   },
   {
-   "mmsi": 367425950,
-   "name": "SEA HAWK",
-   "lat": 45.6503,
-   "lon": -122.74776,
-   "sog_kn": 0,
-   "cog": 318,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-09 04:23:49.672814144 +0000 UTC"
+   "mmsi": 636016100,
+   "name": "KONSTANTINOS II",
+   "lat": 46.2522,
+   "lon": -123.44493,
+   "sog_kn": 11.2,
+   "cog": 139.9,
+   "heading": 139,
+   "nav_status": 0,
+   "updated": "2026-12-09 04:27:52.384274172 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58759,
+   "lon": -122.77041,
+   "type_code": 31,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-09 04:27:57.371662617 +0000 UTC"
   },
   {
    "mmsi": 368470580,
    "name": "ASSIST",
    "lat": 46.09027,
-   "lon": -122.93168,
+   "lon": -122.93167,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-09 04:23:50.315399543 +0000 UTC"
+   "updated": "2026-12-09 04:28:01.589081982 +0000 UTC"
   },
   {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.10042,
-   "lon": -122.94152,
-   "sog_kn": 0,
-   "cog": 348.8,
-   "heading": 295,
-   "nav_status": 0,
-   "updated": "2026-12-09 04:23:53.672131995 +0000 UTC"
-  },
-  {
-   "mmsi": 367047170,
-   "name": "MAVERICK",
-   "lat": 45.64756,
-   "lon": -122.73981,
-   "type_code": 90,
-   "destination": "VANCOUVER,WA,USA",
-   "updated": "2026-12-09 04:23:58.203630392 +0000 UTC"
-  },
-  {
-   "mmsi": 338725000,
-   "name": "CAPE HATTERAS",
-   "lat": 45.59642,
-   "lon": -122.77375,
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09367,
+   "lon": -122.92435,
    "type_code": 52,
-   "destination": "PDX",
-   "updated": "2026-12-09 04:24:05.37003966 +0000 UTC"
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-09 04:28:08.171899209 +0000 UTC"
   },
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38693,
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.6084,
+   "lon": -122.6862,
    "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-09 04:24:11.751228597 +0000 UTC"
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-09 04:28:09.195116923 +0000 UTC"
+  },
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 45.63876,
+   "lon": -122.72405,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-09 04:28:17.940881423 +0000 UTC"
   }
  ]
 }
