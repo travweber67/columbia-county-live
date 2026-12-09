@@ -1,6 +1,96 @@
 {
- "fetched_at": "2026-12-09T01:08:18Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T01:13:18Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.5873,
+   "lon": -122.77045,
+   "type_code": 38,
+   "destination": "HARBOR OPS",
+   "updated": "2026-12-09 01:13:40.583104558 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.58753,
+   "lon": -122.77075,
+   "sog_kn": 0,
+   "cog": 329.3,
+   "heading": 137,
+   "nav_status": 0,
+   "updated": "2026-12-09 01:13:46.206402294 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40232,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 136,
+   "nav_status": 0,
+   "updated": "2026-12-09 01:13:49.704356613 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65031,
+   "lon": -122.74772,
+   "sog_kn": 0,
+   "cog": 252.8,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-09 01:13:50.889995698 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.6324,
+   "lon": -122.70644,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-09 01:13:57.399134753 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.26498,
+   "lon": -123.46102,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 01:14:07.681924223 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19969,
+   "lon": -123.38519,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-09 01:14:02.053209889 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.61109,
+   "lon": -122.78501,
+   "sog_kn": 0.3,
+   "cog": 84.6,
+   "heading": 102,
+   "nav_status": 0,
+   "updated": "2026-12-09 01:14:02.074039642 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64344,
+   "lon": -122.75284,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-09 01:14:07.651850611 +0000 UTC"
+  }
+ ]
 }
