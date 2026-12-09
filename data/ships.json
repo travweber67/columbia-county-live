@@ -1,6 +1,77 @@
 {
- "fetched_at": "2026-12-09T13:59:18Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T14:04:18Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.64233,
+   "lon": -122.7409,
+   "sog_kn": 0.3,
+   "cog": 220.3,
+   "heading": 119,
+   "nav_status": 12,
+   "updated": "2026-12-09 14:04:37.918789803 +0000 UTC"
+  },
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 45.63884,
+   "lon": -122.72397,
+   "sog_kn": 0,
+   "cog": 305.7,
+   "heading": 114,
+   "nav_status": 1,
+   "updated": "2026-12-09 14:04:38.579111391 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61202,
+   "lon": -122.64534,
+   "type_code": 52,
+   "destination": "US^0UUT>0T9D",
+   "updated": "2026-12-09 14:04:39.46842157 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09408,
+   "lon": -122.92434,
+   "sog_kn": 0.3,
+   "cog": 56.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 14:04:42.444245581 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64785,
+   "lon": -122.741,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-09 14:04:43.703855012 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65033,
+   "lon": -122.74779,
+   "type_code": 33,
+   "updated": "2026-12-09 14:04:45.442071476 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00878,
+   "lon": -122.84894,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-09 14:05:01.585378681 +0000 UTC"
+  }
+ ]
 }
