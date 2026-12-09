@@ -1,6 +1,69 @@
 {
- "fetched_at": "2026-12-09T10:18:59Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T10:23:59Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 563053200,
+   "name": "NORD KANMON",
+   "lat": 46.1644,
+   "lon": -123.23474,
+   "sog_kn": 13.8,
+   "cog": 54.2,
+   "heading": 56,
+   "nav_status": 0,
+   "updated": "2026-12-09 10:23:57.295499305 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.08436,
+   "lon": -122.91298,
+   "sog_kn": 5.3,
+   "cog": 307.5,
+   "heading": 306,
+   "nav_status": 0,
+   "updated": "2026-12-09 10:23:58.868885789 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58756,
+   "lon": -122.77041,
+   "sog_kn": 0,
+   "cog": 322.5,
+   "heading": 140,
+   "nav_status": 0,
+   "updated": "2026-12-09 10:24:16.409217139 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.64728,
+   "lon": -122.73948,
+   "type_code": 0,
+   "destination": "PASCO",
+   "updated": "2026-12-09 10:24:23.251919094 +0000 UTC"
+  },
+  {
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.64384,
+   "lon": -122.72579,
+   "type_code": 52,
+   "destination": "XX XXX>US^0ZBC",
+   "updated": "2026-12-09 10:24:36.768502609 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.68622,
+   "lon": -122.772,
+   "sog_kn": 0,
+   "cog": 225.6,
+   "heading": 187,
+   "nav_status": 1,
+   "updated": "2026-12-09 10:24:38.669143779 +0000 UTC"
+  }
+ ]
 }
