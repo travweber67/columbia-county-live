@@ -1,6 +1,63 @@
 {
- "fetched_at": "2026-12-09T18:27:01Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-09T18:44:39Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-09 18:45:18.50254515 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64537,
+   "lon": -122.73505,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-12-09 18:45:04.27126537 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.1037,
+   "lon": -122.95078,
+   "type_code": 70,
+   "destination": "USLOG",
+   "updated": "2026-12-09 18:45:05.351339788 +0000 UTC"
+  },
+  {
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.14957,
+   "lon": -123.38592,
+   "sog_kn": 9.8,
+   "cog": 294.8,
+   "heading": 297,
+   "nav_status": 0,
+   "updated": "2026-12-09 18:45:11.513225891 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19971,
+   "lon": -123.38517,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-09 18:45:13.810175923 +0000 UTC"
+  },
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.0448,
+   "lon": -122.88263,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-09 18:45:17.316616788 +0000 UTC"
+  }
+ ]
 }
