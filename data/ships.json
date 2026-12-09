@@ -1,47 +1,64 @@
 {
- "fetched_at": "2026-12-09T03:48:30Z",
+ "fetched_at": "2026-12-09T03:53:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 45.98417,
-   "lon": -122.83536,
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60839,
+   "lon": -122.68621,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 1,
+   "updated": "2026-12-09 03:53:30.326195777 +0000 UTC"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.01387,
+   "lon": -122.85987,
+   "sog_kn": 0,
+   "cog": 45.9,
+   "heading": 148,
+   "nav_status": 1,
+   "updated": "2026-12-09 03:53:31.974121274 +0000 UTC",
    "type_code": 70,
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-09 03:48:48.976738641 +0000 UTC"
+   "destination": "USKAL"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65033,
+   "lon": -122.74776,
+   "sog_kn": 0,
+   "cog": 310.4,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-09 03:53:30.537831313 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38689,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-09 03:49:07.687843841 +0000 UTC"
-  },
-  {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 45.58754,
-   "lon": -122.77066,
+   "lat": 46.20113,
+   "lon": -123.38692,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 137,
-   "nav_status": 0,
-   "updated": "2026-12-09 03:48:57.967161792 +0000 UTC"
-  },
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19999,
-   "lon": -123.38553,
-   "sog_kn": 0,
-   "cog": 340.6,
+   "cog": 46.1,
    "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-09 03:49:11.234600321 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-09 03:54:06.792892533 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10058,
+   "lon": -122.94271,
+   "type_code": 52,
+   "destination": "US^02SX>02A3",
+   "updated": "2026-12-09 03:53:40.146632004 +0000 UTC"
   }
  ]
 }
