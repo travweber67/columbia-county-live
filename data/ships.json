@@ -1,78 +1,100 @@
 {
- "fetched_at": "2026-12-10T20:41:43Z",
+ "fetched_at": "2026-12-10T20:46:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367047270,
-   "name": "LIBERTY",
-   "lat": 45.64788,
-   "lon": -122.74099,
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 20:47:10.545271122 +0000 UTC"
+  },
+  {
+   "mmsi": 368100840,
+   "name": "DEMON",
+   "lat": 45.60934,
+   "lon": -122.68728,
+   "sog_kn": 2.4,
+   "cog": 117.7,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-10 20:47:09.96997974 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09421,
+   "lon": -122.92427,
+   "sog_kn": 0.8,
+   "cog": 94.4,
+   "heading": 11,
+   "nav_status": 3,
+   "updated": "2026-12-10 20:47:12.674950613 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64539,
+   "lon": -122.73504,
    "sog_kn": 0,
-   "cog": 112.1,
+   "cog": 269.9,
    "heading": 112,
    "nav_status": 5,
-   "updated": "2026-12-10 20:42:15.899752089 +0000 UTC"
+   "updated": "2026-12-10 20:47:15.341629897 +0000 UTC"
   },
   {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19999,
-   "lon": -123.38551,
-   "type_code": 30,
-   "destination": "FISHMN TMNL",
-   "updated": "2026-12-10 20:42:16.542899896 +0000 UTC"
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09061,
+   "lon": -122.9321,
+   "sog_kn": 0,
+   "cog": 219.9,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-10 20:47:16.105002776 +0000 UTC"
   },
   {
-   "mmsi": 368329050,
-   "name": "TOIVO T",
-   "lat": 45.61199,
-   "lon": -122.64537,
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.79869,
+   "lon": -122.8346,
+   "type_code": 52,
+   "destination": "US^0RK5>02A0",
+   "updated": "2026-12-10 20:47:16.542438177 +0000 UTC"
+  },
+  {
+   "mmsi": 368136580,
+   "name": "ORIN L GREEN",
+   "lat": 46.09418,
+   "lon": -122.92449,
    "sog_kn": 0.1,
-   "cog": 195,
-   "heading": 303,
+   "cog": 63.7,
+   "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-10 20:42:23.449488429 +0000 UTC"
+   "updated": "2026-12-10 20:47:23.195906598 +0000 UTC"
   },
   {
    "mmsi": 368202070,
    "name": "TERILYN",
    "lat": 46.10459,
-   "lon": -122.95283,
+   "lon": -122.95282,
    "sog_kn": 0,
-   "cog": 227.5,
+   "cog": 0,
    "heading": 126,
    "nav_status": 0,
-   "updated": "2026-12-10 20:42:24.702754193 +0000 UTC"
+   "updated": "2026-12-10 20:47:34.223919657 +0000 UTC"
   },
   {
-   "mmsi": 368380350,
-   "name": "TAYA T",
-   "lat": 45.61225,
-   "lon": -122.64653,
-   "type_code": 52,
-   "destination": "US^10M4>02MP",
-   "updated": "2026-12-10 20:42:24.975881264 +0000 UTC"
-  },
-  {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.58749,
-   "lon": -122.77068,
-   "sog_kn": 0,
-   "cog": 155.5,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-10 20:42:32.950299837 +0000 UTC"
-  },
-  {
-   "mmsi": 538010248,
-   "name": "SAFEEN AL AMAL",
-   "lat": 46.12449,
-   "lon": -122.98656,
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.0133,
+   "lon": -122.86051,
    "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-12-10 20:42:34.164132062 +0000 UTC"
+   "destination": "USKAL",
+   "updated": "2026-12-10 20:47:35.562407116 +0000 UTC"
   }
  ]
 }
