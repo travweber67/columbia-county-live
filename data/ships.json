@@ -1,6 +1,133 @@
 {
- "fetched_at": "2026-12-10T06:20:34Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T06:25:35Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.78572,
+   "lon": -122.7764,
+   "sog_kn": 11.4,
+   "cog": 333.2,
+   "heading": 332,
+   "nav_status": 12,
+   "updated": "2026-12-10 06:25:54.025054298 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.65215,
+   "lon": -122.75634,
+   "type_code": 57,
+   "destination": "VANCOUER,WA",
+   "updated": "2026-12-10 06:25:56.098160804 +0000 UTC"
+  },
+  {
+   "mmsi": 311003100,
+   "name": "M/V RCC EUROPE",
+   "lat": 46.11108,
+   "lon": -122.97558,
+   "sog_kn": 9.9,
+   "cog": 130.7,
+   "heading": 127,
+   "nav_status": 0,
+   "updated": "2026-12-10 06:25:56.098879574 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63242,
+   "lon": -122.70644,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-10 06:25:57.119358583 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09381,
+   "lon": -122.92448,
+   "sog_kn": 0.3,
+   "cog": 259.2,
+   "heading": 64,
+   "nav_status": 0,
+   "updated": "2026-12-10 06:25:58.127507349 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 136,
+   "nav_status": 0,
+   "updated": "2026-12-10 06:25:58.434248765 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 06:25:59.83408879 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64349,
+   "lon": -122.75278,
+   "sog_kn": 0,
+   "cog": 339.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 06:26:00.715648163 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64332,
+   "lon": -122.75278,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 06:26:02.106622655 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64733,
+   "lon": -122.73983,
+   "sog_kn": 0,
+   "cog": 141.3,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-10 06:26:05.539136979 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58728,
+   "lon": -122.77009,
+   "sog_kn": 0,
+   "cog": 146.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 06:26:12.486832179 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08969,
+   "lon": -122.92898,
+   "sog_kn": 0,
+   "cog": 137.6,
+   "heading": 102,
+   "nav_status": 0,
+   "updated": "2026-12-10 06:26:14.763192394 +0000 UTC"
+  }
+ ]
 }
