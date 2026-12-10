@@ -1,6 +1,84 @@
 {
- "fetched_at": "2026-12-10T21:36:47Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T21:41:46Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.6129,
+   "sog_kn": 0,
+   "cog": 31.2,
+   "heading": 121,
+   "nav_status": 15,
+   "updated": "2026-12-10 21:42:11.941281877 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61247,
+   "lon": -122.64734,
+   "sog_kn": 0,
+   "cog": 13.8,
+   "heading": 114,
+   "nav_status": 0,
+   "updated": "2026-12-10 21:42:17.058838821 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08912,
+   "lon": -122.92836,
+   "sog_kn": 0,
+   "cog": 303.6,
+   "heading": 288,
+   "nav_status": 0,
+   "updated": "2026-12-10 21:42:21.01260472 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10372,
+   "lon": -122.95101,
+   "sog_kn": 0,
+   "cog": 21.9,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-10 21:42:23.561515438 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20001,
+   "lon": -123.3854,
+   "sog_kn": 0,
+   "cog": 4.1,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-10 21:42:24.397615961 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.66183,
+   "lon": -122.76629,
+   "sog_kn": 9.1,
+   "cog": 156.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 21:42:33.080442974 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.68559,
+   "lon": -122.77131,
+   "sog_kn": 0,
+   "cog": 167.2,
+   "heading": 215,
+   "nav_status": 1,
+   "updated": "2026-12-10 21:42:38.653372921 +0000 UTC"
+  }
+ ]
 }
