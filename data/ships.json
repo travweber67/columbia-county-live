@@ -1,6 +1,16 @@
 {
- "fetched_at": "2026-12-10T09:15:50Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T09:20:50Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09381,
+   "lon": -122.92421,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-10 09:21:37.057401498 +0000 UTC"
+  }
+ ]
 }
