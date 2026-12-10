@@ -1,6 +1,63 @@
 {
- "fetched_at": "2026-12-10T11:26:01Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T11:27:14Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38685,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 11:28:27.168970549 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65019,
+   "lon": -122.74775,
+   "sog_kn": 0,
+   "cog": 97.5,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-10 11:28:08.995627492 +0000 UTC"
+  },
+  {
+   "mmsi": 563324400,
+   "name": "MAIPO RIVER",
+   "lat": 45.6315,
+   "lon": -122.697,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-10 11:28:10.760421032 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70641,
+   "lon": -122.76661,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-10 11:28:13.557455909 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.60104,
+   "lon": -122.77391,
+   "type_code": 70,
+   "destination": "US PDX",
+   "updated": "2026-12-10 11:28:14.115716606 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.63352,
+   "lon": -122.70105,
+   "type_code": 70,
+   "destination": "US VAN (VANCOUVER)",
+   "updated": "2026-12-10 11:28:35.473688577 +0000 UTC"
+  }
+ ]
 }
