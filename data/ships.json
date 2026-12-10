@@ -1,6 +1,83 @@
 {
- "fetched_at": "2026-12-10T07:00:38Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T07:05:38Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61293,
+   "sog_kn": 0,
+   "cog": 120.6,
+   "heading": 120,
+   "nav_status": 15,
+   "updated": "2026-12-10 07:05:51.984251486 +0000 UTC",
+   "type_code": 0
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09401,
+   "lon": -122.92407,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 43,
+   "nav_status": 3,
+   "updated": "2026-12-10 07:05:52.191576725 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.02725,
+   "lon": -122.86948,
+   "sog_kn": 0,
+   "cog": 157,
+   "heading": 138,
+   "nav_status": 5,
+   "updated": "2026-12-10 07:05:52.487505713 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.1996,
+   "lon": -123.38515,
+   "sog_kn": 0,
+   "cog": 331.6,
+   "heading": 146,
+   "nav_status": 5,
+   "updated": "2026-12-10 07:05:52.656983466 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19971,
+   "lon": -123.38516,
+   "sog_kn": 0,
+   "cog": 355,
+   "heading": 324,
+   "nav_status": 5,
+   "updated": "2026-12-10 07:05:53.156067733 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08972,
+   "lon": -122.92898,
+   "sog_kn": 0.1,
+   "cog": 259.3,
+   "heading": 102,
+   "nav_status": 0,
+   "updated": "2026-12-10 07:05:53.620712155 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 07:06:02.869571202 +0000 UTC"
+  }
+ ]
 }
