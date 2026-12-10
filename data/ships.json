@@ -1,6 +1,122 @@
 {
- "fetched_at": "2026-12-10T23:01:53Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T23:06:53Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 45.64612,
+   "lon": -122.7552,
+   "type_code": 52,
+   "destination": "COL RIVER",
+   "updated": "2026-12-10 23:07:40.767557564 +0000 UTC"
+  },
+  {
+   "mmsi": 563053200,
+   "name": "NORD KANMON",
+   "lat": 46.09904,
+   "lon": -122.93935,
+   "sog_kn": 0,
+   "cog": 345.4,
+   "heading": 109,
+   "nav_status": 5,
+   "updated": "2026-12-10 23:07:45.941956022 +0000 UTC"
+  },
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.64731,
+   "lon": -122.73953,
+   "sog_kn": 0,
+   "cog": 198.5,
+   "heading": 285,
+   "nav_status": 5,
+   "updated": "2026-12-10 23:07:46.106017265 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.10391,
+   "lon": -122.96063,
+   "sog_kn": 7,
+   "cog": 123.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 23:07:47.563760587 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15705,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 139,
+   "nav_status": 0,
+   "updated": "2026-12-10 23:07:47.734710059 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 120.8,
+   "heading": 120,
+   "nav_status": 15,
+   "updated": "2026-12-10 23:07:53.187111623 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.14155,
+   "lon": -123.38329,
+   "sog_kn": 8.2,
+   "cog": 165.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 23:07:56.776486229 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63253,
+   "lon": -122.70655,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-10 23:07:57.710221531 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.08749,
+   "lon": -122.91735,
+   "sog_kn": 15.5,
+   "cog": 7.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 23:08:01.643102373 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 23:08:05.842439013 +0000 UTC"
+  },
+  {
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.64385,
+   "lon": -122.72579,
+   "sog_kn": 0,
+   "cog": 127.5,
+   "heading": 116,
+   "nav_status": 0,
+   "updated": "2026-12-10 23:08:06.862696668 +0000 UTC"
+  }
+ ]
 }
