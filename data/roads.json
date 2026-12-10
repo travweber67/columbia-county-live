@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T22:57:27Z",
+ "fetched_at": "2026-12-10T23:01:53Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -12,23 +12,11 @@
   },
   {
    "name": "WSDOT Highway Alerts (free code)",
-   "status": "ok"
+   "status": "error",
+   "note": "HTTP 400"
   }
  ],
  "incidents": [
-  {
-   "title": "Hazardous debris is causing minimal delay to traffic. Use caution.",
-   "desc": "",
-   "impact": "No to Minimum Delay",
-   "place": "US26, 2 miles West of North Plains",
-   "route": "US26",
-   "milepost": 53.61,
-   "lat": 45.61474,
-   "lon": -123.06118,
-   "start": "2026-12-10T14:45:14.057-08:00",
-   "updated": "2026-12-10T14:49:21-08:00",
-   "source": "ODOT TripCheck"
-  },
   {
    "title": "Traffic Impacts: No traffic impacts.",
    "desc": "Project Description: This project improves system operations in the region by replacing and upgrading equipment that is beyond its service life. Link to Additional Information: https://www.oregon.gov/odot/projects/pages/project-details.aspx?project=22867",
@@ -121,7 +109,7 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 125,
+ "odot_active_statewide": 124,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
   "alerts": [],
