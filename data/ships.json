@@ -1,77 +1,110 @@
 {
- "fetched_at": "2026-12-10T04:25:27Z",
+ "fetched_at": "2026-12-10T04:27:08Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
  "ships": [
   {
    "mmsi": 367425910,
    "name": "SEA HORSE",
-   "lat": 46.10196,
-   "lon": -122.94558,
-   "type_code": 33,
-   "updated": "2026-12-10 04:25:50.175368239 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09384,
-   "lon": -122.92382,
-   "sog_kn": 0.6,
-   "cog": 158,
-   "heading": 77,
-   "nav_status": 3,
-   "updated": "2026-12-10 04:25:52.087326193 +0000 UTC"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 45.58753,
-   "lon": -122.77067,
-   "sog_kn": 0,
-   "cog": 314.2,
-   "heading": 139,
-   "nav_status": 0,
-   "updated": "2026-12-10 04:25:55.697819351 +0000 UTC"
-  },
-  {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15705,
-   "lon": -123.40234,
+   "lat": 46.10193,
+   "lon": -122.94556,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 135,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-10 04:28:30.487319541 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08914,
+   "lon": -122.92833,
+   "type_code": 52,
+   "updated": "2026-12-10 04:28:33.35843773 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.63352,
+   "lon": -122.70107,
+   "type_code": 70,
+   "destination": "US VAN (VANCOUVER)",
+   "updated": "2026-12-10 04:28:35.541698505 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.64352,
+   "lon": -122.75235,
+   "sog_kn": 0,
+   "cog": 335.2,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-10 04:28:45.124779637 +0000 UTC",
+   "type_code": 57,
+   "destination": "US^01WG>02MR"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.63766,
+   "lon": -122.71767,
+   "sog_kn": 0.1,
+   "cog": 25,
+   "heading": 126,
    "nav_status": 0,
-   "updated": "2026-12-10 04:26:00.337243021 +0000 UTC"
+   "updated": "2026-12-10 04:28:43.860187955 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12481,
+   "lon": -122.98836,
+   "sog_kn": 0,
+   "cog": 243.7,
+   "heading": 139,
+   "nav_status": 1,
+   "updated": "2026-12-10 04:28:48.530915222 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38693,
+   "lat": 46.20115,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-10 04:26:08.841352699 +0000 UTC"
+   "updated": "2026-12-10 04:28:51.177764817 +0000 UTC"
   },
   {
-   "mmsi": 367324020,
-   "name": "MAVERICK",
-   "lat": 46.19971,
-   "lon": -123.38515,
-   "type_code": 30,
-   "destination": "CATIIAMET_WA",
-   "updated": "2026-12-10 04:26:05.580594492 +0000 UTC"
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.62253,
+   "lon": -122.68414,
+   "type_code": 52,
+   "destination": "PDX/VANC.OPS.",
+   "updated": "2026-12-10 04:28:53.025212003 +0000 UTC"
   },
   {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.2,
-   "lon": -123.38551,
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58754,
+   "lon": -122.77069,
+   "sog_kn": 0,
+   "cog": 316.8,
+   "heading": 138,
+   "nav_status": 0,
+   "updated": "2026-12-10 04:28:55.627683182 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60757,
+   "lon": -122.6777,
    "sog_kn": 0.1,
-   "cog": 345.5,
+   "cog": 360,
    "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-10 04:26:10.069356417 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-10 04:28:57.935799494 +0000 UTC"
   }
  ]
 }
