@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-12-10T16:56:28Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T16:57:19Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.69021,
+   "lon": -122.77052,
+   "sog_kn": 7.3,
+   "cog": 183.7,
+   "heading": 180,
+   "nav_status": 12,
+   "updated": "2026-12-10 16:58:22.723804554 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.99149,
+   "lon": -122.84202,
+   "sog_kn": 0,
+   "cog": 280.2,
+   "heading": 152,
+   "nav_status": 12,
+   "updated": "2026-12-10 16:58:35.178230177 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 46.02832,
+   "lon": -122.86848,
+   "sog_kn": 0,
+   "cog": 229.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 16:58:31.772740688 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.87263,
+   "lon": -122.79012,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-10 16:58:31.973015256 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.63352,
+   "lon": -122.70104,
+   "type_code": 70,
+   "destination": "US VAN (VANCOUVER)",
+   "updated": "2026-12-10 16:58:35.48914811 +0000 UTC"
+  },
+  {
+   "mmsi": 368327640,
+   "name": "CAPT. STEVE",
+   "lat": 46.10012,
+   "lon": -122.94073,
+   "type_code": 99,
+   "destination": "US^0225>?? ???",
+   "updated": "2026-12-10 16:58:44.31408481 +0000 UTC",
+   "sog_kn": 0.1,
+   "cog": 22.1,
+   "heading": 118,
+   "nav_status": 12
+  }
+ ]
 }
