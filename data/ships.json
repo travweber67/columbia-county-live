@@ -1,6 +1,69 @@
 {
- "fetched_at": "2026-12-10T23:16:54Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T23:21:54Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12193,
+   "lon": -122.98478,
+   "sog_kn": 0,
+   "cog": 51.9,
+   "heading": 313,
+   "nav_status": 1,
+   "updated": "2026-12-10 23:22:53.385003179 +0000 UTC"
+  },
+  {
+   "mmsi": 368380350,
+   "name": "TAYA T",
+   "lat": 45.61268,
+   "lon": -122.64792,
+   "sog_kn": 4.1,
+   "cog": 80.8,
+   "heading": 91,
+   "nav_status": 0,
+   "updated": "2026-12-10 23:22:54.743104532 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40233,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-10 23:22:59.346841855 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 23:23:05.766274211 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20005,
+   "lon": -123.38537,
+   "sog_kn": 0,
+   "cog": 11.9,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-10 23:23:14.965181582 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.63622,
+   "lon": -122.78374,
+   "sog_kn": 7.6,
+   "cog": 229.4,
+   "heading": 224,
+   "nav_status": 0,
+   "updated": "2026-12-10 23:23:17.314643799 +0000 UTC"
+  }
+ ]
 }
