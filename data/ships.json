@@ -1,6 +1,89 @@
 {
- "fetched_at": "2026-12-10T08:00:43Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T08:05:43Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 08:06:07.91590406 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.08666,
+   "lon": -122.9169,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-10 08:06:07.096017564 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09375,
+   "lon": -122.92423,
+   "sog_kn": 0.1,
+   "cog": 159,
+   "heading": 223,
+   "nav_status": 0,
+   "updated": "2026-12-10 08:06:17.712376361 +0000 UTC"
+  },
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.64728,
+   "lon": -122.73955,
+   "type_code": 52,
+   "destination": "VANCOUVER",
+   "updated": "2026-12-10 08:06:20.19982056 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.07795,
+   "lon": -122.89803,
+   "sog_kn": 27.4,
+   "cog": 331.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 08:06:23.68898493 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64332,
+   "lon": -122.75278,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 08:06:31.538933616 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.64756,
+   "lon": -122.73982,
+   "sog_kn": 0,
+   "cog": 189.1,
+   "heading": 116,
+   "nav_status": 12,
+   "updated": "2026-12-10 08:06:31.5476209 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61292,
+   "sog_kn": 0,
+   "cog": 119.5,
+   "heading": 119,
+   "nav_status": 15,
+   "updated": "2026-12-10 08:06:32.727386929 +0000 UTC"
+  }
+ ]
 }
