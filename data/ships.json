@@ -1,144 +1,81 @@
 {
- "fetched_at": "2026-12-10T17:21:30Z",
+ "fetched_at": "2026-12-10T17:26:31Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 13 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.6435,
+   "lon": -122.75242,
+   "sog_kn": 0,
+   "cog": 261.5,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-10 17:26:50.834059337 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.02725,
+   "lon": -122.8695,
+   "sog_kn": 0,
+   "cog": 157,
+   "heading": 138,
+   "nav_status": 5,
+   "updated": "2026-12-10 17:26:54.675078612 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10395,
+   "lon": -122.95093,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-10 17:27:13.251441276 +0000 UTC",
+   "type_code": 33
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10669,
+   "lon": -122.9573,
+   "type_code": 70,
+   "destination": "PABLB",
+   "updated": "2026-12-10 17:27:04.404997574 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08913,
+   "lon": -122.92836,
+   "sog_kn": 0,
+   "cog": 281.1,
+   "heading": 287,
+   "nav_status": 0,
+   "updated": "2026-12-10 17:27:11.571048033 +0000 UTC"
+  },
+  {
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 45.6439,
+   "lon": -122.74094,
+   "sog_kn": 0.1,
+   "cog": 209.3,
+   "heading": 115,
+   "nav_status": 1,
+   "updated": "2026-12-10 17:27:12.787952038 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20116,
-   "lon": -123.38691,
+   "lat": 46.20111,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-10 17:22:06.768785585 +0000 UTC"
-  },
-  {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.5875,
-   "lon": -122.77071,
-   "sog_kn": 0,
-   "cog": 163,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-10 17:21:52.32988418 +0000 UTC"
-  },
-  {
-   "mmsi": 311003100,
-   "name": "M/V RCC EUROPE",
-   "lat": 45.64645,
-   "lon": -122.75607,
-   "sog_kn": 0,
-   "cog": 127.1,
-   "heading": 135,
-   "nav_status": 5,
-   "updated": "2026-12-10 17:21:56.012072111 +0000 UTC"
-  },
-  {
-   "mmsi": 367513190,
-   "name": "PORTLAND",
-   "lat": 46.09063,
-   "lon": -122.93205,
-   "type_code": 52,
-   "destination": "COL RIVER OPS",
-   "updated": "2026-12-10 17:21:56.505196007 +0000 UTC"
-  },
-  {
-   "mmsi": 368070380,
-   "name": "TOKITAE",
-   "lat": 45.60762,
-   "lon": -122.67749,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-10 17:21:58.002689898 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.02288,
-   "lon": -122.86855,
-   "sog_kn": 0.2,
-   "cog": 328.5,
-   "heading": 153,
-   "nav_status": 0,
-   "updated": "2026-12-10 17:21:58.0664503 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.08768,
-   "lon": -122.91829,
-   "sog_kn": 5.5,
-   "cog": 299.7,
-   "heading": 295,
-   "nav_status": 0,
-   "updated": "2026-12-10 17:21:58.9307505 +0000 UTC"
-  },
-  {
-   "mmsi": 538011145,
-   "name": "FORTUNE BREEZE",
-   "lat": 46.16971,
-   "lon": -123.21222,
-   "type_code": 70,
-   "destination": "PORTLAND,USA",
-   "updated": "2026-12-10 17:22:02.207364144 +0000 UTC"
-  },
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.10396,
-   "lon": -122.95146,
-   "sog_kn": 0,
-   "cog": 262.2,
-   "heading": 122,
-   "nav_status": 0,
-   "updated": "2026-12-10 17:22:05.144339707 +0000 UTC"
-  },
-  {
-   "mmsi": 636025785,
-   "name": "PAN SKY",
-   "lat": 45.63269,
-   "lon": -122.70625,
-   "sog_kn": 0,
-   "cog": 26.4,
-   "heading": 121,
-   "nav_status": 1,
-   "updated": "2026-12-10 17:22:08.703818904 +0000 UTC"
-  },
-  {
-   "mmsi": 368136580,
-   "name": "ORIN L GREEN",
-   "lat": 46.09405,
-   "lon": -122.92455,
-   "sog_kn": 0.6,
-   "cog": 78,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-10 17:22:13.026051985 +0000 UTC"
-  },
-  {
-   "mmsi": 367727410,
-   "name": "AMY B",
-   "lat": 45.64653,
-   "lon": -122.74334,
-   "sog_kn": 7.8,
-   "cog": 114.3,
-   "heading": 115,
-   "nav_status": 12,
-   "updated": "2026-12-10 17:22:13.612169979 +0000 UTC"
-  },
-  {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.96605,
-   "lon": -122.82404,
-   "sog_kn": 8.6,
-   "cog": 148.8,
-   "heading": 146,
-   "nav_status": 12,
-   "updated": "2026-12-10 17:22:14.723642464 +0000 UTC"
+   "updated": "2026-12-10 17:27:15.42120412 +0000 UTC"
   }
  ]
 }
