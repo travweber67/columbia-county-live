@@ -1,6 +1,98 @@
 {
- "fetched_at": "2026-12-10T16:06:23Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T16:11:24Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 636016100,
+   "name": "KONSTANTINOS II",
+   "lat": 45.63021,
+   "lon": -122.69552,
+   "type_code": 79,
+   "destination": "CN RZH > US VAN",
+   "updated": "2026-12-10 16:11:47.558576168 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19956,
+   "lon": -123.38518,
+   "sog_kn": 0,
+   "cog": 331.6,
+   "heading": 146,
+   "nav_status": 5,
+   "updated": "2026-12-10 16:11:51.989702492 +0000 UTC"
+  },
+  {
+   "mmsi": 311003100,
+   "name": "M/V RCC EUROPE",
+   "lat": 45.64642,
+   "lon": -122.75612,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-10 16:11:52.114904011 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64742,
+   "lon": -122.73944,
+   "sog_kn": 0,
+   "cog": 287.3,
+   "heading": 287,
+   "nav_status": 12,
+   "updated": "2026-12-10 16:11:53.368034274 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.64351,
+   "lon": -122.75243,
+   "sog_kn": 0.1,
+   "cog": 348.5,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-10 16:11:54.92342977 +0000 UTC"
+  },
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 45.63888,
+   "lon": -122.72404,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-10 16:11:58.515717068 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19999,
+   "lon": -123.38542,
+   "sog_kn": 0,
+   "cog": 165.7,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-10 16:12:05.202985859 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 16:12:05.578145253 +0000 UTC"
+  },
+  {
+   "mmsi": 367419960,
+   "name": "PALOUSE",
+   "lat": 45.73235,
+   "lon": -122.76238,
+   "sog_kn": 10.7,
+   "cog": 5.8,
+   "heading": 5,
+   "nav_status": 0,
+   "updated": "2026-12-10 16:12:08.716974757 +0000 UTC"
+  }
+ ]
 }
