@@ -1,6 +1,78 @@
 {
- "fetched_at": "2026-12-10T15:51:22Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T15:56:23Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.08985,
+   "lon": -122.92903,
+   "sog_kn": 0,
+   "cog": 225.5,
+   "heading": 100,
+   "nav_status": 0,
+   "updated": "2026-12-10 15:56:36.78748803 +0000 UTC"
+  },
+  {
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 45.67687,
+   "lon": -122.77089,
+   "type_code": 57,
+   "destination": "PDX",
+   "updated": "2026-12-10 15:56:39.414174839 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.6426,
+   "lon": -122.7713,
+   "sog_kn": 0,
+   "cog": 336.7,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-12-10 15:56:40.049056909 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.02725,
+   "lon": -122.86951,
+   "type_code": 70,
+   "destination": "US AST",
+   "updated": "2026-12-10 15:56:41.408020353 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09393,
+   "lon": -122.92441,
+   "sog_kn": 0.7,
+   "cog": 288,
+   "heading": 19,
+   "nav_status": 3,
+   "updated": "2026-12-10 15:56:48.488089205 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.99148,
+   "lon": -122.84207,
+   "sog_kn": 0,
+   "cog": 238.7,
+   "heading": 153,
+   "nav_status": 12,
+   "updated": "2026-12-10 15:56:54.439104492 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 15:57:02.290639416 +0000 UTC"
+  }
+ ]
 }
