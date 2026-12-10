@@ -1,6 +1,77 @@
 {
- "fetched_at": "2026-12-10T04:20:25Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T04:25:27Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10196,
+   "lon": -122.94558,
+   "type_code": 33,
+   "updated": "2026-12-10 04:25:50.175368239 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09384,
+   "lon": -122.92382,
+   "sog_kn": 0.6,
+   "cog": 158,
+   "heading": 77,
+   "nav_status": 3,
+   "updated": "2026-12-10 04:25:52.087326193 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58753,
+   "lon": -122.77067,
+   "sog_kn": 0,
+   "cog": 314.2,
+   "heading": 139,
+   "nav_status": 0,
+   "updated": "2026-12-10 04:25:55.697819351 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15705,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-10 04:26:00.337243021 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 04:26:08.841352699 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19971,
+   "lon": -123.38515,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-10 04:26:05.580594492 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38551,
+   "sog_kn": 0.1,
+   "cog": 345.5,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-10 04:26:10.069356417 +0000 UTC"
+  }
+ ]
 }
