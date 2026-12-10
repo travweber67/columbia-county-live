@@ -1,6 +1,102 @@
 {
- "fetched_at": "2026-12-10T18:01:33Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T18:11:34Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.64385,
+   "lon": -122.72577,
+   "sog_kn": 0,
+   "cog": 195.3,
+   "heading": 115,
+   "nav_status": 12,
+   "updated": "2026-12-10 18:11:48.948316772 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 46.02121,
+   "lon": -122.86651,
+   "type_code": 52,
+   "destination": "US^0UU4>02MR",
+   "updated": "2026-12-10 18:11:50.115311452 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.6129,
+   "sog_kn": 0,
+   "cog": 347.3,
+   "heading": 122,
+   "nav_status": 15,
+   "updated": "2026-12-10 18:11:51.644865978 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.8491,
+   "lon": -122.78466,
+   "sog_kn": 9.1,
+   "cog": 185.5,
+   "heading": 189,
+   "nav_status": 12,
+   "updated": "2026-12-10 18:11:54.712433096 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.6435,
+   "lon": -122.75243,
+   "sog_kn": 0.1,
+   "cog": 209.9,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-10 18:11:54.918571812 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 18:12:07.58232724 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09411,
+   "lon": -122.92444,
+   "sog_kn": 0.4,
+   "cog": 268.3,
+   "heading": 2,
+   "nav_status": 3,
+   "updated": "2026-12-10 18:12:11.786783549 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64788,
+   "lon": -122.74098,
+   "sog_kn": 0,
+   "cog": 112.6,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-10 18:12:14.071086103 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.02235,
+   "lon": -122.86768,
+   "sog_kn": 0.4,
+   "cog": 53.7,
+   "heading": 136,
+   "nav_status": 0,
+   "updated": "2026-12-10 18:12:17.590437994 +0000 UTC"
+  }
+ ]
 }
