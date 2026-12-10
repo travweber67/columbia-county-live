@@ -1,6 +1,113 @@
 {
- "fetched_at": "2026-12-10T12:51:08Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-10T12:56:08Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368327640,
+   "name": "CAPT. STEVE",
+   "lat": 45.91924,
+   "lon": -122.80837,
+   "sog_kn": 6.4,
+   "cog": 4.7,
+   "heading": 4,
+   "nav_status": 12,
+   "updated": "2026-12-10 12:56:24.616718136 +0000 UTC"
+  },
+  {
+   "mmsi": 563150400,
+   "name": "MH ADAGIO",
+   "lat": 45.80203,
+   "lon": -122.78989,
+   "sog_kn": 13.3,
+   "cog": 152.2,
+   "heading": 148,
+   "nav_status": 0,
+   "updated": "2026-12-10 12:56:29.164168905 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70636,
+   "lon": -122.76783,
+   "sog_kn": 0,
+   "cog": 35.9,
+   "heading": 158,
+   "nav_status": 1,
+   "updated": "2026-12-10 12:56:30.517916171 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58732,
+   "lon": -122.77011,
+   "sog_kn": 0,
+   "cog": 323,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-10 12:56:33.341226383 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.08985,
+   "lon": -122.929,
+   "sog_kn": 0,
+   "cog": 345.2,
+   "heading": 102,
+   "nav_status": 0,
+   "updated": "2026-12-10 12:56:35.871804574 +0000 UTC"
+  },
+  {
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 45.67682,
+   "lon": -122.77127,
+   "type_code": 57,
+   "destination": "PDX",
+   "updated": "2026-12-10 12:56:39.398432067 +0000 UTC"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.01394,
+   "lon": -122.85975,
+   "sog_kn": 0.2,
+   "cog": 267.2,
+   "heading": 162,
+   "nav_status": 1,
+   "updated": "2026-12-10 12:56:40.531186387 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09387,
+   "lon": -122.92458,
+   "sog_kn": 0.1,
+   "cog": 236.1,
+   "heading": 173,
+   "nav_status": 0,
+   "updated": "2026-12-10 12:56:41.706342048 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-10 12:56:47.753892367 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.02728,
+   "lon": -122.86947,
+   "sog_kn": 0,
+   "cog": 157,
+   "heading": 138,
+   "nav_status": 5,
+   "updated": "2026-12-10 12:56:49.618252176 +0000 UTC"
+  }
+ ]
 }
