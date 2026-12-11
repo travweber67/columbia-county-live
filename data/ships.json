@@ -1,36 +1,49 @@
 {
- "fetched_at": "2026-12-11T12:07:47Z",
+ "fetched_at": "2026-12-11T12:12:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.64329,
+   "lon": -122.75279,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 12:13:00.726915856 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38688,
+   "lat": 46.20113,
+   "lon": -123.38689,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-11 12:08:08.663411019 +0000 UTC"
+   "updated": "2026-12-11 12:13:21.332369833 +0000 UTC"
   },
   {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 46.08978,
-   "lon": -122.92894,
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08912,
+   "lon": -122.92837,
    "sog_kn": 0,
-   "cog": 215.1,
-   "heading": 103,
+   "cog": 176.8,
+   "heading": 287,
    "nav_status": 0,
-   "updated": "2026-12-11 12:08:04.49834064 +0000 UTC"
+   "updated": "2026-12-11 12:13:11.565193182 +0000 UTC"
   },
   {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.5842,
-   "lon": -122.7662,
-   "type_code": 52,
-   "destination": "US^00D5>0UHN",
-   "updated": "2026-12-11 12:08:16.663259663 +0000 UTC"
+   "mmsi": 352978234,
+   "name": "TAC IMOLA",
+   "lat": 46.10292,
+   "lon": -122.95325,
+   "sog_kn": 1.4,
+   "cog": 89.8,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-11 12:13:18.733024533 +0000 UTC"
   }
  ]
 }
