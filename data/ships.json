@@ -1,47 +1,86 @@
 {
- "fetched_at": "2026-12-11T12:32:49Z",
+ "fetched_at": "2026-12-11T12:37:49Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.3869,
+   "lat": 46.20112,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-11 12:33:07.819980858 +0000 UTC"
+   "updated": "2026-12-11 12:38:06.896485779 +0000 UTC"
   },
   {
-   "mmsi": 538011145,
-   "name": "FORTUNE BREEZE",
-   "lat": 46.17187,
-   "lon": -123.20867,
-   "type_code": 70,
-   "destination": "PORTLAND,USA",
-   "updated": "2026-12-11 12:33:14.847414483 +0000 UTC"
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.07586,
+   "lon": -122.89392,
+   "sog_kn": 7.8,
+   "cog": 152.9,
+   "heading": 154,
+   "nav_status": 0,
+   "updated": "2026-12-11 12:38:10.524025189 +0000 UTC"
   },
   {
-   "mmsi": 367324020,
-   "name": "MAVERICK",
-   "lat": 46.19974,
-   "lon": -123.38519,
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00878,
+   "lon": -122.84891,
    "sog_kn": 0,
-   "cog": 4.6,
-   "heading": 324,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 12:38:10.55766046 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64737,
+   "lon": -122.73985,
+   "type_code": 52,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-12-11 12:38:11.828159653 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58418,
+   "lon": -122.76615,
+   "sog_kn": 0,
+   "cog": 223.9,
+   "heading": 145,
    "nav_status": 5,
-   "updated": "2026-12-11 12:33:19.659658391 +0000 UTC"
+   "updated": "2026-12-11 12:38:12.74702813 +0000 UTC"
   },
   {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.6111,
-   "lon": -122.61291,
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58757,
+   "lon": -122.7707,
    "sog_kn": 0,
-   "cog": 300.9,
-   "heading": 120,
-   "nav_status": 15,
-   "updated": "2026-12-11 12:33:21.683154694 +0000 UTC"
+   "cog": 270.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 12:38:12.924685474 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.6457,
+   "lon": -122.73488,
+   "type_code": 79,
+   "updated": "2026-12-11 12:38:13.786975573 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.69151,
+   "lon": -122.77062,
+   "type_code": 31,
+   "destination": "VAN ANCHOR",
+   "updated": "2026-12-11 12:38:25.034885035 +0000 UTC"
   }
  ]
 }
