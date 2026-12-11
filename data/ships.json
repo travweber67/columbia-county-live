@@ -1,60 +1,6 @@
 {
- "fetched_at": "2026-12-11T06:52:27Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 303890000,
-   "name": "NELSON V. BRITTIN",
-   "lat": 45.59413,
-   "lon": -122.77217,
-   "sog_kn": 0,
-   "cog": 131,
-   "heading": 149,
-   "nav_status": 5,
-   "updated": "2026-12-11 06:52:47.155185164 +0000 UTC"
-  },
-  {
-   "mmsi": 367513140,
-   "name": "CLEARWATER",
-   "lat": 45.64351,
-   "lon": -122.75237,
-   "sog_kn": 0,
-   "cog": 265.7,
-   "heading": 134,
-   "nav_status": 5,
-   "updated": "2026-12-11 06:52:47.482774574 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20109,
-   "lon": -123.38688,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-11 06:52:50.142125299 +0000 UTC"
-  },
-  {
-   "mmsi": 338616000,
-   "name": "DUBLIN SEA",
-   "lat": 46.19967,
-   "lon": -123.42811,
-   "sog_kn": 11.2,
-   "cog": 7.6,
-   "heading": 7,
-   "nav_status": 12,
-   "updated": "2026-12-11 06:52:52.117975618 +0000 UTC"
-  },
-  {
-   "mmsi": 368327640,
-   "name": "CAPT. STEVE",
-   "lat": 45.9908,
-   "lon": -122.84153,
-   "sog_kn": 0,
-   "cog": 121.9,
-   "heading": 153,
-   "nav_status": 12,
-   "updated": "2026-12-11 06:52:54.394619942 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-11T06:57:26Z",
+ "status": "error",
+ "note": "AISStream error: timed out",
+ "ships": []
 }
