@@ -1,82 +1,71 @@
 {
- "fetched_at": "2026-12-11T22:48:28Z",
+ "fetched_at": "2026-12-11T22:53:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19957,
+   "lon": -123.38502,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-11 22:53:47.773214535 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20115,
-   "lon": -123.3869,
+   "lat": 46.20111,
+   "lon": -123.38689,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 22:54:08.783267497 +0000 UTC",
    "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-11 22:49:06.807023389 +0000 UTC"
+   "destination": "SEATTLE WA"
   },
   {
-   "mmsi": 352003736,
-   "name": "NORD HOUSTON",
-   "lat": 45.60116,
-   "lon": -122.77508,
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.01381,
+   "lon": -122.85866,
    "sog_kn": 0,
-   "cog": 272.6,
-   "heading": 278,
-   "nav_status": 5,
-   "updated": "2026-12-11 22:48:53.113265759 +0000 UTC"
+   "cog": 76.5,
+   "heading": 189,
+   "nav_status": 1,
+   "updated": "2026-12-11 22:53:49.677303735 +0000 UTC"
   },
   {
-   "mmsi": 368070380,
-   "name": "TOKITAE",
-   "lat": 45.60754,
-   "lon": -122.67755,
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.65081,
+   "lon": -122.76623,
+   "sog_kn": 9.4,
+   "cog": 214.2,
+   "heading": 213,
+   "nav_status": 0,
+   "updated": "2026-12-11 22:53:51.954233403 +0000 UTC"
+  },
+  {
+   "mmsi": 440220000,
+   "name": "SM SHANGHAI",
+   "lat": 45.63982,
+   "lon": -122.74708,
+   "type_code": 71,
+   "destination": "USPDX",
+   "updated": "2026-12-11 22:53:53.317035408 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 45.98574,
+   "lon": -122.83647,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 293.5,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-11 22:49:00.864008521 +0000 UTC"
-  },
-  {
-   "mmsi": 367047170,
-   "name": "MAVERICK",
-   "lat": 45.58467,
-   "lon": -122.76224,
-   "sog_kn": 7.8,
-   "cog": 131.1,
-   "heading": 131,
-   "nav_status": 12,
-   "updated": "2026-12-11 22:49:05.752087866 +0000 UTC"
-  },
-  {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.58523,
-   "lon": -122.7662,
-   "sog_kn": 3.7,
-   "cog": 157,
-   "heading": 159,
-   "nav_status": 0,
-   "updated": "2026-12-11 22:49:07.556591311 +0000 UTC"
-  },
-  {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.58752,
-   "lon": -122.77067,
-   "sog_kn": 0,
-   "cog": 323.4,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-11 22:49:11.689305692 +0000 UTC"
-  },
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 45.64353,
-   "lon": -122.75242,
-   "sog_kn": 0,
-   "cog": 320,
-   "heading": 144,
-   "nav_status": 5,
-   "updated": "2026-12-11 22:49:12.832828482 +0000 UTC"
+   "updated": "2026-12-11 22:54:06.523048186 +0000 UTC"
   }
  ]
 }
