@@ -1,60 +1,75 @@
 {
- "fetched_at": "2026-12-11T06:37:26Z",
+ "fetched_at": "2026-12-11T06:42:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367513190,
-   "name": "PORTLAND",
-   "lat": 46.03907,
-   "lon": -122.87965,
-   "sog_kn": 11.1,
-   "cog": 351,
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "sog_kn": 0,
+   "cog": 46.1,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-11 06:37:46.104449459 +0000 UTC"
+   "updated": "2026-12-11 06:43:16.530505026 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
   },
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64352,
-   "lon": -122.75282,
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35744,
    "sog_kn": 0,
-   "cog": 296.9,
-   "heading": 511,
+   "cog": 305,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-11 06:42:55.700257697 +0000 UTC"
+  },
+  {
+   "mmsi": 636020172,
+   "name": "VITA OLYMPIC",
+   "lat": 46.03426,
+   "lon": -122.87877,
+   "sog_kn": 9.5,
+   "cog": 346.7,
+   "heading": 352,
    "nav_status": 0,
-   "updated": "2026-12-11 06:37:49.667888853 +0000 UTC"
+   "updated": "2026-12-11 06:42:58.113716418 +0000 UTC"
   },
   {
    "mmsi": 367767410,
    "name": "MULE",
-   "lat": 46.00886,
+   "lat": 46.00874,
    "lon": -122.8489,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-11 06:37:50.885347934 +0000 UTC"
+   "updated": "2026-12-11 06:43:10.09265063 +0000 UTC"
   },
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38691,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-11 06:38:08.969778915 +0000 UTC"
-  },
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.20001,
-   "lon": -123.38548,
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08971,
+   "lon": -122.92899,
    "sog_kn": 0,
-   "cog": 43.5,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-11 06:38:11.514270659 +0000 UTC"
+   "cog": 298.7,
+   "heading": 102,
+   "nav_status": 0,
+   "updated": "2026-12-11 06:43:13.538673446 +0000 UTC"
+  },
+  {
+   "mmsi": 368327640,
+   "name": "CAPT. STEVE",
+   "lat": 45.99107,
+   "lon": -122.84114,
+   "sog_kn": 0.5,
+   "cog": 329.7,
+   "heading": 153,
+   "nav_status": 12,
+   "updated": "2026-12-11 06:43:14.821126526 +0000 UTC"
   }
  ]
 }
