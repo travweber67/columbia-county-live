@@ -1,6 +1,79 @@
 {
- "fetched_at": "2026-12-11T10:57:29Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T11:02:43Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58745,
+   "lon": -122.77074,
+   "sog_kn": 0,
+   "cog": 326.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 11:03:02.845478452 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 11:03:10.597837082 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.63076,
+   "lon": -122.78785,
+   "sog_kn": 7.7,
+   "cog": 201.8,
+   "heading": 200,
+   "nav_status": 12,
+   "updated": "2026-12-11 11:03:04.105063439 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.6111,
+   "lon": -122.6129,
+   "sog_kn": 0,
+   "cog": 300.5,
+   "heading": 120,
+   "nav_status": 15,
+   "updated": "2026-12-11 11:03:11.881854643 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "lat": 46.10013,
+   "lon": -122.94069,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-11 11:03:12.492643458 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64755,
+   "lon": -122.73981,
+   "sog_kn": 0.1,
+   "cog": 21.2,
+   "heading": 111,
+   "nav_status": 12,
+   "updated": "2026-12-11 11:03:14.102273252 +0000 UTC"
+  },
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.04479,
+   "lon": -122.88264,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-11 11:03:17.657417949 +0000 UTC"
+  }
+ ]
 }
