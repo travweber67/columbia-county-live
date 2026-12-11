@@ -1,6 +1,89 @@
 {
- "fetched_at": "2026-12-11T01:22:04Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T01:27:05Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10145,
+   "lon": -122.94621,
+   "sog_kn": 1.8,
+   "cog": 121.1,
+   "heading": 119,
+   "nav_status": 0,
+   "updated": "2026-12-11 01:27:45.082132456 +0000 UTC"
+  },
+  {
+   "mmsi": 373773000,
+   "name": "SEAMASTER",
+   "lat": 45.98392,
+   "lon": -122.83522,
+   "sog_kn": 0,
+   "cog": 349.1,
+   "heading": 152,
+   "nav_status": 5,
+   "updated": "2026-12-11 01:27:37.987534356 +0000 UTC"
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.65752,
+   "lon": -122.76524,
+   "sog_kn": 7.6,
+   "cog": 349.1,
+   "heading": 347,
+   "nav_status": 0,
+   "updated": "2026-12-11 01:27:41.66802886 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 01:27:46.549080046 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00878,
+   "lon": -122.84886,
+   "type_code": 50,
+   "destination": "CR HARBOR OPS",
+   "updated": "2026-12-11 01:27:51.221678549 +0000 UTC"
+  },
+  {
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.64385,
+   "lon": -122.72579,
+   "sog_kn": 0,
+   "cog": 199.1,
+   "heading": 114,
+   "nav_status": 0,
+   "updated": "2026-12-11 01:27:57.349352965 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40233,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-11 01:27:58.056761848 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60756,
+   "lon": -122.67757,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 01:28:00.544597378 +0000 UTC"
+  }
+ ]
 }
