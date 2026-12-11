@@ -1,6 +1,108 @@
 {
- "fetched_at": "2026-12-11T18:57:35Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T19:03:15Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 136,
+   "nav_status": 0,
+   "updated": "2026-12-11 19:03:56.946544799 +0000 UTC",
+   "type_code": 99,
+   "destination": ""
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.0938,
+   "lon": -122.92422,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-11 19:03:38.793968615 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.60114,
+   "lon": -122.77505,
+   "type_code": 70,
+   "destination": "SV AQJ>US PDX",
+   "updated": "2026-12-11 19:03:44.002740251 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 19:04:06.964938043 +0000 UTC"
+  },
+  {
+   "mmsi": 369990214,
+   "name": "CG29214",
+   "lat": 45.58737,
+   "lon": -122.76443,
+   "sog_kn": 0,
+   "cog": 58.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 19:03:48.551024944 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.85501,
+   "lon": -122.7848,
+   "sog_kn": 17.8,
+   "cog": 356.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 19:03:48.775896885 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15018,
+   "lon": -123.37972,
+   "type_code": 99,
+   "updated": "2026-12-11 19:03:52.713834747 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.02722,
+   "lon": -122.86962,
+   "type_code": 70,
+   "destination": "USKAM",
+   "updated": "2026-12-11 19:03:53.223008567 +0000 UTC"
+  },
+  {
+   "mmsi": 563324400,
+   "name": "MAIPO RIVER",
+   "lat": 45.63182,
+   "lon": -122.69761,
+   "sog_kn": 0,
+   "cog": 228.9,
+   "heading": 307,
+   "nav_status": 5,
+   "updated": "2026-12-11 19:04:04.334409334 +0000 UTC"
+  },
+  {
+   "mmsi": 369990212,
+   "name": "CG29212",
+   "lat": 45.58014,
+   "lon": -122.75326,
+   "sog_kn": 42.6,
+   "cog": 123.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 19:04:07.723568835 +0000 UTC"
+  }
+ ]
 }
