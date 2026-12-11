@@ -1,6 +1,93 @@
 {
- "fetched_at": "2026-12-11T18:23:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T18:27:36Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.6479,
+   "lon": -122.74099,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-11 18:28:44.544197892 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19957,
+   "lon": -123.38515,
+   "sog_kn": 0,
+   "cog": 331.6,
+   "heading": 146,
+   "nav_status": 5,
+   "updated": "2026-12-11 18:28:48.894153378 +0000 UTC"
+  },
+  {
+   "mmsi": 440220000,
+   "name": "SM SHANGHAI",
+   "lat": 46.15339,
+   "lon": -123.05194,
+   "sog_kn": 12.1,
+   "cog": 128,
+   "heading": 129,
+   "nav_status": 0,
+   "updated": "2026-12-11 18:29:01.864492395 +0000 UTC",
+   "type_code": 71,
+   "destination": "USPDX"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64723,
+   "lon": -122.73995,
+   "sog_kn": 0,
+   "cog": 283,
+   "heading": 283,
+   "nav_status": 5,
+   "updated": "2026-12-11 18:28:55.54731152 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15341,
+   "lon": -123.37717,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 18:28:57.495915791 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12486,
+   "lon": -122.98837,
+   "sog_kn": 0,
+   "cog": 57,
+   "heading": 139,
+   "nav_status": 1,
+   "updated": "2026-12-11 18:28:59.824201159 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 18:29:05.790036702 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65031,
+   "lon": -122.74772,
+   "sog_kn": 0,
+   "cog": 238.7,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-11 18:29:06.931328979 +0000 UTC"
+  }
+ ]
 }
