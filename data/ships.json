@@ -1,6 +1,93 @@
 {
- "fetched_at": "2026-12-11T03:02:10Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T03:07:11Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.0897,
+   "lon": -122.929,
+   "sog_kn": 0.1,
+   "cog": 218.1,
+   "heading": 103,
+   "nav_status": 0,
+   "updated": "2026-12-11 03:07:35.109047787 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.08986,
+   "lon": -122.92894,
+   "sog_kn": 0.1,
+   "cog": 298.1,
+   "heading": 102,
+   "nav_status": 0,
+   "updated": "2026-12-11 03:07:35.196411023 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12459,
+   "lon": -122.98747,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-12-11 03:07:35.345059809 +0000 UTC"
+  },
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 45.88325,
+   "lon": -122.79723,
+   "sog_kn": 11.5,
+   "cog": 331.6,
+   "heading": 331,
+   "nav_status": 12,
+   "updated": "2026-12-11 03:07:42.602040948 +0000 UTC",
+   "type_code": 57,
+   "destination": "CA VAN"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35741,
+   "sog_kn": 0,
+   "cog": 221.2,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-11 03:07:56.104913391 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.14389,
+   "lon": -123.38397,
+   "sog_kn": 7.6,
+   "cog": 163.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 03:07:57.944351928 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58754,
+   "lon": -122.77069,
+   "sog_kn": 0,
+   "cog": 187.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 03:08:01.910952482 +0000 UTC"
+  },
+  {
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 45.64308,
+   "lon": -122.77132,
+   "type_code": 70,
+   "destination": "CNTXG=>USPDX",
+   "updated": "2026-12-11 03:08:04.549986583 +0000 UTC"
+  }
+ ]
 }
