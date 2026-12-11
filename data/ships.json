@@ -1,38 +1,59 @@
 {
- "fetched_at": "2026-12-11T23:53:33Z",
+ "fetched_at": "2026-12-11T23:57:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61108,
-   "lon": -122.61292,
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19958,
+   "lon": -123.38516,
    "sog_kn": 0,
-   "cog": 32.4,
-   "heading": 122,
-   "nav_status": 15,
-   "updated": "2026-12-11 23:53:51.759864162 +0000 UTC"
+   "cog": 331.6,
+   "heading": 145,
+   "nav_status": 5,
+   "updated": "2026-12-11 23:58:40.040957026 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61377,
+   "lon": -122.62628,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 310,
+   "nav_status": 5,
+   "updated": "2026-12-11 23:58:48.715336552 +0000 UTC",
+   "type_code": 35
+  },
+  {
+   "mmsi": 367047180,
+   "name": "SUNDIAL",
+   "lat": 45.65283,
+   "lon": -122.75316,
+   "sog_kn": 0.9,
+   "cog": 98.7,
+   "heading": 125,
+   "nav_status": 12,
+   "updated": "2026-12-11 23:58:54.77798381 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19955,
+   "lon": -123.38498,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-11 23:58:58.14611053 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38692,
+   "lat": 46.20114,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-11 23:54:08.29397288 +0000 UTC"
-  },
-  {
-   "mmsi": 368280980,
-   "name": "CHRISSY",
-   "lat": 45.66911,
-   "lon": -122.76948,
-   "sog_kn": 7.2,
-   "cog": 158.3,
-   "heading": 159,
-   "nav_status": 0,
-   "updated": "2026-12-11 23:54:08.807453596 +0000 UTC"
+   "updated": "2026-12-11 23:59:06.708412219 +0000 UTC"
   }
  ]
 }
