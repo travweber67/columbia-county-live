@@ -9724,15 +9724,17 @@ langSet = function (lang) {
 /* ---------- Redesign prototype 2026-11-05: Featured Event slot ----------
    Research slot D: while unsold, the pinned Featured Event slot carries
    a real free community event from the site's own event snapshots (never
-   a government meeting — the first community event in the Facebook
-   snapshot, falling back to the city calendars). If nothing qualifies,
+   a government meeting — the first community event dated today or
+   later (Pacific) in the Facebook snapshot, falling back to the city calendars). If nothing qualifies,
    the slot stays hidden rather than showing a placeholder. */
 (function initFeaturedEvent() {
   var slot = document.getElementById('featured-event-slot'); if (!slot) return;
   var body = document.getElementById('featured-event-body');
   function pick(events) {
     if (!events || !events.length) return null;
+    var today = todayStrPT();
     for (var i = 0; i < events.length; i++) {
+      if (!events[i].date || events[i].date < today) continue;
       var t = (events[i].title || '');
       if (/meeting|session|commission|hearing|council/i.test(t)) continue;
       return events[i];
