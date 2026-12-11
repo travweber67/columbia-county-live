@@ -1,6 +1,127 @@
 {
- "fetched_at": "2026-12-11T21:33:23Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T21:38:24Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.5873,
+   "lon": -122.77043,
+   "sog_kn": 0,
+   "cog": 358.6,
+   "heading": 139,
+   "nav_status": 5,
+   "updated": "2026-12-11 21:38:41.491854317 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70644,
+   "lon": -122.76643,
+   "sog_kn": 0,
+   "cog": 325.6,
+   "heading": 197,
+   "nav_status": 1,
+   "updated": "2026-12-11 21:38:42.439740035 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 29.7,
+   "heading": 119,
+   "nav_status": 15,
+   "updated": "2026-12-11 21:38:42.507383397 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38692,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:39:05.342176146 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.08675,
+   "lon": -122.91857,
+   "sog_kn": 0,
+   "cog": 22.3,
+   "heading": 117,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:38:47.123416706 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64353,
+   "lon": -122.75231,
+   "sog_kn": 0,
+   "cog": 316.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:38:50.089511562 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09378,
+   "lon": -122.92454,
+   "sog_kn": 0.1,
+   "cog": 169,
+   "heading": 50,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:38:50.11081537 +0000 UTC"
+  },
+  {
+   "mmsi": 367061932,
+   "lat": 46.19999,
+   "lon": -123.38551,
+   "sog_kn": 0.4,
+   "cog": 342.2,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-11 21:38:50.75171418 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15342,
+   "lon": -123.37715,
+   "sog_kn": 0,
+   "cog": 11.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:38:57.194299151 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.25934,
+   "lon": -123.46749,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-11 21:39:08.283609997 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.81768,
+   "lon": -122.8259,
+   "sog_kn": 6.6,
+   "cog": 27.7,
+   "heading": 33,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:39:07.945909454 +0000 UTC"
+  }
+ ]
 }
