@@ -1,6 +1,85 @@
 {
- "fetched_at": "2026-12-11T00:26:59Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T00:27:36Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 45.66865,
+   "lon": -122.76992,
+   "sog_kn": 23,
+   "cog": 342.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 00:29:03.343271619 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 45.64426,
+   "lon": -122.74223,
+   "type_code": 52,
+   "destination": "COL RIVER",
+   "updated": "2026-12-11 00:29:03.425987496 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58752,
+   "lon": -122.77075,
+   "sog_kn": 0,
+   "cog": 214.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 00:29:12.580168932 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 00:29:20.150855632 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15342,
+   "lon": -123.37712,
+   "sog_kn": 0,
+   "cog": 335.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 00:29:18.367073808 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38552,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-11 00:29:23.91210048 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-11 00:29:26.247572913 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.615,
+   "lon": -122.7875,
+   "type_code": 52,
+   "destination": "US^0UU4>02MR",
+   "updated": "2026-12-11 00:29:26.829745224 +0000 UTC"
+  }
+ ]
 }
