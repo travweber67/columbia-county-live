@@ -1,95 +1,130 @@
 {
- "fetched_at": "2026-12-11T01:02:02Z",
+ "fetched_at": "2026-12-11T01:07:03Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.58753,
-   "lon": -122.77072,
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64738,
+   "lon": -122.7399,
+   "type_code": 52,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-12-11 01:07:30.941016943 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.63353,
+   "lon": -122.70105,
    "sog_kn": 0,
-   "cog": 331.5,
-   "heading": 511,
+   "cog": 52.8,
+   "heading": 128,
+   "nav_status": 5,
+   "updated": "2026-12-11 01:07:31.437029426 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58417,
+   "lon": -122.76618,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-11 01:07:34.427315974 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.02773,
+   "lon": -122.87625,
+   "sog_kn": 0.1,
+   "cog": 239.7,
+   "heading": 135,
+   "nav_status": 1,
+   "updated": "2026-12-11 01:07:42.336112402 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 122.5,
+   "heading": 122,
+   "nav_status": 15,
+   "updated": "2026-12-11 01:07:43.243409817 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 312.9,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-11 01:07:46.377949196 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10344,
+   "lon": -122.95067,
+   "sog_kn": 1.2,
+   "cog": 304.1,
+   "heading": 134,
    "nav_status": 0,
-   "updated": "2026-12-11 01:02:32.928382086 +0000 UTC"
+   "updated": "2026-12-11 01:07:47.672826902 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08916,
+   "lon": -122.92831,
+   "sog_kn": 0,
+   "cog": 235.3,
+   "heading": 286,
+   "nav_status": 0,
+   "updated": "2026-12-11 01:07:49.929242902 +0000 UTC"
   },
   {
    "mmsi": 367425910,
    "name": "SEA HORSE",
-   "lat": 46.1023,
-   "lon": -122.94734,
-   "sog_kn": 1.4,
-   "cog": 294,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-11 01:02:39.157906912 +0000 UTC"
+   "lat": 46.10318,
+   "lon": -122.94988,
+   "type_code": 33,
+   "updated": "2026-12-11 01:07:53.112035327 +0000 UTC"
+  },
+  {
+   "mmsi": 311003100,
+   "name": "M/V RCC EUROPE",
+   "lat": 45.93179,
+   "lon": -122.80436,
+   "sog_kn": 13.3,
+   "cog": 0,
+   "heading": 357,
+   "nav_status": 0,
+   "updated": "2026-12-11 01:07:53.310932347 +0000 UTC"
+  },
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.64733,
+   "lon": -122.73956,
+   "type_code": 52,
+   "destination": "VANCOUVER",
+   "updated": "2026-12-11 01:07:54.995610822 +0000 UTC"
   },
   {
    "mmsi": 367309480,
    "name": "W E IVANOFF",
    "lat": 46.09389,
-   "lon": -122.92455,
-   "sog_kn": 0,
-   "cog": 205.5,
-   "heading": 31,
-   "nav_status": 0,
-   "updated": "2026-12-11 01:02:44.088016291 +0000 UTC"
-  },
-  {
-   "mmsi": 311000847,
-   "name": "ORMOS",
-   "lat": 45.64308,
-   "lon": -122.77129,
-   "sog_kn": 0,
-   "cog": 195.3,
-   "heading": 229,
-   "nav_status": 5,
-   "updated": "2026-12-11 01:02:42.760681327 +0000 UTC"
-  },
-  {
-   "mmsi": 636016100,
-   "name": "KONSTANTINOS II",
-   "lat": 45.63018,
-   "lon": -122.69554,
-   "sog_kn": 0,
-   "cog": 127.7,
-   "heading": 128,
-   "nav_status": 5,
-   "updated": "2026-12-11 01:02:43.349274562 +0000 UTC"
-  },
-  {
-   "mmsi": 368470580,
-   "name": "ASSIST",
-   "lat": 45.67207,
-   "lon": -122.76925,
-   "sog_kn": 8,
+   "lon": -122.92458,
+   "sog_kn": 0.3,
    "cog": 11.7,
-   "heading": 511,
+   "heading": 18,
    "nav_status": 0,
-   "updated": "2026-12-11 01:02:46.072875329 +0000 UTC"
-  },
-  {
-   "mmsi": 311003100,
-   "name": "M/V RCC EUROPE",
-   "lat": 45.91318,
-   "lon": -122.80859,
-   "sog_kn": 13.4,
-   "cog": 2.8,
-   "heading": 5,
-   "nav_status": 0,
-   "updated": "2026-12-11 01:02:53.941640765 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.0939,
-   "lon": -122.92445,
-   "sog_kn": 0.1,
-   "cog": 244.8,
-   "heading": 207,
-   "nav_status": 0,
-   "updated": "2026-12-11 01:02:57.321934825 +0000 UTC"
+   "updated": "2026-12-11 01:07:59.588585975 +0000 UTC"
   }
  ]
 }
