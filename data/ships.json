@@ -1,6 +1,115 @@
 {
- "fetched_at": "2026-12-11T21:23:23Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T21:27:37Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64788,
+   "lon": -122.74097,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-11 21:28:44.686043374 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58133,
+   "lon": -122.76066,
+   "sog_kn": 0,
+   "cog": 230,
+   "heading": 124,
+   "nav_status": 5,
+   "updated": "2026-12-11 21:28:46.053980304 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.08676,
+   "lon": -122.91859,
+   "sog_kn": 0,
+   "cog": 204.6,
+   "heading": 119,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:28:47.15517472 +0000 UTC"
+  },
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59412,
+   "lon": -122.77215,
+   "sog_kn": 0,
+   "cog": 131,
+   "heading": 149,
+   "nav_status": 5,
+   "updated": "2026-12-11 21:28:47.237580038 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61179,
+   "lon": -122.64561,
+   "sog_kn": 3.3,
+   "cog": 263,
+   "heading": 276,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:28:48.792207002 +0000 UTC"
+  },
+  {
+   "mmsi": 440220000,
+   "name": "SM SHANGHAI",
+   "lat": 45.75934,
+   "lon": -122.76119,
+   "sog_kn": 11.3,
+   "cog": 176.9,
+   "heading": 178,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:29:01.196016504 +0000 UTC",
+   "type_code": 71,
+   "destination": "USPDX"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 21:29:08.997494955 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64359,
+   "lon": -122.75233,
+   "sog_kn": 0,
+   "cog": 316.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:29:10.104356623 +0000 UTC"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.65869,
+   "lon": -122.76032,
+   "sog_kn": 7.5,
+   "cog": 335.4,
+   "heading": 340,
+   "nav_status": 3,
+   "updated": "2026-12-11 21:29:10.536408671 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.6076,
+   "lon": -122.67765,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 21:29:11.552766906 +0000 UTC"
+  }
+ ]
 }
