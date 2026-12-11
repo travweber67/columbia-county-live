@@ -1,82 +1,122 @@
 {
- "fetched_at": "2026-12-11T03:12:11Z",
+ "fetched_at": "2026-12-11T03:17:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 46.08987,
-   "lon": -122.92895,
-   "sog_kn": 0.1,
-   "cog": 298.1,
-   "heading": 103,
-   "nav_status": 0,
-   "updated": "2026-12-11 03:12:46.474331488 +0000 UTC"
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.64351,
+   "lon": -122.75233,
+   "type_code": 57,
+   "destination": "US^01WG>02MR",
+   "updated": "2026-12-11 03:17:35.795567558 +0000 UTC"
   },
   {
-   "mmsi": 367681630,
-   "name": "VICKI B",
-   "lat": 45.8082,
-   "lon": -122.79375,
-   "sog_kn": 8.6,
-   "cog": 339.6,
-   "heading": 347,
+   "mmsi": 367515670,
+   "name": "BLACK HAWK",
+   "lat": 46.24792,
+   "lon": -123.43963,
+   "sog_kn": 10,
+   "cog": 317.8,
+   "heading": 314,
    "nav_status": 0,
-   "updated": "2026-12-11 03:12:58.15343644 +0000 UTC"
+   "updated": "2026-12-11 03:17:40.014069393 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10058,
+   "lon": -122.94295,
+   "type_code": 52,
+   "destination": "US^02SX>02A3",
+   "updated": "2026-12-11 03:17:45.443092474 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 175.2,
+   "heading": 114,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 45.94959,
+   "lon": -122.807,
+   "sog_kn": 10.4,
+   "cog": 342.8,
+   "heading": 344,
+   "nav_status": 0,
+   "updated": "2026-12-11 03:17:41.745780691 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 119.8,
+   "heading": 119,
+   "nav_status": 15,
+   "updated": "2026-12-11 03:17:42.687000491 +0000 UTC"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.01385,
+   "lon": -122.8594,
+   "sog_kn": 0.3,
+   "cog": 125.2,
+   "heading": 165,
+   "nav_status": 1,
+   "updated": "2026-12-11 03:17:42.814067102 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.02897,
+   "lon": -122.87627,
+   "sog_kn": 0.1,
+   "cog": 60.8,
+   "heading": 145,
+   "nav_status": 0,
+   "updated": "2026-12-11 03:17:46.096930054 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64788,
+   "lon": -122.74097,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-11 03:17:47.987498254 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38553,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-11 03:17:56.444041926 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64353,
+   "lon": -122.75235,
+   "sog_kn": 0,
+   "cog": 260.2,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-11 03:18:00.990486764 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20114,
    "lon": -123.38689,
-   "sog_kn": 0,
-   "cog": 46.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-11 03:13:07.833760836 +0000 UTC",
    "type_code": 52,
-   "destination": "SEATTLE WA"
-  },
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 46.0908,
-   "lon": -122.93208,
-   "type_code": 52,
-   "destination": "COLUMBIA RIVER OPS",
-   "updated": "2026-12-11 03:13:03.956137442 +0000 UTC"
-  },
-  {
-   "mmsi": 373773000,
-   "name": "SEAMASTER",
-   "lat": 45.98392,
-   "lon": -122.83523,
-   "type_code": 70,
-   "destination": "US KAM",
-   "updated": "2026-12-11 03:13:08.166361694 +0000 UTC"
-  },
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.10058,
-   "lon": -122.94212,
-   "sog_kn": 0.2,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-11 03:13:10.191807757 +0000 UTC"
-  },
-  {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 45.64331,
-   "lon": -122.75276,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-11 03:13:11.750782051 +0000 UTC"
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 03:18:05.637039963 +0000 UTC"
   }
  ]
 }
