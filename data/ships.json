@@ -1,62 +1,6 @@
 {
- "fetched_at": "2026-12-11T17:43:10Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368136580,
-   "name": "ORIN L GREEN",
-   "lat": 46.0943,
-   "lon": -122.92451,
-   "sog_kn": 0.2,
-   "cog": 61.2,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-11 17:43:29.74909013 +0000 UTC"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 45.58758,
-   "lon": -122.77039,
-   "sog_kn": 0,
-   "cog": 308.5,
-   "heading": 136,
-   "nav_status": 0,
-   "updated": "2026-12-11 17:43:30.852153691 +0000 UTC"
-  },
-  {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 45.95299,
-   "lon": -122.81155,
-   "sog_kn": 8.3,
-   "cog": 162.4,
-   "heading": 159,
-   "nav_status": 0,
-   "updated": "2026-12-11 17:43:45.36005581 +0000 UTC"
-  },
-  {
-   "mmsi": 440220000,
-   "name": "SM SHANGHAI",
-   "lat": 46.1653,
-   "lon": -123.23311,
-   "sog_kn": 11.9,
-   "cog": 55.2,
-   "heading": 58,
-   "nav_status": 0,
-   "updated": "2026-12-11 17:43:45.626768812 +0000 UTC"
-  },
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15343,
-   "lon": -123.37714,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-11 17:43:46.580486414 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-11T17:48:09Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
