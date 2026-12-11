@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T01:07:03Z",
+ "fetched_at": "2026-12-11T01:12:03Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -16,6 +16,19 @@
   }
  ],
  "incidents": [
+  {
+   "title": "A crash has closed the road. Use an alternate route.",
+   "desc": "",
+   "impact": "Closure",
+   "place": "US30, Scappoose",
+   "route": "US30",
+   "milepost": 19.58,
+   "lat": 45.73873,
+   "lon": -122.87638,
+   "start": "2026-12-10T17:08:22.763-08:00",
+   "updated": "2026-12-10T17:10:04-08:00",
+   "source": "ODOT TripCheck"
+  },
   {
    "title": "Traffic Impacts: No traffic impacts.",
    "desc": "Project Description: This project improves system operations in the region by replacing and upgrading equipment that is beyond its service life. Link to Additional Information: https://www.oregon.gov/odot/projects/pages/project-details.aspx?project=22867",
@@ -108,7 +121,7 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 123,
+ "odot_active_statewide": 125,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
   "alerts": [],
