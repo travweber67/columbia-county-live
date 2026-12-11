@@ -1,60 +1,119 @@
 {
- "fetched_at": "2026-12-11T22:27:39Z",
+ "fetched_at": "2026-12-11T22:33:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367347000,
-   "name": "WENDY SEAA",
-   "lat": 46.19959,
-   "lon": -123.38516,
-   "sog_kn": 0,
-   "cog": 331.6,
-   "heading": 146,
-   "nav_status": 5,
-   "updated": "2026-12-11 22:29:28.061731052 +0000 UTC"
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.61239,
+   "lon": -122.78678,
+   "sog_kn": 7.8,
+   "cog": 163.5,
+   "heading": 162,
+   "nav_status": 12,
+   "updated": "2026-12-11 22:33:46.025597675 +0000 UTC"
+  },
+  {
+   "mmsi": 563324400,
+   "name": "MAIPO RIVER",
+   "lat": 45.63151,
+   "lon": -122.69701,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-11 22:33:46.111315029 +0000 UTC"
   },
   {
    "mmsi": 367653630,
    "name": "OSCAR B",
-   "lat": 46.15343,
+   "lat": 46.15342,
    "lon": -123.37717,
+   "type_code": 99,
+   "updated": "2026-12-11 22:33:48.327198699 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.60116,
+   "lon": -122.77509,
    "sog_kn": 0,
-   "cog": 12.2,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-11 22:29:37.537876521 +0000 UTC"
-  },
-  {
-   "mmsi": 369322000,
-   "name": "CAPE ANN",
-   "lat": 45.70644,
-   "lon": -122.76656,
-   "sog_kn": 0.1,
-   "cog": 204.7,
-   "heading": 191,
-   "nav_status": 1,
-   "updated": "2026-12-11 22:29:40.13338745 +0000 UTC"
-  },
-  {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 45.69118,
-   "lon": -122.77101,
-   "type_code": 70,
-   "destination": "USPDX",
-   "updated": "2026-12-11 22:29:46.533822705 +0000 UTC"
-  },
-  {
-   "mmsi": 636016100,
-   "name": "KONSTANTINOS II",
-   "lat": 45.63024,
-   "lon": -122.69559,
-   "sog_kn": 0,
-   "cog": 127.7,
-   "heading": 129,
+   "cog": 272.6,
+   "heading": 278,
    "nav_status": 5,
-   "updated": "2026-12-11 22:29:49.292846774 +0000 UTC"
+   "updated": "2026-12-11 22:33:53.276904845 +0000 UTC"
+  },
+  {
+   "mmsi": 367667060,
+   "name": "GRANITE POINT",
+   "lat": 45.92754,
+   "lon": -122.80818,
+   "sog_kn": 8,
+   "cog": 185.7,
+   "heading": 184,
+   "nav_status": 12,
+   "updated": "2026-12-11 22:33:53.771280085 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.63887,
+   "lon": -122.7452,
+   "type_code": 52,
+   "destination": "CSR OPS",
+   "updated": "2026-12-11 22:33:54.562127228 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58618,
+   "lon": -122.76737,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-11 22:33:55.294152713 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09367,
+   "lon": -122.92427,
+   "sog_kn": 0.1,
+   "cog": 171.5,
+   "heading": 228,
+   "nav_status": 0,
+   "updated": "2026-12-11 22:33:58.157806908 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 22:34:05.771311881 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.64031,
+   "lon": -122.74713,
+   "sog_kn": 0.1,
+   "cog": 218.2,
+   "heading": 226,
+   "nav_status": 0,
+   "updated": "2026-12-11 22:34:11.85672169 +0000 UTC",
+   "type_code": 31,
+   "destination": "PORTLAND,OR"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.78812,
+   "lon": -122.77973,
+   "sog_kn": 7,
+   "cog": 332,
+   "heading": 341,
+   "nav_status": 3,
+   "updated": "2026-12-11 22:34:09.345381762 +0000 UTC"
   }
  ]
 }
