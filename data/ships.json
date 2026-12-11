@@ -1,45 +1,71 @@
 {
- "fetched_at": "2026-12-11T22:03:26Z",
+ "fetched_at": "2026-12-11T22:08:26Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 563324400,
-   "name": "MAIPO RIVER",
-   "lat": 45.6315,
-   "lon": -122.69701,
-   "type_code": 70,
-   "destination": "US VAN",
-   "updated": "2026-12-11 22:03:47.545206089 +0000 UTC"
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08919,
+   "lon": -122.92858,
+   "sog_kn": 0,
+   "cog": 291.2,
+   "heading": 283,
+   "nav_status": 0,
+   "updated": "2026-12-11 22:08:30.768326992 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58079,
+   "lon": -122.76006,
+   "type_code": 31,
+   "destination": "PTSI",
+   "updated": "2026-12-11 22:08:34.295850616 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 246.2,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-11 22:08:35.396406302 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.27126,
+   "lon": -123.50511,
+   "sog_kn": 0.4,
+   "cog": 230.3,
+   "heading": 244,
+   "nav_status": 5,
+   "updated": "2026-12-11 22:08:44.842219347 +0000 UTC"
   },
   {
    "mmsi": 367380280,
    "name": "WESTERN STAR",
-   "lat": 46.15705,
+   "lat": 46.15706,
    "lon": -123.40233,
-   "type_code": 99,
-   "destination": "",
-   "updated": "2026-12-11 22:03:51.031451579 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38693,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-11 22:04:05.525850012 +0000 UTC"
-  },
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.10359,
-   "lon": -122.95027,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-11 22:04:00.704123014 +0000 UTC"
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-11 22:08:48.567263548 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.6554,
+   "lon": -122.761,
+   "sog_kn": 5.6,
+   "cog": 145.7,
+   "heading": 145,
+   "nav_status": 0,
+   "updated": "2026-12-11 22:08:56.801478659 +0000 UTC"
   }
  ]
 }
