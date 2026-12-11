@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-12-11T15:23:00Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T15:27:33Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64786,
+   "lon": -122.741,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-11 15:28:44.395373894 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10009,
+   "lon": -122.94071,
+   "sog_kn": 0.1,
+   "cog": 167.1,
+   "heading": 299,
+   "nav_status": 0,
+   "updated": "2026-12-11 15:28:44.734142592 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09065,
+   "lon": -122.93206,
+   "sog_kn": 0,
+   "cog": 276.1,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-11 15:28:50.803080738 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 260.3,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-11 15:28:56.532107557 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.02721,
+   "lon": -122.86958,
+   "type_code": 70,
+   "destination": "USKAM",
+   "updated": "2026-12-11 15:29:04.859569075 +0000 UTC"
+  }
+ ]
 }
