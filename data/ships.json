@@ -1,71 +1,112 @@
 {
- "fetched_at": "2026-12-11T12:47:50Z",
+ "fetched_at": "2026-12-11T12:52:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 12:53:30.659496089 +0000 UTC"
+  },
   {
    "mmsi": 367669550,
    "name": "ALASKA CHALLENGER",
    "lat": 46.17719,
    "lon": -123.35743,
    "sog_kn": 0,
-   "cog": 154.5,
-   "heading": 136,
+   "cog": 309.8,
+   "heading": 135,
    "nav_status": 15,
-   "updated": "2026-12-11 12:47:56.998778182 +0000 UTC"
+   "updated": "2026-12-11 12:53:06.741697741 +0000 UTC"
   },
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38691,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-11 12:48:07.956475539 +0000 UTC"
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10016,
+   "lon": -122.94084,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-11 12:53:12.660999001 +0000 UTC"
   },
   {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 45.69114,
-   "lon": -122.77094,
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58417,
+   "lon": -122.76617,
    "sog_kn": 0,
-   "cog": 128.8,
-   "heading": 196,
-   "nav_status": 1,
-   "updated": "2026-12-11 12:48:08.634030823 +0000 UTC"
+   "cog": 331.9,
+   "heading": 146,
+   "nav_status": 5,
+   "updated": "2026-12-11 12:53:12.95498054 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64543,
+   "lon": -122.73508,
+   "sog_kn": 0,
+   "cog": 269.9,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-11 12:53:15.350265918 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10023,
+   "lon": -122.9417,
+   "sog_kn": 0,
+   "cog": 281.5,
+   "heading": 112,
+   "nav_status": 0,
+   "updated": "2026-12-11 12:53:26.10265523 +0000 UTC"
   },
   {
    "mmsi": 367309480,
    "name": "W E IVANOFF",
-   "lat": 46.09335,
-   "lon": -122.92494,
-   "sog_kn": 0.2,
-   "cog": 188.6,
-   "heading": 78,
+   "lat": 46.09328,
+   "lon": -122.9249,
+   "sog_kn": 0.3,
+   "cog": 147.3,
+   "heading": 133,
    "nav_status": 0,
-   "updated": "2026-12-11 12:48:10.172010694 +0000 UTC"
+   "updated": "2026-12-11 12:53:27.548225908 +0000 UTC"
   },
   {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 46.10155,
-   "lon": -122.94563,
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64358,
+   "lon": -122.75287,
    "sog_kn": 0,
-   "cog": 113,
-   "heading": 24,
+   "cog": 52.8,
+   "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-11 12:48:20.801253879 +0000 UTC"
+   "updated": "2026-12-11 12:53:29.400677223 +0000 UTC"
   },
   {
-   "mmsi": 311001246,
-   "name": "AFRICAN BARI BIRD",
-   "lat": 46.04478,
-   "lon": -122.88258,
-   "sog_kn": 0,
-   "cog": 120.4,
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.04365,
+   "lon": -122.88041,
+   "sog_kn": 7.9,
+   "cog": 175.4,
    "heading": 175,
-   "nav_status": 1,
-   "updated": "2026-12-11 12:48:24.471793238 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-11 12:53:30.592871449 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60752,
+   "lon": -122.67751,
+   "type_code": 50,
+   "updated": "2026-12-11 12:53:30.926925436 +0000 UTC"
   }
  ]
 }
