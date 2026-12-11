@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-12-11T06:57:26Z",
- "status": "error",
- "note": "AISStream error: timed out",
- "ships": []
+ "fetched_at": "2026-12-11T07:02:28Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 45.83127,
+   "lon": -122.79195,
+   "sog_kn": 11.3,
+   "cog": 13.5,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 07:02:57.326922069 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58758,
+   "lon": -122.7704,
+   "sog_kn": 0,
+   "cog": 258.6,
+   "heading": 138,
+   "nav_status": 0,
+   "updated": "2026-12-11 07:03:00.553801813 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 07:03:15.997163314 +0000 UTC"
+  },
+  {
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 45.69121,
+   "lon": -122.77114,
+   "sog_kn": 0.2,
+   "cog": 183.5,
+   "heading": 195,
+   "nav_status": 1,
+   "updated": "2026-12-11 07:03:09.309258388 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.08984,
+   "lon": -122.929,
+   "sog_kn": 0,
+   "cog": 255.9,
+   "heading": 95,
+   "nav_status": 0,
+   "updated": "2026-12-11 07:03:16.305920296 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 241.8,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-11 07:03:16.501691761 +0000 UTC"
+  }
+ ]
 }
