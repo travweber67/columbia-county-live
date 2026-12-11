@@ -1,6 +1,131 @@
 {
- "fetched_at": "2026-12-11T03:22:12Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T03:27:12Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 46.08971,
+   "lon": -122.92901,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-11 03:27:29.328340335 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61202,
+   "lon": -122.64535,
+   "sog_kn": 0,
+   "cog": 236.2,
+   "heading": 297,
+   "nav_status": 5,
+   "updated": "2026-12-11 03:27:30.031902502 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 03:27:31.825570456 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.0891,
+   "lon": -122.92839,
+   "sog_kn": 0,
+   "cog": 273.4,
+   "heading": 286,
+   "nav_status": 0,
+   "updated": "2026-12-11 03:27:31.911011707 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60758,
+   "lon": -122.67753,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-11 03:27:31.955261961 +0000 UTC"
+  },
+  {
+   "mmsi": 373773000,
+   "name": "SEAMASTER",
+   "lat": 45.98392,
+   "lon": -122.83527,
+   "sog_kn": 0,
+   "cog": 349.1,
+   "heading": 152,
+   "nav_status": 5,
+   "updated": "2026-12-11 03:27:33.990734505 +0000 UTC"
+  },
+  {
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.66742,
+   "lon": -122.76634,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-11 03:27:34.593153658 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65034,
+   "lon": -122.74783,
+   "sog_kn": 0,
+   "cog": 252.2,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-11 03:27:38.683813363 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19998,
+   "lon": -123.38551,
+   "sog_kn": 0,
+   "cog": 4.4,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-11 03:27:41.325103313 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09393,
+   "lon": -122.92372,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 77,
+   "nav_status": 3,
+   "updated": "2026-12-11 03:27:42.407334074 +0000 UTC"
+  },
+  {
+   "mmsi": 563150400,
+   "name": "MH ADAGIO",
+   "lat": 45.63925,
+   "lon": -122.77786,
+   "sog_kn": 0,
+   "cog": 161.1,
+   "heading": 228,
+   "nav_status": 5,
+   "updated": "2026-12-11 03:27:49.751935783 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.02719,
+   "lon": -122.86963,
+   "type_code": 70,
+   "destination": "USKAM",
+   "updated": "2026-12-11 03:27:53.61795375 +0000 UTC"
+  }
+ ]
 }
