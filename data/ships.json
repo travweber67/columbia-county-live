@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-11T12:27:30Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-11T12:32:49Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-11 12:33:07.819980858 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.17187,
+   "lon": -123.20867,
+   "type_code": 70,
+   "destination": "PORTLAND,USA",
+   "updated": "2026-12-11 12:33:14.847414483 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19974,
+   "lon": -123.38519,
+   "sog_kn": 0,
+   "cog": 4.6,
+   "heading": 324,
+   "nav_status": 5,
+   "updated": "2026-12-11 12:33:19.659658391 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.6111,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 300.9,
+   "heading": 120,
+   "nav_status": 15,
+   "updated": "2026-12-11 12:33:21.683154694 +0000 UTC"
+  }
+ ]
 }
