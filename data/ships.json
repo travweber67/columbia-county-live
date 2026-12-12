@@ -1,6 +1,79 @@
 {
- "fetched_at": "2026-12-12T08:31:22Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T08:34:41Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61378,
+   "lon": -122.62627,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 310,
+   "nav_status": 5,
+   "updated": "2026-12-12 08:34:48.272577547 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 08:35:07.59723327 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.00914,
+   "lon": -122.84831,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 08:34:55.520033971 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19998,
+   "lon": -123.38542,
+   "sog_kn": 0,
+   "cog": 175.5,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-12 08:34:56.007608816 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65037,
+   "lon": -122.74768,
+   "type_code": 33,
+   "updated": "2026-12-12 08:34:59.617267759 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.1248,
+   "lon": -122.98866,
+   "sog_kn": 0,
+   "cog": 318.4,
+   "heading": 136,
+   "nav_status": 1,
+   "updated": "2026-12-12 08:35:01.67265714 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.94331,
+   "lon": -122.80771,
+   "sog_kn": 11.8,
+   "cog": 345.3,
+   "heading": 343,
+   "nav_status": 12,
+   "updated": "2026-12-12 08:35:13.616790092 +0000 UTC"
+  }
+ ]
 }
