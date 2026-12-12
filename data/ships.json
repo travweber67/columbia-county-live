@@ -1,49 +1,80 @@
 {
- "fetched_at": "2026-12-12T10:19:51Z",
+ "fetched_at": "2026-12-12T10:24:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.18415,
-   "lon": -123.18006,
-   "sog_kn": 10.1,
-   "cog": 249.4,
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.08143,
+   "lon": -122.90909,
+   "sog_kn": 5.1,
+   "cog": 309.6,
+   "heading": 308,
+   "nav_status": 0,
+   "updated": "2026-12-12 10:24:59.307737977 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00886,
+   "lon": -122.84883,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-12 10:20:03.834323645 +0000 UTC"
+   "updated": "2026-12-12 10:25:00.44115472 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.3869,
+   "lat": 46.2011,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-12 10:20:05.333798447 +0000 UTC"
+   "updated": "2026-12-12 10:25:17.142662567 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58754,
+   "lon": -122.77068,
+   "sog_kn": 0,
+   "cog": 340.5,
+   "heading": 140,
+   "nav_status": 0,
+   "updated": "2026-12-12 10:25:01.689740697 +0000 UTC"
   },
   {
    "mmsi": 367653630,
    "name": "OSCAR B",
-   "lat": 46.15347,
+   "lat": 46.15343,
    "lon": -123.37712,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 353.3,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-12 10:20:06.969250668 +0000 UTC"
+   "updated": "2026-12-12 10:25:06.878894765 +0000 UTC"
   },
   {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19953,
-   "lon": -123.38498,
-   "sog_kn": 0,
-   "cog": 57,
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.6454,
+   "lon": -122.73503,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-12-12 10:25:13.876997387 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09416,
+   "lon": -122.92438,
+   "sog_kn": 0.2,
+   "cog": 256.3,
    "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-12 10:20:20.254644172 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-12 10:25:17.582101828 +0000 UTC"
   }
  ]
 }
