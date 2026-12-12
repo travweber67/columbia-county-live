@@ -1,6 +1,124 @@
 {
- "fetched_at": "2026-12-12T17:20:28Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T17:25:29Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58417,
+   "lon": -122.7662,
+   "sog_kn": 0,
+   "cog": 269.2,
+   "heading": 144,
+   "nav_status": 5,
+   "updated": "2026-12-12 17:25:44.856906491 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58133,
+   "lon": -122.76064,
+   "sog_kn": 0,
+   "cog": 33.5,
+   "heading": 122,
+   "nav_status": 5,
+   "updated": "2026-12-12 17:25:50.110279689 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61201,
+   "lon": -122.64537,
+   "sog_kn": 0,
+   "cog": 216.9,
+   "heading": 296,
+   "nav_status": 5,
+   "updated": "2026-12-12 17:25:51.630396301 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 17:26:07.096812196 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 134,
+   "nav_status": 0,
+   "updated": "2026-12-12 17:25:57.942379902 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09433,
+   "lon": -122.92394,
+   "sog_kn": 0.5,
+   "cog": 114.4,
+   "heading": 30,
+   "nav_status": 3,
+   "updated": "2026-12-12 17:25:59.277695934 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12478,
+   "lon": -122.98861,
+   "sog_kn": 0,
+   "cog": 250.4,
+   "heading": 139,
+   "nav_status": 1,
+   "updated": "2026-12-12 17:25:59.62127235 +0000 UTC"
+  },
+  {
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.00986,
+   "lon": -122.84834,
+   "sog_kn": 0.1,
+   "cog": 29.1,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-12 17:26:03.500711211 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.98385,
+   "lon": -122.83578,
+   "sog_kn": 0.4,
+   "cog": 260,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 17:26:06.45757094 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.63734,
+   "lon": -122.7832,
+   "sog_kn": 8.5,
+   "cog": 47.3,
+   "heading": 44,
+   "nav_status": 0,
+   "updated": "2026-12-12 17:26:11.236291267 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.98265,
+   "lon": -122.8353,
+   "type_code": 52,
+   "destination": "LGV/KALAMA OPS.",
+   "updated": "2026-12-12 17:26:11.566411844 +0000 UTC"
+  }
+ ]
 }
