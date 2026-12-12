@@ -1,16 +1,18 @@
 {
- "fetched_at": "2026-12-12T20:15:42Z",
+ "fetched_at": "2026-12-12T20:20:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 46.12486,
-   "lon": -122.99423,
-   "type_code": 52,
-   "destination": "CSR OPS",
-   "updated": "2026-12-12 20:15:56.869408405 +0000 UTC"
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.8119,
+   "lon": -122.82662,
+   "sog_kn": 4.5,
+   "cog": 168.6,
+   "heading": 165,
+   "nav_status": 3,
+   "updated": "2026-12-12 20:21:03.207314329 +0000 UTC"
   },
   {
    "mmsi": 367573820,
@@ -19,113 +21,100 @@
    "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-12 20:16:07.981191084 +0000 UTC"
+   "updated": "2026-12-12 20:21:21.346876352 +0000 UTC"
   },
   {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00872,
-   "lon": -122.84879,
-   "type_code": 50,
-   "destination": "CR HARBOR OPS",
-   "updated": "2026-12-12 20:15:59.185597154 +0000 UTC"
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58723,
+   "lon": -122.77011,
+   "sog_kn": 0,
+   "cog": 241.9,
+   "heading": 141,
+   "nav_status": 0,
+   "updated": "2026-12-12 20:21:04.182171849 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64537,
+   "lon": -122.73506,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-12-12 20:21:07.071378764 +0000 UTC"
+  },
+  {
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 45.69122,
+   "lon": -122.77159,
+   "sog_kn": 0,
+   "cog": 181.9,
+   "heading": 188,
+   "nav_status": 1,
+   "updated": "2026-12-12 20:21:08.686731468 +0000 UTC"
   },
   {
    "mmsi": 367496010,
    "name": "DELIVERANCE",
-   "lat": 46.09438,
-   "lon": -122.92416,
-   "sog_kn": 0.5,
-   "cog": 85.7,
+   "lat": 46.09419,
+   "lon": -122.92363,
+   "type_code": 69,
+   "updated": "2026-12-12 20:21:09.377719813 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35743,
+   "type_code": 30,
+   "updated": "2026-12-12 20:21:10.40010991 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.09054,
+   "lon": -122.93225,
+   "sog_kn": 0,
+   "cog": 207.6,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-12 20:15:59.424666497 +0000 UTC"
-  },
-  {
-   "mmsi": 538011145,
-   "name": "FORTUNE BREEZE",
-   "lat": 46.16926,
-   "lon": -123.21198,
-   "sog_kn": 0,
-   "cog": 285.4,
-   "heading": 58,
-   "nav_status": 1,
-   "updated": "2026-12-12 20:16:07.968958822 +0000 UTC"
-  },
-  {
-   "mmsi": 311001246,
-   "name": "AFRICAN BARI BIRD",
-   "lat": 46.0448,
-   "lon": -122.88262,
-   "type_code": 70,
-   "destination": "USPDX",
-   "updated": "2026-12-12 20:16:10.440956419 +0000 UTC"
-  },
-  {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 45.58083,
-   "lon": -122.76006,
-   "sog_kn": 0,
-   "cog": 92.7,
-   "heading": 123,
    "nav_status": 5,
-   "updated": "2026-12-12 20:16:10.543306541 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09442,
-   "lon": -122.92402,
-   "sog_kn": 0.4,
-   "cog": 103.6,
-   "heading": 19,
-   "nav_status": 3,
-   "updated": "2026-12-12 20:16:12.944926311 +0000 UTC"
+   "updated": "2026-12-12 20:21:19.778358104 +0000 UTC",
+   "type_code": 52,
+   "destination": "COL RIVER OPS"
   },
   {
    "mmsi": 367513230,
    "name": "WILLAMETTE",
-   "lat": 45.99019,
-   "lon": -122.84125,
-   "sog_kn": 0,
-   "cog": 285.4,
-   "heading": 152,
+   "lat": 45.99018,
+   "lon": -122.84126,
+   "sog_kn": 0.1,
+   "cog": 242.7,
+   "heading": 151,
    "nav_status": 12,
-   "updated": "2026-12-12 20:16:15.159837783 +0000 UTC"
+   "updated": "2026-12-12 20:21:15.171588176 +0000 UTC"
   },
   {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.128,
-   "lon": -122.99739,
-   "sog_kn": 13.7,
-   "cog": 314.6,
-   "heading": 319,
-   "nav_status": 0,
-   "updated": "2026-12-12 20:16:16.156274777 +0000 UTC"
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.26857,
+   "lon": -123.45628,
+   "sog_kn": 0.6,
+   "cog": 212.5,
+   "heading": 32,
+   "nav_status": 5,
+   "updated": "2026-12-12 20:21:15.678083639 +0000 UTC"
   },
   {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.13719,
-   "lon": -123.37894,
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09408,
+   "lon": -122.92359,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-12 20:16:18.311595982 +0000 UTC"
-  },
-  {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08916,
-   "lon": -122.92857,
-   "sog_kn": 0,
-   "cog": 246,
-   "heading": 283,
-   "nav_status": 0,
-   "updated": "2026-12-12 20:16:22.072885157 +0000 UTC"
+   "cog": 360,
+   "heading": 84,
+   "nav_status": 3,
+   "updated": "2026-12-12 20:21:22.676319434 +0000 UTC"
   }
  ]
 }
