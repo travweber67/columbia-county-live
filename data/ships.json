@@ -1,6 +1,125 @@
 {
- "fetched_at": "2026-12-12T06:01:20Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T06:04:28Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09406,
+   "lon": -122.94275,
+   "sog_kn": 0,
+   "cog": 200.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 06:04:39.299181671 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.61826,
+   "lon": -122.78784,
+   "sog_kn": 0,
+   "cog": 209.8,
+   "heading": 351,
+   "nav_status": 0,
+   "updated": "2026-12-12 06:04:40.052909056 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.66257,
+   "lon": -122.76134,
+   "type_code": 52,
+   "destination": "PDX/VANC.OPS.",
+   "updated": "2026-12-12 06:04:40.933019078 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 259,
+   "heading": 134,
+   "nav_status": 15,
+   "updated": "2026-12-12 06:04:46.211460973 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 06:05:07.968120832 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61204,
+   "lon": -122.64536,
+   "sog_kn": 0,
+   "cog": 193.6,
+   "heading": 296,
+   "nav_status": 5,
+   "updated": "2026-12-12 06:04:53.361802487 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61377,
+   "lon": -122.62623,
+   "type_code": 35,
+   "updated": "2026-12-12 06:04:53.877186563 +0000 UTC"
+  },
+  {
+   "mmsi": 368327640,
+   "name": "CAPT. STEVE",
+   "lat": 45.65596,
+   "lon": -122.75804,
+   "sog_kn": 7.2,
+   "cog": 335.3,
+   "heading": 337,
+   "nav_status": 12,
+   "updated": "2026-12-12 06:04:54.817054154 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64569,
+   "lon": -122.73489,
+   "type_code": 79,
+   "updated": "2026-12-12 06:04:57.404081246 +0000 UTC"
+  },
+  {
+   "mmsi": 440220000,
+   "name": "SM SHANGHAI",
+   "lat": 45.63983,
+   "lon": -122.74707,
+   "type_code": 71,
+   "destination": "USPDX",
+   "updated": "2026-12-12 06:05:02.199244001 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.09075,
+   "lon": -122.93197,
+   "type_code": 52,
+   "destination": "COL RIVER",
+   "updated": "2026-12-12 06:05:04.666480182 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61221,
+   "lon": -122.64617,
+   "sog_kn": 0,
+   "cog": 220.9,
+   "heading": 295,
+   "nav_status": 5,
+   "updated": "2026-12-12 06:05:06.42757706 +0000 UTC"
+  }
+ ]
 }
