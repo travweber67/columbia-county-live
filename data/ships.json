@@ -1,6 +1,56 @@
 {
- "fetched_at": "2026-12-12T20:35:44Z",
- "status": "error",
- "note": "AISStream error: timed out",
- "ships": []
+ "fetched_at": "2026-12-12T20:40:44Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08919,
+   "lon": -122.92853,
+   "sog_kn": 0,
+   "cog": 209.9,
+   "heading": 283,
+   "nav_status": 0,
+   "updated": "2026-12-12 20:41:01.790206777 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 20:41:06.51019261 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09408,
+   "lon": -122.92437,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-12 20:41:10.361258962 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.6122,
+   "lon": -122.64623,
+   "type_code": 33,
+   "destination": "VANCOUVER WA",
+   "updated": "2026-12-12 20:41:15.817791243 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58728,
+   "lon": -122.77011,
+   "sog_kn": 0,
+   "cog": 245.5,
+   "heading": 141,
+   "nav_status": 0,
+   "updated": "2026-12-12 20:41:23.705064225 +0000 UTC"
+  }
+ ]
 }
