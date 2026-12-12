@@ -1,62 +1,124 @@
 {
- "fetched_at": "2026-12-12T19:01:31Z",
+ "fetched_at": "2026-12-12T19:05:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367598950,
-   "name": "LINCOLN",
-   "lat": 45.62923,
-   "lon": -122.69484,
-   "sog_kn": 6.3,
-   "cog": 126.8,
-   "heading": 125,
-   "nav_status": 12,
-   "updated": "2026-12-12 19:02:37.747981004 +0000 UTC"
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09065,
+   "lon": -122.93211,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-12 19:05:53.354256908 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.09016,
+   "lon": -122.92777,
+   "sog_kn": 6.8,
+   "cog": 279.4,
+   "heading": 273,
+   "nav_status": 0,
+   "updated": "2026-12-12 19:05:58.04641059 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.64346,
+   "lon": -122.75276,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER OPS",
+   "updated": "2026-12-12 19:05:59.333007994 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38689,
+   "lat": 46.20114,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 19:06:11.741555157 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35743,
    "sog_kn": 0,
-   "cog": 46.1,
+   "cog": 285.7,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-12 19:06:06.335385884 +0000 UTC"
+  },
+  {
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 45.69123,
+   "lon": -122.77163,
+   "sog_kn": 0,
+   "cog": 300.2,
+   "heading": 188,
+   "nav_status": 1,
+   "updated": "2026-12-12 19:06:08.715987457 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 46.16308,
+   "lon": -123.40954,
+   "type_code": 57,
+   "destination": "VANCOUER,WA",
+   "updated": "2026-12-12 19:06:21.059647253 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 236,
+   "heading": 136,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 119.8,
+   "heading": 119,
+   "nav_status": 15,
+   "updated": "2026-12-12 19:06:13.329578869 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.07991,
+   "lon": -122.90639,
+   "sog_kn": 0.1,
+   "cog": 270.6,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-12 19:03:05.601675481 +0000 UTC",
-   "type_code": 52,
-   "destination": "SEATTLE WA"
+   "updated": "2026-12-12 19:06:13.639952585 +0000 UTC"
   },
   {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 45.58756,
-   "lon": -122.77069,
-   "sog_kn": 0,
-   "cog": 274.1,
-   "heading": 140,
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.8049,
+   "lon": -122.78917,
+   "sog_kn": 7.3,
+   "cog": 336.7,
+   "heading": 342,
+   "nav_status": 3,
+   "updated": "2026-12-12 19:06:18.589949524 +0000 UTC"
+  },
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.0848,
+   "lon": -122.91392,
+   "sog_kn": 4.1,
+   "cog": 126.4,
+   "heading": 125,
    "nav_status": 5,
-   "updated": "2026-12-12 19:02:47.329069972 +0000 UTC"
-  },
-  {
-   "mmsi": 367310520,
-   "name": "JAMES T",
-   "lat": 46.26867,
-   "lon": -123.45624,
-   "type_code": 52,
-   "destination": "LONGVIEW",
-   "updated": "2026-12-12 19:03:00.640931727 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.08675,
-   "lon": -122.91857,
-   "sog_kn": 0,
-   "cog": 11.2,
-   "heading": 129,
-   "nav_status": 0,
-   "updated": "2026-12-12 19:03:07.549059116 +0000 UTC"
+   "updated": "2026-12-12 19:06:18.697944065 +0000 UTC"
   }
  ]
 }
