@@ -1,67 +1,91 @@
 {
- "fetched_at": "2026-12-12T07:24:35Z",
+ "fetched_at": "2026-12-12T07:29:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 563150400,
-   "name": "MH ADAGIO",
-   "lat": 45.63923,
-   "lon": -122.77788,
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70649,
+   "lon": -122.76648,
+   "sog_kn": 0,
+   "cog": 110.4,
+   "heading": 192,
+   "nav_status": 1,
+   "updated": "2026-12-12 07:29:41.451333278 +0000 UTC"
+  },
+  {
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 45.69124,
+   "lon": -122.77158,
    "type_code": 70,
    "destination": "USPDX",
-   "updated": "2026-12-12 07:24:42.590360232 +0000 UTC"
+   "updated": "2026-12-12 07:29:45.889410482 +0000 UTC"
   },
   {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.19999,
-   "lon": -123.38539,
-   "sog_kn": 0,
-   "cog": 359.6,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-12 07:24:44.760745157 +0000 UTC"
-  },
-  {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 46.09083,
-   "lon": -122.93196,
-   "sog_kn": 0,
-   "cog": 325.7,
-   "heading": 511,
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09395,
+   "lon": -122.92407,
+   "sog_kn": 0.4,
+   "cog": 171,
+   "heading": 222,
    "nav_status": 0,
-   "updated": "2026-12-12 07:24:46.154270615 +0000 UTC"
+   "updated": "2026-12-12 07:29:46.329281242 +0000 UTC"
   },
   {
-   "mmsi": 367727410,
-   "name": "AMY B",
-   "lat": 45.8157,
-   "lon": -122.82673,
-   "sog_kn": 5.4,
-   "cog": 192.7,
-   "heading": 186,
-   "nav_status": 12,
-   "updated": "2026-12-12 07:24:48.507009552 +0000 UTC"
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19973,
+   "lon": -123.38517,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-12 07:29:46.54332631 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20117,
-   "lon": -123.38692,
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 07:30:07.991294637 +0000 UTC",
    "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-12 07:25:07.939006281 +0000 UTC"
+   "destination": "SEATTLE WA"
   },
   {
-   "mmsi": 338931000,
-   "name": "US GOV VESSEL",
-   "lat": 45.64544,
-   "lon": -122.73505,
+   "mmsi": 636016100,
+   "name": "KONSTANTINOS II",
+   "lat": 45.63022,
+   "lon": -122.69557,
+   "sog_kn": 0,
+   "cog": 127.7,
+   "heading": 129,
+   "nav_status": 5,
+   "updated": "2026-12-12 07:29:51.616201155 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10029,
+   "lon": -122.9415,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-12 07:30:05.182676944 +0000 UTC"
+  },
+  {
+   "mmsi": 373773000,
+   "name": "SEAMASTER",
+   "lat": 45.98384,
+   "lon": -122.83517,
    "type_code": 70,
-   "destination": "PER ORDERS",
-   "updated": "2026-12-12 07:25:02.958536967 +0000 UTC"
+   "destination": "US KAM",
+   "updated": "2026-12-12 07:30:10.550302358 +0000 UTC"
   }
  ]
 }
