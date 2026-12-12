@@ -1,118 +1,93 @@
 {
- "fetched_at": "2026-12-12T19:55:40Z",
+ "fetched_at": "2026-12-12T20:00:41Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 636025785,
-   "name": "PAN SKY",
-   "lat": 45.63252,
-   "lon": -122.70658,
-   "type_code": 70,
-   "destination": "VANCOUVER ANCHORAGE",
-   "updated": "2026-12-12 19:55:59.560496188 +0000 UTC"
-  },
-  {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 46.09073,
-   "lon": -122.93204,
-   "type_code": 52,
-   "destination": "COL RIVER",
-   "updated": "2026-12-12 19:55:59.836840155 +0000 UTC"
-  },
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.10021,
-   "lon": -122.94114,
-   "sog_kn": 0.2,
-   "cog": 157.9,
-   "heading": 117,
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58726,
+   "lon": -122.77009,
+   "sog_kn": 0,
+   "cog": 268.3,
+   "heading": 140,
    "nav_status": 0,
-   "updated": "2026-12-12 19:56:00.777777824 +0000 UTC"
+   "updated": "2026-12-12 20:01:44.988605783 +0000 UTC"
+  },
+  {
+   "mmsi": 563053200,
+   "name": "NORD KANMON",
+   "lat": 46.09905,
+   "lon": -122.93941,
+   "sog_kn": 0,
+   "cog": 320.3,
+   "heading": 110,
+   "nav_status": 5,
+   "updated": "2026-12-12 20:01:45.933582302 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58417,
+   "lon": -122.76615,
+   "sog_kn": 0,
+   "cog": 132.1,
+   "heading": 144,
+   "nav_status": 5,
+   "updated": "2026-12-12 20:01:47.568591194 +0000 UTC"
+  },
+  {
+   "mmsi": 367315790,
+   "name": "LORI B.",
+   "lat": 46.09046,
+   "lon": -122.93268,
+   "sog_kn": 0,
+   "cog": 290.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 20:01:48.752328108 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09433,
+   "lon": -122.92456,
+   "sog_kn": 0.5,
+   "cog": 227.5,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 20:01:51.158424971 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61201,
+   "lon": -122.64535,
+   "sog_kn": 0,
+   "cog": 143.4,
+   "heading": 296,
+   "nav_status": 5,
+   "updated": "2026-12-12 20:01:54.559142265 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
+   "lat": 46.20111,
    "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-12 19:56:13.750431544 +0000 UTC"
+   "updated": "2026-12-12 20:02:08.732394497 +0000 UTC"
   },
   {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19955,
-   "lon": -123.38503,
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20001,
+   "lon": -123.38548,
    "sog_kn": 0,
-   "cog": 170,
+   "cog": 350.3,
    "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-12 19:56:03.493308864 +0000 UTC"
-  },
-  {
-   "mmsi": 311000847,
-   "name": "ORMOS",
-   "lat": 45.64294,
-   "lon": -122.77156,
-   "type_code": 70,
-   "destination": "CNTXG=>USPDX",
-   "updated": "2026-12-12 19:56:04.631614484 +0000 UTC"
-  },
-  {
-   "mmsi": 367324020,
-   "name": "MAVERICK",
-   "lat": 46.19969,
-   "lon": -123.38515,
-   "type_code": 30,
-   "destination": "CATIIAMET_WA",
-   "updated": "2026-12-12 19:56:08.137201581 +0000 UTC"
-  },
-  {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.99004,
-   "lon": -122.84147,
-   "sog_kn": 0.3,
-   "cog": 32.5,
-   "heading": 149,
-   "nav_status": 12,
-   "updated": "2026-12-12 19:56:11.342431418 +0000 UTC"
-  },
-  {
-   "mmsi": 338931000,
-   "name": "US GOV VESSEL",
-   "lat": 45.64539,
-   "lon": -122.73507,
-   "sog_kn": 0,
-   "cog": 269.9,
-   "heading": 112,
-   "nav_status": 5,
-   "updated": "2026-12-12 19:56:14.595673463 +0000 UTC"
-  },
-  {
-   "mmsi": 368251260,
-   "name": "MISS GINGER",
-   "lat": 45.61229,
-   "lon": -122.64628,
-   "sog_kn": 0,
-   "cog": 320.4,
-   "heading": 295,
-   "nav_status": 5,
-   "updated": "2026-12-12 19:56:15.432434954 +0000 UTC"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.0935,
-   "lon": -122.92897,
-   "sog_kn": 11,
-   "cog": 297.9,
-   "heading": 301,
-   "nav_status": 0,
-   "updated": "2026-12-12 19:56:22.075062621 +0000 UTC"
+   "nav_status": 15,
+   "updated": "2026-12-12 20:02:10.337678288 +0000 UTC"
   }
  ]
 }
