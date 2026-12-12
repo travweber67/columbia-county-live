@@ -1,6 +1,89 @@
 {
- "fetched_at": "2026-12-12T11:01:25Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T11:04:55Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.0908,
+   "lon": -122.93202,
+   "sog_kn": 0,
+   "cog": 29.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 11:05:06.583622466 +0000 UTC"
+  },
+  {
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.14443,
+   "lon": -123.34092,
+   "sog_kn": 9.3,
+   "cog": 271.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 11:05:12.720178327 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 11:05:18.347318438 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19961,
+   "lon": -123.38515,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-12 11:05:17.487089132 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.62264,
+   "lon": -122.68501,
+   "sog_kn": 5.9,
+   "cog": 138.4,
+   "heading": 132,
+   "nav_status": 12,
+   "updated": "2026-12-12 11:05:21.757836245 +0000 UTC"
+  },
+  {
+   "mmsi": 367667060,
+   "name": "GRANITE POINT",
+   "lat": 45.64195,
+   "lon": -122.73952,
+   "sog_kn": 4.8,
+   "cog": 305.5,
+   "heading": 309,
+   "nav_status": 0,
+   "updated": "2026-12-12 11:05:23.39309031 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64729,
+   "lon": -122.73985,
+   "type_code": 52,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-12-12 11:05:28.158182787 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.0272,
+   "lon": -122.86959,
+   "sog_kn": 0,
+   "cog": 74.2,
+   "heading": 138,
+   "nav_status": 5,
+   "updated": "2026-12-12 11:05:28.55009827 +0000 UTC"
+  }
+ ]
 }
