@@ -1,6 +1,135 @@
 {
- "fetched_at": "2026-12-12T19:31:32Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T19:35:39Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09424,
+   "lon": -122.92625,
+   "sog_kn": 6.9,
+   "cog": 76.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 19:36:00.557224179 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 19:36:20.861467216 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 367816000,
+   "name": "USNS MERCY",
+   "lat": 46.03978,
+   "lon": -122.87929,
+   "sog_kn": 11.4,
+   "cog": 354.6,
+   "heading": 355,
+   "nav_status": 0,
+   "updated": "2026-12-12 19:36:07.040881946 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19952,
+   "lon": -123.38498,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-12 19:36:07.749840996 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19969,
+   "lon": -123.38513,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-12 19:36:13.021474088 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.03954,
+   "lon": -122.87857,
+   "sog_kn": 11,
+   "cog": 353.4,
+   "heading": 351,
+   "nav_status": 0,
+   "updated": "2026-12-12 19:36:13.152422107 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20002,
+   "lon": -123.3855,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-12 19:36:16.00808078 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.26865,
+   "lon": -123.45622,
+   "sog_kn": 0,
+   "cog": 26.9,
+   "heading": 32,
+   "nav_status": 5,
+   "updated": "2026-12-12 19:36:16.629809041 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.08698,
+   "lon": -122.91835,
+   "sog_kn": 0,
+   "cog": 322.8,
+   "heading": 118,
+   "nav_status": 0,
+   "updated": "2026-12-12 19:36:17.359489823 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15342,
+   "lon": -123.37718,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 19:36:17.585353697 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.0905,
+   "lon": -122.93228,
+   "sog_kn": 0,
+   "cog": 297.6,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-12 19:36:19.867894011 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.6129,
+   "sog_kn": 0,
+   "cog": 29.4,
+   "heading": 119,
+   "nav_status": 15,
+   "updated": "2026-12-12 19:36:23.07901068 +0000 UTC"
+  }
+ ]
 }
