@@ -1,6 +1,100 @@
 {
- "fetched_at": "2026-12-12T05:01:20Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T05:04:23Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10636,
+   "lon": -122.95663,
+   "type_code": 70,
+   "destination": "PABLB",
+   "updated": "2026-12-12 05:04:40.435465014 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61201,
+   "lon": -122.64536,
+   "type_code": 52,
+   "destination": "US^0UUT>0T9D",
+   "updated": "2026-12-12 05:04:41.099152891 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64789,
+   "lon": -122.74101,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-12 05:04:44.773310338 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38693,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 05:05:05.545952353 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61375,
+   "lon": -122.62625,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 310,
+   "nav_status": 5,
+   "updated": "2026-12-12 05:04:47.33712911 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38553,
+   "sog_kn": 0,
+   "cog": 354.8,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-12 05:04:51.492417679 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.6657,
+   "lon": -122.76771,
+   "sog_kn": 1.4,
+   "cog": 15,
+   "heading": 324,
+   "nav_status": 0,
+   "updated": "2026-12-12 05:04:57.471965334 +0000 UTC"
+  },
+  {
+   "mmsi": 440220000,
+   "name": "SM SHANGHAI",
+   "lat": 45.63984,
+   "lon": -122.74707,
+   "type_code": 71,
+   "destination": "USPDX",
+   "updated": "2026-12-12 05:05:01.066356419 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64729,
+   "lon": -122.73985,
+   "sog_kn": 0,
+   "cog": 17.5,
+   "heading": 17,
+   "nav_status": 5,
+   "updated": "2026-12-12 05:05:05.172076578 +0000 UTC"
+  }
+ ]
 }
