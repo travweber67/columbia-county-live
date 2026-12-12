@@ -1,54 +1,49 @@
 {
- "fetched_at": "2026-12-12T10:14:50Z",
+ "fetched_at": "2026-12-12T10:19:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.18415,
+   "lon": -123.18006,
+   "sog_kn": 10.1,
+   "cog": 249.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 10:20:03.834323645 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.2011,
+   "lat": 46.20112,
    "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-12 10:15:12.984926351 +0000 UTC"
+   "updated": "2026-12-12 10:20:05.333798447 +0000 UTC"
   },
   {
-   "mmsi": 367513150,
-   "name": "COLUMBIA",
-   "lat": 46.09073,
-   "lon": -122.93204,
-   "type_code": 52,
-   "destination": "COL RIVER OPS",
-   "updated": "2026-12-12 10:15:04.198857191 +0000 UTC"
-  },
-  {
-   "mmsi": 338725000,
-   "name": "CAPE HATTERAS",
-   "lat": 45.86098,
-   "lon": -122.78389,
-   "type_code": 57,
-   "destination": "PDX",
-   "updated": "2026-12-12 10:15:15.350937026 +0000 UTC"
-  },
-  {
-   "mmsi": 440254000,
-   "name": "GLOVIS SPLENDOR",
-   "lat": 45.64643,
-   "lon": -122.75572,
-   "type_code": 70,
-   "destination": "USPDX",
-   "updated": "2026-12-12 10:15:16.25778319 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.07626,
-   "lon": -122.90186,
-   "sog_kn": 0.1,
-   "cog": 58.3,
-   "heading": 137,
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15347,
+   "lon": -123.37712,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-12 10:15:20.746016412 +0000 UTC"
+   "updated": "2026-12-12 10:20:06.969250668 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19953,
+   "lon": -123.38498,
+   "sog_kn": 0,
+   "cog": 57,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-12 10:20:20.254644172 +0000 UTC"
   }
  ]
 }
