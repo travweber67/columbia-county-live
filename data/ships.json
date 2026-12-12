@@ -1,6 +1,90 @@
 {
- "fetched_at": "2026-12-12T18:00:30Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T18:01:31Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.7528,
+   "lon": -122.7599,
+   "sog_kn": 13.6,
+   "cog": 359.4,
+   "heading": 357,
+   "nav_status": 0,
+   "updated": "2026-12-12 18:02:41.39672349 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65034,
+   "lon": -122.74771,
+   "sog_kn": 0,
+   "cog": 257.7,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-12 18:02:48.509786906 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58731,
+   "lon": -122.77045,
+   "sog_kn": 0,
+   "cog": 220.7,
+   "heading": 140,
+   "nav_status": 5,
+   "updated": "2026-12-12 18:02:54.410601068 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08918,
+   "lon": -122.92858,
+   "sog_kn": 0,
+   "cog": 261.7,
+   "heading": 283,
+   "nav_status": 0,
+   "updated": "2026-12-12 18:03:01.78150061 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 18:03:06.058061381 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.2,
+   "lon": -123.38542,
+   "sog_kn": 0,
+   "cog": 195.6,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-12 18:03:04.279603677 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 45.98241,
+   "lon": -122.83403,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 18:03:06.630458905 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09432,
+   "lon": -122.92406,
+   "type_code": 69,
+   "updated": "2026-12-12 18:03:08.245752565 +0000 UTC"
+  }
+ ]
 }
