@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-12T10:31:24Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T10:34:52Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 440220000,
+   "name": "SM SHANGHAI",
+   "lat": 45.63982,
+   "lon": -122.74707,
+   "type_code": 71,
+   "destination": "USPDX",
+   "updated": "2026-12-12 10:35:01.104716119 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09406,
+   "lon": -122.92407,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-12 10:35:07.562761105 +0000 UTC",
+   "sog_kn": 0.1,
+   "cog": 314.9,
+   "heading": 194,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 10:35:10.61129075 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.60103,
+   "lon": -122.77386,
+   "type_code": 70,
+   "destination": "SV AQJ>US PDX",
+   "updated": "2026-12-12 10:35:05.797805086 +0000 UTC"
+  }
+ ]
 }
