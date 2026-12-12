@@ -1,56 +1,6 @@
 {
- "fetched_at": "2026-12-12T22:31:34Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 45.59901,
-   "lon": -122.77816,
-   "type_code": 31,
-   "destination": "PORTLAND",
-   "updated": "2026-12-12 22:32:46.455698354 +0000 UTC"
-  },
-  {
-   "mmsi": 367575580,
-   "name": "DIANE B.",
-   "lat": 45.92935,
-   "lon": -122.8087,
-   "type_code": 31,
-   "destination": "PORTLAND",
-   "updated": "2026-12-12 22:32:52.545815218 +0000 UTC"
-  },
-  {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 46.27112,
-   "lon": -123.50118,
-   "sog_kn": 11.5,
-   "cog": 248.3,
-   "heading": 243,
-   "nav_status": 0,
-   "updated": "2026-12-12 22:32:54.488425855 +0000 UTC"
-  },
-  {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09412,
-   "lon": -122.94282,
-   "sog_kn": 0.1,
-   "cog": 284.8,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-12 22:32:58.058875805 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20115,
-   "lon": -123.3869,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-12 22:33:02.946693355 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-12T22:35:54Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
