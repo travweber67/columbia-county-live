@@ -1,6 +1,78 @@
 {
- "fetched_at": "2026-12-12T16:30:24Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T16:31:29Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58733,
+   "lon": -122.77046,
+   "type_code": 38,
+   "destination": "HARBOR OPS",
+   "updated": "2026-12-12 16:32:28.370235701 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20001,
+   "lon": -123.38556,
+   "sog_kn": 0,
+   "cog": 6.3,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-12 16:32:30.405860286 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58415,
+   "lon": -122.76612,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-12 16:32:31.609391716 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70646,
+   "lon": -122.76646,
+   "sog_kn": 0,
+   "cog": 23,
+   "heading": 196,
+   "nav_status": 1,
+   "updated": "2026-12-12 16:32:42.434855933 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.6325,
+   "lon": -122.70661,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-12 16:32:47.9824268 +0000 UTC"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.01391,
+   "lon": -122.85991,
+   "sog_kn": 0,
+   "cog": 267,
+   "heading": 156,
+   "nav_status": 1,
+   "updated": "2026-12-12 16:32:50.110311095 +0000 UTC"
+  },
+  {
+   "mmsi": 636016100,
+   "name": "KONSTANTINOS II",
+   "lat": 45.63036,
+   "lon": -122.69582,
+   "sog_kn": 0,
+   "cog": 304,
+   "heading": 129,
+   "nav_status": 5,
+   "updated": "2026-12-12 16:32:57.866003089 +0000 UTC"
+  }
+ ]
 }
