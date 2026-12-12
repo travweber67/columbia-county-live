@@ -1,6 +1,124 @@
 {
- "fetched_at": "2026-12-12T10:01:24Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T10:04:49Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.6473,
+   "lon": -122.73954,
+   "sog_kn": 0,
+   "cog": 155.4,
+   "heading": 284,
+   "nav_status": 5,
+   "updated": "2026-12-12 10:04:58.895113863 +0000 UTC"
+  },
+  {
+   "mmsi": 440220000,
+   "name": "SM SHANGHAI",
+   "lat": 45.63982,
+   "lon": -122.74709,
+   "type_code": 71,
+   "destination": "USPDX",
+   "updated": "2026-12-12 10:05:02.286058799 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 10:05:07.738598532 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20004,
+   "lon": -123.38541,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-12-12 10:05:03.98325032 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08926,
+   "lon": -122.9286,
+   "type_code": 52,
+   "updated": "2026-12-12 10:05:05.749982385 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.98717,
+   "lon": -122.83747,
+   "sog_kn": 0.4,
+   "cog": 73.7,
+   "heading": 146,
+   "nav_status": 12,
+   "updated": "2026-12-12 10:05:05.725620169 +0000 UTC"
+  },
+  {
+   "mmsi": 367667060,
+   "name": "GRANITE POINT",
+   "lat": 45.64739,
+   "lon": -122.73941,
+   "type_code": 52,
+   "destination": "SRT PASCO",
+   "updated": "2026-12-12 10:05:10.449201285 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.0089,
+   "lon": -122.84899,
+   "sog_kn": 0.1,
+   "cog": 305.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 10:05:10.540154853 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61221,
+   "lon": -122.64622,
+   "type_code": 33,
+   "destination": "VANCOUVER WA",
+   "updated": "2026-12-12 10:05:15.052334008 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 133,
+   "nav_status": 0,
+   "updated": "2026-12-12 10:05:17.109133204 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.6433,
+   "lon": -122.75282,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 10:05:17.113250101 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20001,
+   "lon": -123.38551,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-12 10:05:22.232260101 +0000 UTC"
+  }
+ ]
 }
