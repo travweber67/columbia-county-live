@@ -1,45 +1,27 @@
 {
- "fetched_at": "2026-12-12T11:24:57Z",
+ "fetched_at": "2026-12-12T11:29:57Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38691,
+   "lat": 46.20114,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-12 11:25:08.146498093 +0000 UTC"
+   "updated": "2026-12-12 11:30:00.004186012 +0000 UTC"
   },
   {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.99087,
-   "lon": -122.84119,
-   "type_code": 52,
-   "destination": "LGV/KALAMA OPS.",
-   "updated": "2026-12-12 11:25:11.555095197 +0000 UTC"
-  },
-  {
-   "mmsi": 338931000,
-   "name": "US GOV VESSEL",
-   "lat": 45.64541,
-   "lon": -122.73503,
-   "type_code": 70,
-   "destination": "PER ORDERS",
-   "updated": "2026-12-12 11:25:19.83079366 +0000 UTC"
-  },
-  {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.64567,
-   "lon": -122.73487,
-   "sog_kn": 0.1,
-   "cog": 0,
-   "heading": 112,
-   "nav_status": 5,
-   "updated": "2026-12-12 11:25:29.744918691 +0000 UTC"
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.67775,
+   "lon": -122.77399,
+   "sog_kn": 8.7,
+   "cog": 351.6,
+   "heading": 354,
+   "nav_status": 0,
+   "updated": "2026-12-12 11:30:01.514360218 +0000 UTC"
   },
   {
    "mmsi": 368202070,
@@ -47,21 +29,74 @@
    "lat": 46.1003,
    "lon": -122.94155,
    "sog_kn": 0,
-   "cog": 28,
-   "heading": 115,
+   "cog": 0,
+   "heading": 116,
    "nav_status": 0,
-   "updated": "2026-12-12 11:25:31.700387793 +0000 UTC"
+   "updated": "2026-12-12 11:30:02.273995026 +0000 UTC"
   },
   {
-   "mmsi": 440220000,
-   "name": "SM SHANGHAI",
-   "lat": 45.63982,
-   "lon": -122.74711,
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.1534,
+   "lon": -123.37718,
    "sog_kn": 0,
-   "cog": 120.2,
-   "heading": 137,
-   "nav_status": 5,
-   "updated": "2026-12-12 11:25:32.461467694 +0000 UTC"
+   "cog": 16,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 11:30:07.828623119 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38551,
+   "sog_kn": 0,
+   "cog": 4.2,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-12 11:30:15.091316238 +0000 UTC",
+   "type_code": 30,
+   "destination": "FISHMN TMNL"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.09053,
+   "lon": -122.93191,
+   "type_code": 52,
+   "destination": "US^01WG>02MR",
+   "updated": "2026-12-12 11:30:12.865827009 +0000 UTC"
+  },
+  {
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 46.07656,
+   "lon": -122.89381,
+   "sog_kn": 10.6,
+   "cog": 326.8,
+   "heading": 324,
+   "nav_status": 12,
+   "updated": "2026-12-12 11:30:19.697907684 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64854,
+   "lon": -122.74557,
+   "type_code": 90,
+   "destination": "VANCOUVER,WA,USA",
+   "updated": "2026-12-12 11:30:21.146862742 +0000 UTC"
+  },
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.04477,
+   "lon": -122.88263,
+   "sog_kn": 0,
+   "cog": 151.3,
+   "heading": 176,
+   "nav_status": 1,
+   "updated": "2026-12-12 11:30:24.485610898 +0000 UTC"
   }
  ]
 }
