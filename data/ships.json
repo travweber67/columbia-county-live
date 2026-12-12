@@ -1,58 +1,78 @@
 {
- "fetched_at": "2026-12-12T09:09:45Z",
+ "fetched_at": "2026-12-12T09:14:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.64348,
+   "lon": -122.75279,
+   "sog_kn": 0,
+   "cog": 233.3,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-12-12 09:14:49.812023252 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.5876,
+   "lon": -122.7704,
+   "sog_kn": 0,
+   "cog": 214.1,
+   "heading": 138,
+   "nav_status": 0,
+   "updated": "2026-12-12 09:14:50.758364954 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20111,
-   "lon": -123.3869,
+   "lon": -123.38688,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-12 09:10:07.994620045 +0000 UTC"
+   "updated": "2026-12-12 09:15:08.749060137 +0000 UTC"
   },
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64348,
-   "lon": -122.75246,
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63251,
+   "lon": -122.70661,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-12 09:14:58.895656493 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20001,
+   "lon": -123.38551,
    "sog_kn": 0,
-   "cog": 140.8,
+   "cog": 227.7,
    "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-12 09:09:59.389816472 +0000 UTC"
+   "nav_status": 15,
+   "updated": "2026-12-12 09:15:00.79918587 +0000 UTC"
   },
   {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00863,
-   "lon": -122.84882,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-12 09:10:00.592839852 +0000 UTC"
-  },
-  {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.58777,
-   "lon": -122.77096,
-   "sog_kn": 0,
-   "cog": 293.9,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-12 09:10:01.915946938 +0000 UTC"
-  },
-  {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 46.0908,
-   "lon": -122.932,
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.2594,
+   "lon": -123.46748,
    "type_code": 52,
-   "destination": "COL RIVER",
-   "updated": "2026-12-12 09:10:15.972362198 +0000 UTC"
+   "destination": "LONGVIEW",
+   "updated": "2026-12-12 09:15:04.66517389 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.094,
+   "lon": -122.92413,
+   "sog_kn": 0,
+   "cog": 285.4,
+   "heading": 206,
+   "nav_status": 0,
+   "updated": "2026-12-12 09:15:06.384187277 +0000 UTC"
   }
  ]
 }
