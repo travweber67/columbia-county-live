@@ -1,6 +1,131 @@
 {
- "fetched_at": "2026-12-12T20:10:42Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T20:15:42Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.12486,
+   "lon": -122.99423,
+   "type_code": 52,
+   "destination": "CSR OPS",
+   "updated": "2026-12-12 20:15:56.869408405 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 20:16:07.981191084 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00872,
+   "lon": -122.84879,
+   "type_code": 50,
+   "destination": "CR HARBOR OPS",
+   "updated": "2026-12-12 20:15:59.185597154 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09438,
+   "lon": -122.92416,
+   "sog_kn": 0.5,
+   "cog": 85.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 20:15:59.424666497 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.16926,
+   "lon": -123.21198,
+   "sog_kn": 0,
+   "cog": 285.4,
+   "heading": 58,
+   "nav_status": 1,
+   "updated": "2026-12-12 20:16:07.968958822 +0000 UTC"
+  },
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.0448,
+   "lon": -122.88262,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-12 20:16:10.440956419 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58083,
+   "lon": -122.76006,
+   "sog_kn": 0,
+   "cog": 92.7,
+   "heading": 123,
+   "nav_status": 5,
+   "updated": "2026-12-12 20:16:10.543306541 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09442,
+   "lon": -122.92402,
+   "sog_kn": 0.4,
+   "cog": 103.6,
+   "heading": 19,
+   "nav_status": 3,
+   "updated": "2026-12-12 20:16:12.944926311 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.99019,
+   "lon": -122.84125,
+   "sog_kn": 0,
+   "cog": 285.4,
+   "heading": 152,
+   "nav_status": 12,
+   "updated": "2026-12-12 20:16:15.159837783 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.128,
+   "lon": -122.99739,
+   "sog_kn": 13.7,
+   "cog": 314.6,
+   "heading": 319,
+   "nav_status": 0,
+   "updated": "2026-12-12 20:16:16.156274777 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.13719,
+   "lon": -123.37894,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-12 20:16:18.311595982 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08916,
+   "lon": -122.92857,
+   "sog_kn": 0,
+   "cog": 246,
+   "heading": 283,
+   "nav_status": 0,
+   "updated": "2026-12-12 20:16:22.072885157 +0000 UTC"
+  }
+ ]
 }
