@@ -1,6 +1,69 @@
 {
- "fetched_at": "2026-12-12T16:01:29Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-12T16:05:22Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 46.17706,
+   "lon": -123.10316,
+   "sog_kn": 8.3,
+   "cog": 307.7,
+   "heading": 305,
+   "nav_status": 0,
+   "updated": "2026-12-12 16:05:41.696826776 +0000 UTC"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.01385,
+   "lon": -122.85991,
+   "sog_kn": 0,
+   "cog": 267,
+   "heading": 155,
+   "nav_status": 1,
+   "updated": "2026-12-12 16:05:49.548112438 +0000 UTC"
+  },
+  {
+   "mmsi": 636016100,
+   "name": "KONSTANTINOS II",
+   "lat": 45.63034,
+   "lon": -122.69581,
+   "sog_kn": 0,
+   "cog": 304,
+   "heading": 129,
+   "nav_status": 5,
+   "updated": "2026-12-12 16:05:54.073619653 +0000 UTC"
+  },
+  {
+   "mmsi": 368327640,
+   "name": "CAPT. STEVE",
+   "lat": 45.94385,
+   "lon": -122.80826,
+   "sog_kn": 7,
+   "cog": 348.2,
+   "heading": 345,
+   "nav_status": 12,
+   "updated": "2026-12-12 16:05:55.617917069 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.64347,
+   "lon": -122.75281,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER OPS",
+   "updated": "2026-12-12 16:05:58.193408559 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 16:06:05.636215823 +0000 UTC"
+  }
+ ]
 }
