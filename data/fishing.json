@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T09:02:30Z",
+ "fetched_at": "2026-12-12T09:32:35Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -1468,7 +1468,7 @@
     {
      "label": "St. Helens",
      "state": "falling",
-     "cur_ft": 0.9,
+     "cur_ft": 0.8,
      "next": {
       "type": "L",
       "v": 0.699,
@@ -1478,7 +1478,7 @@
     {
      "label": "Wauna",
      "state": "rising",
-     "cur_ft": 1.6,
+     "cur_ft": 2.4,
      "next": {
       "type": "H",
       "v": 5.819,
@@ -1486,11 +1486,7 @@
      }
     }
    ],
-   "river": {
-    "label": "Columbia River at Port Westward",
-    "ft": 1.8,
-    "t": 1797065400000
-   },
+   "river": null,
    "zones": []
   },
   {
@@ -1501,9 +1497,9 @@
    "wind_now": {
     "mph": 11,
     "gust_mph": 16,
-    "dir_deg": 320,
+    "dir_deg": 300,
     "src": "buoy",
-    "t": 1797064200000
+    "t": 1797066000000
    },
    "wind_series": [
     {
@@ -2955,10 +2951,10 @@
    ],
    "wave_now": {
     "ft": 10.5,
-    "dir_deg": 283,
-    "period_s": 13.0,
+    "dir_deg": 286,
+    "period_s": 11.0,
     "src": "buoy",
-    "t": 1797063600000
+    "t": 1797065400000
    },
    "wave_series": [],
    "tides": [],
@@ -2966,15 +2962,15 @@
    "zones": [
     {
      "name": "General Seas",
-     "text": "13 ft subsiding to 8 to 9 ft Saturday evening."
+     "text": "8 to 9 ft through Sunday morning."
     },
     {
      "name": "First Ebb",
-     "text": "Ebb current of 5.46 kt at 546 PM Friday. Seas 13 ft."
+     "text": "Ebb current of 2.64 kt at 630 AM Saturday. Seas 8 to 10 ft."
     },
     {
      "name": "Second Ebb",
-     "text": "Ebb current of 2.64 kt at 630 AM Saturday. Seas 9 ft."
+     "text": "Ebb current of 5.19 kt at 618 PM Saturday. Seas 8 to 9 ft."
     }
    ]
   }
