@@ -1,73 +1,100 @@
 {
- "fetched_at": "2026-12-12T09:24:46Z",
+ "fetched_at": "2026-12-12T09:29:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.98547,
-   "lon": -122.83625,
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08905,
+   "lon": -122.92873,
    "sog_kn": 0,
-   "cog": 245.9,
-   "heading": 331,
-   "nav_status": 12,
-   "updated": "2026-12-12 09:24:55.503834689 +0000 UTC"
-  },
-  {
-   "mmsi": 367047170,
-   "name": "MAVERICK",
-   "lat": 45.59641,
-   "lon": -122.77896,
-   "type_code": 90,
-   "destination": "VANCOUVER,WA,USA",
-   "updated": "2026-12-12 09:24:57.042136659 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.1772,
-   "lon": -123.35744,
-   "sog_kn": 0,
-   "cog": 314.9,
-   "heading": 135,
-   "nav_status": 15,
-   "updated": "2026-12-12 09:24:56.904309982 +0000 UTC"
+   "cog": 317.8,
+   "heading": 285,
+   "nav_status": 0,
+   "updated": "2026-12-12 09:29:51.948549647 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38689,
-   "sog_kn": 0,
-   "cog": 46.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-12 09:25:22.387617599 +0000 UTC",
+   "lat": 46.20114,
+   "lon": -123.38688,
    "type_code": 52,
-   "destination": "SEATTLE WA"
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-12 09:30:05.73212579 +0000 UTC"
   },
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.6435,
-   "lon": -122.7525,
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.64347,
+   "lon": -122.75276,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER OPS",
+   "updated": "2026-12-12 09:29:57.411359665 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20005,
+   "lon": -123.38553,
    "sog_kn": 0,
-   "cog": 140.8,
+   "cog": 288.4,
    "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-12 09:25:01.569133918 +0000 UTC"
+   "nav_status": 15,
+   "updated": "2026-12-12 09:30:09.380372229 +0000 UTC",
+   "type_code": 30,
+   "destination": "FISHMN TMNL"
   },
   {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.64878,
-   "lon": -122.75182,
-   "sog_kn": 7.6,
-   "cog": 127.7,
+   "mmsi": 338725000,
+   "name": "CAPE HATTERAS",
+   "lat": 45.72737,
+   "lon": -122.76247,
+   "sog_kn": 11.2,
+   "cog": 14.2,
+   "heading": 14,
+   "nav_status": 12,
+   "updated": "2026-12-12 09:30:10.481270194 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64727,
+   "lon": -122.73984,
+   "type_code": 52,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-12-12 09:30:11.424745476 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60756,
+   "lon": -122.67761,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-12 09:25:07.566327637 +0000 UTC"
+   "updated": "2026-12-12 09:30:12.451869235 +0000 UTC"
+  },
+  {
+   "mmsi": 373773000,
+   "name": "SEAMASTER",
+   "lat": 45.98384,
+   "lon": -122.83518,
+   "type_code": 70,
+   "destination": "US KAM",
+   "updated": "2026-12-12 09:30:16.439466272 +0000 UTC"
+  },
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.79317,
+   "lon": -122.84304,
+   "sog_kn": 0,
+   "cog": 330.4,
+   "heading": 29,
+   "nav_status": 12,
+   "updated": "2026-12-12 09:30:18.754464667 +0000 UTC"
   }
  ]
 }
