@@ -1,46 +1,93 @@
 {
- "fetched_at": "2026-12-12T00:08:34Z",
+ "fetched_at": "2026-12-12T00:13:34Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.79399,
+   "lon": -122.84254,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 213,
+   "nav_status": 3,
+   "updated": "2026-12-12 00:13:52.12426609 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38689,
+   "lat": 46.2011,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-12 00:09:09.439253 +0000 UTC"
+   "updated": "2026-12-12 00:14:08.303491536 +0000 UTC"
   },
   {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.6457,
-   "lon": -122.73487,
-   "type_code": 79,
-   "updated": "2026-12-12 00:09:09.585979277 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09412,
-   "lon": -122.92465,
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58468,
+   "lon": -122.76645,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 340,
-   "nav_status": 3,
-   "updated": "2026-12-12 00:09:11.365627327 +0000 UTC"
-  },
-  {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 46.00897,
-   "lon": -122.84837,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
+   "cog": 168.1,
+   "heading": 317,
    "nav_status": 0,
-   "updated": "2026-12-12 00:09:16.333452754 +0000 UTC"
+   "updated": "2026-12-12 00:13:53.966146957 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 207.3,
+   "heading": 136,
+   "nav_status": 15,
+   "updated": "2026-12-12 00:13:55.754305608 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38553,
+   "sog_kn": 0,
+   "cog": 230,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-12 00:14:00.351205026 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.6473,
+   "lon": -122.73985,
+   "sog_kn": 0,
+   "cog": 17.2,
+   "heading": 17,
+   "nav_status": 5,
+   "updated": "2026-12-12 00:14:06.546045665 +0000 UTC"
+  },
+  {
+   "mmsi": 367047180,
+   "name": "SUNDIAL",
+   "lat": 45.65332,
+   "lon": -122.75329,
+   "sog_kn": 0.1,
+   "cog": 336.3,
+   "heading": 135,
+   "nav_status": 12,
+   "updated": "2026-12-12 00:14:15.086198015 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10031,
+   "lon": -122.94128,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 301,
+   "nav_status": 0,
+   "updated": "2026-12-12 00:14:15.785957336 +0000 UTC"
   }
  ]
 }
