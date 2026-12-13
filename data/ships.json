@@ -1,8 +1,69 @@
 {
- "fetched_at": "2026-12-13T19:47:36Z",
+ "fetched_at": "2026-12-13T19:52:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09423,
+   "lon": -122.92407,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 30,
+   "nav_status": 3,
+   "updated": "2026-12-13 19:53:02.697985707 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 19:53:07.005963421 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65041,
+   "lon": -122.74769,
+   "type_code": 33,
+   "updated": "2026-12-13 19:53:03.550148595 +0000 UTC"
+  },
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.6537,
+   "lon": -122.76145,
+   "sog_kn": 9,
+   "cog": 285.9,
+   "heading": 271,
+   "nav_status": 12,
+   "updated": "2026-12-13 19:53:06.797599557 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12466,
+   "lon": -122.98896,
+   "sog_kn": 0,
+   "cog": 78.5,
+   "heading": 133,
+   "nav_status": 1,
+   "updated": "2026-12-13 19:53:06.935881369 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19999,
+   "lon": -123.38548,
+   "sog_kn": 0,
+   "cog": 188.2,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-13 19:53:13.686059458 +0000 UTC"
+  },
   {
    "mmsi": 367380280,
    "name": "WESTERN STAR",
@@ -10,117 +71,18 @@
    "lon": -123.40234,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 131,
+   "heading": 132,
    "nav_status": 0,
-   "updated": "2026-12-13 19:48:57.18705901 +0000 UTC"
+   "updated": "2026-12-13 19:53:17.381740291 +0000 UTC"
   },
   {
-   "mmsi": 367047170,
-   "name": "MAVERICK",
-   "lat": 46.14506,
-   "lon": -123.30834,
-   "type_code": 90,
-   "destination": "VANCOUVER,WA,USA",
-   "updated": "2026-12-13 19:48:57.498321584 +0000 UTC"
-  },
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.1534,
-   "lon": -123.37715,
-   "sog_kn": 0,
-   "cog": 187.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 19:48:57.961982613 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38691,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-13 19:49:19.257176273 +0000 UTC"
-  },
-  {
-   "mmsi": 636023793,
-   "name": "W-LUNA",
-   "lat": 46.02721,
-   "lon": -122.86944,
-   "sog_kn": 0,
-   "cog": 355.8,
-   "heading": 139,
-   "nav_status": 5,
-   "updated": "2026-12-13 19:49:12.978516849 +0000 UTC",
-   "type_code": 70,
-   "destination": "US KAM"
-  },
-  {
-   "mmsi": 563150400,
-   "name": "MH ADAGIO",
-   "lat": 45.63921,
-   "lon": -122.7779,
-   "sog_kn": 0,
-   "cog": 161.1,
-   "heading": 228,
-   "nav_status": 5,
-   "updated": "2026-12-13 19:49:07.601687025 +0000 UTC"
-  },
-  {
-   "mmsi": 367310520,
-   "name": "JAMES T",
-   "lat": 46.25938,
-   "lon": -123.46752,
-   "sog_kn": 0,
-   "cog": 174.5,
-   "heading": 113,
-   "nav_status": 5,
-   "updated": "2026-12-13 19:49:11.95343786 +0000 UTC"
-  },
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.14176,
-   "lon": -123.02745,
-   "sog_kn": 6.9,
-   "cog": 122,
-   "heading": 121,
-   "nav_status": 0,
-   "updated": "2026-12-13 19:49:12.548085335 +0000 UTC"
-  },
-  {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 45.64293,
-   "lon": -122.77178,
-   "sog_kn": 0,
-   "cog": 38.6,
-   "heading": 228,
-   "nav_status": 5,
-   "updated": "2026-12-13 19:49:12.714553316 +0000 UTC"
-  },
-  {
-   "mmsi": 367047080,
-   "name": "THE CHIEF",
-   "lat": 45.64918,
-   "lon": -122.74886,
-   "sog_kn": 9.5,
-   "cog": 296.5,
-   "heading": 293,
-   "nav_status": 12,
-   "updated": "2026-12-13 19:49:16.051424396 +0000 UTC"
-  },
-  {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.60099,
-   "lon": -122.77621,
-   "sog_kn": 0,
-   "cog": 179,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 19:49:17.154023103 +0000 UTC"
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61223,
+   "lon": -122.64627,
+   "type_code": 33,
+   "destination": "VANCOUVER WA",
+   "updated": "2026-12-13 19:53:18.482576001 +0000 UTC"
   }
  ]
 }
