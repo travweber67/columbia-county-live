@@ -1,86 +1,58 @@
 {
- "fetched_at": "2026-12-13T03:16:18Z",
+ "fetched_at": "2026-12-13T03:21:19Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.64344,
+   "lon": -122.75279,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER OPS",
+   "updated": "2026-12-13 03:21:48.959611299 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.60106,
+   "lon": -122.77418,
+   "sog_kn": 0,
+   "cog": 12,
+   "heading": 278,
+   "nav_status": 5,
+   "updated": "2026-12-13 03:21:53.280471992 +0000 UTC"
+  },
+  {
+   "mmsi": 440220000,
+   "name": "SM SHANGHAI",
+   "lat": 45.68477,
+   "lon": -122.77481,
+   "sog_kn": 10.4,
+   "cog": 359,
+   "heading": 1,
+   "nav_status": 0,
+   "updated": "2026-12-13 03:21:54.730996876 +0000 UTC"
+  },
+  {
+   "mmsi": 563150400,
+   "name": "MH ADAGIO",
+   "lat": 45.63921,
+   "lon": -122.77784,
+   "sog_kn": 0,
+   "cog": 161.1,
+   "heading": 228,
+   "nav_status": 5,
+   "updated": "2026-12-13 03:22:02.979079845 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20114,
-   "lon": -123.38691,
-   "sog_kn": 0,
-   "cog": 46.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 03:17:07.974801591 +0000 UTC",
+   "lon": -123.3869,
    "type_code": 52,
-   "destination": "SEATTLE WA"
-  },
-  {
-   "mmsi": 563053200,
-   "name": "NORD KANMON",
-   "lat": 46.09908,
-   "lon": -122.9394,
-   "sog_kn": 0,
-   "cog": 114.5,
-   "heading": 110,
-   "nav_status": 5,
-   "updated": "2026-12-13 03:16:46.081381266 +0000 UTC"
-  },
-  {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.0892,
-   "lon": -122.92857,
-   "sog_kn": 0,
-   "cog": 247.1,
-   "heading": 283,
-   "nav_status": 0,
-   "updated": "2026-12-13 03:16:50.781004792 +0000 UTC"
-  },
-  {
-   "mmsi": 368329050,
-   "name": "TOIVO T",
-   "lat": 45.612,
-   "lon": -122.64535,
-   "sog_kn": 0,
-   "cog": 279.2,
-   "heading": 297,
-   "nav_status": 5,
-   "updated": "2026-12-13 03:16:55.648878636 +0000 UTC"
-  },
-  {
-   "mmsi": 367575580,
-   "name": "DIANE B.",
-   "lat": 45.63236,
-   "lon": -122.70167,
-   "sog_kn": 6.3,
-   "cog": 124.3,
-   "heading": 124,
-   "nav_status": 5,
-   "updated": "2026-12-13 03:17:00.081938709 +0000 UTC"
-  },
-  {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.63914,
-   "lon": -122.73057,
-   "sog_kn": 5.4,
-   "cog": 131,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 03:17:06.985131179 +0000 UTC"
-  },
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.63766,
-   "lon": -122.72802,
-   "sog_kn": 0,
-   "cog": 109.8,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 03:17:07.644147405 +0000 UTC"
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 03:22:08.141581359 +0000 UTC"
   }
  ]
 }
