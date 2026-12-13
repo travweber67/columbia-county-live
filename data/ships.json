@@ -1,90 +1,122 @@
 {
- "fetched_at": "2026-12-13T19:37:35Z",
+ "fetched_at": "2026-12-13T19:42:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08915,
-   "lon": -122.92862,
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35744,
    "sog_kn": 0,
-   "cog": 295.5,
-   "heading": 282,
-   "nav_status": 0,
-   "updated": "2026-12-13 19:38:30.418476743 +0000 UTC"
+   "cog": 13.8,
+   "heading": 133,
+   "nav_status": 15,
+   "updated": "2026-12-13 19:43:16.152750795 +0000 UTC"
   },
   {
-   "mmsi": 368442720,
-   "name": "RUSTLER",
-   "lat": 45.60839,
-   "lon": -122.68618,
+   "mmsi": 563150400,
+   "name": "MH ADAGIO",
+   "lat": 45.63919,
+   "lon": -122.77788,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-13 19:43:16.569287017 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.73819,
+   "lon": -122.76253,
+   "sog_kn": 6.8,
+   "cog": 359.5,
+   "heading": 0,
+   "nav_status": 12,
+   "updated": "2026-12-13 19:43:18.331999316 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09422,
+   "lon": -122.92423,
+   "sog_kn": 0.1,
+   "cog": 220.5,
+   "heading": 27,
+   "nav_status": 0,
+   "updated": "2026-12-13 19:43:20.28792574 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58761,
+   "lon": -122.77043,
+   "sog_kn": 0,
+   "cog": 129.5,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-13 19:43:20.743237107 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 19:43:27.393689598 +0000 UTC"
+  },
+  {
+   "mmsi": 367708250,
+   "name": "DB TAYLOR",
+   "lat": 45.61259,
+   "lon": -122.64616,
+   "type_code": 90,
+   "destination": "",
+   "updated": "2026-12-13 19:43:21.40533386 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.58755,
+   "lon": -122.77075,
+   "sog_kn": 0,
+   "cog": 356.1,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-13 19:43:22.485581594 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.63351,
+   "lon": -122.70107,
+   "sog_kn": 0,
+   "cog": 34,
+   "heading": 127,
+   "nav_status": 5,
+   "updated": "2026-12-13 19:43:31.430504012 +0000 UTC"
+  },
+  {
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.66686,
+   "lon": -122.7666,
+   "sog_kn": 0,
+   "cog": 335.8,
+   "heading": 159,
+   "nav_status": 1,
+   "updated": "2026-12-13 19:43:34.106867508 +0000 UTC"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.79238,
+   "lon": -122.8444,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "nav_status": 1,
-   "updated": "2026-12-13 19:38:32.89704804 +0000 UTC"
-  },
-  {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.60095,
-   "lon": -122.77614,
-   "sog_kn": 0.3,
-   "cog": 95.2,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 19:38:37.581491473 +0000 UTC"
-  },
-  {
-   "mmsi": 368442390,
-   "name": "COWLITZ",
-   "lat": 46.09393,
-   "lon": -122.9245,
-   "type_code": 52,
-   "destination": "PORTLAND",
-   "updated": "2026-12-13 19:38:43.980923442 +0000 UTC"
-  },
-  {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.19998,
-   "lon": -123.38543,
-   "sog_kn": 0,
-   "cog": 179.4,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-13 19:38:44.75978903 +0000 UTC"
-  },
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.10005,
-   "lon": -122.94116,
-   "type_code": 33,
-   "updated": "2026-12-13 19:38:52.171055018 +0000 UTC"
-  },
-  {
-   "mmsi": 368312940,
-   "name": "REBEKAH",
-   "lat": 45.5873,
-   "lon": -122.77047,
-   "sog_kn": 0,
-   "cog": 219.5,
-   "heading": 140,
-   "nav_status": 5,
-   "updated": "2026-12-13 19:38:59.251615077 +0000 UTC"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.08974,
-   "lon": -122.92896,
-   "sog_kn": 0,
-   "cog": 320.5,
-   "heading": 103,
-   "nav_status": 0,
-   "updated": "2026-12-13 19:39:00.541903348 +0000 UTC"
+   "heading": 51,
+   "nav_status": 3,
+   "updated": "2026-12-13 19:43:38.811070271 +0000 UTC"
   }
  ]
 }
