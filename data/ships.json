@@ -1,27 +1,79 @@
 {
- "fetched_at": "2026-12-13T20:01:49Z",
+ "fetched_at": "2026-12-13T20:07:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 46.13054,
-   "lon": -123.0014,
-   "sog_kn": 26.8,
-   "cog": 303.8,
-   "heading": 511,
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58499,
+   "lon": -122.76469,
+   "sog_kn": 7.5,
+   "cog": 146.3,
+   "heading": 147,
    "nav_status": 0,
-   "updated": "2026-12-13 20:03:02.256005084 +0000 UTC"
+   "updated": "2026-12-13 20:07:45.971733046 +0000 UTC"
+  },
+  {
+   "mmsi": 248530000,
+   "name": "GLOVIS NOBLE",
+   "lat": 45.64617,
+   "lon": -122.75575,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-13 20:07:57.747173487 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 252.1,
+   "heading": 136,
+   "nav_status": 5
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64568,
+   "lon": -122.73485,
+   "type_code": 79,
+   "updated": "2026-12-13 20:07:49.727079521 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63255,
+   "lon": -122.70657,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-13 20:07:58.996178633 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20109,
-   "lon": -123.38686,
+   "lat": 46.20114,
+   "lon": -123.38692,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-13 20:03:14.785614674 +0000 UTC"
+   "updated": "2026-12-13 20:08:08.877696636 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 46.09068,
+   "lon": -122.93208,
+   "sog_kn": 0,
+   "cog": 139.5,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-13 20:08:05.326046732 +0000 UTC"
+  },
+  {
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.78339,
+   "lon": -122.7746,
+   "sog_kn": 6.8,
+   "cog": 329.8,
+   "heading": 331,
+   "nav_status": 12,
+   "updated": "2026-12-13 20:08:07.822443744 +0000 UTC"
   }
  ]
 }
