@@ -1,6 +1,40 @@
 {
- "fetched_at": "2026-12-13T00:26:03Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-13T00:31:03Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15344,
+   "lon": -123.37711,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 00:32:17.667140463 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15708,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 132,
+   "nav_status": 0,
+   "updated": "2026-12-13 00:32:17.667431271 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09263,
+   "lon": -122.9211,
+   "sog_kn": 1.1,
+   "cog": 36.4,
+   "heading": 299,
+   "nav_status": 0,
+   "updated": "2026-12-13 00:32:20.791447545 +0000 UTC"
+  }
+ ]
 }
