@@ -1,6 +1,69 @@
 {
- "fetched_at": "2026-12-13T01:01:07Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-13T01:01:36Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58732,
+   "lon": -122.77045,
+   "sog_kn": 0,
+   "cog": 223.8,
+   "heading": 138,
+   "nav_status": 5,
+   "updated": "2026-12-13 01:02:48.776121399 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.83582,
+   "lon": -122.79011,
+   "sog_kn": 8.9,
+   "cog": 200.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 01:02:58.242413309 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.09072,
+   "lon": -122.93204,
+   "type_code": 52,
+   "destination": "COL RIVER",
+   "updated": "2026-12-13 01:03:00.667337643 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 01:03:07.561833559 +0000 UTC"
+  },
+  {
+   "mmsi": 440254000,
+   "name": "GLOVIS SPLENDOR",
+   "lat": 45.96374,
+   "lon": -122.81764,
+   "sog_kn": 11.4,
+   "cog": 319.4,
+   "heading": 320,
+   "nav_status": 0,
+   "updated": "2026-12-13 01:03:04.864776731 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.00908,
+   "lon": -122.8484,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 01:03:06.665482241 +0000 UTC"
+  }
+ ]
 }
