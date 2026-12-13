@@ -1,78 +1,72 @@
 {
- "fetched_at": "2026-12-13T14:57:15Z",
+ "fetched_at": "2026-12-13T15:01:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
    "mmsi": 368470580,
    "name": "ASSIST",
-   "lat": 45.6433,
-   "lon": -122.75281,
+   "lat": 45.64329,
+   "lon": -122.7528,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-13 14:57:32.119930029 +0000 UTC"
+   "updated": "2026-12-13 15:02:42.299638884 +0000 UTC"
   },
   {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.20002,
-   "lon": -123.38537,
-   "sog_kn": 0,
-   "cog": 0,
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09148,
+   "lon": -122.91651,
+   "sog_kn": 0.1,
+   "cog": 79.5,
    "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-13 14:57:34.135341818 +0000 UTC"
-  },
-  {
-   "mmsi": 367425950,
-   "name": "SEA HAWK",
-   "lat": 45.65034,
-   "lon": -122.74773,
-   "sog_kn": 0,
-   "cog": 245.6,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-13 14:57:37.491002187 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-13 15:03:04.740142777 +0000 UTC",
+   "type_code": 69
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38691,
+   "lat": 46.20113,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-13 14:57:39.104345514 +0000 UTC"
+   "updated": "2026-12-13 15:03:10.038438402 +0000 UTC"
   },
   {
    "mmsi": 367476050,
    "name": "CLACKAMAS",
-   "lat": 46.09392,
-   "lon": -122.92417,
-   "type_code": 52,
-   "destination": "US^03F8>02T9",
-   "updated": "2026-12-13 14:57:42.955941686 +0000 UTC"
-  },
-  {
-   "mmsi": 352003736,
-   "name": "NORD HOUSTON",
-   "lat": 45.60113,
-   "lon": -122.77489,
-   "type_code": 70,
-   "destination": "US PDX>EC GYE",
-   "updated": "2026-12-13 14:57:43.800885309 +0000 UTC"
-  },
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 46.04283,
-   "lon": -122.87711,
+   "lat": 46.09391,
+   "lon": -122.92418,
    "sog_kn": 0,
-   "cog": 352.7,
-   "heading": 511,
+   "cog": 219.7,
+   "heading": 207,
    "nav_status": 0,
-   "updated": "2026-12-13 14:57:48.324716841 +0000 UTC"
+   "updated": "2026-12-13 15:03:06.359572839 +0000 UTC"
+  },
+  {
+   "mmsi": 368278830,
+   "name": "MONTLAKE",
+   "lat": 45.99224,
+   "lon": -122.84549,
+   "sog_kn": 8.3,
+   "cog": 163.4,
+   "heading": 164,
+   "nav_status": 0,
+   "updated": "2026-12-13 15:03:07.72795397 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.09069,
+   "lon": -122.93211,
+   "sog_kn": 0.1,
+   "cog": 266.8,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-13 15:03:10.455795247 +0000 UTC"
   }
  ]
 }
