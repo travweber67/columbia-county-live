@@ -1,6 +1,64 @@
 {
- "fetched_at": "2026-12-13T09:01:41Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-13T09:06:48Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38688,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 09:07:06.819951931 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09412,
+   "lon": -122.92451,
+   "sog_kn": 0.2,
+   "cog": 188.5,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 09:07:18.007457772 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.82653,
+   "lon": -122.79385,
+   "sog_kn": 10.5,
+   "cog": 181.6,
+   "heading": 177,
+   "nav_status": 0,
+   "updated": "2026-12-13 09:07:21.326158738 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.64147,
+   "lon": -122.77373,
+   "sog_kn": 0,
+   "cog": 341.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 09:07:22.352159658 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09407,
+   "lon": -122.92444,
+   "sog_kn": 0.2,
+   "cog": 342.8,
+   "heading": 147,
+   "nav_status": 0,
+   "updated": "2026-12-13 09:07:24.306348856 +0000 UTC"
+  }
+ ]
 }
