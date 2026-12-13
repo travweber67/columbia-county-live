@@ -1,6 +1,78 @@
 {
- "fetched_at": "2026-12-13T00:01:01Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-13T00:01:35Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60753,
+   "lon": -122.67757,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 00:02:58.225043171 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.09077,
+   "lon": -122.93206,
+   "type_code": 52,
+   "destination": "COL RIVER",
+   "updated": "2026-12-13 00:03:03.452556401 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09402,
+   "lon": -122.92406,
+   "sog_kn": 0,
+   "cog": 159.5,
+   "heading": 218,
+   "nav_status": 0,
+   "updated": "2026-12-13 00:03:06.753275306 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 46.14375,
+   "lon": -123.35216,
+   "sog_kn": 6.3,
+   "cog": 98.4,
+   "heading": 100,
+   "nav_status": 11,
+   "updated": "2026-12-13 00:03:08.660001007 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 00:03:15.154807087 +0000 UTC"
+  },
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.04477,
+   "lon": -122.88265,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-13 00:03:18.368481593 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19969,
+   "lon": -123.38518,
+   "sog_kn": 0,
+   "cog": 264.2,
+   "heading": 324,
+   "nav_status": 5,
+   "updated": "2026-12-13 00:03:22.474273419 +0000 UTC"
+  }
+ ]
 }
