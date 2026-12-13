@@ -51,13 +51,13 @@
   var PROPER = {tillamook:'Tillamook',columbia:'Columbia',pelican:'Pelican',brewing:'Brewing',
     wildlife:'Wildlife',center:'Center',north:'North',coast:'Coast',sheriff:'Sheriff',
     oregon:'Oregon',wilson:'Wilson',river:'River',highway:'Highway',guard:'Guard',
-    dept:'Dept.',department:'Department',transportation:'Transportation',food:'Food',
+    dept:'Dept',department:'Department',transportation:'Transportation',food:'Food',
     bank:'Bank',communitea:'CommuniTea',winter:'Winter',concert:'Concert',series:'Series',
     kathryn:'Kathryn',claire:'Claire',white:'White',clover:'Clover',grange:'Grange',
     friday:'Friday',saturday:'Saturday',sunday:'Sunday',monday:'Monday',tuesday:'Tuesday',
-    wednesday:'Wednesday',thursday:'Thursday',jan:'Jan.',feb:'Feb.',mar:'Mar.',apr:'Apr.',
-    jun:'Jun.',jul:'Jul.',aug:'Aug.',sep:'Sep.',sept:'Sep.',oct:'Oct.',nov:'Nov.',dec:'Dec.',
-    hwy:'Hwy.',st:'St.',helens:'Helens',scappoose:'Scappoose',rainier:'Rainier',
+    wednesday:'Wednesday',thursday:'Thursday',jan:'Jan',feb:'Feb',mar:'Mar',apr:'Apr',
+    jun:'Jun',jul:'Jul',aug:'Aug',sep:'Sep',sept:'Sep',oct:'Oct',nov:'Nov',dec:'Dec',
+    hwy:'Hwy',st:'St',helens:'Helens',scappoose:'Scappoose',rainier:'Rainier',
     vernonia:'Vernonia',clatskanie:'Clatskanie',garibaldi:'Garibaldi',rockaway:'Rockaway',
     beach:'Beach',manzanita:'Manzanita',nehalem:'Nehalem',wheeler:'Wheeler',bay:'Bay',
     city:'City',pacific:'Pacific',gabel:'Gable',gable:'Gable',road:'Road'};
@@ -69,7 +69,7 @@
     var caps = letters.replace(/[^A-Z]/g, '').length / letters.length;
     var capsPrefix = /^[A-Z][A-Z0-9 '&().,-]{12,}:/.test(t);
     if (caps < 0.6 && !capsPrefix) return t;
-    var out = t.toLowerCase().replace(/[a-z]+(?:'[a-z]+)?/g, function (w) {
+    var out = t.replace(/\bu\.s\./gi, 'US').toLowerCase().replace(/[a-z]+(?:'[a-z]+)?/g, function (w) {
       var base = w.replace(/'s$/, '');
       if (ACRONYM[base]) return ACRONYM[base] + (w.slice(base.length) || '');
       if (PROPER[base]) return PROPER[base] + (w.slice(base.length) || '');
