@@ -1,6 +1,103 @@
 {
- "fetched_at": "2026-12-13T04:32:15Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-13T04:36:25Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10018,
+   "lon": -122.94104,
+   "sog_kn": 0,
+   "cog": 110.3,
+   "heading": 116,
+   "nav_status": 0,
+   "updated": "2026-12-13 04:36:42.294394887 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.0939,
+   "lon": -122.92386,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 70,
+   "nav_status": 3,
+   "updated": "2026-12-13 04:36:42.482773146 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.02702,
+   "lon": -122.87001,
+   "sog_kn": 0.5,
+   "cog": 79.6,
+   "heading": 105,
+   "nav_status": 0,
+   "updated": "2026-12-13 04:36:42.55977826 +0000 UTC"
+  },
+  {
+   "mmsi": 352978234,
+   "name": "TAC IMOLA",
+   "lat": 46.10233,
+   "lon": -122.94691,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-12-13 04:36:42.969231667 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38695,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 04:37:06.327067399 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61363,
+   "lon": -122.62602,
+   "type_code": 35,
+   "updated": "2026-12-13 04:36:51.00408454 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.3855,
+   "sog_kn": 0,
+   "cog": 357.9,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-13 04:36:51.499466654 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.60107,
+   "lon": -122.77413,
+   "sog_kn": 0,
+   "cog": 12,
+   "heading": 278,
+   "nav_status": 5,
+   "updated": "2026-12-13 04:36:53.227918854 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.1693,
+   "lon": -123.21215,
+   "sog_kn": 0,
+   "cog": 171.8,
+   "heading": 61,
+   "nav_status": 1,
+   "updated": "2026-12-13 04:37:09.347679299 +0000 UTC"
+  }
+ ]
 }
