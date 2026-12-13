@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T08:33:15Z",
+ "fetched_at": "2026-12-13T09:03:07Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -8,19 +8,13 @@
    "sub": "The river \u2014 the downtown waterfront to the Westport ferry end",
    "status": "ok",
    "wind_now": {
-    "mph": 3,
-    "gust_mph": 10,
-    "dir_deg": 140,
+    "mph": 5,
+    "gust_mph": 13,
+    "dir_deg": 150,
     "src": "forecast",
-    "t": 1797148800000
+    "t": 1797152400000
    },
    "wind_series": [
-    {
-     "t": 1797148800000,
-     "mph": 3,
-     "gust_mph": 10,
-     "dir_deg": 140
-    },
     {
      "t": 1797152400000,
      "mph": 5,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1797238800000,
-     "mph": 5,
-     "gust_mph": 16,
-     "dir_deg": 182
+     "mph": 2,
+     "gust_mph": 6,
+     "dir_deg": 170
     },
     {
      "t": 1797242400000,
@@ -1460,6 +1454,12 @@
      "mph": 2,
      "gust_mph": 2,
      "dir_deg": 54
+    },
+    {
+     "t": 1798016400000,
+     "mph": 2,
+     "gust_mph": 2,
+     "dir_deg": 50
     }
    ],
    "wave_now": null,
@@ -1468,7 +1468,7 @@
     {
      "label": "St. Helens",
      "state": "falling",
-     "cur_ft": 1.2,
+     "cur_ft": 1.0,
      "next": {
       "type": "L",
       "v": 0.725,
@@ -1478,7 +1478,7 @@
     {
      "label": "Wauna",
      "state": "rising",
-     "cur_ft": 0.7,
+     "cur_ft": 1.1,
      "next": {
       "type": "H",
       "v": 5.773,
@@ -1488,8 +1488,8 @@
    ],
    "river": {
     "label": "Columbia River at Port Westward",
-    "ft": 1.98,
-    "t": 1797144600000
+    "ft": 1.47,
+    "t": 1797148200000
    },
    "zones": []
   },
@@ -1503,15 +1503,9 @@
     "gust_mph": 29,
     "dir_deg": 200,
     "src": "buoy",
-    "t": 1797148200000
+    "t": 1797149400000
    },
    "wind_series": [
-    {
-     "t": 1797148800000,
-     "mph": 24,
-     "gust_mph": 29,
-     "dir_deg": 200
-    },
     {
      "t": 1797152400000,
      "mph": 26,
@@ -1658,9 +1652,9 @@
     },
     {
      "t": 1797238800000,
-     "mph": 15,
-     "gust_mph": 24,
-     "dir_deg": 218
+     "mph": 18,
+     "gust_mph": 23,
+     "dir_deg": 220
     },
     {
      "t": 1797242400000,
@@ -2951,14 +2945,20 @@
      "mph": 6,
      "gust_mph": 8,
      "dir_deg": 95
+    },
+    {
+     "t": 1798016400000,
+     "mph": 5,
+     "gust_mph": 8,
+     "dir_deg": 95
     }
    ],
    "wave_now": {
-    "ft": 7.5,
-    "dir_deg": 275,
+    "ft": 7.9,
+    "dir_deg": 285,
     "period_s": null,
     "src": "buoy",
-    "t": 1797148200000
+    "t": 1797149400000
    },
    "wave_series": [],
    "tides": [],
@@ -2966,15 +2966,15 @@
    "zones": [
     {
      "name": "General Seas",
-     "text": "9 to 7 ft building to 12 ft Sunday evening."
+     "text": "7 ft building to 10 ft Monday morning."
     },
     {
      "name": "First Ebb",
-     "text": "Ebb current of 5.19 kt at 618 PM Saturday. Seas 9 to 7 ft."
+     "text": "Ebb current of 2.63 kt at 709 AM Sunday. Seas 7 to 8 ft."
     },
     {
      "name": "Second Ebb",
-     "text": "Ebb current of 2.63 kt at 709 AM Sunday. Seas 8 ft."
+     "text": "Ebb current of 4.84 kt at 653 PM Sunday. Seas 11 to 12 ft."
     }
    ]
   }
