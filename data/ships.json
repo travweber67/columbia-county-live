@@ -1,6 +1,104 @@
 {
- "fetched_at": "2026-12-13T09:11:48Z",
- "status": "error",
- "note": "AISStream error: timed out",
- "ships": []
+ "fetched_at": "2026-12-13T09:16:49Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 84.3,
+   "heading": 133,
+   "nav_status": 15,
+   "updated": "2026-12-13 09:16:56.939915255 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.80009,
+   "lon": -122.78826,
+   "type_code": 52,
+   "destination": "CSR OPS",
+   "updated": "2026-12-13 09:17:02.144034441 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.64141,
+   "lon": -122.77376,
+   "sog_kn": 0,
+   "cog": 341.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 09:17:02.782619345 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 09:17:15.347131496 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08975,
+   "lon": -122.92897,
+   "type_code": 31,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-13 09:17:05.76959223 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 45.6858,
+   "lon": -122.77523,
+   "sog_kn": 4.8,
+   "cog": 181.7,
+   "heading": 183,
+   "nav_status": 11,
+   "updated": "2026-12-13 09:17:06.03112356 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12482,
+   "lon": -122.98861,
+   "sog_kn": 0.1,
+   "cog": 83,
+   "heading": 142,
+   "nav_status": 1,
+   "updated": "2026-12-13 09:17:08.971485318 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37713,
+   "type_code": 99,
+   "updated": "2026-12-13 09:17:14.448583784 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61223,
+   "lon": -122.64621,
+   "type_code": 33,
+   "destination": "VANCOUVER WA",
+   "updated": "2026-12-13 09:17:16.788603465 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38551,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-13 09:17:22.498922707 +0000 UTC"
+  }
+ ]
 }
