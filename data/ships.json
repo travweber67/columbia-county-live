@@ -1,73 +1,100 @@
 {
- "fetched_at": "2026-12-13T01:36:09Z",
+ "fetched_at": "2026-12-13T01:41:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08926,
-   "lon": -122.92855,
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.65714,
+   "lon": -122.75585,
+   "type_code": 90,
+   "destination": "VANCOUVER,WA,USA",
+   "updated": "2026-12-13 01:41:36.262070275 +0000 UTC"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 45.98377,
+   "lon": -122.83503,
+   "type_code": 70,
+   "destination": "USKAL",
+   "updated": "2026-12-13 01:41:40.594813411 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10005,
+   "lon": -122.94071,
    "sog_kn": 0,
-   "cog": 282.6,
-   "heading": 284,
-   "nav_status": 0,
-   "updated": "2026-12-13 01:36:31.609455393 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-13 01:41:41.292148152 +0000 UTC"
   },
   {
    "mmsi": 636023793,
    "name": "W-LUNA",
-   "lat": 46.14804,
-   "lon": -123.37861,
-   "sog_kn": 11.6,
-   "cog": 103.9,
-   "heading": 104,
+   "lat": 46.14402,
+   "lon": -123.35552,
+   "sog_kn": 12.7,
+   "cog": 104.9,
+   "heading": 100,
    "nav_status": 0,
-   "updated": "2026-12-13 01:36:41.712154326 +0000 UTC"
+   "updated": "2026-12-13 01:41:43.227412722 +0000 UTC"
   },
   {
-   "mmsi": 352978234,
-   "name": "TAC IMOLA",
-   "lat": 46.10232,
-   "lon": -122.9469,
-   "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-12-13 01:36:42.792077281 +0000 UTC"
-  },
-  {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64036,
-   "lon": -122.74746,
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70555,
+   "lon": -122.76543,
    "sog_kn": 0.1,
-   "cog": 309.6,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 01:36:47.77334442 +0000 UTC"
+   "cog": 28.4,
+   "heading": 257,
+   "nav_status": 1,
+   "updated": "2026-12-13 01:41:46.491645232 +0000 UTC"
   },
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20115,
-   "lon": -123.3869,
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65032,
+   "lon": -122.74783,
    "sog_kn": 0,
-   "cog": 46.1,
+   "cog": 306.5,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 01:36:54.023669849 +0000 UTC",
-   "type_code": 52,
-   "destination": "SEATTLE WA"
+   "nav_status": 3,
+   "updated": "2026-12-13 01:41:47.30687149 +0000 UTC"
   },
   {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.75702,
-   "lon": -122.76178,
-   "sog_kn": 9,
-   "cog": 173.4,
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.09054,
+   "lon": -122.93192,
+   "type_code": 52,
+   "destination": "US^01WG>02MR",
+   "updated": "2026-12-13 01:41:51.015032132 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08923,
+   "lon": -122.92856,
+   "sog_kn": 0,
+   "cog": 269.9,
+   "heading": 286,
+   "nav_status": 0,
+   "updated": "2026-12-13 01:41:51.099634462 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.63877,
+   "lon": -122.74516,
+   "sog_kn": 0.1,
+   "cog": 221.1,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-13 01:36:56.963292834 +0000 UTC"
+   "updated": "2026-12-13 01:41:53.748080459 +0000 UTC"
   }
  ]
 }
