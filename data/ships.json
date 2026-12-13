@@ -1,49 +1,84 @@
 {
- "fetched_at": "2026-12-13T02:06:11Z",
+ "fetched_at": "2026-12-13T02:11:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 440254000,
-   "name": "GLOVIS SPLENDOR",
-   "lat": 46.09842,
-   "lon": -122.94482,
-   "sog_kn": 8.6,
-   "cog": 295.7,
-   "heading": 295,
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.65714,
+   "lon": -122.75588,
+   "sog_kn": 0,
+   "cog": 332.6,
+   "heading": 332,
+   "nav_status": 12,
+   "updated": "2026-12-13 02:11:39.349309313 +0000 UTC",
+   "type_code": 90,
+   "destination": "VANCOUVER,WA,USA"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 133,
    "nav_status": 0,
-   "updated": "2026-12-13 02:06:33.941423811 +0000 UTC"
+   "updated": "2026-12-13 02:11:37.214856825 +0000 UTC"
   },
   {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.20001,
-   "lon": -123.38549,
-   "type_code": 30,
-   "destination": "FISHMN TMNL",
-   "updated": "2026-12-13 02:06:35.331361473 +0000 UTC"
-  },
-  {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 45.99917,
-   "lon": -122.85155,
-   "sog_kn": 0.2,
-   "cog": 156.6,
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.0283,
+   "lon": -122.86845,
+   "sog_kn": 0,
+   "cog": 224.1,
    "heading": 163,
    "nav_status": 0,
-   "updated": "2026-12-13 02:06:51.94520533 +0000 UTC"
+   "updated": "2026-12-13 02:11:40.136352874 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10003,
+   "lon": -122.94072,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-13 02:11:41.344822055 +0000 UTC"
+  },
+  {
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 45.69117,
+   "lon": -122.77134,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-13 02:11:45.923216428 +0000 UTC"
   },
   {
    "mmsi": 367602150,
    "name": "LUNA",
-   "lat": 45.6111,
+   "lat": 45.61109,
    "lon": -122.6129,
    "sog_kn": 0,
-   "cog": 121.5,
+   "cog": 121.8,
    "heading": 121,
    "nav_status": 15,
-   "updated": "2026-12-13 02:06:52.38190778 +0000 UTC"
+   "updated": "2026-12-13 02:11:52.489953315 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58726,
+   "lon": -122.77008,
+   "sog_kn": 0,
+   "cog": 257.5,
+   "heading": 140,
+   "nav_status": 0,
+   "updated": "2026-12-13 02:11:56.162976024 +0000 UTC"
   }
  ]
 }
