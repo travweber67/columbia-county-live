@@ -1,6 +1,124 @@
 {
- "fetched_at": "2026-12-13T22:01:50Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-13T22:07:45Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 353446000,
+   "name": "BALTIC ACE",
+   "lat": 46.27192,
+   "lon": -123.49789,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-13 22:08:21.347182761 +0000 UTC",
+   "sog_kn": 12,
+   "cog": 74.6,
+   "heading": 86,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 22:08:09.124653414 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09423,
+   "lon": -122.92407,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 30,
+   "nav_status": 3,
+   "updated": "2026-12-13 22:08:03.502869362 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61107,
+   "lon": -122.6129,
+   "sog_kn": 0,
+   "cog": 119.3,
+   "heading": 119,
+   "nav_status": 15,
+   "updated": "2026-12-13 22:08:13.379024339 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64539,
+   "lon": -122.73503,
+   "sog_kn": 0,
+   "cog": 286.1,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-13 22:08:14.4440258 +0000 UTC"
+  },
+  {
+   "mmsi": 248530000,
+   "name": "GLOVIS NOBLE",
+   "lat": 45.64618,
+   "lon": -122.75577,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-13 22:08:19.154030369 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64728,
+   "lon": -122.73986,
+   "sog_kn": 0,
+   "cog": 17.3,
+   "heading": 17,
+   "nav_status": 5,
+   "updated": "2026-12-13 22:08:20.896278736 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38549,
+   "sog_kn": 0,
+   "cog": 358.6,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-13 22:08:20.91190833 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.08985,
+   "lon": -122.92897,
+   "sog_kn": 0,
+   "cog": 145.9,
+   "heading": 103,
+   "nav_status": 0,
+   "updated": "2026-12-13 22:08:22.079016091 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.08753,
+   "lon": -122.91279,
+   "type_code": 70,
+   "destination": "PORTLAND,USA",
+   "updated": "2026-12-13 22:08:23.26758717 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20002,
+   "lon": -123.38542,
+   "sog_kn": 0,
+   "cog": 357,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-13 22:08:24.468366316 +0000 UTC"
+  }
+ ]
 }
