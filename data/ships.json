@@ -1,47 +1,115 @@
 {
- "fetched_at": "2026-12-13T10:41:54Z",
+ "fetched_at": "2026-12-13T10:46:54Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.14112,
+   "lon": -123.02825,
+   "sog_kn": 7.3,
+   "cog": 127.1,
+   "heading": 123,
+   "nav_status": 0,
+   "updated": "2026-12-13 10:47:01.923243561 +0000 UTC"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 45.984,
+   "lon": -122.83507,
+   "sog_kn": 0,
+   "cog": 153.3,
+   "heading": 151,
+   "nav_status": 5,
+   "updated": "2026-12-13 10:47:03.106134949 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12482,
+   "lon": -122.98863,
+   "sog_kn": 0,
+   "cog": 352.9,
+   "heading": 139,
+   "nav_status": 1,
+   "updated": "2026-12-13 10:47:04.255846688 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.2011,
-   "lon": -123.38692,
+   "lat": 46.20115,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-13 10:42:20.406189727 +0000 UTC"
+   "updated": "2026-12-13 10:47:11.771766469 +0000 UTC"
   },
   {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09416,
-   "lon": -122.92433,
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40234,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 136,
+   "nav_status": 0,
+   "updated": "2026-12-13 10:47:08.222777326 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.6473,
+   "lon": -122.73985,
+   "sog_kn": 0,
+   "cog": 17.4,
+   "heading": 17,
+   "nav_status": 5,
+   "updated": "2026-12-13 10:47:30.327645536 +0000 UTC",
    "type_code": 52,
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-13 10:42:04.632104646 +0000 UTC"
+   "destination": "VANCOUVER WA."
   },
   {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 45.64309,
-   "lon": -122.77308,
-   "sog_kn": 1,
-   "cog": 10.1,
-   "heading": 7,
-   "nav_status": 0,
-   "updated": "2026-12-13 10:42:08.957171454 +0000 UTC"
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61221,
+   "lon": -122.64619,
+   "sog_kn": 0,
+   "cog": 122.8,
+   "heading": 295,
+   "nav_status": 5,
+   "updated": "2026-12-13 10:47:16.879974059 +0000 UTC"
   },
   {
-   "mmsi": 248530000,
-   "name": "GLOVIS NOBLE",
-   "lat": 45.65031,
-   "lon": -122.75852,
-   "sog_kn": 3.2,
-   "cog": 153.4,
-   "heading": 153,
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.02831,
+   "lon": -122.86843,
+   "sog_kn": 0,
+   "cog": 121.3,
+   "heading": 162,
    "nav_status": 0,
-   "updated": "2026-12-13 10:42:15.133799146 +0000 UTC"
+   "updated": "2026-12-13 10:47:22.483849972 +0000 UTC"
+  },
+  {
+   "mmsi": 367684980,
+   "name": "CHRISTIE",
+   "lat": 45.61163,
+   "lon": -122.78971,
+   "sog_kn": 0.8,
+   "cog": 325.7,
+   "heading": 293,
+   "nav_status": 0,
+   "updated": "2026-12-13 10:47:28.372738032 +0000 UTC"
+  },
+  {
+   "mmsi": 373773000,
+   "name": "SEAMASTER",
+   "lat": 46.14559,
+   "lon": -123.36562,
+   "type_code": 70,
+   "destination": "JP CHB",
+   "updated": "2026-12-13 10:47:29.520417605 +0000 UTC"
   }
  ]
 }
