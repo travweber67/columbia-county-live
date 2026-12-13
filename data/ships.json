@@ -1,6 +1,112 @@
 {
- "fetched_at": "2026-12-13T11:52:00Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-13T11:57:00Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08914,
+   "lon": -122.92857,
+   "type_code": 52,
+   "updated": "2026-12-13 11:57:40.425395446 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.5808,
+   "lon": -122.76008,
+   "sog_kn": 0,
+   "cog": 348.4,
+   "heading": 123,
+   "nav_status": 5,
+   "updated": "2026-12-13 11:57:41.704254151 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09446,
+   "lon": -122.92396,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 25,
+   "nav_status": 3,
+   "updated": "2026-12-13 11:57:44.104943741 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09414,
+   "lon": -122.92403,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-13 11:57:44.19814788 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70648,
+   "lon": -122.76653,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-13 11:57:47.365992043 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64376,
+   "lon": -122.74216,
+   "sog_kn": 30,
+   "cog": 108.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 11:57:54.340038306 +0000 UTC"
+  },
+  {
+   "mmsi": 352978234,
+   "name": "TAC IMOLA",
+   "lat": 46.10228,
+   "lon": -122.94688,
+   "sog_kn": 0,
+   "cog": 156.8,
+   "heading": 117,
+   "nav_status": 5,
+   "updated": "2026-12-13 11:57:57.158253828 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35743,
+   "type_code": 30,
+   "updated": "2026-12-13 11:57:57.628087408 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.6431,
+   "lon": -122.77196,
+   "type_code": 52,
+   "destination": "CSR OPS",
+   "updated": "2026-12-13 11:57:58.619764265 +0000 UTC"
+  },
+  {
+   "mmsi": 352006043,
+   "name": "UNITY ISLAND",
+   "lat": 46.14142,
+   "lon": -123.33237,
+   "type_code": 70,
+   "destination": "USKAM",
+   "updated": "2026-12-13 11:58:00.044363502 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38687,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 11:58:06.370146744 +0000 UTC"
+  }
+ ]
 }
