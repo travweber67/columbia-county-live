@@ -422,7 +422,7 @@
         if (s.slug) slugMap[key] = s.slug;
         if (s.docs) docsMap[key] = s.docs;
         if (s.featured) featMap[key] = true;
-        if (seen[key]) {
+        if (key in seen) { /* index 0 is falsy: first story duplicated otherwise */
           var prev = merged[seen[key]];
           if ((s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
           return;
