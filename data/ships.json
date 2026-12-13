@@ -1,6 +1,56 @@
 {
- "fetched_at": "2026-12-13T13:52:09Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-13T13:57:09Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.65477,
+   "lon": -122.75462,
+   "sog_kn": 0,
+   "cog": 321.7,
+   "heading": 330,
+   "nav_status": 0,
+   "updated": "2026-12-13 13:57:31.635929526 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.5842,
+   "lon": -122.76618,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-13 13:57:35.743082466 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61362,
+   "lon": -122.626,
+   "sog_kn": 0,
+   "cog": 179.9,
+   "heading": 310,
+   "nav_status": 5,
+   "updated": "2026-12-13 13:57:36.017110435 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70648,
+   "lon": -122.76678,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-13 13:57:47.090936787 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 13:57:51.64319915 +0000 UTC"
+  }
+ ]
 }
