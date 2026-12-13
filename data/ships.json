@@ -1,80 +1,97 @@
 {
- "fetched_at": "2026-12-13T04:01:22Z",
+ "fetched_at": "2026-12-13T04:02:18Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.08838,
+   "lon": -122.92259,
+   "sog_kn": 0.1,
+   "cog": 354.4,
+   "heading": 289,
+   "nav_status": 0,
+   "updated": "2026-12-13 04:03:33.295612953 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 04:03:57.344696342 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 352978234,
+   "name": "TAC IMOLA",
+   "lat": 46.10226,
+   "lon": -122.94685,
+   "sog_kn": 0,
+   "cog": 114,
+   "heading": 117,
+   "nav_status": 5,
+   "updated": "2026-12-13 04:03:37.901926824 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70646,
+   "lon": -122.76642,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-13 04:03:48.333045689 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15061,
+   "lon": -123.3804,
+   "type_code": 99,
+   "updated": "2026-12-13 04:03:52.589601286 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10017,
+   "lon": -122.94104,
+   "sog_kn": 0,
+   "cog": 66.5,
+   "heading": 118,
+   "nav_status": 0,
+   "updated": "2026-12-13 04:03:53.317796534 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.02721,
+   "lon": -122.86959,
+   "type_code": 70,
+   "destination": "CN QDG",
+   "updated": "2026-12-13 04:03:53.599517058 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00884,
+   "lon": -122.8489,
+   "type_code": 50,
+   "destination": "CR HARBOR OPS",
+   "updated": "2026-12-13 04:03:55.569747064 +0000 UTC"
+  },
   {
    "mmsi": 367380280,
    "name": "WESTERN STAR",
    "lat": 46.15706,
    "lon": -123.40235,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 135,
-   "nav_status": 0,
-   "updated": "2026-12-13 04:01:57.220297353 +0000 UTC"
-  },
-  {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 46.23886,
-   "lon": -123.43423,
-   "sog_kn": 9.9,
-   "cog": 156.9,
-   "heading": 154,
-   "nav_status": 0,
-   "updated": "2026-12-13 04:01:52.341911017 +0000 UTC"
-  },
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.10003,
-   "lon": -122.9407,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-13 04:01:52.793727656 +0000 UTC"
-  },
-  {
-   "mmsi": 538011229,
-   "name": "LYNX",
-   "lat": 45.98373,
-   "lon": -122.83489,
-   "sog_kn": 0,
-   "cog": 153.3,
-   "heading": 150,
-   "nav_status": 5,
-   "updated": "2026-12-13 04:01:54.578588611 +0000 UTC"
-  },
-  {
-   "mmsi": 636025785,
-   "name": "PAN SKY",
-   "lat": 45.63252,
-   "lon": -122.7066,
-   "type_code": 70,
-   "destination": "VANCOUVER ANCHORAGE",
-   "updated": "2026-12-13 04:01:59.345690208 +0000 UTC"
-  },
-  {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 46.04332,
-   "lon": -122.88169,
-   "sog_kn": 2.4,
-   "cog": 350.9,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 04:01:59.514066377 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38692,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-13 04:02:06.550832222 +0000 UTC"
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-13 04:03:58.652515527 +0000 UTC"
   }
  ]
 }
