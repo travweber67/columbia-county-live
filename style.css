@@ -5956,3 +5956,7 @@ html[data-theme="dark"] body.rd-home .news-row-more{color:#ffa04d}
   box-shadow:0 4px 12px rgba(35,30,22,.18);
 }
 .nwsx-feature .nwsx-feature-btn:hover{filter:brightness(1.05)}
+
+/* Watchdog Dec 13, 2026: fundraising label + sponsor logos never blank */
+.nwsx-label,.nws-label{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#7a3c00;background:#ffe3c2;border:1px solid #e85d04;border-radius:999px;padding:2px 9px;margin:0 0 6px}
+.founding-panel .otl-logo-box img{opacity:1!important;visibility:visible!important;transform:translateZ(0)}

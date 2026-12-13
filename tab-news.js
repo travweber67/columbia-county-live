@@ -42,6 +42,71 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+
+  /* Headline normalization + story-cluster dedupe (Watchdog Dec 13, 2026):
+     agency feeds arrive ALL-CAPS and the same developing story arrives
+     from three outlets. Normalize casing at render (data is fetcher-
+     regenerated), collapse clusters to one item (our exclusive wins),
+     label business fundraising so it never reads as straight news. */
+  var PROPER = {tillamook:'Tillamook',columbia:'Columbia',pelican:'Pelican',brewing:'Brewing',
+    wildlife:'Wildlife',center:'Center',north:'North',coast:'Coast',sheriff:'Sheriff',
+    oregon:'Oregon',wilson:'Wilson',river:'River',highway:'Highway',guard:'Guard',
+    dept:'Dept.',department:'Department',transportation:'Transportation',food:'Food',
+    bank:'Bank',communitea:'CommuniTea',winter:'Winter',concert:'Concert',series:'Series',
+    kathryn:'Kathryn',claire:'Claire',white:'White',clover:'Clover',grange:'Grange',
+    friday:'Friday',saturday:'Saturday',sunday:'Sunday',monday:'Monday',tuesday:'Tuesday',
+    wednesday:'Wednesday',thursday:'Thursday',jan:'Jan.',feb:'Feb.',mar:'Mar.',apr:'Apr.',
+    jun:'Jun.',jul:'Jul.',aug:'Aug.',sep:'Sep.',sept:'Sep.',oct:'Oct.',nov:'Nov.',dec:'Dec.',
+    hwy:'Hwy.',st:'St.',helens:'Helens',scappoose:'Scappoose',rainier:'Rainier',
+    vernonia:'Vernonia',clatskanie:'Clatskanie',garibaldi:'Garibaldi',rockaway:'Rockaway',
+    beach:'Beach',manzanita:'Manzanita',nehalem:'Nehalem',wheeler:'Wheeler',bay:'Bay',
+    city:'City',pacific:'Pacific',gabel:'Gable',gable:'Gable',road:'Road'};
+  var ACRONYM = {us:'US',odot:'ODOT',nws:'NWS',osp:'OSP',fbi:'FBI',ccb:'CCB'};
+  function normTitle(t) {
+    t = String(t || '');
+    var letters = t.replace(/[^A-Za-z]/g, '');
+    if (!letters) return t;
+    var caps = letters.replace(/[^A-Z]/g, '').length / letters.length;
+    var capsPrefix = /^[A-Z][A-Z0-9 '&().,-]{12,}:/.test(t);
+    if (caps < 0.6 && !capsPrefix) return t;
+    var out = t.toLowerCase().replace(/[a-z]+(?:'[a-z]+)?/g, function (w) {
+      var base = w.replace(/'s$/, '');
+      if (ACRONYM[base]) return ACRONYM[base] + (w.slice(base.length) || '');
+      if (PROPER[base]) return PROPER[base] + (w.slice(base.length) || '');
+      return w;
+    });
+    out = out.replace(/(^\s*[a-z])|([:;]\s*[a-z])/g, function (m) { return m.toUpperCase(); });
+    return out;
+  }
+  function clusterKey(s) {
+    var t = ((s.title || '') + ' ' + (s.summary || '')).toLowerCase();
+    if (/(highway 6|hwy\.? 6)/.test(t) && /(wilson river|fell|cliff)/.test(t) &&
+        /(found|deceased|search|rescue)/.test(t)) return 'hwy6-mp20';
+    if (/pelican/.test(t) && /(wildlife center|rescue)/.test(t)) return 'pelican-rescue';
+    return null;
+  }
+  function clusterRank(s) {
+    if (s.featured || isOwn(s)) return 0;
+    if (/fundraising/i.test(s.title || '')) return 1;
+    return 2;
+  }
+  function dedupeClusters(list) {
+    var best = {}, order = [];
+    list.forEach(function (s) {
+      s.title = normTitle(s.title);
+      if (/fundraising/i.test(s.title || '')) s._label = 'Community fundraising';
+      var k = clusterKey(s);
+      if (!k) { order.push(s); return; }
+      if (!(k in best)) { best[k] = s; order.push(s); return; }
+      if (clusterRank(s) < clusterRank(best[k])) {
+        order[order.indexOf(best[k])] = s; best[k] = s;
+      }
+    });
+    return order;
+  }
+  function labelHtml(s) {
+    return s._label ? '<span class="nwsx-label">' + esc(s._label) + '</span>' : '';
+  }
   function whenLabel(dateStr) {
     var d = new Date((dateStr || '') + 'T12:00:00');
     if (isNaN(d.getTime())) return '';
@@ -203,7 +268,7 @@
       return '<article class="nws-card nwsx-topcard' + (isOwn(s) ? ' nwsx-exclusive' : '') + '" data-top-idx="' + i + '" tabindex="0" role="button" aria-label="Read: ' + esc(s.title) + '">'
         + (s.img ? '<img class="nws-img" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">' : '')
         + '<span class="nws-body">' + (isOwn(s) ? badgeHTML() : '') + '<span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
-        + '<span class="nws-title nwsx-clamp3">' + esc(s.title) + '</span>'
+        + labelHtml(s) + '<span class="nws-title nwsx-clamp3">' + esc(s.title) + '</span>'
         + (sp.deck ? '<span class="nwsx-sum">' + esc(sp.deck) + '</span>' : '')
         + shareBtnHtml(s)
         + '</span></article>';
@@ -224,7 +289,7 @@
         + '<div class="nwsx-gbody">'
         + (isOwn(s) && !s.img ? badgeHTML() : '')
         + '<p class="nwsx-meta">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</p>'
-        + '<h4 class="nwsx-gtitle">' + esc(s.title) + '</h4>'
+        + labelHtml(s) + '<h4 class="nwsx-gtitle">' + esc(s.title) + '</h4>'
         + (sp.deck ? '<p class="nwsx-deck">' + esc(sp.deck) + '</p>' : '')
         + (more ? '<div class="nwsx-rest" hidden>' + sp.rest.map(function (p) { return '<p class="news-story-summary">' + esc(p) + '</p>'; }).join('')
           + '<p class="news-story-credit">' + esc(srcLine(s)) + '</p></div>' : '')
@@ -335,13 +400,20 @@
     location.replace('/stories/' + encodeURIComponent(target.slug) + '/');
   }
 
-  function load(url) {
-    return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  function load(url, tries) {
+    return fetch(url, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (d) {
+        if (d || (tries || 0) >= 2) return d;
+        return new Promise(function (res) { setTimeout(res, 1500); })
+          .then(function () { return load(url, (tries || 0) + 1); });
+      });
   }
   Promise.all([load('data/news.json'), load('data/news-extra.json')]).then(function (res) {
     var seen = {};
     var slugMap = {};
     var docsMap = {};
+    var featMap = {};
     var merged = [];
     [res[0], res[1]].forEach(function (d) {
       ((d && d.stories) || []).forEach(function (s) {
@@ -349,6 +421,7 @@
         if (!key) return;
         if (s.slug) slugMap[key] = s.slug;
         if (s.docs) docsMap[key] = s.docs;
+        if (s.featured) featMap[key] = true;
         if (seen[key]) {
           var prev = merged[seen[key]];
           if ((s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
@@ -362,6 +435,7 @@
       var key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
       if (!s.slug && slugMap[key]) s.slug = slugMap[key];
       if (!s.docs && docsMap[key]) s.docs = docsMap[key];
+      if (featMap[key]) s.featured = true;
       if (!s.slug) s.slug = slugify(s.title);
     });
     merged.sort(function (a, b) {
@@ -369,7 +443,7 @@
       if (da !== db) return da < db ? 1 : -1;
       return (b.summary || '').length - (a.summary || '').length;
     });
-    stories = merged;
+    stories = dedupeClusters(merged);
     if (!stories.length) {
       track.innerHTML = '<p class="loading">No stories right now.</p>';
       grid.innerHTML = '';

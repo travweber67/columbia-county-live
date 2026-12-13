@@ -11407,11 +11407,78 @@ function newsEnter(from) {
 function newsWhen(s) {
   try { return fmtDay(new Date(s.date + 'T12:00:00')); } catch (e) { return ''; }
 }
+
+  /* Headline normalization + story-cluster dedupe (Watchdog Dec 13, 2026):
+     agency feeds arrive ALL-CAPS and the same developing story arrives
+     from three outlets. Normalize casing at render (data is fetcher-
+     regenerated), collapse clusters to one item (our exclusive wins),
+     label business fundraising so it never reads as straight news. */
+  var NEWS_PROPER = {tillamook:'Tillamook',columbia:'Columbia',pelican:'Pelican',brewing:'Brewing',
+    wildlife:'Wildlife',center:'Center',north:'North',coast:'Coast',sheriff:'Sheriff',
+    oregon:'Oregon',wilson:'Wilson',river:'River',highway:'Highway',guard:'Guard',
+    dept:'Dept.',department:'Department',transportation:'Transportation',food:'Food',
+    bank:'Bank',communitea:'CommuniTea',winter:'Winter',concert:'Concert',series:'Series',
+    kathryn:'Kathryn',claire:'Claire',white:'White',clover:'Clover',grange:'Grange',
+    friday:'Friday',saturday:'Saturday',sunday:'Sunday',monday:'Monday',tuesday:'Tuesday',
+    wednesday:'Wednesday',thursday:'Thursday',jan:'Jan.',feb:'Feb.',mar:'Mar.',apr:'Apr.',
+    jun:'Jun.',jul:'Jul.',aug:'Aug.',sep:'Sep.',sept:'Sep.',oct:'Oct.',nov:'Nov.',dec:'Dec.',
+    hwy:'Hwy.',st:'St.',helens:'Helens',scappoose:'Scappoose',rainier:'Rainier',
+    vernonia:'Vernonia',clatskanie:'Clatskanie',garibaldi:'Garibaldi',rockaway:'Rockaway',
+    beach:'Beach',manzanita:'Manzanita',nehalem:'Nehalem',wheeler:'Wheeler',bay:'Bay',
+    city:'City',pacific:'Pacific',gabel:'Gable',gable:'Gable',road:'Road'};
+  var NEWS_ACRONYM = {us:'US',odot:'ODOT',nws:'NWS',osp:'OSP',fbi:'FBI',ccb:'CCB'};
+  function newsNormTitle(t) {
+    t = String(t || '');
+    var letters = t.replace(/[^A-Za-z]/g, '');
+    if (!letters) return t;
+    var caps = letters.replace(/[^A-Z]/g, '').length / letters.length;
+    var capsPrefix = /^[A-Z][A-Z0-9 '&().,-]{12,}:/.test(t);
+    if (caps < 0.6 && !capsPrefix) return t;
+    var out = t.toLowerCase().replace(/[a-z]+(?:'[a-z]+)?/g, function (w) {
+      var base = w.replace(/'s$/, '');
+      if (NEWS_ACRONYM[base]) return NEWS_ACRONYM[base] + (w.slice(base.length) || '');
+      if (NEWS_PROPER[base]) return NEWS_PROPER[base] + (w.slice(base.length) || '');
+      return w;
+    });
+    out = out.replace(/(^\s*[a-z])|([:;]\s*[a-z])/g, function (m) { return m.toUpperCase(); });
+    return out;
+  }
+  function newsClusterKey(s) {
+    var t = ((s.title || '') + ' ' + (s.summary || '')).toLowerCase();
+    if (/(highway 6|hwy\.? 6)/.test(t) && /(wilson river|fell|cliff)/.test(t) &&
+        /(found|deceased|search|rescue)/.test(t)) return 'hwy6-mp20';
+    if (/pelican/.test(t) && /(wildlife center|rescue)/.test(t)) return 'pelican-rescue';
+    return null;
+  }
+  function newsClusterRank(s) {
+    if (s.featured || newsIsOwnStory(s)) return 0;
+    if (/fundraising/i.test(s.title || '')) return 1;
+    return 2;
+  }
+  function newsDedupeClusters(list) {
+    var best = {}, order = [];
+    list.forEach(function (s) {
+      s.title = newsNormTitle(s.title);
+      if (/fundraising/i.test(s.title || '')) s._label = 'Community fundraising';
+      var k = newsClusterKey(s);
+      if (!k) { order.push(s); return; }
+      if (!(k in best)) { best[k] = s; order.push(s); return; }
+      if (newsClusterRank(s) < newsClusterRank(best[k])) {
+        order[order.indexOf(best[k])] = s; best[k] = s;
+      }
+    });
+    return order;
+  }
+  function newsLabelHtml(s) {
+    return s._label ? '<span class="nws-label">' + esc(s._label) + '</span>' : '';
+  }
+
+function newsIsOwnStory(s) { return !!s && s.source === 'Columbia County Live'; }
 function newsCardHtml(s, i) {
   return '<a class="nws-card" href="#news-card" data-news-idx="' + i + '">'
     + '<img class="nws-img" src="' + esc(s.img || '') + '" alt="" loading="lazy" decoding="async">'
     + '<span class="nws-body"><span class="nws-when">' + esc(newsWhen(s)) + '</span>'
-    + '<span class="nws-title">' + esc(s.title || '') + '</span>'
+    + newsLabelHtml(s) + '<span class="nws-title">' + esc(s.title || '') + '</span>'
     + (s.summary ? '<span class="nws-sum">' + esc(s.summary) + '</span>' : '')
     + (s.source ? '<span class="nws-loc">' + esc(s.source) + '</span>' : '')
     + '</span></a>';
@@ -11584,12 +11651,18 @@ function rankNewsStories(stories) {
   arr.forEach(function (s) { delete s._ntier; });
   return arr;
 }
+
+function newsOwnFirst(list) {
+  var own = list.filter(newsIsOwnStory);
+  if (!own.length) return list;
+  return own.concat(list.filter(function (s) { return !newsIsOwnStory(s); }));
+}
 function buildNewsScroller() {
   var sec = document.getElementById('news-scroll');
   var track = document.getElementById('news-scroll-track');
   if (!sec || !track) return;
   getSnapshot('news.json').then(function (data) {
-    var stories = rankNewsStories((data && data.stories) || []);
+    var stories = newsOwnFirst(newsDedupeClusters(rankNewsStories((data && data.stories) || [])));
     newsStoriesCache = stories;
     renderNewsList();
     if (!stories.length) { sec.hidden = true; return; }
