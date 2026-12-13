@@ -1,6 +1,59 @@
 {
- "fetched_at": "2026-12-13T15:12:16Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-13T15:17:16Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58727,
+   "lon": -122.77011,
+   "sog_kn": 0,
+   "cog": 243.1,
+   "heading": 141,
+   "nav_status": 0,
+   "updated": "2026-12-13 15:17:36.594786793 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09392,
+   "lon": -122.92417,
+   "sog_kn": 0,
+   "cog": 290.7,
+   "heading": 209,
+   "nav_status": 0,
+   "updated": "2026-12-13 15:17:47.088683512 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61362,
+   "lon": -122.626,
+   "type_code": 35,
+   "updated": "2026-12-13 15:17:50.58537826 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09422,
+   "lon": -122.92408,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 30,
+   "nav_status": 3,
+   "updated": "2026-12-13 15:17:52.122224158 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35745,
+   "sog_kn": 0,
+   "cog": 285.8,
+   "heading": 132,
+   "nav_status": 15,
+   "updated": "2026-12-13 15:17:55.686691279 +0000 UTC"
+  }
+ ]
 }
