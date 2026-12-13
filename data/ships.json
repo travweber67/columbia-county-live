@@ -1,51 +1,64 @@
 {
- "fetched_at": "2026-12-13T19:12:33Z",
+ "fetched_at": "2026-12-13T19:17:34Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.62511,
-   "lon": -122.79036,
-   "sog_kn": 7.9,
-   "cog": 185.5,
-   "heading": 511,
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70646,
+   "lon": -122.76642,
+   "sog_kn": 0,
+   "cog": 209.2,
+   "heading": 190,
+   "nav_status": 1,
+   "updated": "2026-12-13 19:17:50.91732904 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61363,
+   "lon": -122.626,
+   "type_code": 35,
+   "updated": "2026-12-13 19:17:55.730084575 +0000 UTC"
+  },
+  {
+   "mmsi": 368278830,
+   "name": "MONTLAKE",
+   "lat": 45.60663,
+   "lon": -122.78426,
+   "sog_kn": 3,
+   "cog": 157.7,
+   "heading": 158,
    "nav_status": 0,
-   "updated": "2026-12-13 19:12:47.418041522 +0000 UTC"
+   "updated": "2026-12-13 19:17:56.891397651 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38689,
-   "sog_kn": 0,
-   "cog": 46.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-13 19:13:13.011203527 +0000 UTC",
+   "lat": 46.20113,
+   "lon": -123.38691,
    "type_code": 52,
-   "destination": "SEATTLE WA"
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 19:18:08.448953131 +0000 UTC"
   },
   {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.1554,
-   "lon": -123.065,
-   "sog_kn": 2.3,
-   "cog": 296.8,
-   "heading": 304,
-   "nav_status": 0,
-   "updated": "2026-12-13 19:13:08.756053293 +0000 UTC"
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.61449,
+   "lon": -122.7873,
+   "type_code": 52,
+   "destination": "US^0UU4>02MR",
+   "updated": "2026-12-13 19:18:04.673776589 +0000 UTC"
   },
   {
-   "mmsi": 367047080,
-   "name": "THE CHIEF",
-   "lat": 45.6471,
-   "lon": -122.73965,
-   "type_code": 52,
-   "destination": "VANCOUVER",
-   "updated": "2026-12-13 19:13:13.614617374 +0000 UTC"
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19968,
+   "lon": -123.38517,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-13 19:18:13.561543276 +0000 UTC"
   }
  ]
 }
