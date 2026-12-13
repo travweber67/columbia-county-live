@@ -1,74 +1,89 @@
 {
- "fetched_at": "2026-12-13T20:52:40Z",
+ "fetched_at": "2026-12-13T20:57:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.73889,
+   "lon": -122.76024,
+   "sog_kn": 12.1,
+   "cog": 357.5,
+   "heading": 0,
+   "nav_status": 0,
+   "updated": "2026-12-13 20:57:48.00035006 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.2011,
-   "lon": -123.38692,
+   "lat": 46.20114,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-13 20:58:06.715876622 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.58755,
+   "lon": -122.77071,
+   "type_code": 52,
+   "destination": "CSR OPS",
+   "updated": "2026-12-13 20:58:00.004959711 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64353,
+   "lon": -122.75239,
    "sog_kn": 0,
-   "cog": 46.1,
+   "cog": 334.5,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-13 20:53:12.130932566 +0000 UTC",
-   "type_code": 52,
-   "destination": "SEATTLE WA"
+   "updated": "2026-12-13 20:58:01.588039455 +0000 UTC"
   },
   {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.58413,
-   "lon": -122.76613,
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08919,
+   "lon": -122.92858,
    "sog_kn": 0,
-   "cog": 82.3,
-   "heading": 145,
-   "nav_status": 5,
-   "updated": "2026-12-13 20:52:51.348497889 +0000 UTC"
+   "cog": 299.1,
+   "heading": 284,
+   "nav_status": 0,
+   "updated": "2026-12-13 20:58:01.798024611 +0000 UTC"
   },
   {
-   "mmsi": 367047170,
-   "name": "MAVERICK",
-   "lat": 46.18018,
-   "lon": -123.19621,
-   "sog_kn": 4.9,
-   "cog": 60.5,
-   "heading": 58,
-   "nav_status": 12,
-   "updated": "2026-12-13 20:52:56.072473926 +0000 UTC"
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10017,
+   "lon": -122.94134,
+   "sog_kn": 0.2,
+   "cog": 150.3,
+   "heading": 118,
+   "nav_status": 0,
+   "updated": "2026-12-13 20:58:02.025415136 +0000 UTC"
   },
   {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.09998,
-   "lon": -122.94103,
-   "sog_kn": 0.1,
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.04477,
+   "lon": -122.88261,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-13 20:58:06.055328917 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.6433,
+   "lon": -122.75282,
+   "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-13 20:52:57.103083638 +0000 UTC"
-  },
-  {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00869,
-   "lon": -122.84905,
-   "sog_kn": 0.1,
-   "cog": 169.8,
-   "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-13 20:53:12.467141321 +0000 UTC"
-  },
-  {
-   "mmsi": 338931000,
-   "lat": 45.64542,
-   "lon": -122.73504,
-   "sog_kn": 0,
-   "cog": 286.1,
-   "heading": 112,
-   "nav_status": 5,
-   "updated": "2026-12-13 20:53:14.415995795 +0000 UTC"
+   "updated": "2026-12-13 20:58:11.960972826 +0000 UTC"
   }
  ]
 }
