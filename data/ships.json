@@ -1,49 +1,67 @@
 {
- "fetched_at": "2026-12-13T08:06:43Z",
+ "fetched_at": "2026-12-13T08:11:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 45.58727,
-   "lon": -122.77008,
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65025,
+   "lon": -122.74786,
    "sog_kn": 0,
-   "cog": 213.9,
-   "heading": 141,
-   "nav_status": 0,
-   "updated": "2026-12-13 08:06:56.107601274 +0000 UTC"
+   "cog": 178.3,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-13 08:11:57.926299033 +0000 UTC"
+  },
+  {
+   "mmsi": 636023793,
+   "name": "W-LUNA",
+   "lat": 46.02718,
+   "lon": -122.86945,
+   "type_code": 70,
+   "destination": "US KAM",
+   "updated": "2026-12-13 08:11:58.192958628 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20116,
+   "lat": 46.20111,
    "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-13 08:07:11.747550816 +0000 UTC"
+   "updated": "2026-12-13 08:12:07.991712462 +0000 UTC"
   },
   {
    "mmsi": 248530000,
    "name": "GLOVIS NOBLE",
-   "lat": 46.07616,
-   "lon": -122.89547,
-   "sog_kn": 11.3,
-   "cog": 136.9,
-   "heading": 137,
+   "lat": 46.0626,
+   "lon": -122.88497,
+   "sog_kn": 11.2,
+   "cog": 166.3,
+   "heading": 166,
    "nav_status": 0,
-   "updated": "2026-12-13 08:07:06.510565977 +0000 UTC"
+   "updated": "2026-12-13 08:12:06.544958659 +0000 UTC"
   },
   {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09436,
-   "lon": -122.9238,
-   "sog_kn": 0.2,
-   "cog": 128.6,
-   "heading": 40,
-   "nav_status": 3,
-   "updated": "2026-12-13 08:07:21.101367413 +0000 UTC"
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19959,
+   "lon": -123.38518,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-13 08:12:14.146946348 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64164,
+   "lon": -122.73495,
+   "sog_kn": 12.4,
+   "cog": 289.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-13 08:12:17.551842702 +0000 UTC"
   }
  ]
 }
