@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-12-14T11:02:00Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-14T11:08:45Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.7065,
+   "lon": -122.7664,
+   "sog_kn": 0,
+   "cog": 196.8,
+   "heading": 193,
+   "nav_status": 1,
+   "updated": "2026-12-14 11:08:59.097384238 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-14 11:09:07.148826101 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.65488,
+   "lon": -122.7547,
+   "sog_kn": 0,
+   "cog": 183.3,
+   "heading": 151,
+   "nav_status": 0,
+   "updated": "2026-12-14 11:09:11.553497564 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19999,
+   "lon": -123.38543,
+   "sog_kn": 0,
+   "cog": 20.1,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-14 11:09:14.470148002 +0000 UTC"
+  },
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 45.63912,
+   "lon": -122.77784,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-14 11:09:21.120066808 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 213.6,
+   "heading": 230,
+   "nav_status": 5
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 45.98398,
+   "lon": -122.83506,
+   "type_code": 70,
+   "destination": "PA BLB",
+   "updated": "2026-12-14 11:09:18.553151855 +0000 UTC"
+  }
+ ]
 }
