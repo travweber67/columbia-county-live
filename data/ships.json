@@ -1,67 +1,101 @@
 {
- "fetched_at": "2026-12-14T07:18:27Z",
+ "fetched_at": "2026-12-14T07:23:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367425950,
-   "name": "SEA HAWK",
-   "lat": 45.65037,
-   "lon": -122.74765,
+   "mmsi": 368278830,
+   "name": "MONTLAKE",
+   "lat": 45.5931,
+   "lon": -122.77649,
+   "type_code": 31,
+   "destination": "US PDX",
+   "updated": "2026-12-14 07:23:38.958286144 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09422,
+   "lon": -122.92409,
    "sog_kn": 0,
-   "cog": 313.8,
-   "heading": 511,
+   "cog": 360,
+   "heading": 30,
    "nav_status": 3,
-   "updated": "2026-12-14 07:18:47.378601126 +0000 UTC"
+   "updated": "2026-12-14 07:23:41.192616953 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.1008,
+   "lon": -122.94274,
+   "sog_kn": 0,
+   "cog": 129.4,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-14 07:23:41.287492232 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09409,
+   "lon": -122.92435,
+   "type_code": 69,
+   "updated": "2026-12-14 07:23:57.141408234 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 352.1,
+   "heading": 511,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.65235,
+   "lon": -122.75193,
+   "sog_kn": 0,
+   "cog": 240.7,
+   "heading": 133,
+   "nav_status": 12,
+   "updated": "2026-12-14 07:23:55.429012741 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.63408,
+   "lon": -122.70175,
+   "sog_kn": 0,
+   "cog": 7.7,
+   "heading": 127,
+   "nav_status": 0,
+   "updated": "2026-12-14 07:24:01.770581521 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.59946,
+   "lon": -122.77736,
+   "sog_kn": 9.7,
+   "cog": 333.2,
+   "heading": 327,
+   "nav_status": 0,
+   "updated": "2026-12-14 07:24:01.836548805 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38693,
+   "lat": 46.20116,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-14 07:19:05.725776512 +0000 UTC"
+   "updated": "2026-12-14 07:24:07.446915724 +0000 UTC"
   },
   {
-   "mmsi": 538008520,
-   "name": "KASSIOPI.GR",
-   "lat": 46.10633,
-   "lon": -122.95659,
-   "sog_kn": 0.1,
-   "cog": 356.1,
-   "heading": 122,
-   "nav_status": 5,
-   "updated": "2026-12-14 07:19:03.663093348 +0000 UTC"
-  },
-  {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.95626,
-   "lon": -122.81059,
-   "type_code": 52,
-   "destination": "PDX/VANC.OPS.",
-   "updated": "2026-12-14 07:19:04.104234605 +0000 UTC"
-  },
-  {
-   "mmsi": 636023793,
-   "name": "W-LUNA",
-   "lat": 46.02719,
-   "lon": -122.86942,
-   "sog_kn": 0,
-   "cog": 355.6,
-   "heading": 139,
-   "nav_status": 5,
-   "updated": "2026-12-14 07:19:05.63969399 +0000 UTC"
-  },
-  {
-   "mmsi": 368010320,
-   "name": "RICHARD O",
-   "lat": 45.61187,
-   "lon": -122.78965,
-   "type_code": 31,
-   "destination": "PORTLAND OR ASHGROVE",
-   "updated": "2026-12-14 07:19:05.771974647 +0000 UTC"
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38553,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-14 07:24:08.152108143 +0000 UTC"
   }
  ]
 }
