@@ -1,51 +1,63 @@
 {
- "fetched_at": "2026-12-14T17:59:17Z",
+ "fetched_at": "2026-12-14T18:02:08Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.6615,
-   "lon": -122.76066,
-   "sog_kn": 0,
-   "cog": 350.6,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-14 17:59:30.610346999 +0000 UTC"
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09447,
+   "lon": -122.92419,
+   "sog_kn": 0.3,
+   "cog": 271,
+   "heading": 2,
+   "nav_status": 3,
+   "updated": "2026-12-14 18:03:04.827235667 +0000 UTC"
   },
   {
    "mmsi": 367669550,
    "name": "ALASKA CHALLENGER",
    "lat": 46.17719,
-   "lon": -123.35744,
-   "sog_kn": 0,
-   "cog": 30.2,
-   "heading": 132,
-   "nav_status": 15,
-   "updated": "2026-12-14 17:59:46.191963184 +0000 UTC"
+   "lon": -123.35745,
+   "type_code": 30,
+   "updated": "2026-12-14 18:03:08.878947574 +0000 UTC"
   },
   {
-   "mmsi": 367363590,
-   "name": "CLARKSTON",
-   "lat": 46.16035,
-   "lon": -123.40621,
-   "sog_kn": 0.3,
-   "cog": 32.7,
-   "heading": 138,
-   "nav_status": 12,
-   "updated": "2026-12-14 17:59:57.366009184 +0000 UTC"
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38688,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-14 18:03:19.094626645 +0000 UTC"
   },
   {
-   "mmsi": 367727410,
-   "name": "AMY B",
-   "lat": 45.82553,
-   "lon": -122.79327,
-   "sog_kn": 5.3,
-   "cog": 191.1,
-   "heading": 182,
-   "nav_status": 12,
-   "updated": "2026-12-14 17:59:59.487047543 +0000 UTC"
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.79336,
+   "lon": -122.84303,
+   "type_code": 52,
+   "destination": "XX XXX>US^0ZBC",
+   "updated": "2026-12-14 18:03:24.944724701 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64569,
+   "lon": -122.73489,
+   "type_code": 79,
+   "updated": "2026-12-14 18:03:27.373826689 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.1509,
+   "lon": -123.37928,
+   "sog_kn": 7.9,
+   "cog": 219,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 18:03:28.78039561 +0000 UTC"
   }
  ]
 }
