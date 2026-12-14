@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-12-14T20:44:29Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-14T20:49:30Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09358,
+   "lon": -122.92654,
+   "sog_kn": 0.3,
+   "cog": 207.1,
+   "heading": 115,
+   "nav_status": 0,
+   "updated": "2026-12-14 20:49:57.576266943 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.09745,
+   "lon": -122.93676,
+   "sog_kn": 0,
+   "cog": 200.4,
+   "heading": 287,
+   "nav_status": 0,
+   "updated": "2026-12-14 20:50:03.49708016 +0000 UTC"
+  },
+  {
+   "mmsi": 248530000,
+   "name": "GLOVIS NOBLE",
+   "lat": 45.64617,
+   "lon": -122.75576,
+   "sog_kn": 0,
+   "cog": 93.7,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-14 20:50:04.686743278 +0000 UTC"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.79304,
+   "lon": -122.84331,
+   "type_code": 52,
+   "destination": "VANCOUVER",
+   "updated": "2026-12-14 20:50:08.28820858 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61362,
+   "lon": -122.626,
+   "sog_kn": 0,
+   "cog": 167.9,
+   "heading": 310,
+   "nav_status": 5,
+   "updated": "2026-12-14 20:50:14.019199795 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15341,
+   "lon": -123.37715,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 20:50:17.419488388 +0000 UTC"
+  }
+ ]
 }
