@@ -1,25 +1,38 @@
 {
- "fetched_at": "2026-12-14T10:18:41Z",
+ "fetched_at": "2026-12-14T10:23:41Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368010320,
-   "name": "RICHARD O",
-   "lat": 45.61186,
-   "lon": -122.78971,
-   "type_code": 31,
-   "destination": "PORTLAND OR ASHGROVE",
-   "updated": "2026-12-14 10:19:05.853037782 +0000 UTC"
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.64942,
+   "lon": -122.74771,
+   "sog_kn": 5.2,
+   "cog": 115.7,
+   "heading": 114,
+   "nav_status": 12,
+   "updated": "2026-12-14 10:23:55.474462331 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.0897,
+   "lon": -122.929,
+   "sog_kn": 0,
+   "cog": 300.7,
+   "heading": 101,
+   "nav_status": 0,
+   "updated": "2026-12-14 10:24:02.284200696 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.2011,
-   "lon": -123.3869,
+   "lat": 46.20111,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-14 10:19:14.146502586 +0000 UTC"
+   "updated": "2026-12-14 10:24:05.392710859 +0000 UTC"
   }
  ]
 }
