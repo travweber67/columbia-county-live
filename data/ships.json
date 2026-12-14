@@ -1,63 +1,80 @@
 {
- "fetched_at": "2026-12-14T09:31:59Z",
+ "fetched_at": "2026-12-14T09:38:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 45.65488,
-   "lon": -122.75469,
-   "type_code": 31,
-   "destination": "PORTLAND",
-   "updated": "2026-12-14 09:32:59.175383448 +0000 UTC"
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.1789,
+   "lon": -123.10786,
+   "sog_kn": 10.4,
+   "cog": 127.1,
+   "heading": 128,
+   "nav_status": 0,
+   "updated": "2026-12-14 09:38:54.588120827 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58731,
+   "lon": -122.77044,
+   "sog_kn": 0,
+   "cog": 181.8,
+   "heading": 139,
+   "nav_status": 5,
+   "updated": "2026-12-14 09:39:02.77934865 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38687,
+   "lat": 46.20113,
+   "lon": -123.38692,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-14 09:33:08.818991604 +0000 UTC"
+   "updated": "2026-12-14 09:39:06.809936117 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.03586,
+   "lon": -122.87926,
+   "sog_kn": 7.1,
+   "cog": 172.7,
+   "heading": 173,
+   "nav_status": 0,
+   "updated": "2026-12-14 09:39:05.373730751 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.6076,
+   "lon": -122.67762,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 09:39:07.559853066 +0000 UTC"
   },
   {
    "mmsi": 352006043,
    "name": "UNITY ISLAND",
    "lat": 46.04387,
-   "lon": -122.87679,
+   "lon": -122.8768,
    "type_code": 70,
    "destination": "USKAM",
-   "updated": "2026-12-14 09:33:09.048567308 +0000 UTC"
+   "updated": "2026-12-14 09:39:08.758699186 +0000 UTC"
   },
   {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09408,
-   "lon": -122.92448,
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09425,
+   "lon": -122.9241,
    "sog_kn": 0,
-   "cog": 29.8,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-14 09:33:10.012428909 +0000 UTC"
-  },
-  {
-   "mmsi": 352978234,
-   "name": "TAC IMOLA",
-   "lat": 46.10229,
-   "lon": -122.94687,
-   "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-12-14 09:33:20.566448614 +0000 UTC"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.08973,
-   "lon": -122.92896,
-   "type_code": 31,
-   "destination": "PORTLAND,OR",
-   "updated": "2026-12-14 09:33:21.967411274 +0000 UTC"
+   "cog": 360,
+   "heading": 30,
+   "nav_status": 3,
+   "updated": "2026-12-14 09:39:12.521149526 +0000 UTC"
   }
  ]
 }
