@@ -1,42 +1,62 @@
 {
- "fetched_at": "2026-12-14T22:02:11Z",
+ "fetched_at": "2026-12-14T22:04:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38686,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-14 22:03:36.62293017 +0000 UTC",
+   "mmsi": 352978234,
+   "name": "TAC IMOLA",
+   "lat": 45.63352,
+   "lon": -122.70103,
    "sog_kn": 0,
-   "cog": 246.9,
-   "heading": 511,
-   "nav_status": 0
+   "cog": 212.4,
+   "heading": 127,
+   "nav_status": 0,
+   "updated": "2026-12-14 22:04:49.687797392 +0000 UTC"
   },
   {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09264,
-   "lon": -122.92303,
-   "sog_kn": 1.5,
-   "cog": 21,
-   "heading": 42,
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.08534,
+   "lon": -122.91307,
+   "sog_kn": 1.9,
+   "cog": 310.1,
+   "heading": 143,
    "nav_status": 0,
-   "updated": "2026-12-14 22:03:24.214172948 +0000 UTC"
+   "updated": "2026-12-14 22:04:56.284084853 +0000 UTC"
   },
   {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.09747,
-   "lon": -122.93693,
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.09303,
+   "lon": -122.92422,
+   "sog_kn": 0.6,
+   "cog": 237.6,
+   "heading": 95,
+   "nav_status": 5,
+   "updated": "2026-12-14 22:05:00.543303273 +0000 UTC"
+  },
+  {
+   "mmsi": 248530000,
+   "name": "GLOVIS NOBLE",
+   "lat": 45.64618,
+   "lon": -122.75576,
    "sog_kn": 0,
-   "cog": 281.2,
-   "heading": 289,
-   "nav_status": 0,
-   "updated": "2026-12-14 22:03:33.088976835 +0000 UTC"
+   "cog": 136.4,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-14 22:05:07.825570475 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64538,
+   "lon": -122.73504,
+   "sog_kn": 0,
+   "cog": 286.1,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-14 22:05:13.953899772 +0000 UTC"
   }
  ]
 }
