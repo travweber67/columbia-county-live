@@ -1,6 +1,102 @@
 {
- "fetched_at": "2026-12-14T01:28:00Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-14T01:31:53Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.60076,
+   "lon": -122.77445,
+   "sog_kn": 0,
+   "cog": 98.2,
+   "heading": 359,
+   "nav_status": 0,
+   "updated": "2026-12-14 01:33:31.59156774 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10004,
+   "lon": -122.9411,
+   "sog_kn": 0,
+   "cog": 190.5,
+   "heading": 117,
+   "nav_status": 0,
+   "updated": "2026-12-14 01:33:31.767355151 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.6111,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 121.6,
+   "heading": 121,
+   "nav_status": 15,
+   "updated": "2026-12-14 01:33:32.524608609 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64331,
+   "lon": -122.75282,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 01:33:33.039768723 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.64393,
+   "lon": -122.74653,
+   "sog_kn": 0,
+   "cog": 227.5,
+   "heading": 111,
+   "nav_status": 12,
+   "updated": "2026-12-14 01:33:34.543984753 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.60093,
+   "lon": -122.77629,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-14 01:33:34.941072841 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-14 01:33:34.981710188 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61363,
+   "lon": -122.626,
+   "sog_kn": 0.1,
+   "cog": 151.5,
+   "heading": 310,
+   "nav_status": 5,
+   "updated": "2026-12-14 01:33:35.773243662 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20001,
+   "lon": -123.3855,
+   "sog_kn": 0,
+   "cog": 352.5,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-14 01:33:40.202311092 +0000 UTC"
+  }
+ ]
 }
