@@ -1,38 +1,46 @@
 {
- "fetched_at": "2026-12-14T20:34:29Z",
+ "fetched_at": "2026-12-14T20:39:29Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 352006043,
+   "name": "UNITY ISLAND",
+   "lat": 46.04384,
+   "lon": -122.87678,
+   "sog_kn": 0,
+   "cog": 326.7,
+   "heading": 178,
+   "nav_status": 5,
+   "updated": "2026-12-14 20:39:48.966273683 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15339,
+   "lon": -123.37716,
+   "type_code": 99,
+   "updated": "2026-12-14 20:39:53.354988413 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09347,
+   "lon": -122.92581,
+   "sog_kn": 0.4,
+   "cog": 116.6,
+   "heading": 297,
+   "nav_status": 0,
+   "updated": "2026-12-14 20:39:58.896765508 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20123,
+   "lat": 46.20117,
    "lon": -123.38689,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-14 20:35:10.894795099 +0000 UTC"
-  },
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.09725,
-   "lon": -122.93709,
-   "sog_kn": 0.4,
-   "cog": 12.1,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-14 20:34:57.429919619 +0000 UTC"
-  },
-  {
-   "mmsi": 248530000,
-   "name": "GLOVIS NOBLE",
-   "lat": 45.64617,
-   "lon": -122.75577,
-   "sog_kn": 0,
-   "cog": 27,
-   "heading": 136,
-   "nav_status": 5,
-   "updated": "2026-12-14 20:35:01.411023659 +0000 UTC"
+   "updated": "2026-12-14 20:40:09.331725068 +0000 UTC"
   }
  ]
 }
