@@ -1,76 +1,120 @@
 {
- "fetched_at": "2026-12-14T01:48:02Z",
+ "fetched_at": "2026-12-14T01:53:02Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38691,
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61224,
+   "lon": -122.64631,
+   "sog_kn": 0,
+   "cog": 300.3,
+   "heading": 295,
+   "nav_status": 5,
+   "updated": "2026-12-14 01:53:18.880575614 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09422,
+   "lon": -122.92408,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 30,
+   "nav_status": 3,
+   "updated": "2026-12-14 01:53:23.18129928 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00885,
+   "lon": -122.84882,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 01:53:27.363926144 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64729,
+   "lon": -122.73986,
    "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-14 01:48:10.644970738 +0000 UTC"
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-12-14 01:53:32.146896491 +0000 UTC"
+  },
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60837,
+   "lon": -122.68619,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 1,
+   "updated": "2026-12-14 01:53:34.016679176 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.58518,
+   "lon": -122.76653,
+   "sog_kn": 0,
+   "cog": 220.2,
+   "heading": 319,
+   "nav_status": 0,
+   "updated": "2026-12-14 01:53:34.780768555 +0000 UTC"
   },
   {
    "mmsi": 368202070,
    "name": "TERILYN",
-   "lat": 46.10005,
-   "lon": -122.94112,
+   "lat": 46.10004,
+   "lon": -122.9411,
    "type_code": 52,
    "destination": "US^02SX>02A3",
-   "updated": "2026-12-14 01:48:05.743042975 +0000 UTC"
+   "updated": "2026-12-14 01:53:37.011250964 +0000 UTC"
   },
   {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09424,
-   "lon": -122.92425,
-   "type_code": 52,
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-14 01:48:09.325088738 +0000 UTC"
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.84975,
+   "lon": -122.7858,
+   "type_code": 90,
+   "destination": "VANCOUVER,WA,USA",
+   "updated": "2026-12-14 01:53:37.518412575 +0000 UTC"
   },
   {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.64394,
-   "lon": -122.74653,
-   "sog_kn": 0,
-   "cog": 185.5,
-   "heading": 111,
+   "mmsi": 367719170,
+   "name": "RYAN POINT",
+   "lat": 45.64862,
+   "lon": -122.74435,
+   "sog_kn": 0.3,
+   "cog": 265.2,
+   "heading": 116,
    "nav_status": 12,
-   "updated": "2026-12-14 01:48:13.342117736 +0000 UTC"
+   "updated": "2026-12-14 01:53:39.14047854 +0000 UTC"
   },
   {
-   "mmsi": 367047080,
-   "name": "THE CHIEF",
-   "lat": 45.65235,
-   "lon": -122.75193,
-   "type_code": 57,
-   "destination": "VANCOUVER",
-   "updated": "2026-12-14 01:48:14.958633829 +0000 UTC"
-  },
-  {
-   "mmsi": 368442390,
-   "name": "COWLITZ",
-   "lat": 46.09396,
-   "lon": -122.92451,
-   "sog_kn": 0,
-   "cog": 209.3,
-   "heading": 209,
-   "nav_status": 5,
-   "updated": "2026-12-14 01:48:19.992249036 +0000 UTC"
-  },
-  {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.19997,
-   "lon": -123.38545,
-   "sog_kn": 0,
-   "cog": 208.7,
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 46.00919,
+   "lon": -122.84868,
+   "sog_kn": 0.1,
+   "cog": 191.2,
    "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-14 01:48:33.286431804 +0000 UTC"
+   "nav_status": 15,
+   "updated": "2026-12-14 01:53:45.457018529 +0000 UTC"
+  },
+  {
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 45.64296,
+   "lon": -122.77175,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-14 01:53:46.549931749 +0000 UTC"
   }
  ]
 }
