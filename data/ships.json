@@ -1,6 +1,90 @@
 {
- "fetched_at": "2026-12-14T18:34:19Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-14T18:39:20Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.78302,
+   "lon": -122.77636,
+   "sog_kn": 5.6,
+   "cog": 148.1,
+   "heading": 151,
+   "nav_status": 12,
+   "updated": "2026-12-14 18:39:36.982243886 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.18483,
+   "lon": -123.12144,
+   "sog_kn": 4.7,
+   "cog": 124.8,
+   "heading": 126,
+   "nav_status": 5,
+   "updated": "2026-12-14 18:39:39.454918147 +0000 UTC"
+  },
+  {
+   "mmsi": 372213000,
+   "name": "GEMINI OCEAN",
+   "lat": 46.16671,
+   "lon": -123.08578,
+   "sog_kn": 13,
+   "cog": 129.3,
+   "heading": 131,
+   "nav_status": 0,
+   "updated": "2026-12-14 18:39:41.335640665 +0000 UTC"
+  },
+  {
+   "mmsi": 352006043,
+   "name": "UNITY ISLAND",
+   "lat": 46.04387,
+   "lon": -122.87678,
+   "sog_kn": 0,
+   "cog": 326.7,
+   "heading": 178,
+   "nav_status": 5,
+   "updated": "2026-12-14 18:39:47.906589247 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.02825,
+   "lon": -122.86859,
+   "sog_kn": 0,
+   "cog": 296.3,
+   "heading": 163,
+   "nav_status": 0,
+   "updated": "2026-12-14 18:39:51.307244091 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-14 18:39:52.67066123 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.1534,
+   "lon": -123.37719,
+   "type_code": 99,
+   "updated": "2026-12-14 18:39:53.515923458 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09459,
+   "lon": -122.92637,
+   "sog_kn": 0.4,
+   "cog": 139.8,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-14 18:39:55.142019327 +0000 UTC"
+  }
+ ]
 }
