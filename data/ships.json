@@ -1,6 +1,111 @@
 {
- "fetched_at": "2026-12-14T15:34:05Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-14T15:39:06Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.79317,
+   "lon": -122.84327,
+   "sog_kn": 0,
+   "cog": 212.7,
+   "heading": 201,
+   "nav_status": 12,
+   "updated": "2026-12-14 15:39:24.914254683 +0000 UTC"
+  },
+  {
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.79334,
+   "lon": -122.84303,
+   "sog_kn": 0,
+   "cog": 319,
+   "heading": 22,
+   "nav_status": 0,
+   "updated": "2026-12-14 15:39:26.982670948 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.6327,
+   "lon": -122.70004,
+   "sog_kn": 0,
+   "cog": 279.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 15:39:30.02111557 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-14 15:39:33.356049368 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.64719,
+   "lon": -122.73952,
+   "sog_kn": 0,
+   "cog": 134.8,
+   "heading": 287,
+   "nav_status": 5,
+   "updated": "2026-12-14 15:39:33.942875115 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58729,
+   "lon": -122.7701,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-14 15:39:34.051644257 +0000 UTC"
+  },
+  {
+   "mmsi": 366934290,
+   "name": "SANDRA FOSS",
+   "lat": 46.20571,
+   "lon": -123.42707,
+   "sog_kn": 7,
+   "cog": 190,
+   "heading": 188,
+   "nav_status": 0,
+   "updated": "2026-12-14 15:39:44.736348274 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70622,
+   "lon": -122.76694,
+   "type_code": 57,
+   "destination": "US PDX",
+   "updated": "2026-12-14 15:39:48.36167435 +0000 UTC"
+  },
+  {
+   "mmsi": 352978234,
+   "name": "TAC IMOLA",
+   "lat": 45.63354,
+   "lon": -122.70104,
+   "sog_kn": 0,
+   "cog": 146.6,
+   "heading": 126,
+   "nav_status": 0,
+   "updated": "2026-12-14 15:39:49.699087698 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19952,
+   "lon": -123.38503,
+   "sog_kn": 0,
+   "cog": 344,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-14 15:39:52.636199716 +0000 UTC"
+  }
+ ]
 }
