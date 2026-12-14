@@ -1,104 +1,54 @@
 {
- "fetched_at": "2026-12-14T05:01:56Z",
+ "fetched_at": "2026-12-14T05:08:18Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367513190,
-   "name": "PORTLAND",
-   "lat": 45.81874,
-   "lon": -122.79426,
-   "sog_kn": 9.7,
-   "cog": 179.9,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-14 05:02:42.972749591 +0000 UTC"
+   "mmsi": 563150400,
+   "name": "MH ADAGIO",
+   "lat": 45.86272,
+   "lon": -122.7838,
+   "type_code": 70,
+   "destination": "MXZLO",
+   "updated": "2026-12-14 05:08:39.454892819 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.2,
+   "lon": -123.3854,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-12-14 05:08:46.024843729 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58732,
+   "lon": -122.77046,
+   "sog_kn": 0,
+   "cog": 219.5,
+   "heading": 139,
+   "nav_status": 5,
+   "updated": "2026-12-14 05:08:56.774820344 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58418,
+   "lon": -122.76613,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-14 05:09:03.453122486 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38694,
-   "sog_kn": 0,
-   "cog": 46.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-14 05:02:47.111938833 +0000 UTC",
+   "lat": 46.20112,
+   "lon": -123.38692,
    "type_code": 52,
-   "destination": "SEATTLE WA"
-  },
-  {
-   "mmsi": 367727410,
-   "name": "AMY B",
-   "lat": 45.79319,
-   "lon": -122.84306,
-   "sog_kn": 0,
-   "cog": 291.8,
-   "heading": 27,
-   "nav_status": 12,
-   "updated": "2026-12-14 05:02:43.731950219 +0000 UTC"
-  },
-  {
-   "mmsi": 368442390,
-   "name": "COWLITZ",
-   "lat": 46.09395,
-   "lon": -122.92452,
-   "type_code": 52,
-   "destination": "PORTLAND",
-   "updated": "2026-12-14 05:02:44.748395591 +0000 UTC"
-  },
-  {
-   "mmsi": 368171270,
-   "name": "DR. RAY",
-   "lat": 45.58132,
-   "lon": -122.76068,
-   "sog_kn": 0,
-   "cog": 24.4,
-   "heading": 121,
-   "nav_status": 5,
-   "updated": "2026-12-14 05:02:44.812017937 +0000 UTC"
-  },
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.10084,
-   "lon": -122.94294,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-14 05:02:46.600136138 +0000 UTC"
-  },
-  {
-   "mmsi": 368070380,
-   "name": "TOKITAE",
-   "lat": 45.60758,
-   "lon": -122.67755,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-14 05:02:47.200641306 +0000 UTC"
-  },
-  {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15706,
-   "lon": -123.40234,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 131,
-   "nav_status": 0,
-   "updated": "2026-12-14 05:02:47.458409344 +0000 UTC"
-  },
-  {
-   "mmsi": 367363590,
-   "name": "CLARKSTON",
-   "lat": 45.62233,
-   "lon": -122.78885,
-   "type_code": 52,
-   "destination": "VANCOUER,WA",
-   "updated": "2026-12-14 05:03:10.1513578 +0000 UTC"
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-14 05:09:06.933628871 +0000 UTC"
   }
  ]
 }
