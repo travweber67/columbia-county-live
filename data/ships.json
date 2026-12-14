@@ -1,47 +1,72 @@
 {
- "fetched_at": "2026-12-14T05:48:20Z",
+ "fetched_at": "2026-12-14T05:53:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20115,
-   "lon": -123.38694,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-14 05:48:57.342024873 +0000 UTC"
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.18142,
+   "lon": -123.18994,
+   "sog_kn": 3.8,
+   "cog": 62,
+   "heading": 65,
+   "nav_status": 5,
+   "updated": "2026-12-14 05:53:31.641629854 +0000 UTC"
   },
   {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.10081,
-   "lon": -122.94293,
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15342,
+   "lon": -123.37712,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 05:53:39.444729527 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 45.68723,
+   "lon": -122.77298,
+   "sog_kn": 9.8,
+   "cog": 183.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 05:53:41.711273057 +0000 UTC"
+  },
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.79318,
+   "lon": -122.84306,
+   "type_code": 57,
+   "destination": "US^0UX0>?? ???",
+   "updated": "2026-12-14 05:53:41.783181531 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.6129,
+   "sog_kn": 0,
+   "cog": 122.6,
+   "heading": 122,
+   "nav_status": 15,
+   "updated": "2026-12-14 05:53:42.752165281 +0000 UTC",
+   "type_code": 0
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00887,
+   "lon": -122.84889,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-14 05:48:37.596381453 +0000 UTC"
-  },
-  {
-   "mmsi": 538010248,
-   "name": "SAFEEN AL AMAL",
-   "lat": 46.12472,
-   "lon": -122.9889,
-   "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-12-14 05:48:40.311578605 +0000 UTC"
-  },
-  {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 45.5808,
-   "lon": -122.76008,
-   "sog_kn": 0,
-   "cog": 351.6,
-   "heading": 120,
-   "nav_status": 5,
-   "updated": "2026-12-14 05:48:45.940712577 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-14 05:53:56.821863242 +0000 UTC"
   }
  ]
 }
