@@ -1,6 +1,93 @@
 {
- "fetched_at": "2026-12-14T18:24:19Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-14T18:29:19Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.58618,
+   "lon": -122.766,
+   "sog_kn": 1.7,
+   "cog": 311.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 18:29:36.224752749 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.65339,
+   "lon": -122.7666,
+   "sog_kn": 6.7,
+   "cog": 199.9,
+   "heading": 199,
+   "nav_status": 0,
+   "updated": "2026-12-14 18:29:42.777305469 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09427,
+   "lon": -122.92498,
+   "sog_kn": 1,
+   "cog": 335.7,
+   "heading": 95,
+   "nav_status": 0,
+   "updated": "2026-12-14 18:29:50.555618484 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.58523,
+   "lon": -122.76484,
+   "sog_kn": 1.2,
+   "cog": 290.6,
+   "heading": 319,
+   "nav_status": 12,
+   "updated": "2026-12-14 18:29:53.453619058 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.1995,
+   "lon": -123.38505,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-14 18:29:53.841592108 +0000 UTC"
+  },
+  {
+   "mmsi": 367604190,
+   "name": "RENE",
+   "lat": 45.60759,
+   "lon": -122.68377,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 18:29:58.757607526 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.65488,
+   "lon": -122.75474,
+   "sog_kn": 0,
+   "cog": 96.9,
+   "heading": 332,
+   "nav_status": 5,
+   "updated": "2026-12-14 18:30:02.125208568 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.02833,
+   "lon": -122.86847,
+   "sog_kn": 0,
+   "cog": 38.3,
+   "heading": 162,
+   "nav_status": 0,
+   "updated": "2026-12-14 18:30:03.425960927 +0000 UTC"
+  }
+ ]
 }
