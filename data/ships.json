@@ -1,6 +1,68 @@
 {
- "fetched_at": "2026-12-14T17:34:15Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-14T17:39:16Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60757,
+   "lon": -122.67762,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 17:39:37.715395971 +0000 UTC"
+  },
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.08212,
+   "lon": -122.90697,
+   "type_code": 52,
+   "destination": "PORTLAND",
+   "updated": "2026-12-14 17:39:39.428216286 +0000 UTC"
+  },
+  {
+   "mmsi": 368278830,
+   "name": "MONTLAKE",
+   "lat": 45.67641,
+   "lon": -122.77071,
+   "sog_kn": 0.2,
+   "cog": 311,
+   "heading": 175,
+   "nav_status": 0,
+   "updated": "2026-12-14 17:39:41.687308162 +0000 UTC"
+  },
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.85594,
+   "lon": -122.78686,
+   "sog_kn": 5.5,
+   "cog": 167.5,
+   "heading": 166,
+   "nav_status": 12,
+   "updated": "2026-12-14 17:39:43.702953965 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37715,
+   "type_code": 99,
+   "updated": "2026-12-14 17:39:51.116298807 +0000 UTC"
+  },
+  {
+   "mmsi": 368136580,
+   "name": "ORIN L GREEN",
+   "lat": 46.0914,
+   "lon": -122.91689,
+   "sog_kn": 4.5,
+   "cog": 90.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 17:39:51.386018124 +0000 UTC"
+  }
+ ]
 }
