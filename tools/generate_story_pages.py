@@ -522,7 +522,7 @@ def render_story(s, stories, cfg, today):
             cfg['wordmark_html'], esc(cfg['county'])))
     parts.append('<div class="wrap"><article class="story">')
     kicker = '<div class="kicker"><span class="src">%s</span>' % esc(s.get('source') or cfg['site_name'])
-    if own:
+    if own and s.get('exclusive') is not False:
         kicker += '<span class="xbadge">%s Exclusive</span>' % esc(cfg['site_name'])
     kicker += '</div>'
     parts.append(kicker)

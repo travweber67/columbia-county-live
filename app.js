@@ -11473,7 +11473,7 @@ function newsWhen(s) {
     return s._label ? '<span class="nws-label">' + esc(s._label) + '</span>' : '';
   }
 
-function newsIsOwnStory(s) { return !!s && s.source === 'Columbia County Live'; }
+function newsIsOwnStory(s) { return !!s && s.source === 'Columbia County Live' && s.exclusive !== false; }
 function newsCardHtml(s, i) {
   return '<a class="nws-card" href="#news-card" data-news-idx="' + i + '">'
     + '<img class="nws-img" src="' + esc(s.img || '') + '" alt="" loading="lazy" decoding="async">'
