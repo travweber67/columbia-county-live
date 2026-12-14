@@ -1,6 +1,113 @@
 {
- "fetched_at": "2026-12-14T00:01:51Z",
- "status": "error",
- "note": "AISStream error: AISStream closed during handshake",
- "ships": []
+ "fetched_at": "2026-12-14T00:07:54Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.65331,
+   "lon": -122.76373,
+   "sog_kn": 7.7,
+   "cog": 54.3,
+   "heading": 68,
+   "nav_status": 0,
+   "updated": "2026-12-14 00:08:03.307649791 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.09053,
+   "lon": -122.93189,
+   "type_code": 52,
+   "destination": "US^01WG>02MR",
+   "updated": "2026-12-14 00:08:02.789693637 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-14 00:08:21.344318944 +0000 UTC"
+  },
+  {
+   "mmsi": 353446000,
+   "name": "BALTIC ACE",
+   "lat": 46.1704,
+   "lon": -123.09164,
+   "sog_kn": 11.5,
+   "cog": 128,
+   "heading": 130,
+   "nav_status": 0,
+   "updated": "2026-12-14 00:08:17.566318529 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12484,
+   "lon": -122.98829,
+   "sog_kn": 0,
+   "cog": 78.5,
+   "heading": 157,
+   "nav_status": 1,
+   "updated": "2026-12-14 00:08:07.57160528 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.6433,
+   "lon": -122.7528,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-14 00:08:12.546058556 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 46.1817,
+   "lon": -123.18924,
+   "sog_kn": 11.6,
+   "cog": 243.5,
+   "heading": 245,
+   "nav_status": 0,
+   "updated": "2026-12-14 00:08:18.486182401 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65034,
+   "lon": -122.74771,
+   "sog_kn": 0,
+   "cog": 235.1,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-14 00:08:27.006396251 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08976,
+   "lon": -122.92895,
+   "sog_kn": 0,
+   "cog": 236.8,
+   "heading": 106,
+   "nav_status": 0,
+   "updated": "2026-12-14 00:08:30.444151717 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09422,
+   "lon": -122.92408,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 30,
+   "nav_status": 3,
+   "updated": "2026-12-14 00:08:30.867435432 +0000 UTC"
+  }
+ ]
 }
