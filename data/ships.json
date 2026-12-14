@@ -1,53 +1,6 @@
 {
- "fetched_at": "2026-12-14T11:58:48Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09424,
-   "lon": -122.92425,
-   "sog_kn": 0.1,
-   "cog": 57.1,
-   "heading": 28,
-   "nav_status": 0,
-   "updated": "2026-12-14 11:59:11.449950978 +0000 UTC",
-   "type_code": 52,
-   "destination": "COLUMBIA RIVER"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.08974,
-   "lon": -122.92897,
-   "sog_kn": 0,
-   "cog": 167.4,
-   "heading": 104,
-   "nav_status": 0,
-   "updated": "2026-12-14 11:59:01.691180015 +0000 UTC"
-  },
-  {
-   "mmsi": 636025233,
-   "name": "VOLARE",
-   "lat": 46.09667,
-   "lon": -122.93698,
-   "sog_kn": 4.8,
-   "cog": 296.1,
-   "heading": 296,
-   "nav_status": 0,
-   "updated": "2026-12-14 11:59:19.782352225 +0000 UTC"
-  },
-  {
-   "mmsi": 367047080,
-   "name": "THE CHIEF",
-   "lat": 45.61675,
-   "lon": -122.67194,
-   "sog_kn": 6.5,
-   "cog": 112.1,
-   "heading": 105,
-   "nav_status": 12,
-   "updated": "2026-12-14 11:59:26.083362621 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-14T12:02:01Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
