@@ -1,6 +1,69 @@
 {
- "fetched_at": "2026-12-14T20:24:28Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-14T20:29:28Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19997,
+   "lon": -123.38551,
+   "sog_kn": 0,
+   "cog": 330.7,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-14 20:29:50.090288253 +0000 UTC"
+  },
+  {
+   "mmsi": 248530000,
+   "name": "GLOVIS NOBLE",
+   "lat": 45.64617,
+   "lon": -122.75578,
+   "type_code": 70,
+   "destination": "USTIW",
+   "updated": "2026-12-14 20:29:56.440741088 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19956,
+   "lon": -123.38512,
+   "sog_kn": 0,
+   "cog": 331.6,
+   "heading": 146,
+   "nav_status": 5,
+   "updated": "2026-12-14 20:30:00.751424931 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-14 20:30:09.990012474 +0000 UTC"
+  },
+  {
+   "mmsi": 352978234,
+   "name": "TAC IMOLA",
+   "lat": 45.6335,
+   "lon": -122.70104,
+   "sog_kn": 0,
+   "cog": 334.6,
+   "heading": 127,
+   "nav_status": 0,
+   "updated": "2026-12-14 20:30:09.037749885 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.09769,
+   "lon": -122.93774,
+   "sog_kn": 0.7,
+   "cog": 117.9,
+   "heading": 119,
+   "nav_status": 0,
+   "updated": "2026-12-14 20:30:12.611483382 +0000 UTC"
+  }
+ ]
 }
