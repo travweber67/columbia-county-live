@@ -1,46 +1,6 @@
 {
- "fetched_at": "2026-12-14T20:39:29Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 352006043,
-   "name": "UNITY ISLAND",
-   "lat": 46.04384,
-   "lon": -122.87678,
-   "sog_kn": 0,
-   "cog": 326.7,
-   "heading": 178,
-   "nav_status": 5,
-   "updated": "2026-12-14 20:39:48.966273683 +0000 UTC"
-  },
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15339,
-   "lon": -123.37716,
-   "type_code": 99,
-   "updated": "2026-12-14 20:39:53.354988413 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09347,
-   "lon": -122.92581,
-   "sog_kn": 0.4,
-   "cog": 116.6,
-   "heading": 297,
-   "nav_status": 0,
-   "updated": "2026-12-14 20:39:58.896765508 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20117,
-   "lon": -123.38689,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-14 20:40:09.331725068 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-14T20:44:29Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
