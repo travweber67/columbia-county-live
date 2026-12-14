@@ -1,8 +1,28 @@
 {
- "fetched_at": "2026-12-14T23:04:41Z",
+ "fetched_at": "2026-12-14T23:09:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40234,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-14 23:09:52.344315051 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.08986,
+   "lon": -122.92901,
+   "sog_kn": 0,
+   "cog": 233.4,
+   "heading": 104,
+   "nav_status": 0,
+   "updated": "2026-12-14 23:09:54.031161104 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
@@ -10,29 +30,38 @@
    "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-14 23:05:06.789607125 +0000 UTC"
+   "updated": "2026-12-14 23:10:08.742149193 +0000 UTC"
   },
   {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.09754,
-   "lon": -122.93726,
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20001,
+   "lon": -123.38539,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 195.7,
    "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-14 23:04:39.304287774 +0000 UTC"
+   "nav_status": 8,
+   "updated": "2026-12-14 23:10:04.353619038 +0000 UTC"
   },
   {
-   "mmsi": 369990212,
-   "name": "CG29212",
-   "lat": 45.60239,
-   "lon": -122.78094,
-   "sog_kn": 32.4,
-   "cog": 329.2,
+   "mmsi": 352006043,
+   "name": "UNITY ISLAND",
+   "lat": 46.04386,
+   "lon": -122.8768,
+   "type_code": 70,
+   "destination": "USKAM",
+   "updated": "2026-12-14 23:10:11.375451031 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19953,
+   "lon": -123.38502,
+   "sog_kn": 0,
+   "cog": 43,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-14 23:05:10.087197109 +0000 UTC"
+   "nav_status": 5,
+   "updated": "2026-12-14 23:10:20.579936235 +0000 UTC"
   }
  ]
 }
