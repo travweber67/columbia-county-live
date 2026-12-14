@@ -1,60 +1,80 @@
 {
- "fetched_at": "2026-12-14T03:18:09Z",
+ "fetched_at": "2026-12-14T03:23:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.65234,
+   "lon": -122.75192,
+   "type_code": 57,
+   "destination": "VANCOUVER",
+   "updated": "2026-12-14 03:23:17.103233789 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 4,
+   "heading": 134,
+   "nav_status": 12
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64537,
+   "lon": -122.73503,
+   "sog_kn": 0,
+   "cog": 286.1,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-14 03:23:14.984409108 +0000 UTC"
+  },
+  {
+   "mmsi": 353446000,
+   "name": "BALTIC ACE",
+   "lat": 45.67432,
+   "lon": -122.77333,
+   "sog_kn": 9.6,
+   "cog": 160.4,
+   "heading": 163,
+   "nav_status": 0,
+   "updated": "2026-12-14 03:23:16.764747447 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38548,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-14 03:23:23.605653473 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38688,
+   "lat": 46.20112,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-14 03:18:49.28454898 +0000 UTC"
+   "updated": "2026-12-14 03:23:32.437828033 +0000 UTC"
   },
   {
-   "mmsi": 367363590,
-   "name": "CLARKSTON",
-   "lat": 45.64784,
-   "lon": -122.74474,
-   "sog_kn": 4.2,
-   "cog": 173.8,
-   "heading": 165,
-   "nav_status": 0,
-   "updated": "2026-12-14 03:18:33.70876243 +0000 UTC"
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.69574,
+   "lon": -122.77397,
+   "sog_kn": 6.1,
+   "cog": 192.4,
+   "heading": 187,
+   "nav_status": 12,
+   "updated": "2026-12-14 03:23:45.520431758 +0000 UTC"
   },
   {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09392,
-   "lon": -122.92416,
-   "sog_kn": 0,
-   "cog": 331.9,
-   "heading": 209,
-   "nav_status": 0,
-   "updated": "2026-12-14 03:18:47.194409738 +0000 UTC"
-  },
-  {
-   "mmsi": 368010320,
-   "name": "RICHARD O",
-   "lat": 45.61188,
-   "lon": -122.78972,
-   "sog_kn": 0,
-   "cog": 172,
-   "heading": 195,
-   "nav_status": 11,
-   "updated": "2026-12-14 03:18:47.293150915 +0000 UTC"
-  },
-  {
-   "mmsi": 352006043,
-   "name": "UNITY ISLAND",
-   "lat": 46.04385,
-   "lon": -122.87679,
-   "sog_kn": 0,
-   "cog": 179.4,
-   "heading": 178,
-   "nav_status": 5,
-   "updated": "2026-12-14 03:18:47.700403366 +0000 UTC"
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 45.64293,
+   "lon": -122.77178,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-14 03:23:46.378924225 +0000 UTC"
   }
  ]
 }
