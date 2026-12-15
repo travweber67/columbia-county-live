@@ -1,6 +1,77 @@
 {
- "fetched_at": "2026-12-15T16:16:04Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T16:21:04Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 45.63915,
+   "lon": -122.77782,
+   "sog_kn": 0.1,
+   "cog": 45,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-12-15 16:21:21.927132796 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08978,
+   "lon": -122.92898,
+   "type_code": 31,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-15 16:21:23.510741719 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60758,
+   "lon": -122.67769,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-15 16:21:26.241859098 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.09925,
+   "lon": -122.93947,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-15 16:21:35.348136843 +0000 UTC"
+  },
+  {
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.18003,
+   "lon": -123.1229,
+   "sog_kn": 8.9,
+   "cog": 300,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-15 16:21:39.12907158 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08918,
+   "lon": -122.92862,
+   "type_code": 52,
+   "updated": "2026-12-15 16:21:48.770089461 +0000 UTC"
+  },
+  {
+   "mmsi": 352006043,
+   "name": "UNITY ISLAND",
+   "lat": 46.04386,
+   "lon": -122.87679,
+   "type_code": 70,
+   "destination": "USKAM-USSCK",
+   "updated": "2026-12-15 16:21:50.574920848 +0000 UTC"
+  }
+ ]
 }
