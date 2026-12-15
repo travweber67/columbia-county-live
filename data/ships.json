@@ -1,6 +1,40 @@
 {
- "fetched_at": "2026-12-15T04:20:07Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T04:25:07Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08911,
+   "lon": -122.92857,
+   "sog_kn": 0,
+   "cog": 220.4,
+   "heading": 284,
+   "nav_status": 0,
+   "updated": "2026-12-15 04:25:22.77233907 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38689,
+   "sog_kn": 0,
+   "cog": 46.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-15 04:25:24.341705457 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.1589,
+   "lon": -123.40349,
+   "sog_kn": 6.1,
+   "cog": 157.4,
+   "heading": 151,
+   "nav_status": 0,
+   "updated": "2026-12-15 04:25:41.303446506 +0000 UTC"
+  }
+ ]
 }
