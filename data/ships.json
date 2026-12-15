@@ -1,40 +1,49 @@
 {
- "fetched_at": "2026-12-15T23:02:31Z",
+ "fetched_at": "2026-12-15T23:06:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08922,
+   "lon": -122.92859,
+   "sog_kn": 0.1,
+   "cog": 216.3,
+   "heading": 284,
+   "nav_status": 0,
+   "updated": "2026-12-15 23:07:01.227946799 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 202.6,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-15 23:07:06.28959322 +0000 UTC"
+  },
   {
    "mmsi": 538012808,
    "name": "GRAND AURORA",
-   "lat": 46.14821,
-   "lon": -123.3794,
-   "sog_kn": 11.5,
-   "cog": 105.4,
-   "heading": 106,
-   "nav_status": 0,
-   "updated": "2026-12-15 23:03:04.171466362 +0000 UTC"
+   "lat": 46.14482,
+   "lon": -123.36053,
+   "type_code": 70,
+   "destination": "US PDX",
+   "updated": "2026-12-15 23:07:07.203602561 +0000 UTC"
   },
   {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09401,
-   "lon": -122.92618,
-   "sog_kn": 1.7,
-   "cog": 193.2,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-15 23:03:26.346082009 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09407,
-   "lon": -122.92582,
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19994,
+   "lon": -123.3855,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 50,
-   "nav_status": 3,
-   "updated": "2026-12-15 23:03:32.512055802 +0000 UTC"
+   "cog": 197,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-15 23:07:10.009656782 +0000 UTC"
   }
  ]
 }
