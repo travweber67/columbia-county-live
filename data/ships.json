@@ -1,6 +1,38 @@
 {
- "fetched_at": "2026-12-15T04:40:08Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T04:45:08Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20002,
+   "lon": -123.38542,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-15 04:45:23.510016004 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09389,
+   "lon": -122.92617,
+   "sog_kn": 0,
+   "cog": 353.3,
+   "heading": 180,
+   "nav_status": 0,
+   "updated": "2026-12-15 04:45:28.785296716 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2012,
+   "lon": -123.38697,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-15 04:45:40.748184368 +0000 UTC"
+  }
+ ]
 }
