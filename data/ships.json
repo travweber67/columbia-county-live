@@ -1,62 +1,6 @@
 {
- "fetched_at": "2026-12-15T19:11:17Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 46.09949,
-   "lon": -122.94023,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-15 19:11:35.715057132 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09387,
-   "lon": -122.92641,
-   "sog_kn": 0.1,
-   "cog": 349.1,
-   "heading": 343,
-   "nav_status": 0,
-   "updated": "2026-12-15 19:11:36.567228838 +0000 UTC"
-  },
-  {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15705,
-   "lon": -123.40232,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 135,
-   "nav_status": 0,
-   "updated": "2026-12-15 19:11:36.616631347 +0000 UTC"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.08972,
-   "lon": -122.92897,
-   "sog_kn": 0,
-   "cog": 294.2,
-   "heading": 102,
-   "nav_status": 0,
-   "updated": "2026-12-15 19:11:44.108047255 +0000 UTC"
-  },
-  {
-   "mmsi": 368136580,
-   "name": "ORIN L GREEN",
-   "lat": 46.12714,
-   "lon": -123.00002,
-   "sog_kn": 0.1,
-   "cog": 166.6,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-15 19:11:49.788163811 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-15T19:16:18Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
