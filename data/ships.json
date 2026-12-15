@@ -1,27 +1,77 @@
 {
- "fetched_at": "2026-12-15T00:32:13Z",
+ "fetched_at": "2026-12-15T00:34:49Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.0977,
+   "lon": -122.93653,
+   "sog_kn": 0,
+   "cog": 279.9,
+   "heading": 289,
+   "nav_status": 0,
+   "updated": "2026-12-15 00:34:53.926500075 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15341,
+   "lon": -123.37712,
+   "type_code": 99,
+   "updated": "2026-12-15 00:35:00.597829947 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38687,
+   "lat": 46.2011,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-15 00:33:19.228109615 +0000 UTC"
+   "updated": "2026-12-15 00:35:13.276022612 +0000 UTC"
   },
   {
-   "mmsi": 367047120,
-   "name": "REBEL",
-   "lat": 45.64872,
-   "lon": -122.74536,
-   "sog_kn": 0.2,
-   "cog": 307.8,
-   "heading": 42,
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58417,
+   "lon": -122.76622,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-15 00:35:07.688816956 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19998,
+   "lon": -123.38551,
+   "sog_kn": 0,
+   "cog": 224.9,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-15 00:35:10.395576309 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.75226,
+   "lon": -122.76353,
+   "sog_kn": 6.6,
+   "cog": 174.9,
+   "heading": 176,
+   "nav_status": 0,
+   "updated": "2026-12-15 00:35:22.137041451 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.58616,
+   "lon": -122.76589,
+   "sog_kn": 0,
+   "cog": 166.6,
+   "heading": 227,
    "nav_status": 12,
-   "updated": "2026-12-15 00:33:06.963292618 +0000 UTC"
+   "updated": "2026-12-15 00:35:23.802458049 +0000 UTC"
   }
  ]
 }
