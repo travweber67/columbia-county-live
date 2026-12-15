@@ -1,70 +1,25 @@
 {
- "fetched_at": "2026-12-15T12:15:44Z",
+ "fetched_at": "2026-12-15T12:20:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367513150,
-   "name": "COLUMBIA",
-   "lat": 46.09048,
-   "lon": -122.93226,
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19996,
+   "lon": -123.38543,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-12-15 12:21:06.941637678 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.64347,
+   "lon": -122.75277,
    "type_code": 52,
-   "destination": "COL RIVER OPS",
-   "updated": "2026-12-15 12:16:04.543034001 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38692,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-15 12:16:06.464345356 +0000 UTC"
-  },
-  {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 46.09064,
-   "lon": -122.93208,
-   "sog_kn": 0,
-   "cog": 255.4,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-15 12:16:12.932332567 +0000 UTC"
-  },
-  {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.64571,
-   "lon": -122.73486,
-   "type_code": 79,
-   "updated": "2026-12-15 12:16:29.00125832 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 112,
-   "nav_status": 5
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.08976,
-   "lon": -122.92898,
-   "sog_kn": 0,
-   "cog": 226.7,
-   "heading": 101,
-   "nav_status": 0,
-   "updated": "2026-12-15 12:16:23.855121843 +0000 UTC"
-  },
-  {
-   "mmsi": 352001183,
-   "name": "PAN MAJESTY",
-   "lat": 45.667,
-   "lon": -122.76641,
-   "sog_kn": 0,
-   "cog": 191.3,
-   "heading": 159,
-   "nav_status": 1,
-   "updated": "2026-12-15 12:16:34.086403859 +0000 UTC"
+   "destination": "COLUMBIA RIVER OPS",
+   "updated": "2026-12-15 12:21:16.973801661 +0000 UTC"
   }
  ]
 }
