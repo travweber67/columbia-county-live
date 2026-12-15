@@ -1,38 +1,6 @@
 {
- "fetched_at": "2026-12-15T03:32:15Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 45.98422,
-   "lon": -122.83534,
-   "sog_kn": 0.1,
-   "cog": 114.9,
-   "heading": 152,
-   "nav_status": 5,
-   "updated": "2026-12-15 03:33:12.083636951 +0000 UTC"
-  },
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 45.64344,
-   "lon": -122.75279,
-   "type_code": 52,
-   "destination": "COLUMBIA RIVER OPS",
-   "updated": "2026-12-15 03:33:26.193955651 +0000 UTC"
-  },
-  {
-   "mmsi": 367047120,
-   "name": "REBEL",
-   "lat": 45.61438,
-   "lon": -122.66078,
-   "sog_kn": 6.1,
-   "cog": 106.5,
-   "heading": 109,
-   "nav_status": 12,
-   "updated": "2026-12-15 03:33:26.393054853 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-15T03:40:03Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
