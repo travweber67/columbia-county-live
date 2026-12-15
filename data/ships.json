@@ -1,6 +1,73 @@
 {
- "fetched_at": "2026-12-15T21:26:29Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T21:31:29Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.13883,
+   "lon": -123.02001,
+   "sog_kn": 8.9,
+   "cog": 298.7,
+   "heading": 299,
+   "nav_status": 0,
+   "updated": "2026-12-15 21:31:44.10392093 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.16042,
+   "lon": -123.40659,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 316,
+   "nav_status": 0,
+   "updated": "2026-12-15 21:31:48.520663898 +0000 UTC"
+  },
+  {
+   "mmsi": 372213000,
+   "name": "GEMINI OCEAN",
+   "lat": 46.02716,
+   "lon": -122.86951,
+   "sog_kn": 0,
+   "cog": 323.1,
+   "heading": 140,
+   "nav_status": 5,
+   "updated": "2026-12-15 21:31:56.255558385 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.17173,
+   "lon": -123.08457,
+   "sog_kn": 0,
+   "cog": 260.8,
+   "heading": 90,
+   "nav_status": 5,
+   "updated": "2026-12-15 21:32:04.846077219 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.64396,
+   "lon": -122.7465,
+   "sog_kn": 0,
+   "cog": 48.8,
+   "heading": 110,
+   "nav_status": 0,
+   "updated": "2026-12-15 21:32:05.685399828 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38555,
+   "sog_kn": 0,
+   "cog": 332.1,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-15 21:32:10.168878675 +0000 UTC"
+  }
+ ]
 }
