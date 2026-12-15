@@ -1,33 +1,55 @@
 {
- "fetched_at": "2026-12-14T23:59:46Z",
+ "fetched_at": "2026-12-15T00:02:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09395,
-   "lon": -122.92643,
-   "type_code": 69,
-   "updated": "2026-12-14 23:59:52.626560273 +0000 UTC"
-  },
-  {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19947,
-   "lon": -123.38495,
-   "type_code": 30,
-   "destination": "CATHLAMET WA",
-   "updated": "2026-12-14 23:59:52.775172831 +0000 UTC"
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.09753,
+   "lon": -122.93635,
+   "sog_kn": 0,
+   "cog": 288.1,
+   "heading": 288,
+   "nav_status": 0,
+   "updated": "2026-12-15 00:03:03.321894505 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20113,
-   "lon": -123.38689,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-14 23:59:57.389362183 +0000 UTC"
+   "updated": "2026-12-15 00:03:03.355495258 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61363,
+   "lon": -122.62602,
+   "type_code": 35,
+   "updated": "2026-12-15 00:03:08.19423667 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.17159,
+   "lon": -123.08476,
+   "type_code": 52,
+   "destination": "LONGVIEW",
+   "updated": "2026-12-15 00:03:12.375457654 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09392,
+   "lon": -122.92615,
+   "sog_kn": 0.2,
+   "cog": 142.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-15 00:03:29.992961784 +0000 UTC"
   }
  ]
 }
