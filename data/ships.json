@@ -1,49 +1,6 @@
 {
- "fetched_at": "2026-12-15T06:40:17Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.09769,
-   "lon": -122.93806,
-   "sog_kn": 0,
-   "cog": 170.6,
-   "heading": 113,
-   "nav_status": 0,
-   "updated": "2026-12-15 06:40:32.744466198 +0000 UTC"
-  },
-  {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.20001,
-   "lon": -123.38538,
-   "type_code": 99,
-   "destination": "NAKNEK",
-   "updated": "2026-12-15 06:40:37.242480157 +0000 UTC"
-  },
-  {
-   "mmsi": 538011145,
-   "name": "FORTUNE BREEZE",
-   "lat": 45.60106,
-   "lon": -122.77352,
-   "sog_kn": 0,
-   "cog": 97.6,
-   "heading": 276,
-   "nav_status": 5,
-   "updated": "2026-12-15 06:40:41.367124061 +0000 UTC"
-  },
-  {
-   "mmsi": 367363590,
-   "name": "CLARKSTON",
-   "lat": 45.62087,
-   "lon": -122.78828,
-   "sog_kn": 0.2,
-   "cog": 124.5,
-   "heading": 175,
-   "nav_status": 12,
-   "updated": "2026-12-15 06:40:43.707668079 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-15T06:45:17Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
