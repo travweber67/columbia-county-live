@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-12-15T09:32:20Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T09:35:30Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20117,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-15 09:36:06.655887388 +0000 UTC"
+  },
+  {
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 45.64277,
+   "lon": -122.77197,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-15 09:35:47.825232562 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 45.70649,
+   "lon": -122.76656,
+   "sog_kn": 0,
+   "cog": 289,
+   "heading": 199,
+   "nav_status": 1,
+   "updated": "2026-12-15 09:35:59.741261795 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60757,
+   "lon": -122.67748,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-15 09:36:05.775890191 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58731,
+   "lon": -122.77045,
+   "sog_kn": 0,
+   "cog": 154.9,
+   "heading": 139,
+   "nav_status": 5,
+   "updated": "2026-12-15 09:36:09.291346403 +0000 UTC"
+  }
+ ]
 }
