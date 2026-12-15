@@ -1,6 +1,40 @@
 {
- "fetched_at": "2026-12-15T20:21:23Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T20:26:23Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19999,
+   "lon": -123.38543,
+   "sog_kn": 0,
+   "cog": 193,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-15 20:26:45.064160211 +0000 UTC"
+  },
+  {
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.85976,
+   "lon": -122.79221,
+   "sog_kn": 5.7,
+   "cog": 258.4,
+   "heading": 218,
+   "nav_status": 0,
+   "updated": "2026-12-15 20:26:48.992734819 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.09942,
+   "lon": -122.94061,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-15 20:26:56.552032283 +0000 UTC"
+  }
+ ]
 }
