@@ -1,66 +1,36 @@
 {
- "fetched_at": "2026-12-15T07:50:22Z",
+ "fetched_at": "2026-12-15T07:55:22Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19997,
+   "lon": -123.38544,
+   "sog_kn": 0,
+   "cog": 320,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-15 07:55:56.403979551 +0000 UTC"
+  },
+  {
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63037,
+   "lon": -122.69577,
+   "type_code": 70,
+   "destination": "VANCOUVER ANCHORAGE",
+   "updated": "2026-12-15 07:55:59.900455936 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20116,
-   "lon": -123.38693,
+   "lat": 46.20117,
+   "lon": -123.38696,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-15 07:51:05.205574779 +0000 UTC"
-  },
-  {
-   "mmsi": 366934290,
-   "name": "SANDRA FOSS",
-   "lat": 45.58748,
-   "lon": -122.7703,
-   "type_code": 31,
-   "destination": "VANCOUVER WA",
-   "updated": "2026-12-15 07:50:41.742347191 +0000 UTC"
-  },
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.09776,
-   "lon": -122.93834,
-   "sog_kn": 0,
-   "cog": 332.5,
-   "heading": 112,
-   "nav_status": 0,
-   "updated": "2026-12-15 07:50:43.057472 +0000 UTC"
-  },
-  {
-   "mmsi": 367503980,
-   "name": "OCEAN FREEDOM",
-   "lat": 46.12251,
-   "lon": -122.99123,
-   "sog_kn": 10.9,
-   "cog": 137.8,
-   "heading": 137,
-   "nav_status": 0,
-   "updated": "2026-12-15 07:51:02.254696573 +0000 UTC"
-  },
-  {
-   "mmsi": 367513140,
-   "name": "CLEARWATER",
-   "lat": 45.9733,
-   "lon": -122.8312,
-   "sog_kn": 8.3,
-   "cog": 145.5,
-   "heading": 144,
-   "nav_status": 0,
-   "updated": "2026-12-15 07:51:08.252544449 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35742,
-   "type_code": 30,
-   "updated": "2026-12-15 07:51:09.936083359 +0000 UTC"
+   "updated": "2026-12-15 07:56:07.741825559 +0000 UTC"
   }
  ]
 }
