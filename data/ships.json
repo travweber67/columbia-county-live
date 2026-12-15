@@ -1,29 +1,59 @@
 {
- "fetched_at": "2026-12-15T06:32:17Z",
+ "fetched_at": "2026-12-15T06:35:16Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367513150,
-   "name": "COLUMBIA",
-   "lat": 46.09051,
-   "lon": -122.93228,
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38695,
    "sog_kn": 0,
-   "cog": 263.3,
+   "cog": 46.1,
    "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-15 06:33:25.049968458 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-15 06:35:38.142515221 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
   },
   {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.09767,
-   "lon": -122.93807,
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08919,
+   "lon": -122.92856,
    "sog_kn": 0.1,
-   "cog": 142.5,
-   "heading": 113,
+   "cog": 280.9,
+   "heading": 284,
    "nav_status": 0,
-   "updated": "2026-12-15 06:33:42.904823686 +0000 UTC"
+   "updated": "2026-12-15 06:35:33.413003035 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09407,
+   "lon": -122.94273,
+   "type_code": 69,
+   "updated": "2026-12-15 06:35:35.877984035 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19998,
+   "lon": -123.38551,
+   "sog_kn": 0,
+   "cog": 39.1,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-15 06:35:41.428092376 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58751,
+   "lon": -122.77072,
+   "type_code": 52,
+   "destination": "US^0R88>0UJB",
+   "updated": "2026-12-15 06:35:46.974016051 +0000 UTC"
   }
  ]
 }
