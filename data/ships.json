@@ -1,27 +1,42 @@
 {
- "fetched_at": "2026-12-15T21:36:29Z",
+ "fetched_at": "2026-12-15T21:41:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 366934290,
-   "name": "SANDRA FOSS",
-   "lat": 45.58748,
-   "lon": -122.7703,
-   "type_code": 31,
-   "destination": "VANCOUVER WA",
-   "updated": "2026-12-15 21:36:57.371732938 +0000 UTC"
+   "mmsi": 636025785,
+   "name": "PAN SKY",
+   "lat": 45.63034,
+   "lon": -122.69574,
+   "sog_kn": 0,
+   "cog": 306.2,
+   "heading": 126,
+   "nav_status": 5,
+   "updated": "2026-12-15 21:41:49.85928192 +0000 UTC"
   },
   {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.14565,
-   "lon": -123.03637,
-   "sog_kn": 9,
-   "cog": 305.2,
-   "heading": 302,
+   "mmsi": 367309480,
+   "lat": 46.09399,
+   "lon": -122.9263,
+   "sog_kn": 0.1,
+   "cog": 20.3,
+   "heading": 41,
    "nav_status": 0,
-   "updated": "2026-12-15 21:37:02.786979254 +0000 UTC"
+   "updated": "2026-12-15 21:42:08.19020935 +0000 UTC",
+   "name": "W E IVANOFF",
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.5873,
+   "lon": -122.77002,
+   "sog_kn": 0,
+   "cog": 324.4,
+   "heading": 137,
+   "nav_status": 0,
+   "updated": "2026-12-15 21:42:09.312376533 +0000 UTC"
   }
  ]
 }
