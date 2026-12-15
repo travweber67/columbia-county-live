@@ -1,6 +1,97 @@
 {
- "fetched_at": "2026-12-15T02:49:59Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T02:54:59Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-15 02:55:13.104417814 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64761,
+   "lon": -122.76986,
+   "sog_kn": 7.2,
+   "cog": 26,
+   "heading": 31,
+   "nav_status": 12,
+   "updated": "2026-12-15 02:55:15.001728099 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00887,
+   "lon": -122.84887,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-15 02:55:16.963774716 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.0939,
+   "lon": -122.92651,
+   "sog_kn": 0.6,
+   "cog": 115.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-15 02:55:20.571415767 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64569,
+   "lon": -122.73488,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-15 02:55:30.148214817 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19968,
+   "lon": -123.38518,
+   "sog_kn": 0,
+   "cog": 182.1,
+   "heading": 325,
+   "nav_status": 5,
+   "updated": "2026-12-15 02:55:31.668222804 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.11718,
+   "lon": -122.97818,
+   "type_code": 52,
+   "destination": "US^02SX>02A3",
+   "updated": "2026-12-15 02:55:32.375848275 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.11862,
+   "lon": -122.98655,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-15 02:55:34.711669418 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09417,
+   "lon": -122.92621,
+   "type_code": 33,
+   "updated": "2026-12-15 02:55:35.855581765 +0000 UTC"
+  }
+ ]
 }
