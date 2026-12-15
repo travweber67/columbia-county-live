@@ -1,6 +1,38 @@
 {
- "fetched_at": "2026-12-15T07:40:21Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T07:45:21Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-15 07:46:07.877911075 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10609,
+   "lon": -122.95596,
+   "sog_kn": 0.1,
+   "cog": 331,
+   "heading": 123,
+   "nav_status": 5,
+   "updated": "2026-12-15 07:46:03.42597242 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08972,
+   "lon": -122.92896,
+   "sog_kn": 0.1,
+   "cog": 201.9,
+   "heading": 101,
+   "nav_status": 0,
+   "updated": "2026-12-15 07:46:04.674318067 +0000 UTC"
+  }
+ ]
 }
