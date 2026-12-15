@@ -1,6 +1,82 @@
 {
- "fetched_at": "2026-12-15T11:50:41Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T11:55:41Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38688,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-15 11:56:08.392277575 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.08705,
+   "lon": -122.91844,
+   "sog_kn": 0.1,
+   "cog": 116.5,
+   "heading": 116,
+   "nav_status": 0,
+   "updated": "2026-12-15 11:56:01.10909229 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20002,
+   "lon": -123.3855,
+   "sog_kn": 0,
+   "cog": 276.1,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-15 11:56:01.258240731 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61363,
+   "lon": -122.626,
+   "sog_kn": 0,
+   "cog": 154.3,
+   "heading": 310,
+   "nav_status": 5,
+   "updated": "2026-12-15 11:56:14.920970673 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64538,
+   "lon": -122.73508,
+   "sog_kn": 0,
+   "cog": 286.1,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-15 11:56:15.393783549 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37714,
+   "sog_kn": 0,
+   "cog": 220.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-15 11:56:19.078148028 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.12475,
+   "lon": -122.98867,
+   "sog_kn": 0,
+   "cog": 108.8,
+   "heading": 141,
+   "nav_status": 1,
+   "updated": "2026-12-15 11:56:20.252423322 +0000 UTC"
+  }
+ ]
 }
