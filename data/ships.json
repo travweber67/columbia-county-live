@@ -1,6 +1,51 @@
 {
- "fetched_at": "2026-12-15T11:15:38Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-15T11:20:39Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.09838,
+   "lon": -122.93636,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-15 11:21:07.748299081 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.08984,
+   "lon": -122.92903,
+   "sog_kn": 0,
+   "cog": 23.5,
+   "heading": 100,
+   "nav_status": 0,
+   "updated": "2026-12-15 11:21:22.834582604 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64332,
+   "lon": -122.75283,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-15 11:21:23.787940304 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08973,
+   "lon": -122.92899,
+   "sog_kn": 0,
+   "cog": 48.9,
+   "heading": 102,
+   "nav_status": 0,
+   "updated": "2026-12-15 11:21:23.853293437 +0000 UTC"
+  }
+ ]
 }
