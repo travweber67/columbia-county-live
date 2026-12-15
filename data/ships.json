@@ -1,60 +1,6 @@
 {
- "fetched_at": "2026-12-15T14:25:54Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15706,
-   "lon": -123.40233,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 135,
-   "nav_status": 0,
-   "updated": "2026-12-15 14:26:08.525434336 +0000 UTC"
-  },
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19999,
-   "lon": -123.38552,
-   "sog_kn": 0,
-   "cog": 23.5,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-15 14:26:11.111338975 +0000 UTC"
-  },
-  {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 45.64275,
-   "lon": -122.77202,
-   "type_code": 70,
-   "destination": "USPDX",
-   "updated": "2026-12-15 14:26:11.592806727 +0000 UTC"
-  },
-  {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 45.58723,
-   "lon": -122.77016,
-   "sog_kn": 0,
-   "cog": 268.2,
-   "heading": 138,
-   "nav_status": 0,
-   "updated": "2026-12-15 14:26:26.1892067 +0000 UTC"
-  },
-  {
-   "mmsi": 367708380,
-   "name": "JOHNNY PETERSON",
-   "lat": 45.79308,
-   "lon": -122.84452,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 227,
-   "nav_status": 3,
-   "updated": "2026-12-15 14:26:32.749124738 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-15T14:30:54Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
