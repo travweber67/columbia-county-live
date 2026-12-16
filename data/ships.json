@@ -1,6 +1,82 @@
 {
- "fetched_at": "2026-12-16T18:58:12Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-16T19:02:43Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.64384,
+   "lon": -122.72579,
+   "sog_kn": 0,
+   "cog": 26.8,
+   "heading": 116,
+   "nav_status": 12,
+   "updated": "2026-12-16 19:03:33.156160637 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.6359,
+   "lon": -122.7831,
+   "sog_kn": 6.6,
+   "cog": 213,
+   "heading": 211,
+   "nav_status": 0,
+   "updated": "2026-12-16 19:03:41.746944157 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20004,
+   "lon": -123.38556,
+   "sog_kn": 0,
+   "cog": 1.8,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-16 19:03:41.932190081 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.99097,
+   "lon": -122.84088,
+   "sog_kn": 0.1,
+   "cog": 154.3,
+   "heading": 154,
+   "nav_status": 12,
+   "updated": "2026-12-16 19:03:42.560182505 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58132,
+   "lon": -122.76064,
+   "sog_kn": 0,
+   "cog": 296.8,
+   "heading": 123,
+   "nav_status": 5,
+   "updated": "2026-12-16 19:03:47.532939319 +0000 UTC"
+  },
+  {
+   "mmsi": 636024945,
+   "name": "GLOVIS TRUST",
+   "lat": 45.64328,
+   "lon": -122.7391,
+   "sog_kn": 0,
+   "cog": 2.6,
+   "heading": 113,
+   "nav_status": 1,
+   "updated": "2026-12-16 19:03:50.04991588 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09328,
+   "lon": -122.92668,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-16 19:03:52.362203724 +0000 UTC"
+  }
+ ]
 }
