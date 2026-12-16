@@ -1,27 +1,49 @@
 {
- "fetched_at": "2026-12-16T07:03:08Z",
+ "fetched_at": "2026-12-16T07:07:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15708,
-   "lon": -123.40234,
-   "type_code": 99,
-   "destination": "",
-   "updated": "2026-12-16 07:03:59.305400032 +0000 UTC"
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10595,
+   "lon": -122.95687,
+   "sog_kn": 1,
+   "cog": 131.5,
+   "heading": 126,
+   "nav_status": 0,
+   "updated": "2026-12-16 07:07:30.052642203 +0000 UTC"
   },
   {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35743,
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19957,
+   "lon": -123.38517,
    "sog_kn": 0,
-   "cog": 319.6,
-   "heading": 134,
-   "nav_status": 15,
-   "updated": "2026-12-16 07:04:16.209268746 +0000 UTC"
+   "cog": 331.6,
+   "heading": 147,
+   "nav_status": 5,
+   "updated": "2026-12-16 07:07:49.05127872 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.2,
+   "lon": -123.38539,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-16 07:07:56.414822041 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.64921,
+   "lon": -122.74654,
+   "type_code": 57,
+   "destination": "PASCO",
+   "updated": "2026-12-16 07:07:57.346272994 +0000 UTC"
   }
  ]
 }
