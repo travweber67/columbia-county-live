@@ -1,38 +1,49 @@
 {
- "fetched_at": "2026-12-16T01:46:51Z",
+ "fetched_at": "2026-12-16T01:51:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 372213000,
-   "name": "GEMINI OCEAN",
-   "lat": 46.02715,
-   "lon": -122.86949,
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-16 01:51:57.2001505 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.09958,
+   "lon": -122.94043,
    "sog_kn": 0,
-   "cog": 323.1,
-   "heading": 140,
-   "nav_status": 5,
-   "updated": "2026-12-16 01:46:57.852602736 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-16 01:52:16.809255201 +0000 UTC"
   },
   {
-   "mmsi": 352006043,
-   "name": "UNITY ISLAND",
-   "lat": 46.14574,
-   "lon": -123.28608,
-   "sog_kn": 12,
-   "cog": 254.9,
-   "heading": 255,
+   "mmsi": 368278830,
+   "name": "MONTLAKE",
+   "lat": 46.09944,
+   "lon": -122.94599,
+   "sog_kn": 7.7,
+   "cog": 296.8,
+   "heading": 297,
    "nav_status": 0,
-   "updated": "2026-12-16 01:47:24.14969845 +0000 UTC"
+   "updated": "2026-12-16 01:52:20.492149208 +0000 UTC"
   },
   {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19999,
-   "lon": -123.38553,
-   "type_code": 30,
-   "destination": "FISHMN TMNL",
-   "updated": "2026-12-16 01:47:24.514992831 +0000 UTC"
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.09946,
+   "lon": -122.94005,
+   "sog_kn": 0,
+   "cog": 187,
+   "heading": 297,
+   "nav_status": 0,
+   "updated": "2026-12-16 01:52:23.924541428 +0000 UTC"
   }
  ]
 }
