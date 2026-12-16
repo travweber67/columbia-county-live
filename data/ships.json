@@ -1,58 +1,46 @@
 {
- "fetched_at": "2026-12-16T10:52:36Z",
+ "fetched_at": "2026-12-16T10:57:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09411,
+   "lon": -122.92594,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-16 10:57:48.951941066 +0000 UTC"
+  },
+  {
+   "mmsi": 368415132,
+   "lat": 46.19143,
+   "lon": -123.48778,
+   "sog_kn": 1,
+   "cog": 39.5,
+   "heading": 3,
+   "nav_status": 12,
+   "updated": "2026-12-16 10:58:00.751915141 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10431,
+   "lon": -122.95242,
+   "sog_kn": 0,
+   "cog": 16.5,
+   "heading": 121,
+   "nav_status": 0,
+   "updated": "2026-12-16 10:58:04.630310388 +0000 UTC"
+  },
   {
    "mmsi": 367466760,
    "name": "MARINA",
-   "lat": 46.19948,
-   "lon": -123.385,
+   "lat": 46.19952,
+   "lon": -123.38498,
    "type_code": 30,
    "destination": "CATHLAMET WA",
-   "updated": "2026-12-16 10:52:49.751908275 +0000 UTC"
-  },
-  {
-   "mmsi": 577332000,
-   "name": "GLOBAL DISCOVERY",
-   "lat": 46.10891,
-   "lon": -122.9615,
-   "type_code": 70,
-   "destination": "USLOG",
-   "updated": "2026-12-16 10:52:52.112029654 +0000 UTC"
-  },
-  {
-   "mmsi": 367513150,
-   "name": "COLUMBIA",
-   "lat": 46.09055,
-   "lon": -122.93228,
-   "sog_kn": 0,
-   "cog": 302.2,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-16 10:52:53.865791922 +0000 UTC"
-  },
-  {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.19998,
-   "lon": -123.38542,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-16 10:52:56.42845257 +0000 UTC"
-  },
-  {
-   "mmsi": 636024945,
-   "name": "GLOVIS TRUST",
-   "lat": 45.64309,
-   "lon": -122.73907,
-   "sog_kn": 0.1,
-   "cog": 196.4,
-   "heading": 116,
-   "nav_status": 0,
-   "updated": "2026-12-16 10:52:57.037708957 +0000 UTC"
+   "updated": "2026-12-16 10:58:15.346291949 +0000 UTC"
   }
  ]
 }
