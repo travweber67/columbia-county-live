@@ -1,90 +1,98 @@
 {
- "fetched_at": "2026-12-16T22:02:46Z",
+ "fetched_at": "2026-12-16T22:08:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
-  {
-   "mmsi": 314692000,
-   "name": "CENTURION JUKTAS",
-   "lat": 46.1438,
-   "lon": -123.29845,
-   "sog_kn": 10.2,
-   "cog": 73.2,
-   "heading": 71,
-   "nav_status": 0,
-   "updated": "2026-12-16 22:03:45.930634416 +0000 UTC"
-  },
   {
    "mmsi": 367363590,
    "name": "CLARKSTON",
-   "lat": 45.62252,
-   "lon": -122.78952,
-   "sog_kn": 6.7,
-   "cog": 179.3,
-   "heading": 186,
+   "lat": 45.61437,
+   "lon": -122.78727,
+   "type_code": 52,
+   "destination": "VANCOUVER,WA",
+   "updated": "2026-12-16 22:08:46.576651561 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09407,
+   "lon": -122.92628,
+   "sog_kn": 0.4,
+   "cog": 66.2,
+   "heading": 205,
    "nav_status": 0,
-   "updated": "2026-12-16 22:03:46.090357548 +0000 UTC"
-  },
-  {
-   "mmsi": 368171270,
-   "name": "DR. RAY",
-   "lat": 45.58134,
-   "lon": -122.76065,
-   "sog_kn": 0,
-   "cog": 210,
-   "heading": 123,
-   "nav_status": 5,
-   "updated": "2026-12-16 22:03:47.207645718 +0000 UTC"
-  },
-  {
-   "mmsi": 338925394,
-   "name": "USAV CARNEY ISLAND",
-   "lat": 45.61363,
-   "lon": -122.62602,
-   "sog_kn": 0,
-   "cog": 32.8,
-   "heading": 310,
-   "nav_status": 5,
-   "updated": "2026-12-16 22:03:49.672809724 +0000 UTC"
-  },
-  {
-   "mmsi": 636024945,
-   "name": "GLOVIS TRUST",
-   "lat": 45.64327,
-   "lon": -122.73911,
-   "sog_kn": 0,
-   "cog": 227.4,
-   "heading": 113,
-   "nav_status": 1,
-   "updated": "2026-12-16 22:03:50.095751127 +0000 UTC"
-  },
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15101,
-   "lon": -123.3789,
-   "type_code": 99,
-   "updated": "2026-12-16 22:03:53.538705394 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09429,
-   "lon": -122.92597,
-   "sog_kn": 0.6,
-   "cog": 292,
-   "heading": 26,
-   "nav_status": 3,
-   "updated": "2026-12-16 22:04:02.731797542 +0000 UTC"
+   "updated": "2026-12-16 22:08:50.896208226 +0000 UTC"
   },
   {
    "mmsi": 367503980,
    "name": "OCEAN FREEDOM",
-   "lat": 45.63868,
-   "lon": -122.74542,
-   "type_code": 70,
-   "destination": "USPDX",
-   "updated": "2026-12-16 22:04:12.034237809 +0000 UTC"
+   "lat": 45.63867,
+   "lon": -122.74546,
+   "sog_kn": 0,
+   "cog": 165.2,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-16 22:08:53.13090654 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.09077,
+   "lon": -122.93204,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER OPS",
+   "updated": "2026-12-16 22:08:55.933260742 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19999,
+   "lon": -123.38543,
+   "sog_kn": 0,
+   "cog": 192.6,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-16 22:08:56.440186242 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08974,
+   "lon": -122.92898,
+   "sog_kn": 0,
+   "cog": 276.2,
+   "heading": 102,
+   "nav_status": 0,
+   "updated": "2026-12-16 22:09:02.922570234 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.64073,
+   "lon": -122.77849,
+   "sog_kn": 6.9,
+   "cog": 49.2,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-16 22:09:04.056076648 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.70269,
+   "lon": -122.7694,
+   "type_code": 57,
+   "destination": "PASCO",
+   "updated": "2026-12-16 22:09:07.713750221 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19952,
+   "lon": -123.38502,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-16 22:09:08.743969412 +0000 UTC"
   }
  ]
 }
