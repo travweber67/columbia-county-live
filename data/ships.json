@@ -1,51 +1,60 @@
 {
- "fetched_at": "2026-12-16T09:02:26Z",
+ "fetched_at": "2026-12-16T09:03:13Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15341,
-   "lon": -123.37714,
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08975,
+   "lon": -122.92898,
+   "sog_kn": 0.1,
+   "cog": 318.5,
+   "heading": 104,
+   "nav_status": 0,
+   "updated": "2026-12-16 09:04:14.447167836 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35743,
    "sog_kn": 0,
    "cog": 6.6,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-16 09:02:58.656539021 +0000 UTC"
+   "heading": 134,
+   "nav_status": 15,
+   "updated": "2026-12-16 09:04:16.108702376 +0000 UTC"
   },
   {
-   "mmsi": 431300000,
-   "name": "TRITON HIGHWAY",
-   "lat": 45.59771,
-   "lon": -122.77497,
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
    "sog_kn": 0,
-   "cog": 305.4,
-   "heading": 329,
-   "nav_status": 5,
-   "updated": "2026-12-16 09:02:59.310107403 +0000 UTC"
+   "cog": 360,
+   "heading": 137,
+   "nav_status": 0,
+   "updated": "2026-12-16 09:04:17.065791488 +0000 UTC"
   },
   {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.08706,
-   "lon": -122.91817,
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58733,
+   "lon": -122.77005,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-16 09:04:21.356339509 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 45.63345,
+   "lon": -122.70146,
    "sog_kn": 0.1,
-   "cog": 39.8,
-   "heading": 120,
-   "nav_status": 0,
-   "updated": "2026-12-16 09:03:00.937832093 +0000 UTC"
-  },
-  {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.20001,
-   "lon": -123.38542,
-   "sog_kn": 0,
-   "cog": 7.4,
+   "cog": 250.3,
    "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-16 09:03:05.083222175 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-16 09:04:30.550115076 +0000 UTC"
   }
  ]
 }
