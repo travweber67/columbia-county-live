@@ -1,38 +1,47 @@
 {
- "fetched_at": "2026-12-16T01:06:48Z",
+ "fetched_at": "2026-12-16T01:11:49Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.14382,
-   "lon": -123.38428,
-   "sog_kn": 8,
-   "cog": 165.8,
-   "heading": 511,
+   "mmsi": 577332000,
+   "name": "GLOBAL DISCOVERY",
+   "lat": 46.10893,
+   "lon": -122.9615,
+   "type_code": 70,
+   "destination": "USLOG",
+   "updated": "2026-12-16 01:12:02.297347594 +0000 UTC"
+  },
+  {
+   "mmsi": 538012808,
+   "name": "GRAND AURORA",
+   "lat": 46.01226,
+   "lon": -122.85571,
+   "sog_kn": 9.6,
+   "cog": 154,
+   "heading": 155,
    "nav_status": 0,
-   "updated": "2026-12-16 01:06:56.852055631 +0000 UTC"
+   "updated": "2026-12-16 01:12:09.455173368 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08921,
+   "lon": -122.92855,
+   "sog_kn": 0,
+   "cog": 296.7,
+   "heading": 282,
+   "nav_status": 0,
+   "updated": "2026-12-16 01:12:11.893327217 +0000 UTC"
   },
   {
    "mmsi": 367061930,
    "name": "TEBENKOF",
-   "lat": 46.19995,
-   "lon": -123.38558,
+   "lat": 46.2,
+   "lon": -123.38551,
    "type_code": 30,
    "destination": "FISHMN TMNL",
-   "updated": "2026-12-16 01:07:18.001406131 +0000 UTC"
-  },
-  {
-   "mmsi": 431300000,
-   "name": "TRITON HIGHWAY",
-   "lat": 46.15051,
-   "lon": -123.38887,
-   "sog_kn": 9.5,
-   "cog": 116.3,
-   "heading": 115,
-   "nav_status": 0,
-   "updated": "2026-12-16 01:07:18.799059781 +0000 UTC"
+   "updated": "2026-12-16 01:12:23.750715773 +0000 UTC"
   }
  ]
 }
