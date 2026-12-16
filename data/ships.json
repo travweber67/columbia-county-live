@@ -1,51 +1,6 @@
 {
- "fetched_at": "2026-12-16T12:07:41Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368327640,
-   "name": "CAPT. STEVE",
-   "lat": 45.63797,
-   "lon": -122.72926,
-   "sog_kn": 0,
-   "cog": 30.8,
-   "heading": 117,
-   "nav_status": 8,
-   "updated": "2026-12-16 12:08:14.65179839 +0000 UTC"
-  },
-  {
-   "mmsi": 352978234,
-   "name": "TAC IMOLA",
-   "lat": 46.15374,
-   "lon": -123.05171,
-   "sog_kn": 14.3,
-   "cog": 306.3,
-   "heading": 298,
-   "nav_status": 0,
-   "updated": "2026-12-16 12:08:14.912496268 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09411,
-   "lon": -122.92603,
-   "sog_kn": 0.1,
-   "cog": 301.9,
-   "heading": 177,
-   "nav_status": 0,
-   "updated": "2026-12-16 12:08:18.507373759 +0000 UTC"
-  },
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19998,
-   "lon": -123.38557,
-   "sog_kn": 0,
-   "cog": 263.4,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-16 12:08:20.977431045 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-16T12:12:42Z",
+ "status": "error",
+ "note": "AISStream error: timed out",
+ "ships": []
 }
