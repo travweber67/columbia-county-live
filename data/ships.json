@@ -1,58 +1,40 @@
 {
- "fetched_at": "2026-12-16T11:57:40Z",
+ "fetched_at": "2026-12-16T12:02:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64347,
-   "lon": -122.75276,
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08977,
+   "lon": -122.92897,
    "sog_kn": 0,
-   "cog": 217,
+   "cog": 216.3,
+   "heading": 103,
+   "nav_status": 0,
+   "updated": "2026-12-16 12:03:33.026546331 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65032,
+   "lon": -122.74774,
+   "sog_kn": 0,
+   "cog": 184.3,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-16 11:57:56.335336617 +0000 UTC"
+   "nav_status": 3,
+   "updated": "2026-12-16 12:03:47.287070896 +0000 UTC"
   },
   {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.16286,
-   "lon": -123.40973,
-   "type_code": 99,
-   "destination": "",
-   "updated": "2026-12-16 11:57:57.942781486 +0000 UTC"
-  },
-  {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.64348,
-   "lon": -122.74678,
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64789,
+   "lon": -122.74097,
    "sog_kn": 0,
-   "cog": 342.5,
-   "heading": 108,
-   "nav_status": 0,
-   "updated": "2026-12-16 11:58:04.112766792 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35744,
-   "sog_kn": 0,
-   "cog": 34.6,
-   "heading": 134,
-   "nav_status": 15,
-   "updated": "2026-12-16 11:58:15.352634034 +0000 UTC"
-  },
-  {
-   "mmsi": 367645170,
-   "name": "CROWN POINT",
-   "lat": 45.64727,
-   "lon": -122.73985,
-   "type_code": 52,
-   "destination": "VANCOUVER WA.",
-   "updated": "2026-12-16 11:58:15.518913651 +0000 UTC"
+   "cog": 112.1,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-16 12:03:52.074613788 +0000 UTC"
   }
  ]
 }
