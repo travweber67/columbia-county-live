@@ -1,51 +1,90 @@
 {
- "fetched_at": "2026-12-16T13:17:47Z",
+ "fetched_at": "2026-12-16T13:22:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 46.09063,
-   "lon": -122.9321,
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.631,
+   "lon": -122.78796,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-16 13:23:00.591353425 +0000 UTC"
+  },
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.79312,
+   "lon": -122.84312,
    "sog_kn": 0,
-   "cog": 208.1,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-16 13:18:07.079233282 +0000 UTC"
+   "cog": 168.2,
+   "heading": 210,
+   "nav_status": 12,
+   "updated": "2026-12-16 13:23:01.712908443 +0000 UTC"
   },
   {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 46.02816,
-   "lon": -122.86843,
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09442,
+   "lon": -122.92589,
+   "sog_kn": 0.5,
+   "cog": 289.2,
+   "heading": 23,
+   "nav_status": 3,
+   "updated": "2026-12-16 13:23:02.252888709 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08973,
+   "lon": -122.92895,
    "sog_kn": 0,
-   "cog": 333.6,
-   "heading": 352,
+   "cog": 243.4,
+   "heading": 104,
    "nav_status": 0,
-   "updated": "2026-12-16 13:18:11.888093018 +0000 UTC"
+   "updated": "2026-12-16 13:23:05.053959807 +0000 UTC"
   },
   {
-   "mmsi": 352978234,
-   "name": "TAC IMOLA",
-   "lat": 46.15355,
-   "lon": -123.39299,
-   "sog_kn": 12.3,
-   "cog": 315.2,
-   "heading": 318,
-   "nav_status": 0,
-   "updated": "2026-12-16 13:18:17.359330532 +0000 UTC"
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 348.7,
+   "heading": 134,
+   "nav_status": 15,
+   "updated": "2026-12-16 13:23:06.839801643 +0000 UTC"
   },
   {
-   "mmsi": 368470580,
-   "name": "ASSIST",
-   "lat": 45.6433,
-   "lon": -122.75281,
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.16285,
+   "lon": -123.40973,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
+   "heading": 135,
    "nav_status": 0,
-   "updated": "2026-12-16 13:18:18.592961526 +0000 UTC"
+   "updated": "2026-12-16 13:23:09.646938491 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10455,
+   "lon": -122.9529,
+   "sog_kn": 0.8,
+   "cog": 110,
+   "heading": 121,
+   "nav_status": 0,
+   "updated": "2026-12-16 13:23:13.143363055 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.64359,
+   "lon": -122.75235,
+   "type_code": 52,
+   "updated": "2026-12-16 13:23:27.345241653 +0000 UTC"
   }
  ]
 }
