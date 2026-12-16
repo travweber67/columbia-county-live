@@ -1,64 +1,6 @@
 {
- "fetched_at": "2026-12-16T08:27:23Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15707,
-   "lon": -123.40234,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 131,
-   "nav_status": 0,
-   "updated": "2026-12-16 08:27:56.702946061 +0000 UTC",
-   "type_code": 99,
-   "destination": ""
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09144,
-   "lon": -122.91955,
-   "sog_kn": 2.5,
-   "cog": 101.7,
-   "heading": 104,
-   "nav_status": 0,
-   "updated": "2026-12-16 08:27:46.673406572 +0000 UTC"
-  },
-  {
-   "mmsi": 367347000,
-   "name": "WENDY SEAA",
-   "lat": 46.19957,
-   "lon": -123.38513,
-   "sog_kn": 0,
-   "cog": 331.6,
-   "heading": 147,
-   "nav_status": 5,
-   "updated": "2026-12-16 08:27:48.955611619 +0000 UTC"
-  },
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15339,
-   "lon": -123.37713,
-   "sog_kn": 0,
-   "cog": 186.9,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-16 08:27:57.9229168 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09437,
-   "lon": -122.92589,
-   "sog_kn": 0.5,
-   "cog": 112.5,
-   "heading": 25,
-   "nav_status": 3,
-   "updated": "2026-12-16 08:28:00.012160411 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-16T08:32:23Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
