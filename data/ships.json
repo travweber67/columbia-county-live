@@ -1,6 +1,79 @@
 {
- "fetched_at": "2026-12-16T04:32:05Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-16T04:32:35Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 538012808,
+   "name": "GRAND AURORA",
+   "lat": 45.64638,
+   "lon": -122.75606,
+   "sog_kn": 0,
+   "cog": 324.7,
+   "heading": 137,
+   "nav_status": 5,
+   "updated": "2026-12-16 04:33:30.122229408 +0000 UTC"
+  },
+  {
+   "mmsi": 368327640,
+   "name": "CAPT. STEVE",
+   "lat": 45.63795,
+   "lon": -122.72927,
+   "sog_kn": 0,
+   "cog": 172.8,
+   "heading": 116,
+   "nav_status": 8,
+   "updated": "2026-12-16 04:33:33.919461597 +0000 UTC"
+  },
+  {
+   "mmsi": 431300000,
+   "name": "TRITON HIGHWAY",
+   "lat": 45.81632,
+   "lon": -122.7963,
+   "sog_kn": 12.8,
+   "cog": 178.6,
+   "heading": 176,
+   "nav_status": 0,
+   "updated": "2026-12-16 04:33:37.475690766 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09427,
+   "lon": -122.92577,
+   "sog_kn": 0.5,
+   "cog": 122.8,
+   "heading": 40,
+   "nav_status": 3,
+   "updated": "2026-12-16 04:33:39.724026551 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19955,
+   "lon": -123.38498,
+   "sog_kn": 0,
+   "cog": 200,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-16 04:33:51.457427641 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15342,
+   "lon": -123.3771,
+   "type_code": 99,
+   "updated": "2026-12-16 04:33:53.596357319 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64727,
+   "lon": -122.73985,
+   "type_code": 52,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-12-16 04:33:56.298378956 +0000 UTC"
+  }
+ ]
 }
