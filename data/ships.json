@@ -1,18 +1,49 @@
 {
- "fetched_at": "2026-12-16T06:32:15Z",
+ "fetched_at": "2026-12-16T06:33:05Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 1 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35744,
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40235,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-16 06:33:53.164453209 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10028,
+   "lon": -122.94115,
+   "sog_kn": 0.1,
+   "cog": 223.6,
+   "heading": 114,
+   "nav_status": 0,
+   "updated": "2026-12-16 06:34:03.467833483 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 46.10667,
+   "lon": -122.95728,
    "sog_kn": 0,
-   "cog": 84.8,
-   "heading": 135,
-   "nav_status": 15,
-   "updated": "2026-12-16 06:32:36.776781778 +0000 UTC"
+   "cog": 6.5,
+   "heading": 124,
+   "nav_status": 5,
+   "updated": "2026-12-16 06:34:03.581906005 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09408,
+   "lon": -122.9263,
+   "sog_kn": 0.2,
+   "cog": 235.9,
+   "heading": 181,
+   "nav_status": 0,
+   "updated": "2026-12-16 06:34:08.278955344 +0000 UTC"
   }
  ]
 }
