@@ -1,49 +1,73 @@
 {
- "fetched_at": "2026-12-16T18:38:11Z",
+ "fetched_at": "2026-12-16T18:43:11Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368470580,
-   "name": "ASSIST",
-   "lat": 45.64332,
-   "lon": -122.75284,
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.083,
+   "lon": -122.91137,
+   "sog_kn": 1.2,
+   "cog": 138.9,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-16 18:43:24.580845381 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10525,
+   "lon": -122.95374,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-16 18:43:27.441215279 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58082,
+   "lon": -122.76008,
+   "sog_kn": 0.9,
+   "cog": 125.1,
+   "heading": 120,
    "nav_status": 0,
-   "updated": "2026-12-16 18:38:38.890587464 +0000 UTC"
+   "updated": "2026-12-16 18:43:49.004885644 +0000 UTC"
   },
   {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.61207,
-   "lon": -122.7896,
-   "type_code": 52,
-   "destination": "US^00D5>0UHN",
-   "updated": "2026-12-16 18:38:34.045050686 +0000 UTC"
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64568,
+   "lon": -122.73486,
+   "sog_kn": 0.1,
+   "cog": 0,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-16 18:43:29.085299487 +0000 UTC"
   },
   {
-   "mmsi": 367645170,
-   "name": "CROWN POINT",
-   "lat": 45.64733,
-   "lon": -122.73986,
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38551,
    "sog_kn": 0,
-   "cog": 296.8,
+   "cog": 23.5,
    "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-16 18:38:39.316232222 +0000 UTC"
+   "nav_status": 15,
+   "updated": "2026-12-16 18:43:30.393604261 +0000 UTC"
   },
   {
-   "mmsi": 367310520,
-   "name": "JAMES T",
-   "lat": 46.17155,
-   "lon": -123.08467,
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.60111,
+   "lon": -122.77469,
    "sog_kn": 0,
-   "cog": 8.2,
-   "heading": 93,
+   "cog": 275.2,
+   "heading": 276,
    "nav_status": 5,
-   "updated": "2026-12-16 18:38:45.386448051 +0000 UTC"
+   "updated": "2026-12-16 18:43:48.844440095 +0000 UTC"
   }
  ]
 }
