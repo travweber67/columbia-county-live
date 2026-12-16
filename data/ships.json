@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-12-16T13:32:40Z",
- "status": "error",
- "note": "AISStream error: timed out",
- "ships": []
+ "fetched_at": "2026-12-16T13:37:49Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20001,
+   "lon": -123.38544,
+   "sog_kn": 0,
+   "cog": 174.8,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-16 13:38:04.660788547 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.64351,
+   "lon": -122.75243,
+   "type_code": 52,
+   "destination": "US^02AK>0T67",
+   "updated": "2026-12-16 13:38:05.743223351 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64347,
+   "lon": -122.75275,
+   "type_code": 52,
+   "destination": "US^0UU4>02MR",
+   "updated": "2026-12-16 13:38:20.456503238 +0000 UTC"
+  },
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.79311,
+   "lon": -122.84311,
+   "sog_kn": 0,
+   "cog": 299.4,
+   "heading": 211,
+   "nav_status": 12,
+   "updated": "2026-12-16 13:38:21.35161589 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 32.1,
+   "heading": 134,
+   "nav_status": 15,
+   "updated": "2026-12-16 13:38:25.682663729 +0000 UTC"
+  }
+ ]
 }
