@@ -1,6 +1,73 @@
 {
- "fetched_at": "2026-12-16T19:13:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-16T19:18:13Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.61008,
+   "lon": -122.7849,
+   "sog_kn": 6.6,
+   "cog": 159.5,
+   "heading": 161,
+   "nav_status": 0,
+   "updated": "2026-12-16 19:18:31.972497854 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10462,
+   "lon": -122.95277,
+   "sog_kn": 1.5,
+   "cog": 137,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-16 19:18:35.47099886 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 133,
+   "nav_status": 0,
+   "updated": "2026-12-16 19:18:47.437810237 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.64717,
+   "lon": -122.73952,
+   "sog_kn": 0,
+   "cog": 173.8,
+   "heading": 287,
+   "nav_status": 5,
+   "updated": "2026-12-16 19:18:51.316012244 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64788,
+   "lon": -122.74099,
+   "sog_kn": 0,
+   "cog": 112.1,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-16 19:18:57.670959822 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09431,
+   "lon": -122.92573,
+   "sog_kn": 0.7,
+   "cog": 310.6,
+   "heading": 42,
+   "nav_status": 3,
+   "updated": "2026-12-16 19:18:58.220700504 +0000 UTC"
+  }
+ ]
 }
