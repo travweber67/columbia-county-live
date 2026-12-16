@@ -1,26 +1,38 @@
 {
- "fetched_at": "2026-12-16T01:02:36Z",
+ "fetched_at": "2026-12-16T01:06:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
  "ships": [
   {
    "mmsi": 367653630,
    "name": "OSCAR B",
-   "lat": 46.15144,
-   "lon": -123.37761,
-   "type_code": 99,
-   "updated": "2026-12-16 01:03:53.501588849 +0000 UTC"
+   "lat": 46.14382,
+   "lon": -123.38428,
+   "sog_kn": 8,
+   "cog": 165.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-16 01:06:56.852055631 +0000 UTC"
   },
   {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.19998,
-   "lon": -123.38541,
-   "sog_kn": 0,
-   "cog": 189.3,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-16 01:03:55.260322464 +0000 UTC"
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19995,
+   "lon": -123.38558,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-16 01:07:18.001406131 +0000 UTC"
+  },
+  {
+   "mmsi": 431300000,
+   "name": "TRITON HIGHWAY",
+   "lat": 46.15051,
+   "lon": -123.38887,
+   "sog_kn": 9.5,
+   "cog": 116.3,
+   "heading": 115,
+   "nav_status": 0,
+   "updated": "2026-12-16 01:07:18.799059781 +0000 UTC"
   }
  ]
 }
