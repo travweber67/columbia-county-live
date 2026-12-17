@@ -1,38 +1,109 @@
 {
- "fetched_at": "2026-12-17T14:29:41Z",
+ "fetched_at": "2026-12-17T14:32:58Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 366934290,
-   "name": "SANDRA FOSS",
-   "lat": 45.58748,
-   "lon": -122.77031,
-   "type_code": 31,
-   "destination": "VANCOUVER WA",
-   "updated": "2026-12-17 14:29:52.155894251 +0000 UTC"
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58079,
+   "lon": -122.76008,
+   "sog_kn": 0,
+   "cog": 174.3,
+   "heading": 123,
+   "nav_status": 5,
+   "updated": "2026-12-17 14:33:47.746985667 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 46.14994,
+   "lon": -123.384,
+   "sog_kn": 6.8,
+   "cog": 297.5,
+   "heading": 299,
+   "nav_status": 0,
+   "updated": "2026-12-17 14:33:48.454238438 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61363,
+   "lon": -122.626,
+   "sog_kn": 0,
+   "cog": 174.5,
+   "heading": 310,
+   "nav_status": 5,
+   "updated": "2026-12-17 14:34:09.33077808 +0000 UTC",
+   "type_code": 35
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64333,
+   "lon": -122.75278,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-17 14:33:49.539195609 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.0942,
+   "lon": -122.9259,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-17 14:33:51.328759736 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58133,
+   "lon": -122.76063,
+   "sog_kn": 0,
+   "cog": 324.5,
+   "heading": 123,
+   "nav_status": 5,
+   "updated": "2026-12-17 14:33:51.936228662 +0000 UTC"
   },
   {
    "mmsi": 367669550,
    "name": "ALASKA CHALLENGER",
    "lat": 46.17719,
    "lon": -123.35743,
-   "sog_kn": 0,
-   "cog": 232.1,
-   "heading": 133,
-   "nav_status": 15,
-   "updated": "2026-12-17 14:29:56.952991245 +0000 UTC"
+   "type_code": 30,
+   "updated": "2026-12-17 14:33:55.896585291 +0000 UTC"
   },
   {
-   "mmsi": 368280980,
-   "name": "CHRISSY",
-   "lat": 45.83771,
-   "lon": -122.806,
-   "sog_kn": 6.3,
-   "cog": 210.6,
-   "heading": 212,
-   "nav_status": 0,
-   "updated": "2026-12-17 14:30:11.168218616 +0000 UTC"
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.63258,
+   "lon": -122.70661,
+   "sog_kn": 0,
+   "cog": 66.4,
+   "heading": 127,
+   "nav_status": 1,
+   "updated": "2026-12-17 14:33:59.962215962 +0000 UTC"
+  },
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.6084,
+   "lon": -122.68617,
+   "type_code": 52,
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-17 14:34:09.927638848 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19955,
+   "lon": -123.38498,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-17 14:34:15.347205288 +0000 UTC"
   }
  ]
 }
