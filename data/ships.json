@@ -1,44 +1,64 @@
 {
- "fetched_at": "2026-12-17T05:02:51Z",
+ "fetched_at": "2026-12-17T05:08:59Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.14958,
-   "lon": -123.38133,
-   "type_code": 99,
-   "updated": "2026-12-17 05:03:51.022689948 +0000 UTC"
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 45.63911,
+   "lon": -122.7778,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-17 05:09:21.979415305 +0000 UTC",
+   "sog_kn": 0.1,
+   "cog": 359.8,
+   "heading": 229,
+   "nav_status": 5
   },
   {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00881,
-   "lon": -122.84893,
-   "type_code": 50,
-   "destination": "CR HARBOR OPS",
-   "updated": "2026-12-17 05:03:52.366132737 +0000 UTC"
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09429,
+   "lon": -122.9261,
+   "sog_kn": 0.4,
+   "cog": 67.1,
+   "heading": 207,
+   "nav_status": 0,
+   "updated": "2026-12-17 05:09:26.759738118 +0000 UTC"
   },
   {
-   "mmsi": 352001183,
-   "name": "PAN MAJESTY",
-   "lat": 45.63259,
-   "lon": -122.7066,
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60759,
+   "lon": -122.67765,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-17 05:09:33.162876102 +0000 UTC"
+  },
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59408,
+   "lon": -122.7721,
    "sog_kn": 0,
-   "cog": 354.9,
-   "heading": 126,
-   "nav_status": 1,
-   "updated": "2026-12-17 05:03:59.971148115 +0000 UTC"
+   "cog": 0,
+   "heading": 149,
+   "nav_status": 5,
+   "updated": "2026-12-17 05:09:39.150214372 +0000 UTC"
   },
   {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15706,
-   "lon": -123.40233,
-   "type_code": 99,
-   "destination": "",
-   "updated": "2026-12-17 05:04:01.821222147 +0000 UTC"
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.08181,
+   "lon": -122.9031,
+   "sog_kn": 5.3,
+   "cog": 133.6,
+   "heading": 132,
+   "nav_status": 0,
+   "updated": "2026-12-17 05:09:42.557209317 +0000 UTC"
   }
  ]
 }
