@@ -1,48 +1,81 @@
 {
- "fetched_at": "2026-12-17T01:23:42Z",
+ "fetched_at": "2026-12-17T01:28:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 46.16021,
-   "lon": -123.24376,
-   "sog_kn": 12.6,
-   "cog": 55.8,
-   "heading": 55,
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.10593,
+   "lon": -122.95645,
+   "type_code": 52,
+   "destination": "CSR OPS",
+   "updated": "2026-12-17 01:29:12.802237187 +0000 UTC",
+   "sog_kn": 0.5,
+   "cog": 6,
+   "heading": 19,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35742,
+   "sog_kn": 0,
+   "cog": 296.3,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-17 01:28:57.475559242 +0000 UTC"
+  },
+  {
+   "mmsi": 538012808,
+   "name": "GRAND AURORA",
+   "lat": 46.14349,
+   "lon": -123.03294,
+   "sog_kn": 15.8,
+   "cog": 303,
+   "heading": 305,
    "nav_status": 0,
-   "updated": "2026-12-17 01:23:53.650704657 +0000 UTC"
+   "updated": "2026-12-17 01:28:59.581974773 +0000 UTC"
   },
   {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.19997,
-   "lon": -123.38539,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-17 01:24:04.153381739 +0000 UTC"
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.75273,
+   "lon": -122.76335,
+   "sog_kn": 8.9,
+   "cog": 1.7,
+   "heading": 5,
+   "nav_status": 12,
+   "updated": "2026-12-17 01:29:12.385957219 +0000 UTC"
   },
   {
-   "mmsi": 431300000,
-   "name": "TRITON HIGHWAY",
-   "lat": 45.59771,
-   "lon": -122.77497,
-   "sog_kn": 0,
-   "cog": 305.4,
-   "heading": 329,
-   "nav_status": 5,
-   "updated": "2026-12-17 01:24:04.155425349 +0000 UTC"
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10731,
+   "lon": -122.95832,
+   "type_code": 33,
+   "updated": "2026-12-17 01:29:14.780443555 +0000 UTC"
   },
   {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.6111,
-   "lon": -122.6129,
-   "type_code": 0,
-   "updated": "2026-12-17 01:24:12.768708337 +0000 UTC"
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09423,
+   "lon": -122.92621,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-17 01:29:15.374161418 +0000 UTC"
+  },
+  {
+   "mmsi": 352003804,
+   "name": "SEA GOAT",
+   "lat": 46.10609,
+   "lon": -122.95621,
+   "sog_kn": 0.2,
+   "cog": 29.6,
+   "heading": 120,
+   "nav_status": 0,
+   "updated": "2026-12-17 01:29:20.909073664 +0000 UTC"
   }
  ]
 }
