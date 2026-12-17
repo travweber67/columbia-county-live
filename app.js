@@ -7213,11 +7213,11 @@ const LANG_ES = {
   fslogohere: 'Tu logo aquí',
   fs2eyebrow: 'Patrocinador fundador · 2026',
   fs2h3: 'Tu negocio aquí',
-  fs2p: 'Uno de solo tres lugares fundadores, para siempre — tu nombre y logo en la página Hoy que todo visitante abre primero. $49/mes, bloqueado mientras te quedes.',
+  fs2p: 'Patrocinador fundador, con su lugar e insignia permanentes en la página Hoy que todo visitante abre primero.',
   fs2cta: 'Reclama el lugar 2 &rarr;',
   fs3eyebrow: 'Patrocinador fundador · 2026',
   fs3h3: 'Tu negocio aquí',
-  fs3p: 'Uno de solo tres lugares fundadores, para siempre — tu nombre y logo en la página Hoy que todo visitante abre primero. $49/mes, bloqueado mientras te quedes.',
+  fs3p: 'Patrocinador fundador, con su lugar e insignia permanentes en la página Hoy que todo visitante abre primero.',
   fs3cta: 'Reclama el lugar 3 &rarr;',
   sscta: 'Reclama este lugar &rarr;',
   sst1: 'Patrocinador de sección · Viajes · Lugar 1 de 4 — Disponible',
@@ -7232,9 +7232,9 @@ const LANG_ES = {
   ssm2: 'Patrocinador de sección · Eventos y noticias · Lugar 2 de 4 — Disponible',
   ssm3: 'Patrocinador de sección · Eventos y noticias · Lugar 3 de 4 — Disponible',
   ssm4: 'Patrocinador de sección · Eventos y noticias · Lugar 4 de 4 — Disponible',
-  sstb: 'Uno de solo cuatro lugares de Patrocinador de Sección en Viajes — tu nombre y logo entre el mapa, el puente y el ferri que todos revisan antes de manejar. $49/mes, mes a mes, cancela cuando quieras. Incluye un anuncio destacado en el directorio.',
-  ssob: 'Uno de solo cuatro lugares de Patrocinador de Sección en Aire Libre — tu nombre y logo entre el clima, los ríos y la pesca que todos revisan antes de salir. $49/mes, mes a mes, cancela cuando quieras. Incluye un anuncio destacado en el directorio.',
-  ssmb: 'Uno de solo cuatro lugares de Patrocinador de Sección en Eventos y noticias — tu nombre y logo entre los eventos, el directorio y el fin de semana que todos revisan antes de hacer planes. $49/mes, mes a mes, cancela cuando quieras. Incluye un anuncio destacado en el directorio.',
+  sstb: 'Socio del Condado — tu nombre y logo entre el mapa, el puente y el ferri que todos revisan antes de manejar. $119/mes o $1,199/año. Incluye anuncio en el directorio y espacios en el boletín.',
+  ssob: 'Socio del Condado — tu nombre y logo entre el clima, los ríos y la pesca que todos revisan antes de salir. $119/mes o $1,199/año. Incluye anuncio en el directorio y espacios en el boletín.',
+  ssmb: 'Socio del Condado — tu nombre y logo entre los eventos, el directorio y el fin de semana que todos revisan antes de hacer planes. $119/mes o $1,199/año. Incluye anuncio en el directorio y espacios en el boletín.',
   driveh2: 'Tu viaje — ¿cuánto dura el manejo?',
   drivefrom: 'Desde',
   driveto: 'Hasta',
@@ -7465,7 +7465,7 @@ const LANG_ES = {
   dirctanote: 'Un formulario corto hecho solo para este estante. Cada anuncio lo lee una persona y se revisa antes de aparecer — nada se publica automáticamente y no hay ningún pago.',
   diraddrib: 'Anuncio gratis',
   diraddh: '¿Tienes un negocio local?',
-  diraddp: 'Agregarte al directorio es gratis. Solo es un formulario corto, y cada anuncio lo lee una persona antes de aparecer, nada se publica automáticamente. ¿Quieres estar arriba, donde la gente te ve primero? Destacado pone tu anuncio por encima de los demás por $29/mes.',
+  diraddp: 'Los anuncios de negocios son gratis hasta el 31 de enero de 2027. Solo es un formulario corto, y cada anuncio lo lee una persona antes de aparecer. Después, el anuncio está incluido con Socio Comunitario, $59/mes o $599/año.',
   diraddcta: 'Agrega tu negocio — gratis',
   displaybtn: 'Pantalla',
   displaylabel: 'Abrir el modo pantalla — el salvapantallas comunitario',
@@ -9220,8 +9220,8 @@ function initSponsorLink() {
 }
 initSponsorLink();
 
-/* ---------- v95: SECTION SPONSORS (Slot B) — the $49/mo tier inside
-   (repriced from $29 on 2026-11-24, Travis decision; the tier now
+/* ---------- v95: SECTION SPONSORS (Slot B) — the Partner tier inside
+   (repriced Dec. 17, 2026 to County Partner; the tier now
    includes a Featured directory listing)
    the views (Travis, 2026-11-16). Four spots woven through each of
    Travel, Outdoors and Events & News (12 total), spread between the
@@ -9865,8 +9865,8 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
   if (!overlay) return;
   var PHOTO_MS = 16000;      // dwell per photo — a slow ambient cycle
   var QUIET = [
-    { en: 'Presented by Oregon Trail Lanes · Founding Sponsor · $49/mo',
-      es: 'Presentado por Oregon Trail Lanes · Patrocinador Fundador · $49/mes' },
+    { en: 'Presented by Oregon Trail Lanes · Founding Sponsor',
+      es: 'Presentado por Oregon Trail Lanes · Patrocinador Fundador' },
     { en: 'These photographs come from the county itself — share yours from the Events & News tab',
       es: 'Estas fotografías vienen del propio condado — comparte la tuya desde la pestaña Eventos y noticias' },
     null /* a beat of nothing — the quiet line rests every third photo */
@@ -10086,8 +10086,8 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
     }
   }
   /* v98: Screensaver Sponsor slots (Travis, 2026-11-16) — three paid
-     invite tiles woven into the scrolling stream, $29/mo, claim route
-     sponsor.html#section (the Section Sponsor route). They sit in the
+     invite tiles woven into the scrolling stream, Community Partner, claim route
+     sponsor.html#section (the County Partner route). They sit in the
      gaps AFTER pinned answers, spread as evenly as the pin count
      allows and numbered in scroll order; the gap choice is cyclic, so
      no two sponsor tiles ever sit back to back — not even across the
@@ -10106,8 +10106,8 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
             : 'Screensaver Sponsor · Spot ' + spot + ' of 3') + '</div>'
       + '<div class="saver-answer-val">' + (es ? 'Tu negocio aquí' : 'Your business here') + '</div>'
       + '<div class="saver-answer-sub">' + (es
-          ? 'Uno de solo tres lugares en el protector de pantalla — tu nombre y logo pasando entre las respuestas, en televisores, tabletas y salas de espera de todo el condado. $29/mes, mes a mes, cancela cuando quieras.'
-          : 'One of only three spots in the screensaver — your name and logo scrolling between the answers, on TVs, tablets and waiting-room screens all over the county. $29/mo, month to month, cancel anytime.') + '</div>'
+          ? 'Socio Comunitario — tu nombre y logo pasando entre las respuestas, en televisores, tabletas y salas de espera de todo el condado. $59/mes o $599/año.'
+          : 'Community Partner — your name and logo scrolling between the answers, on TVs, tablets and waiting-room screens all over the county. $59/mo or $599/yr, cancel anytime on monthly.') + '</div>'
       + '<span class="saver-sponsor-cta">' + (es ? 'Reclama este lugar &rarr;' : 'Claim this spot &rarr;') + '</span>'
       + '</a>';
   }
