@@ -1,128 +1,82 @@
 {
- "fetched_at": "2026-12-17T01:02:48Z",
+ "fetched_at": "2026-12-17T01:08:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09418,
-   "lon": -122.92588,
-   "sog_kn": 0.1,
-   "cog": 137.4,
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09426,
+   "lon": -122.92614,
+   "sog_kn": 0.3,
+   "cog": 68.5,
    "heading": 200,
    "nav_status": 0,
-   "updated": "2026-12-17 01:03:48.747907616 +0000 UTC",
+   "updated": "2026-12-17 01:08:53.134374289 +0000 UTC"
+  },
+  {
+   "mmsi": 636015993,
+   "name": "SIEM NEWTON",
+   "lat": 45.83362,
+   "lon": -122.79143,
+   "sog_kn": 16,
+   "cog": 21,
+   "heading": 22,
+   "nav_status": 0,
+   "updated": "2026-12-17 01:09:06.614407392 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09432,
+   "lon": -122.92611,
+   "sog_kn": 0.1,
+   "cog": 81.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-17 01:09:06.95850461 +0000 UTC"
+  },
+  {
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 46.14198,
+   "lon": -123.31206,
+   "sog_kn": 12.5,
+   "cog": 81.7,
+   "heading": 81,
+   "nav_status": 0,
+   "updated": "2026-12-17 01:09:07.22868523 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64345,
+   "lon": -122.75272,
    "type_code": 52,
-   "destination": "US^03F8>02T9"
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-17 01:09:13.96809801 +0000 UTC"
   },
   {
-   "mmsi": 368470580,
-   "name": "ASSIST",
-   "lat": 45.64334,
-   "lon": -122.75281,
-   "type_code": 50,
-   "destination": "--",
-   "updated": "2026-12-17 01:03:47.658732291 +0000 UTC"
-  },
-  {
-   "mmsi": 368442720,
-   "name": "RUSTLER",
-   "lat": 45.60841,
-   "lon": -122.68619,
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.64345,
+   "lon": -122.74678,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 1,
-   "updated": "2026-12-17 01:03:49.76911069 +0000 UTC"
-  },
-  {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00883,
-   "lon": -122.84887,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
+   "cog": 162.1,
+   "heading": 107,
    "nav_status": 0,
-   "updated": "2026-12-17 01:03:53.186464836 +0000 UTC",
-   "type_code": 50,
-   "destination": "CR HARBOR OPS"
+   "updated": "2026-12-17 01:09:14.638353641 +0000 UTC"
   },
   {
-   "mmsi": 367047150,
-   "name": "CAPTAIN BOB",
-   "lat": 45.6472,
-   "lon": -122.73952,
-   "sog_kn": 0,
-   "cog": 173.8,
-   "heading": 286,
-   "nav_status": 5,
-   "updated": "2026-12-17 01:03:51.989248533 +0000 UTC"
-  },
-  {
-   "mmsi": 367047270,
-   "name": "LIBERTY",
-   "lat": 45.64791,
-   "lon": -122.74101,
-   "sog_kn": 0,
-   "cog": 112.7,
-   "heading": 112,
-   "nav_status": 5,
-   "updated": "2026-12-17 01:03:54.13002625 +0000 UTC"
-  },
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 46.10024,
-   "lon": -122.94099,
-   "sog_kn": 0,
-   "cog": 232,
-   "heading": 116,
-   "nav_status": 0,
-   "updated": "2026-12-17 01:03:56.855040112 +0000 UTC"
-  },
-  {
-   "mmsi": 367425950,
-   "name": "SEA HAWK",
-   "lat": 45.65026,
-   "lon": -122.74776,
-   "sog_kn": 0,
-   "cog": 296.9,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-17 01:03:58.399549369 +0000 UTC"
-  },
-  {
-   "mmsi": 367681630,
-   "name": "VICKI B",
-   "lat": 45.79229,
-   "lon": -122.84448,
-   "type_code": 52,
-   "destination": "US^02NM>0ZAU",
-   "updated": "2026-12-17 01:04:03.087147902 +0000 UTC"
-  },
-  {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64332,
-   "lon": -122.7395,
-   "sog_kn": 0.4,
-   "cog": 121.5,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-17 01:04:04.981174175 +0000 UTC"
-  },
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.644,
-   "lon": -122.74226,
-   "sog_kn": 0.2,
-   "cog": 112.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-17 01:04:08.050676912 +0000 UTC"
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.71724,
+   "lon": -122.76649,
+   "sog_kn": 5.6,
+   "cog": 196.2,
+   "heading": 193,
+   "nav_status": 12,
+   "updated": "2026-12-17 01:09:15.926257572 +0000 UTC"
   }
  ]
 }
