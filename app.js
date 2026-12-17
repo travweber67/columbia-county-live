@@ -9234,7 +9234,7 @@ initSponsorLink();
    article's invite contents for a taken cell (logo box, name, line,
    link) exactly like the founding panel cells, keeping the
    data-section-sponsor / data-spot attributes so the spot stays
-   findable. Claim route: sponsor.html#section. */
+   findable. Claim route: sponsor.html#partners. */
 const SECTION_SPONSORS = [
   { section: 'travel',   spot: 1, after: 'drive-card',     business: null },
   { section: 'travel',   spot: 2, after: 'cameras-card',   business: null },
@@ -10087,7 +10087,7 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
   }
   /* v98: Screensaver Sponsor slots (Travis, 2026-11-16) — three paid
      invite tiles woven into the scrolling stream, Community Partner, claim route
-     sponsor.html#section (the County Partner route). They sit in the
+     sponsor.html#partners (the County Partner route). They sit in the
      gaps AFTER pinned answers, spread as evenly as the pin count
      allows and numbered in scroll order; the gap choice is cyclic, so
      no two sponsor tiles ever sit back to back — not even across the
@@ -10098,7 +10098,7 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
   var SAVER_SPOTS = 3;
   function saverSponsorTile(spot) {
     var es = langCur === 'es';
-    return '<a class="saver-answer saver-sponsor" href="sponsor.html#section" data-saver-sponsor="' + spot + '"'
+    return '<a class="saver-answer saver-sponsor" href="sponsor.html#partners" data-saver-sponsor="' + spot + '"'
       + ' aria-label="' + (es ? 'Patrocinador del protector de pantalla · Lugar ' + spot + ' de 3 — Disponible'
                               : 'Screensaver Sponsor · Spot ' + spot + ' of 3 — Open') + '">'
       + '<div class="saver-answer-label"><img src="img/icons/icon-sponsor.png" alt="" aria-hidden="true"> '
