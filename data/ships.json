@@ -1,6 +1,57 @@
 {
- "fetched_at": "2026-12-17T13:02:57Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-17T13:09:35Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00878,
+   "lon": -122.84884,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-17 13:09:47.353935254 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.13909,
+   "lon": -123.38198,
+   "type_code": 99,
+   "updated": "2026-12-17 13:09:47.530776102 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40233,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-17 13:09:57.123702284 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20007,
+   "lon": -123.38554,
+   "sog_kn": 0,
+   "cog": 72.3,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-17 13:10:11.450561651 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.09045,
+   "lon": -122.93233,
+   "sog_kn": 0,
+   "cog": 217.8,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-17 13:10:11.505846498 +0000 UTC"
+  }
+ ]
 }
