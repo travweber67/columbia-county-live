@@ -1,36 +1,6 @@
 {
- "fetched_at": "2026-12-17T23:03:04Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19955,
-   "lon": -123.38503,
-   "type_code": 30,
-   "destination": "CATHLAMET WA",
-   "updated": "2026-12-17 23:04:01.207497827 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38694,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-17 23:04:08.148931622 +0000 UTC"
-  },
-  {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 46.08985,
-   "lon": -122.929,
-   "sog_kn": 0,
-   "cog": 296.2,
-   "heading": 98,
-   "nav_status": 0,
-   "updated": "2026-12-17 23:04:14.247343864 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-17T23:05:19Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
