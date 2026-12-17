@@ -1,38 +1,68 @@
 {
- "fetched_at": "2026-12-17T05:24:01Z",
+ "fetched_at": "2026-12-17T05:29:01Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35745,
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37713,
+   "type_code": 99,
+   "updated": "2026-12-17 05:29:16.450117474 +0000 UTC",
    "sog_kn": 0,
-   "cog": 195,
-   "heading": 133,
-   "nav_status": 15,
-   "updated": "2026-12-17 05:24:17.466798896 +0000 UTC"
+   "cog": 355.8,
+   "heading": 511,
+   "nav_status": 0
   },
   {
-   "mmsi": 367315790,
-   "name": "LORI B.",
-   "lat": 45.89105,
-   "lon": -122.80174,
-   "type_code": 31,
-   "destination": "SUNDIAL",
-   "updated": "2026-12-17 05:24:17.564042865 +0000 UTC"
+   "mmsi": 367503980,
+   "name": "OCEAN FREEDOM",
+   "lat": 45.64227,
+   "lon": -122.75025,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-17 05:29:17.8187245 +0000 UTC"
   },
   {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.58418,
-   "lon": -122.76615,
-   "sog_kn": 0,
-   "cog": 176.4,
-   "heading": 146,
-   "nav_status": 5,
-   "updated": "2026-12-17 05:24:26.126489476 +0000 UTC"
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58776,
+   "lon": -122.77103,
+   "type_code": 52,
+   "destination": "US^0R88>0UJB",
+   "updated": "2026-12-17 05:29:23.850546948 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.6189,
+   "lon": -122.78814,
+   "sog_kn": 0.7,
+   "cog": 322.2,
+   "heading": 164,
+   "nav_status": 0,
+   "updated": "2026-12-17 05:29:24.181456824 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61221,
+   "lon": -122.64628,
+   "type_code": 33,
+   "destination": "VANCOUVER WA",
+   "updated": "2026-12-17 05:29:25.624116841 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.1245,
+   "lon": -122.98897,
+   "sog_kn": 0.1,
+   "cog": 191.3,
+   "heading": 135,
+   "nav_status": 1,
+   "updated": "2026-12-17 05:29:31.754836952 +0000 UTC"
   }
  ]
 }
