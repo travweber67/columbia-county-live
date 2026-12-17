@@ -1,26 +1,59 @@
 {
- "fetched_at": "2026-12-17T17:59:56Z",
+ "fetched_at": "2026-12-17T18:03:01Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09423,
-   "lon": -122.92582,
-   "type_code": 69,
-   "updated": "2026-12-17 17:59:59.135481988 +0000 UTC"
+   "mmsi": 338926117,
+   "name": "CG26117",
+   "lat": 46.25458,
+   "lon": -123.44462,
+   "sog_kn": 0.1,
+   "cog": 130.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-17 18:03:55.48718757 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 46.163,
+   "lon": -123.40958,
+   "sog_kn": 0.4,
+   "cog": 344.2,
+   "heading": 153,
+   "nav_status": 0,
+   "updated": "2026-12-17 18:04:00.009184016 +0000 UTC"
   },
   {
    "mmsi": 367669550,
    "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
+   "lat": 46.17718,
    "lon": -123.35743,
+   "type_code": 30,
+   "updated": "2026-12-17 18:04:11.173345584 +0000 UTC"
+  },
+  {
+   "mmsi": 338110000,
+   "name": "LOUISIANA",
+   "lat": 45.67451,
+   "lon": -122.77364,
+   "sog_kn": 12,
+   "cog": 164.2,
+   "heading": 161,
+   "nav_status": 0,
+   "updated": "2026-12-17 18:04:12.703385978 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 46.10709,
+   "lon": -122.95902,
    "sog_kn": 0,
-   "cog": 315.4,
-   "heading": 134,
-   "nav_status": 15,
-   "updated": "2026-12-17 18:00:17.483647872 +0000 UTC"
+   "cog": 25.2,
+   "heading": 110,
+   "nav_status": 0,
+   "updated": "2026-12-17 18:04:13.342918265 +0000 UTC"
   }
  ]
 }
