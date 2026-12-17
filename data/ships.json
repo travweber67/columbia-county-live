@@ -1,102 +1,76 @@
 {
- "fetched_at": "2026-12-17T00:13:37Z",
+ "fetched_at": "2026-12-17T00:18:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15782,
-   "lon": -123.40239,
-   "sog_kn": 5,
-   "cog": 359.7,
-   "heading": 353,
-   "nav_status": 0,
-   "updated": "2026-12-17 00:13:42.097208632 +0000 UTC"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.08981,
-   "lon": -122.92897,
+   "mmsi": 636024945,
+   "name": "GLOVIS TRUST",
+   "lat": 45.6432,
+   "lon": -122.73913,
    "sog_kn": 0,
-   "cog": 236.5,
-   "heading": 102,
-   "nav_status": 0,
-   "updated": "2026-12-17 00:13:43.905416379 +0000 UTC"
+   "cog": 171.4,
+   "heading": 112,
+   "nav_status": 1,
+   "updated": "2026-12-17 00:18:50.765581061 +0000 UTC"
   },
   {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 46.26582,
-   "lon": -123.46232,
-   "sog_kn": 13.2,
-   "cog": 127,
-   "heading": 128,
-   "nav_status": 0,
-   "updated": "2026-12-17 00:13:44.476621978 +0000 UTC"
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20001,
+   "lon": -123.38553,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-17 00:19:00.756705032 +0000 UTC"
   },
   {
-   "mmsi": 538012808,
-   "name": "GRAND AURORA",
-   "lat": 45.91827,
-   "lon": -122.80822,
-   "type_code": 70,
-   "destination": "US BNC",
-   "updated": "2026-12-17 00:13:49.025272133 +0000 UTC"
-  },
-  {
-   "mmsi": 367347000,
-   "name": "WENDY SEAA",
-   "lat": 46.19959,
-   "lon": -123.38515,
-   "sog_kn": 0,
-   "cog": 331.6,
-   "heading": 146,
-   "nav_status": 5,
-   "updated": "2026-12-17 00:13:51.454972781 +0000 UTC"
-  },
-  {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 46.10088,
-   "lon": -122.9437,
-   "sog_kn": 0.1,
-   "cog": 199.5,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-17 00:13:54.915958511 +0000 UTC"
-  },
-  {
-   "mmsi": 636025785,
-   "name": "PAN SKY",
-   "lat": 45.63012,
-   "lon": -122.6954,
-   "type_code": 70,
-   "destination": "VANCOUVER ANCHORAGE",
-   "updated": "2026-12-17 00:14:01.137360422 +0000 UTC"
-  },
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.10467,
-   "lon": -122.95281,
-   "sog_kn": 0,
-   "cog": 159.5,
-   "heading": 315,
-   "nav_status": 0,
-   "updated": "2026-12-17 00:14:01.578330281 +0000 UTC"
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.64347,
+   "lon": -122.74679,
+   "type_code": 57,
+   "destination": "PDX/VANC.OPS.",
+   "updated": "2026-12-17 00:19:03.181442059 +0000 UTC"
   },
   {
    "mmsi": 538010281,
    "name": "CL JINGDEZHEN",
-   "lat": 46.22502,
-   "lon": -123.42581,
-   "sog_kn": 13.5,
-   "cog": 167.3,
-   "heading": 172,
+   "lat": 46.20663,
+   "lon": -123.4269,
+   "sog_kn": 13.1,
+   "cog": 188.5,
+   "heading": 189,
    "nav_status": 0,
-   "updated": "2026-12-17 00:14:06.646011964 +0000 UTC"
+   "updated": "2026-12-17 00:19:06.809497701 +0000 UTC"
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.60885,
+   "lon": -122.68678,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-17 00:19:09.194073328 +0000 UTC"
+  },
+  {
+   "mmsi": 636015993,
+   "name": "SIEM NEWTON",
+   "lat": 45.64662,
+   "lon": -122.75057,
+   "type_code": 79,
+   "destination": "KRINC",
+   "updated": "2026-12-17 00:19:14.149298389 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64332,
+   "lon": -122.7528,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-17 00:19:16.078876524 +0000 UTC"
   }
  ]
 }
