@@ -1,6 +1,27 @@
 {
- "fetched_at": "2026-12-17T16:59:53Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-17T17:03:00Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65031,
+   "lon": -122.74777,
+   "sog_kn": 0,
+   "cog": 283.2,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-17 17:04:06.871740176 +0000 UTC"
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 45.63856,
+   "lon": -122.72387,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-17 17:04:08.176663009 +0000 UTC"
+  }
+ ]
 }
