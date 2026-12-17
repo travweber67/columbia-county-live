@@ -1,6 +1,71 @@
 {
- "fetched_at": "2026-12-17T21:30:11Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-17T21:33:03Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00841,
+   "lon": -122.84773,
+   "sog_kn": 0.6,
+   "cog": 86.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-17 21:33:57.455373389 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20646,
+   "lon": -123.39973,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-17 21:34:06.567954834 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 45.64347,
+   "lon": -122.75272,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-17 21:34:04.658000959 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10757,
+   "lon": -122.95896,
+   "type_code": 33,
+   "updated": "2026-12-17 21:34:10.664463016 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.0905,
+   "lon": -122.93232,
+   "sog_kn": 0,
+   "cog": 266.6,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-17 21:34:16.515662103 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.1534,
+   "lon": -123.37715,
+   "type_code": 99,
+   "updated": "2026-12-17 21:34:21.34538712 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08936,
+   "lon": -122.92794,
+   "type_code": 52,
+   "updated": "2026-12-17 21:34:26.277327631 +0000 UTC"
+  }
+ ]
 }
