@@ -1,57 +1,6 @@
 {
- "fetched_at": "2026-12-17T23:15:20Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38691,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-17 23:15:58.808253294 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09426,
-   "lon": -122.92579,
-   "sog_kn": 0,
-   "cog": 195.8,
-   "heading": 213,
-   "nav_status": 0,
-   "updated": "2026-12-17 23:15:38.386776787 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17718,
-   "lon": -123.35744,
-   "type_code": 30,
-   "updated": "2026-12-17 23:15:47.743719018 +0000 UTC"
-  },
-  {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08931,
-   "lon": -122.92782,
-   "sog_kn": 0.3,
-   "cog": 267.1,
-   "heading": 120,
-   "nav_status": 0,
-   "updated": "2026-12-17 23:15:51.305560597 +0000 UTC"
-  },
-  {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15707,
-   "lon": -123.40232,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 134,
-   "nav_status": 0,
-   "updated": "2026-12-17 23:15:51.603042127 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-17T23:20:20Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
