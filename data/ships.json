@@ -1,40 +1,6 @@
 {
- "fetched_at": "2026-12-17T21:35:11Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.20004,
-   "lon": -123.38549,
-   "sog_kn": 0,
-   "cog": 303.3,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-17 21:35:41.349905974 +0000 UTC"
-  },
-  {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15706,
-   "lon": -123.40234,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 135,
-   "nav_status": 0,
-   "updated": "2026-12-17 21:35:41.4049728 +0000 UTC"
-  },
-  {
-   "mmsi": 368442390,
-   "name": "COWLITZ",
-   "lat": 46.09092,
-   "lon": -122.9182,
-   "sog_kn": 5.6,
-   "cog": 124.4,
-   "heading": 120,
-   "nav_status": 5,
-   "updated": "2026-12-17 21:35:51.659832042 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-17T21:40:12Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
