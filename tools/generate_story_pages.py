@@ -533,6 +533,7 @@ def render_story(s, stories, cfg, today):
         esc(byline), ('<span>·</span><span>%s</span>' % esc(date_long)) if date_long else ''))
     if img_rel:
         cap = (s.get('img_credit') or '').strip()
+        cap = cap.replace(', via Oregon Civic Newsstand', '').replace(' via Oregon Civic Newsstand', '')
         parts.append('<figure class="hero"><img src="%s" alt="%s">%s</figure>' % (
             esc(absolutize(img_rel, base)), esc(s.get('title')),
             ('<figcaption>%s</figcaption>' % esc(cap)) if cap else ''))
@@ -544,10 +545,14 @@ def render_story(s, stories, cfg, today):
             if (d.get('after') or '') and d['after'] in p:
                 parts.append(docfig_html(d, base))
     parts.append('</div>')
-    if not own and s.get('url'):
+    if own:
         parts.append(
-            '<div class="srcline">Story from %s, gathered by the Oregon '
-            'Civic Newsstand.<br><a class="readfull" href="%s" target="_blank" '
+            '<div class="srcline">Original reporting by %s.</div>' % (
+                esc(cfg['site_name'])))
+    elif s.get('url'):
+        parts.append(
+            '<div class="srcline">Summarized from %s.<br>'
+            '<a class="readfull" href="%s" target="_blank" '
             'rel="noopener">Read the full story at %s &rarr;</a></div>' % (
                 esc(s.get('source')), esc(s.get('url')), esc(s.get('source'))))
     parts.append(
