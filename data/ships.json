@@ -1,6 +1,51 @@
 {
- "fetched_at": "2026-12-17T22:50:19Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-17T22:55:19Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64002,
+   "lon": -122.71897,
+   "sog_kn": 7,
+   "cog": 296.6,
+   "heading": 296,
+   "nav_status": 12,
+   "updated": "2026-12-17 22:55:34.120743282 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.3869,
+   "sog_kn": 0,
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-17 22:55:38.30447087 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 134,
+   "nav_status": 0,
+   "updated": "2026-12-17 22:55:42.184026943 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.08984,
+   "lon": -122.92901,
+   "sog_kn": 0,
+   "cog": 296.2,
+   "heading": 97,
+   "nav_status": 0,
+   "updated": "2026-12-17 22:55:45.690430217 +0000 UTC"
+  }
+ ]
 }
