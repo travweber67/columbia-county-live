@@ -1,6 +1,38 @@
 {
- "fetched_at": "2026-12-17T08:54:14Z",
+ "fetched_at": "2026-12-17T08:59:14Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 0 vessels with positions inside the county box.",
- "ships": []
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61215,
+   "lon": -122.64622,
+   "sog_kn": 0,
+   "cog": 305.8,
+   "heading": 295,
+   "nav_status": 5,
+   "updated": "2026-12-17 08:59:42.067217271 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08979,
+   "lon": -122.92896,
+   "sog_kn": 0,
+   "cog": 295,
+   "heading": 101,
+   "nav_status": 0,
+   "updated": "2026-12-17 08:59:45.471690592 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.3855,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-17 08:59:56.225957598 +0000 UTC"
+  }
+ ]
 }
