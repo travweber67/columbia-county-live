@@ -1,6 +1,60 @@
 {
- "fetched_at": "2026-12-18T09:31:15Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T09:33:49Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 09:34:50.771901399 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35746,
+   "sog_kn": 0,
+   "cog": 9.3,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-18 09:34:57.346210553 +0000 UTC"
+  },
+  {
+   "mmsi": 440141000,
+   "name": "SM BUSAN",
+   "lat": 45.63966,
+   "lon": -122.74688,
+   "sog_kn": 0,
+   "cog": 168.9,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-18 09:35:02.215102756 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08928,
+   "lon": -122.92859,
+   "sog_kn": 0,
+   "cog": 327.9,
+   "heading": 285,
+   "nav_status": 0,
+   "updated": "2026-12-18 09:35:03.603962073 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20004,
+   "lon": -123.38541,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-18 09:35:04.4217164 +0000 UTC"
+  }
+ ]
 }
