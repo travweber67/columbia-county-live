@@ -7202,7 +7202,7 @@ const LANG_ES = {
   tabnewsh2: 'Noticias locales',
   tabnews: 'Noticias',
   newsh2: 'Buenas noticias del condado',
-  newsnote: 'Historias locales de los medios del condado, reunidas por Oregon Civic Newsstand. Toca una historia para leerla aquí.',
+  newsnote: 'Historias locales de los medios del condado, de los medios locales. Toca una historia para leerla aquí.',
   dwnews: 'Noticias locales',
   newsentryh: 'Noticias locales',
   newsentrysub: 'Buenas noticias del condado: lee las historias aquí, en vista completa.',
@@ -11502,7 +11502,7 @@ function renderNewsList() {
       + '<div class="news-row-detail" hidden>'
       + (st.summary ? '<p class="news-story-summary">' + esc(st.summary) + '</p>' : '')
       + (st.img_credit ? '<p class="news-photo-credit">' + esc(st.img_credit) + '</p>' : '')
-      + '<p class="news-story-credit">' + (es ? 'Historia de ' : 'Story from ') + esc(st.source || '') + (es ? ', reunida por Oregon Civic Newsstand.' : ', gathered by the Oregon Civic Newsstand.') + '</p>'
+      + '<p class="news-story-credit">' + (es ? 'Historia de ' : 'Story from ') + esc(st.source || '') + (es ? ', de medios locales.' : '.') + '</p>'
       + '<a class="news-readfull" href="' + esc(st.url || '') + '" target="_blank" rel="noopener">' + (es ? 'Leer la historia completa →' : 'Read the full story →') + '</a>'
       + '</div></div>';
   }).join('');
