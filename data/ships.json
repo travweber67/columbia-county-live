@@ -1,82 +1,73 @@
 {
- "fetched_at": "2026-12-18T18:22:10Z",
+ "fetched_at": "2026-12-18T18:27:10Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15706,
-   "lon": -123.40233,
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.66407,
+   "lon": -122.76831,
+   "type_code": 31,
+   "destination": "PDX/VAN OPS",
+   "updated": "2026-12-18 18:27:37.963835989 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 46.15075,
+   "lon": -123.38787,
+   "sog_kn": 6.4,
+   "cog": 121,
+   "heading": 113,
+   "nav_status": 0,
+   "updated": "2026-12-18 18:27:48.547741974 +0000 UTC"
+  },
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60839,
+   "lon": -122.68618,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 134,
-   "nav_status": 0,
-   "updated": "2026-12-18 18:22:31.07023028 +0000 UTC"
-  },
-  {
-   "mmsi": 338925394,
-   "name": "USAV CARNEY ISLAND",
-   "lat": 45.61362,
-   "lon": -122.626,
-   "type_code": 35,
-   "updated": "2026-12-18 18:22:32.861850674 +0000 UTC"
-  },
-  {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19953,
-   "lon": -123.38502,
-   "type_code": 30,
-   "destination": "CATHLAMET WA",
-   "updated": "2026-12-18 18:22:35.856828337 +0000 UTC"
-  },
-  {
-   "mmsi": 338931000,
-   "name": "US GOV VESSEL",
-   "lat": 45.64539,
-   "lon": -122.73507,
-   "type_code": 70,
-   "destination": "PER ORDERS",
-   "updated": "2026-12-18 18:22:36.863175919 +0000 UTC"
-  },
-  {
-   "mmsi": 636021351,
-   "name": "HSL VARNA",
-   "lat": 45.98397,
-   "lon": -122.83527,
-   "type_code": 70,
-   "destination": "US KAM",
-   "updated": "2026-12-18 18:22:40.85484133 +0000 UTC"
-  },
-  {
-   "mmsi": 368136580,
-   "name": "ORIN L GREEN",
-   "lat": 46.09462,
-   "lon": -122.92621,
-   "type_code": 33,
-   "destination": "LOWER COLUMBIA RIVER",
-   "updated": "2026-12-18 18:22:43.824177389 +0000 UTC"
+   "heading": 511,
+   "nav_status": 1,
+   "updated": "2026-12-18 18:27:50.944514353 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.3869,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-18 18:22:56.167619215 +0000 UTC"
-  },
-  {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09421,
-   "lon": -122.92613,
-   "sog_kn": 0.1,
-   "cog": 195.3,
+   "lat": 46.20111,
+   "lon": -123.38692,
+   "sog_kn": 0,
+   "cog": 337.4,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-18 18:23:00.053324626 +0000 UTC"
+   "updated": "2026-12-18 18:27:56.72712814 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65031,
+   "lon": -122.74779,
+   "sog_kn": 0,
+   "cog": 293.4,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-18 18:27:56.843497868 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08938,
+   "lon": -122.92773,
+   "sog_kn": 1.5,
+   "cog": 5.8,
+   "heading": 212,
+   "nav_status": 0,
+   "updated": "2026-12-18 18:27:59.207861242 +0000 UTC"
   }
  ]
 }
