@@ -1,60 +1,6 @@
 {
- "fetched_at": "2026-12-18T17:07:05Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 45.65034,
-   "lon": -122.74833,
-   "sog_kn": 0.3,
-   "cog": 80.2,
-   "heading": 122,
-   "nav_status": 0,
-   "updated": "2026-12-18 17:07:29.311053975 +0000 UTC"
-  },
-  {
-   "mmsi": 367708380,
-   "name": "JOHNNY PETERSON",
-   "lat": 45.69427,
-   "lon": -122.77298,
-   "sog_kn": 0.2,
-   "cog": 198.6,
-   "heading": 193,
-   "nav_status": 3,
-   "updated": "2026-12-18 17:07:31.635076584 +0000 UTC"
-  },
-  {
-   "mmsi": 367575580,
-   "name": "DIANE B.",
-   "lat": 46.0977,
-   "lon": -122.93429,
-   "sog_kn": 3.3,
-   "cog": 137.8,
-   "heading": 128,
-   "nav_status": 5,
-   "updated": "2026-12-18 17:07:41.183959184 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38691,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-18 17:07:45.597069622 +0000 UTC"
-  },
-  {
-   "mmsi": 367425950,
-   "name": "SEA HAWK",
-   "lat": 45.65028,
-   "lon": -122.74777,
-   "sog_kn": 0,
-   "cog": 267,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-18 17:07:47.76200327 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-18T17:12:05Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
