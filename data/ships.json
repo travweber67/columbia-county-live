@@ -1,58 +1,67 @@
 {
- "fetched_at": "2026-12-18T11:46:31Z",
+ "fetched_at": "2026-12-18T11:51:32Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 46.09048,
-   "lon": -122.93228,
-   "type_code": 52,
-   "destination": "COL RIVER",
-   "updated": "2026-12-18 11:46:52.167900153 +0000 UTC"
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.6503,
+   "lon": -122.74775,
+   "sog_kn": 0,
+   "cog": 209.7,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-18 11:51:47.708389917 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09455,
+   "lon": -122.9254,
+   "sog_kn": 0.4,
+   "cog": 137.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 11:51:53.847585671 +0000 UTC"
+  },
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 45.63914,
+   "lon": -122.77781,
+   "type_code": 70,
+   "destination": "USLOG",
+   "updated": "2026-12-18 11:52:00.342475557 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09445,
+   "lon": -122.92588,
+   "sog_kn": 0.2,
+   "cog": 81.6,
+   "heading": 73,
+   "nav_status": 0,
+   "updated": "2026-12-18 11:52:00.407616797 +0000 UTC"
+  },
+  {
+   "mmsi": 636021351,
+   "name": "HSL VARNA",
+   "lat": 45.98399,
+   "lon": -122.83533,
+   "type_code": 70,
+   "destination": "US KAM",
+   "updated": "2026-12-18 11:52:03.81033055 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38689,
+   "lat": 46.20116,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-18 11:47:07.5765453 +0000 UTC"
-  },
-  {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.0088,
-   "lon": -122.84899,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-18 11:47:06.688900803 +0000 UTC"
-  },
-  {
-   "mmsi": 338931000,
-   "name": "US GOV VESSEL",
-   "lat": 45.64545,
-   "lon": -122.73503,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 112,
-   "nav_status": 5,
-   "updated": "2026-12-18 11:47:13.783497596 +0000 UTC"
-  },
-  {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.62811,
-   "lon": -122.69983,
-   "sog_kn": 0,
-   "cog": 301.1,
-   "heading": 122,
-   "nav_status": 12,
-   "updated": "2026-12-18 11:47:14.61903101 +0000 UTC"
+   "updated": "2026-12-18 11:52:06.792829251 +0000 UTC"
   }
  ]
 }
