@@ -1,82 +1,71 @@
 {
- "fetched_at": "2026-12-18T13:26:43Z",
+ "fetched_at": "2026-12-18T13:31:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 46.0907,
-   "lon": -122.93209,
+   "mmsi": 367598950,
+   "name": "LINCOLN",
+   "lat": 45.619,
+   "lon": -122.78953,
    "type_code": 52,
-   "destination": "COLUMBIA RIVER OPS",
-   "updated": "2026-12-18 13:27:18.134145438 +0000 UTC"
+   "destination": "US^01WL>0T67",
+   "updated": "2026-12-18 13:32:18.887024212 +0000 UTC",
+   "sog_kn": 7.5,
+   "cog": 165.7,
+   "heading": 164,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.63831,
+   "lon": -122.72922,
+   "sog_kn": 0,
+   "cog": 46.2,
+   "heading": 115,
+   "nav_status": 12,
+   "updated": "2026-12-18 13:32:03.67298211 +0000 UTC"
+  },
+  {
+   "mmsi": 636021351,
+   "name": "HSL VARNA",
+   "lat": 45.98401,
+   "lon": -122.83532,
+   "sog_kn": 0,
+   "cog": 53.6,
+   "heading": 153,
+   "nav_status": 5,
+   "updated": "2026-12-18 13:32:05.145287892 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38693,
-   "sog_kn": 0,
-   "cog": 337.4,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-18 13:27:02.893555746 +0000 UTC",
+   "lat": 46.20115,
+   "lon": -123.38688,
    "type_code": 52,
-   "destination": "SEATTLE WA"
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 13:32:13.027886591 +0000 UTC"
   },
   {
-   "mmsi": 577332000,
-   "name": "GLOBAL DISCOVERY",
-   "lat": 46.10891,
-   "lon": -122.96151,
-   "type_code": 70,
-   "destination": "USLOG",
-   "updated": "2026-12-18 13:27:04.776900051 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09443,
-   "lon": -122.92567,
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58733,
+   "lon": -122.77043,
    "sog_kn": 0,
-   "cog": 318.5,
-   "heading": 204,
-   "nav_status": 0,
-   "updated": "2026-12-18 13:27:07.594886839 +0000 UTC"
+   "cog": 357,
+   "heading": 138,
+   "nav_status": 5,
+   "updated": "2026-12-18 13:32:07.831143917 +0000 UTC"
   },
   {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 45.66138,
-   "lon": -122.76366,
-   "sog_kn": 0.3,
-   "cog": 171.3,
-   "heading": 341,
-   "nav_status": 0,
-   "updated": "2026-12-18 13:27:09.384577055 +0000 UTC"
-  },
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15338,
-   "lon": -123.37714,
-   "sog_kn": 0.4,
-   "cog": 356,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-18 13:27:17.425143624 +0000 UTC"
-  },
-  {
-   "mmsi": 367425950,
-   "name": "SEA HAWK",
-   "lat": 45.65033,
-   "lon": -122.7478,
-   "sog_kn": 0,
-   "cog": 336,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-18 13:27:17.845107599 +0000 UTC"
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 46.01043,
+   "lon": -122.8551,
+   "type_code": 57,
+   "destination": "VANCOUVER,WA",
+   "updated": "2026-12-18 13:32:11.444974243 +0000 UTC"
   }
  ]
 }
