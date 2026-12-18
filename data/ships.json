@@ -1,6 +1,43 @@
 {
- "fetched_at": "2026-12-18T19:32:15Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T19:34:01Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367425870,
+   "name": "HUSKY",
+   "lat": 46.02148,
+   "lon": -122.86148,
+   "type_code": 52,
+   "destination": "US^02AK>0UV5",
+   "updated": "2026-12-18 19:34:46.04066394 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 19:35:04.347679544 +0000 UTC"
+  },
+  {
+   "mmsi": 636021351,
+   "name": "HSL VARNA",
+   "lat": 45.98416,
+   "lon": -122.83543,
+   "type_code": 70,
+   "destination": "US KAM",
+   "updated": "2026-12-18 19:34:50.143999896 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09449,
+   "lon": -122.92598,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-18 19:35:14.982689171 +0000 UTC"
+  }
+ ]
 }
