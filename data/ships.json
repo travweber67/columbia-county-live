@@ -1,6 +1,60 @@
 {
- "fetched_at": "2026-12-18T00:00:22Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T00:03:41Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09437,
+   "lon": -122.92592,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-18 00:04:34.701675109 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.6075,
+   "lon": -122.67759,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 00:04:42.879550406 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19998,
+   "lon": -123.38539,
+   "sog_kn": 0,
+   "cog": 196.4,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-18 00:04:54.031338553 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.14768,
+   "lon": -123.3829,
+   "sog_kn": 8.1,
+   "cog": 221.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 00:04:58.677910192 +0000 UTC"
+  },
+  {
+   "mmsi": 440141000,
+   "name": "SM BUSAN",
+   "lat": 45.6398,
+   "lon": -122.74705,
+   "sog_kn": 0,
+   "cog": 305.8,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-18 00:05:00.611462314 +0000 UTC"
+  }
+ ]
 }
