@@ -1,6 +1,82 @@
 {
- "fetched_at": "2026-12-18T03:20:34Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T03:25:35Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 03:25:57.640324267 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09436,
+   "lon": -122.92585,
+   "sog_kn": 0.1,
+   "cog": 289.1,
+   "heading": 167,
+   "nav_status": 0,
+   "updated": "2026-12-18 03:25:48.991738849 +0000 UTC"
+  },
+  {
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.83011,
+   "lon": -122.78996,
+   "sog_kn": 4.9,
+   "cog": 191.8,
+   "heading": 188,
+   "nav_status": 0,
+   "updated": "2026-12-18 03:25:50.044849658 +0000 UTC"
+  },
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.79311,
+   "lon": -122.84311,
+   "sog_kn": 0,
+   "cog": 83.7,
+   "heading": 213,
+   "nav_status": 12,
+   "updated": "2026-12-18 03:25:53.781371794 +0000 UTC"
+  },
+  {
+   "mmsi": 636021351,
+   "name": "HSL VARNA",
+   "lat": 45.98401,
+   "lon": -122.83534,
+   "sog_kn": 0,
+   "cog": 53.6,
+   "heading": 153,
+   "nav_status": 5,
+   "updated": "2026-12-18 03:26:03.943557478 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.5873,
+   "lon": -122.77046,
+   "sog_kn": 0,
+   "cog": 30.6,
+   "heading": 138,
+   "nav_status": 5,
+   "updated": "2026-12-18 03:26:05.407073216 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.6503,
+   "lon": -122.74776,
+   "sog_kn": 0,
+   "cog": 305.9,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-18 03:26:07.690910871 +0000 UTC"
+  }
+ ]
 }
