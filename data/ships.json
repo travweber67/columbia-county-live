@@ -1,6 +1,48 @@
 {
- "fetched_at": "2026-12-18T00:40:25Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T00:45:25Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 46.10668,
+   "lon": -122.95852,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-18 00:45:44.493788063 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19959,
+   "lon": -123.38515,
+   "sog_kn": 0,
+   "cog": 331.6,
+   "heading": 146,
+   "nav_status": 5,
+   "updated": "2026-12-18 00:45:53.955880419 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35745,
+   "type_code": 30,
+   "updated": "2026-12-18 00:45:56.455800124 +0000 UTC"
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 45.89961,
+   "lon": -122.80614,
+   "sog_kn": 12.1,
+   "cog": 349.3,
+   "heading": 349,
+   "nav_status": 0,
+   "updated": "2026-12-18 00:46:08.27811009 +0000 UTC"
+  }
+ ]
 }
