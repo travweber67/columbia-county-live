@@ -54,7 +54,7 @@ def norm_key(title):
 
 def _richness(s):
     return sum(1 for k in ('slug', 'byline', 'dek', 'featured',
-                           'img_credit', 'img', 'url', 'docs') if s.get(k))
+                           'img_credit', 'img', 'url', 'docs', 'video', 'published_at') if s.get(k))
 
 
 def load_stories(data_dir):
@@ -101,7 +101,7 @@ def load_stories(data_dir):
         twin = twins.get(key)
         if twin is not None and twin is not s:
             for field in ('byline', 'dek', 'featured',
-                          'img_credit', 'img_origin', 'docs'):
+                          'img_credit', 'img_origin', 'docs', 'video', 'published_at'):
                 if not s.get(field) and twin.get(field):
                     s[field] = twin[field]
     merged.sort(key=lambda s: (s.get('date') or '',
@@ -203,20 +203,43 @@ def when_label(date_str, today):
     return '%s, %s %d' % (d.strftime('%a'), d.strftime('%b'), d.day)
 
 
-def iso_pub(date_str):
-    d = parse_date(date_str)
+def published_dt(s):
+    """Exact publish instant when the record carries one
+    (`published_at`, ISO 8601); else the legacy date-at-09:00 default.
+    Hand-edits to generated pages do not survive regeneration, so a
+    midnight flip must live in the record, not in the output HTML."""
+    raw = ''
+    if isinstance(s, dict):
+        raw = (s.get('published_at') or s.get('published_time') or '').strip()
+        date_str = s.get('date')
+    else:
+        date_str = s
+        if isinstance(date_str, str) and 'T' in date_str:
+            raw = date_str.strip()
+    if raw:
+        try:
+            aware = dt.datetime.fromisoformat(raw.replace('Z', '+00:00'))
+            if aware.tzinfo is None:
+                aware = aware.replace(
+                    tzinfo=dt.timezone(dt.timedelta(hours=-8)))
+            return aware
+        except Exception:
+            pass
+    d = parse_date(date_str if isinstance(date_str, str) else '')
     if not d:
-        return ''
-    return '%sT09:00:00-08:00' % d.isoformat()
+        return None
+    return dt.datetime(d.year, d.month, d.day, 9, 0,
+                       tzinfo=dt.timezone(dt.timedelta(hours=-8)))
 
 
-def rfc822_pub(date_str):
-    d = parse_date(date_str)
-    if not d:
-        return ''
-    aware = dt.datetime(d.year, d.month, d.day, 9, 0,
-                        tzinfo=dt.timezone(dt.timedelta(hours=-8)))
-    return format_datetime(aware)
+def iso_pub(s):
+    aware = published_dt(s)
+    return aware.isoformat() if aware else ''
+
+
+def rfc822_pub(s):
+    aware = published_dt(s)
+    return format_datetime(aware) if aware else ''
 
 
 def absolutize(url, base_url):
@@ -297,6 +320,13 @@ figure.docfig .docsrc{display:block;margin-top:3px;font-size:.78rem}
 .body{margin-top:14px}
 .body p{font-size:1.07rem;line-height:1.68;margin:0 0 1.15em}
 .body p:first-of-type{margin-top:6px}
+.chapter-title{font-family:var(--display);font-weight:900;font-size:clamp(2.3rem,7vw,3.8rem);line-height:1.02;letter-spacing:-.025em;margin:1.75em 0 .65em;padding-top:.55em;border-top:6px solid #c2410c;color:#9a3412}
+.chapter-title .chapter-kicker{display:block;font-family:var(--sans);font-size:.82rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#14532d;margin-bottom:.55rem}
+article.story.has-chapters h1{background:#14342b;color:#fff7e8;padding:.55em .65em;border-radius:14px;line-height:1.05}
+figure.story-video{margin:18px 0}
+figure.story-video video{width:100%;max-width:520px;display:block;margin:0 auto;border-radius:12px}
+figure.story-video figcaption{text-align:center;font-size:.86rem;color:var(--muted);margin-top:8px;line-height:1.45}
+@media (max-width:760px){.chapter-title{font-size:2.35rem;margin-top:1.5em}}
 .srcline{margin-top:26px;padding:14px 16px;background:var(--panel-2);
   border:1px solid var(--border);border-radius:12px;font-size:.92rem;color:var(--muted)}
 .readfull{display:inline-block;margin-top:10px;font-weight:800;color:#b95e06;
@@ -405,8 +435,8 @@ def json_ld(s, cfg, page_url, img_abs):
         '@type': 'NewsArticle',
         'headline': s.get('title') or '',
         'description': meta_description(s),
-        'datePublished': iso_pub(s.get('date')),
-        'dateModified': iso_pub(s.get('date')),
+        'datePublished': iso_pub(s),
+        'dateModified': iso_pub(s),
         'author': author,
         'publisher': {
             '@type': 'Organization',
@@ -471,6 +501,39 @@ def docfig_html(d, base):
                 ('<figcaption>%s</figcaption>' % fc) if fc else ''))
 
 
+
+CHAPTER_RE = re.compile(r'^Chapter (\d+):\s*(.+)$')
+
+
+def chapter_html(p):
+    m = CHAPTER_RE.match((p or '').strip())
+    if not m:
+        return None
+    return ('<h2 class="chapter-title"><span class="chapter-kicker">'
+            'Chapter %s</span>%s</h2>' % (esc(m.group(1)), esc(m.group(2))))
+
+
+def video_html(s, base):
+    """Story promo/documentary video from the record's `video` field:
+    {src, poster, caption} or a bare src string. Lives in the data so
+    regeneration cannot drop the player (Dec 18, 2026)."""
+    v = s.get('video')
+    if not v:
+        return ''
+    if isinstance(v, str):
+        v = {'src': v}
+    src = absolutize((v.get('src') or '').strip(), base)
+    if not src:
+        return ''
+    poster = absolutize((v.get('poster') or '').strip(), base)
+    cap = (v.get('caption') or '').strip()
+    return ('<figure class="story-video"><video controls playsinline '
+            'preload="metadata"%s src="%s"></video>%s</figure>' % (
+                (' poster="%s"' % esc(poster)) if poster else '',
+                esc(src),
+                ('<figcaption>%s</figcaption>' % esc(cap)) if cap else ''))
+
+
 def render_story(s, stories, cfg, today):
     base = cfg['base_url']
     page_url = '%s/stories/%s/' % (base, s['_slug'])
@@ -505,7 +568,7 @@ def render_story(s, stories, cfg, today):
     parts.append('<meta name="twitter:image" content="%s">' % esc(img_abs))
     if s.get('date'):
         parts.append('<meta property="article:published_time" content="%s">'
-                     % esc(iso_pub(s.get('date'))))
+                     % esc(iso_pub(s)))
     parts.append('<link rel="alternate" type="application/rss+xml" title="%s — Stories" href="/feed.xml">'
                  % esc(cfg['site_name']))
     parts.append('<script type="application/ld+json">%s</script>'
@@ -520,7 +583,8 @@ def render_story(s, stories, cfg, today):
         '<nav><a href="/">Home</a><a href="/">Events &amp; news</a></nav>'
         '</div></header><div class="paintrule"></div>' % (
             cfg['wordmark_html'], esc(cfg['county'])))
-    parts.append('<div class="wrap"><article class="story">')
+    has_chapters = any(CHAPTER_RE.match(p.strip()) for p in paras)
+    parts.append('<div class="wrap"><article class="story%s">' % (' has-chapters' if has_chapters else ''))
     kicker = '<div class="kicker"><span class="src">%s</span>' % esc(s.get('source') or cfg['site_name'])
     if own and s.get('exclusive') is not False:
         kicker += '<span class="xbadge">%s Exclusive</span>' % esc(cfg['site_name'])
@@ -537,9 +601,12 @@ def render_story(s, stories, cfg, today):
             esc(absolutize(img_rel, base)), esc(s.get('title')),
             ('<figcaption>%s</figcaption>' % esc(cap)) if cap else ''))
     parts.append('<div class="body">')
+    vid = video_html(s, base)
+    if vid:
+        parts.append(vid)
     docs = s.get('docs') or []
     for p in paras:
-        parts.append('<p>%s</p>' % esc(p))
+        parts.append(chapter_html(p) or ('<p>%s</p>' % esc(p)))
         for d in docs:
             if (d.get('after') or '') and d['after'] in p:
                 parts.append(docfig_html(d, base))
@@ -611,7 +678,7 @@ def render_news_sitemap(stories, cfg, today):
             '</news:publication><news:publication_date>%s</news:publication_date>'
             '<news:title>%s</news:title></news:news></url>' % (
                 cfg['base_url'], s['_slug'], xesc(cfg['site_name']),
-                iso_pub(s.get('date')), xesc(s.get('title') or '')))
+                iso_pub(s), xesc(s.get('title') or '')))
     out.append('</urlset>')
     return '\n'.join(out) + '\n'
 
@@ -637,7 +704,7 @@ def render_rss(stories, cfg):
         out.append('<link>%s</link>' % url)
         out.append('<guid isPermaLink="true">%s</guid>' % url)
         if s.get('date'):
-            out.append('<pubDate>%s</pubDate>' % rfc822_pub(s.get('date')))
+            out.append('<pubDate>%s</pubDate>' % rfc822_pub(s))
         out.append('<description>%s</description>' % xesc(deck_of(s)))
         if s.get('source'):
             out.append('<category>%s</category>' % xesc(s['source']))
