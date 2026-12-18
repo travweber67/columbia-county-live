@@ -1,58 +1,6 @@
 {
- "fetched_at": "2026-12-18T19:27:14Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.58415,
-   "lon": -122.76618,
-   "sog_kn": 0,
-   "cog": 288.9,
-   "heading": 146,
-   "nav_status": 5,
-   "updated": "2026-12-18 19:27:35.206603552 +0000 UTC"
-  },
-  {
-   "mmsi": 368442390,
-   "name": "COWLITZ",
-   "lat": 46.07558,
-   "lon": -122.90083,
-   "sog_kn": 0,
-   "cog": 246.9,
-   "heading": 131,
-   "nav_status": 5,
-   "updated": "2026-12-18 19:27:40.237911866 +0000 UTC"
-  },
-  {
-   "mmsi": 338925394,
-   "name": "USAV CARNEY ISLAND",
-   "lat": 45.61363,
-   "lon": -122.626,
-   "sog_kn": 0,
-   "cog": 248.7,
-   "heading": 310,
-   "nav_status": 5,
-   "updated": "2026-12-18 19:27:50.810479355 +0000 UTC"
-  },
-  {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.20002,
-   "lon": -123.38542,
-   "type_code": 99,
-   "destination": "NAKNEK",
-   "updated": "2026-12-18 19:27:53.778515541 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38689,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-18 19:27:57.945829971 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-18T19:32:15Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
