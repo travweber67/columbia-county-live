@@ -1,58 +1,69 @@
 {
- "fetched_at": "2026-12-18T21:37:25Z",
+ "fetched_at": "2026-12-18T21:42:25Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15343,
-   "lon": -123.37714,
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09476,
+   "lon": -122.92561,
+   "sog_kn": 0.1,
+   "cog": 316.8,
+   "heading": 26,
+   "nav_status": 3,
+   "updated": "2026-12-18 21:42:41.633666888 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20003,
+   "lon": -123.3854,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 134.4,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-18 21:37:57.203197091 +0000 UTC"
+   "nav_status": 8,
+   "updated": "2026-12-18 21:42:44.74993452 +0000 UTC"
   },
   {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61108,
-   "lon": -122.61291,
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60841,
+   "lon": -122.68618,
    "sog_kn": 0,
-   "cog": 28,
-   "heading": 118,
-   "nav_status": 15,
-   "updated": "2026-12-18 21:37:52.157231449 +0000 UTC"
-  },
-  {
-   "mmsi": 367324020,
-   "name": "MAVERICK",
-   "lat": 46.19972,
-   "lon": -123.38517,
-   "type_code": 30,
-   "destination": "CATIIAMET_WA",
-   "updated": "2026-12-18 21:37:53.761417208 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 1,
+   "updated": "2026-12-18 21:42:48.816393257 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
+   "lat": 46.20111,
    "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-18 21:38:07.053643534 +0000 UTC"
+   "updated": "2026-12-18 21:43:08.931435376 +0000 UTC"
   },
   {
-   "mmsi": 636021351,
-   "name": "HSL VARNA",
-   "lat": 45.98414,
-   "lon": -122.83544,
-   "sog_kn": 0,
-   "cog": 53.6,
-   "heading": 153,
-   "nav_status": 5,
-   "updated": "2026-12-18 21:38:02.821775033 +0000 UTC"
+   "mmsi": 367681630,
+   "name": "VICKI B",
+   "lat": 45.79902,
+   "lon": -122.82831,
+   "sog_kn": 4.8,
+   "cog": 251,
+   "heading": 271,
+   "nav_status": 0,
+   "updated": "2026-12-18 21:43:04.165068823 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 45.62271,
+   "lon": -122.78835,
+   "type_code": 31,
+   "destination": "PORTLAND OR ASHGROVE",
+   "updated": "2026-12-18 21:43:09.005262365 +0000 UTC"
   }
  ]
 }
