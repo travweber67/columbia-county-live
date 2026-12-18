@@ -1,6 +1,92 @@
 {
- "fetched_at": "2026-12-18T15:46:57Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T15:51:58Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.09444,
+   "lon": -122.92586,
+   "sog_kn": 0,
+   "cog": 290.5,
+   "heading": 55,
+   "nav_status": 5,
+   "updated": "2026-12-18 15:52:17.69661955 +0000 UTC"
+  },
+  {
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.61362,
+   "lon": -122.62602,
+   "type_code": 35,
+   "updated": "2026-12-18 15:52:30.436496983 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.6457,
+   "lon": -122.73488,
+   "sog_kn": 0.1,
+   "cog": 0,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-18 15:52:30.636435739 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.09027,
+   "lon": -122.93167,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 15:52:40.091561483 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 118.5,
+   "heading": 118,
+   "nav_status": 15,
+   "updated": "2026-12-18 15:52:31.56938867 +0000 UTC"
+  },
+  {
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.75681,
+   "lon": -122.76318,
+   "sog_kn": 5.6,
+   "cog": 179.9,
+   "heading": 181,
+   "nav_status": 3,
+   "updated": "2026-12-18 15:52:32.833316917 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58728,
+   "lon": -122.77012,
+   "sog_kn": 0,
+   "cog": 348.7,
+   "heading": 138,
+   "nav_status": 0,
+   "updated": "2026-12-18 15:52:35.283827936 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00888,
+   "lon": -122.84892,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 15:52:36.42370456 +0000 UTC"
+  }
+ ]
 }
