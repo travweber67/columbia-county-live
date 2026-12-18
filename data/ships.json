@@ -1,56 +1,115 @@
 {
- "fetched_at": "2026-12-18T10:16:20Z",
+ "fetched_at": "2026-12-18T10:21:20Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 45.6612,
-   "lon": -122.76356,
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60841,
+   "lon": -122.68617,
+   "type_code": 52,
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-18 10:21:38.253319464 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19955,
+   "lon": -123.38517,
    "sog_kn": 0,
-   "cog": 250.8,
-   "heading": 337,
+   "cog": 331.6,
+   "heading": 147,
+   "nav_status": 5,
+   "updated": "2026-12-18 10:21:42.753845733 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08973,
+   "lon": -122.92897,
+   "sog_kn": 0,
+   "cog": 349.4,
+   "heading": 101,
    "nav_status": 0,
-   "updated": "2026-12-18 10:16:39.200491718 +0000 UTC"
+   "updated": "2026-12-18 10:21:51.221987179 +0000 UTC",
+   "type_code": 31,
+   "destination": "PORTLAND,OR"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15342,
+   "lon": -123.37713,
+   "sog_kn": 0,
+   "cog": 185.7,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 10:21:46.319840607 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20115,
-   "lon": -123.3869,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-18 10:16:54.925384817 +0000 UTC"
-  },
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.2,
-   "lon": -123.38553,
+   "updated": "2026-12-18 10:21:59.567741678 +0000 UTC",
    "sog_kn": 0,
-   "cog": 293.3,
+   "cog": 337.4,
    "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-18 10:16:41.417912431 +0000 UTC"
+   "nav_status": 0
   },
   {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 46.08986,
-   "lon": -122.92902,
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-18 10:21:52.400188882 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09439,
+   "lon": -122.92585,
    "type_code": 52,
-   "destination": "CSR OPS",
-   "updated": "2026-12-18 10:16:46.773322553 +0000 UTC"
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-18 10:21:57.005281847 +0000 UTC",
+   "sog_kn": 0.2,
+   "cog": 109.4,
+   "heading": 171,
+   "nav_status": 0
   },
   {
-   "mmsi": 367503980,
-   "name": "OCEAN FREEDOM",
-   "lat": 45.64232,
-   "lon": -122.75029,
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 45.63915,
+   "lon": -122.77782,
    "type_code": 70,
-   "destination": "USPDX",
-   "updated": "2026-12-18 10:16:51.054128707 +0000 UTC"
+   "destination": "USLOG",
+   "updated": "2026-12-18 10:21:59.638988611 +0000 UTC"
+  },
+  {
+   "mmsi": 636021351,
+   "name": "HSL VARNA",
+   "lat": 45.984,
+   "lon": -122.83533,
+   "type_code": 70,
+   "destination": "US KAM",
+   "updated": "2026-12-18 10:22:02.919751003 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.6479,
+   "lon": -122.741,
+   "sog_kn": 0,
+   "cog": 112.9,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-18 10:22:03.065828202 +0000 UTC"
   }
  ]
 }
