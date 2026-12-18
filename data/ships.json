@@ -1,6 +1,76 @@
 {
- "fetched_at": "2026-12-18T17:42:07Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T17:47:07Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.75782,
+   "lon": -122.76473,
+   "sog_kn": 8.7,
+   "cog": 171.8,
+   "heading": 171,
+   "nav_status": 0,
+   "updated": "2026-12-18 17:47:27.980145943 +0000 UTC"
+  },
+  {
+   "mmsi": 440141000,
+   "name": "SM BUSAN",
+   "lat": 45.63984,
+   "lon": -122.74705,
+   "type_code": 71,
+   "destination": "USPDX",
+   "updated": "2026-12-18 17:47:31.141615022 +0000 UTC"
+  },
+  {
+   "mmsi": 548818000,
+   "name": "BULLION TRADER",
+   "lat": 45.68605,
+   "lon": -122.77112,
+   "type_code": 0,
+   "destination": "US PDX",
+   "updated": "2026-12-18 17:47:32.771619138 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.07553,
+   "lon": -122.90118,
+   "sog_kn": 0,
+   "cog": 337.6,
+   "heading": 106,
+   "nav_status": 0,
+   "updated": "2026-12-18 17:47:46.342572049 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 17:47:47.781755442 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58774,
+   "lon": -122.77099,
+   "type_code": 52,
+   "destination": "US^0R88>0UJB",
+   "updated": "2026-12-18 17:47:48.972051214 +0000 UTC"
+  },
+  {
+   "mmsi": 368136580,
+   "name": "ORIN L GREEN",
+   "lat": 46.09474,
+   "lon": -122.92602,
+   "sog_kn": 0.2,
+   "cog": 255.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 17:47:54.525058348 +0000 UTC"
+  }
+ ]
 }
