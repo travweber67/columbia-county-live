@@ -533,7 +533,6 @@ def render_story(s, stories, cfg, today):
         esc(byline), ('<span>·</span><span>%s</span>' % esc(date_long)) if date_long else ''))
     if img_rel:
         cap = (s.get('img_credit') or '').strip()
-        cap = cap.replace(', via Oregon Civic Newsstand', '').replace(' via Oregon Civic Newsstand', '')
         parts.append('<figure class="hero"><img src="%s" alt="%s">%s</figure>' % (
             esc(absolutize(img_rel, base)), esc(s.get('title')),
             ('<figcaption>%s</figcaption>' % esc(cap)) if cap else ''))
