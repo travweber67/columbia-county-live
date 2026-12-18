@@ -1,6 +1,82 @@
 {
- "fetched_at": "2026-12-18T07:00:57Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T09:03:49Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09445,
+   "lon": -122.92594,
+   "sog_kn": 0.1,
+   "cog": 64.7,
+   "heading": 63,
+   "nav_status": 0,
+   "updated": "2026-12-18 09:04:40.433046201 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.08984,
+   "lon": -122.92902,
+   "sog_kn": 0,
+   "cog": 324.7,
+   "heading": 97,
+   "nav_status": 0,
+   "updated": "2026-12-18 09:04:42.83723072 +0000 UTC",
+   "type_code": 52,
+   "destination": "CSR OPS"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19955,
+   "lon": -123.38502,
+   "sog_kn": 0,
+   "cog": 111,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-18 09:04:43.915363081 +0000 UTC"
+  },
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.61203,
+   "lon": -122.64535,
+   "type_code": 52,
+   "destination": "US^0UUT>0T9D",
+   "updated": "2026-12-18 09:04:44.870650725 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 09:05:02.27878854 +0000 UTC"
+  },
+  {
+   "mmsi": 440141000,
+   "name": "SM BUSAN",
+   "lat": 45.6399,
+   "lon": -122.74716,
+   "sog_kn": 0,
+   "cog": 168.9,
+   "heading": 136,
+   "nav_status": 5,
+   "updated": "2026-12-18 09:05:00.633267048 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.09069,
+   "lon": -122.93211,
+   "sog_kn": 0,
+   "cog": 346.1,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-18 09:05:10.223714554 +0000 UTC"
+  }
+ ]
 }
