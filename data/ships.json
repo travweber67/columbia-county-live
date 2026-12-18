@@ -1,27 +1,6 @@
 {
- "fetched_at": "2026-12-18T10:46:24Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38694,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-18 10:47:05.530020572 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09471,
-   "lon": -122.92591,
-   "sog_kn": 0.8,
-   "cog": 86.2,
-   "heading": 3,
-   "nav_status": 3,
-   "updated": "2026-12-18 10:46:42.855124222 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-18T10:51:24Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
