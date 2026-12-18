@@ -291,7 +291,7 @@
         + '<p class="nwsx-meta">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</p>'
         + labelHtml(s) + '<h4 class="nwsx-gtitle">' + esc(s.title) + '</h4>'
         + (sp.deck ? '<p class="nwsx-deck">' + esc(sp.deck) + '</p>' : '')
-        + (more ? '<div class="nwsx-rest" hidden>' + sp.rest.map(function (p) { return '<p class="news-story-summary">' + esc(p) + '</p>'; }).join('')
+        + (more ? '<div class="nwsx-rest" hidden>' + sp.rest.map(function (p) { return chapterHtml(p) || ('<p class="news-story-summary">' + esc(p) + '</p>'); }).join('')
           + '<p class="news-story-credit">' + esc(srcLine(s)) + '</p></div>' : '')
         + '<div class="nwsx-actions">'
         + (more ? '<button class="nwsx-morebtn" type="button" data-more="' + i + '" aria-expanded="false">See more</button>' : '')
@@ -338,10 +338,15 @@
       + (d.source ? '<span class="news-doc-src">' + esc(d.source) + ' Tap the image to see it full size.</span>' : '')
       + '</figcaption></figure>';
   }
+  function chapterHtml(p) {
+    var m = /^Chapter (\d+):\s*(.+)$/.exec(p || '');
+    if (!m) return null;
+    return '<h3 class="news-chapter-title"><span class="chapter-kicker">Chapter ' + esc(m[1]) + '</span>' + esc(m[2]) + '</h3>';
+  }
   function storyBodyHtml(s, paras) {
     var docs = (s && s.docs) || [];
     return paras.map(function (p) {
-      var h = '<p class="news-story-summary">' + esc(p) + '</p>';
+      var h = chapterHtml(p) || ('<p class="news-story-summary">' + esc(p) + '</p>');
       docs.forEach(function (d) { if (d.after && p.indexOf(d.after) !== -1) h += docFigHtml(d); });
       return h;
     }).join('');
