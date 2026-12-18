@@ -1,6 +1,69 @@
 {
- "fetched_at": "2026-12-18T16:32:02Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T16:33:59Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 16:35:08.884838242 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15705,
+   "lon": -123.40233,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-18 16:34:53.129602462 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09472,
+   "lon": -122.92581,
+   "sog_kn": 0.4,
+   "cog": 279.7,
+   "heading": 11,
+   "nav_status": 3,
+   "updated": "2026-12-18 16:34:52.111771533 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00876,
+   "lon": -122.84889,
+   "sog_kn": 0.1,
+   "cog": 320.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 16:35:06.608888232 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58775,
+   "lon": -122.77098,
+   "sog_kn": 0,
+   "cog": 162.2,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-18 16:35:10.024184891 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.64357,
+   "lon": -122.75289,
+   "sog_kn": 0,
+   "cog": 181.6,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-18 16:35:13.86096354 +0000 UTC"
+  }
+ ]
 }
