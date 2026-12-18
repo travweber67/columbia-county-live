@@ -1,27 +1,6 @@
 {
- "fetched_at": "2026-12-18T01:25:28Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15209,
-   "lon": -123.37874,
-   "sog_kn": 5.9,
-   "cog": 28.1,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-18 01:25:48.001102023 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38691,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-18 01:26:12.004256707 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-18T01:30:28Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
