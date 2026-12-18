@@ -1,60 +1,84 @@
 {
- "fetched_at": "2026-12-18T13:36:44Z",
+ "fetched_at": "2026-12-18T13:41:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35743,
+   "sog_kn": 0,
+   "cog": 4.8,
+   "heading": 136,
+   "nav_status": 15,
+   "updated": "2026-12-18 13:41:55.349835255 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.66138,
+   "lon": -122.76365,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 343,
+   "nav_status": 0,
+   "updated": "2026-12-18 13:41:59.14291329 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09015,
+   "lon": -122.91565,
+   "sog_kn": 5.3,
+   "cog": 214.6,
+   "heading": 205,
+   "nav_status": 0,
+   "updated": "2026-12-18 13:42:00.379423365 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38692,
+   "lat": 46.20113,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-18 13:37:12.729633555 +0000 UTC"
+   "updated": "2026-12-18 13:42:21.934403419 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0
   },
   {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 46.09028,
-   "lon": -122.93166,
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.11157,
+   "lon": -122.9686,
+   "type_code": 52,
+   "destination": "COL RIVER",
+   "updated": "2026-12-18 13:42:07.592548607 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15985,
+   "lon": -123.40528,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
+   "heading": 136,
    "nav_status": 0,
-   "updated": "2026-12-18 13:37:01.761856624 +0000 UTC"
+   "updated": "2026-12-18 13:42:10.152622232 +0000 UTC"
   },
   {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61108,
-   "lon": -122.6129,
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 45.63912,
+   "lon": -122.77781,
    "sog_kn": 0,
-   "cog": 31.3,
-   "heading": 121,
-   "nav_status": 15,
-   "updated": "2026-12-18 13:37:02.804324234 +0000 UTC"
-  },
-  {
-   "mmsi": 367047270,
-   "name": "LIBERTY",
-   "lat": 45.64788,
-   "lon": -122.74102,
-   "sog_kn": 0,
-   "cog": 112.3,
-   "heading": 112,
+   "cog": 122.5,
+   "heading": 229,
    "nav_status": 5,
-   "updated": "2026-12-18 13:37:06.205993825 +0000 UTC"
-  },
-  {
-   "mmsi": 538010248,
-   "name": "SAFEEN AL AMAL",
-   "lat": 46.11672,
-   "lon": -122.97743,
-   "sog_kn": 6.2,
-   "cog": 130.1,
-   "heading": 130,
-   "nav_status": 0,
-   "updated": "2026-12-18 13:37:20.706515943 +0000 UTC"
+   "updated": "2026-12-18 13:42:21.336907336 +0000 UTC"
   }
  ]
 }
