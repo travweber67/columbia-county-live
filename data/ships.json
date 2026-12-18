@@ -1,116 +1,72 @@
 {
- "fetched_at": "2026-12-18T03:35:36Z",
+ "fetched_at": "2026-12-18T03:40:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38692,
+   "lat": 46.20115,
+   "lon": -123.3869,
+   "sog_kn": 0,
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 03:41:17.412094602 +0000 UTC",
    "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-18 03:36:16.790700886 +0000 UTC"
+   "destination": "SEATTLE WA"
   },
   {
-   "mmsi": 367310520,
-   "name": "JAMES T",
-   "lat": 46.10359,
-   "lon": -122.91009,
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.84661,
+   "lon": -122.78548,
+   "sog_kn": 5.6,
+   "cog": 185,
+   "heading": 191,
+   "nav_status": 0,
+   "updated": "2026-12-18 03:40:59.354780997 +0000 UTC"
+  },
+  {
+   "mmsi": 440141000,
+   "name": "SM BUSAN",
+   "lat": 45.63987,
+   "lon": -122.7471,
    "sog_kn": 0,
-   "cog": 84.7,
-   "heading": 76,
+   "cog": 328.7,
+   "heading": 136,
    "nav_status": 5,
-   "updated": "2026-12-18 03:35:54.608673574 +0000 UTC"
+   "updated": "2026-12-18 03:41:00.942907165 +0000 UTC"
   },
   {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09444,
-   "lon": -122.92608,
-   "type_code": 69,
-   "updated": "2026-12-18 03:36:11.376980084 +0000 UTC",
-   "sog_kn": 0.2,
-   "cog": 260.4,
-   "heading": 511,
-   "nav_status": 0
-  },
-  {
-   "mmsi": 431300000,
-   "name": "TRITON HIGHWAY",
-   "lat": 45.59772,
-   "lon": -122.77497,
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58777,
+   "lon": -122.771,
    "sog_kn": 0,
-   "cog": 305.4,
-   "heading": 329,
+   "cog": 218.9,
+   "heading": 511,
    "nav_status": 5,
-   "updated": "2026-12-18 03:36:06.712170784 +0000 UTC"
-  },
-  {
-   "mmsi": 367425950,
-   "name": "SEA HAWK",
-   "lat": 45.65032,
-   "lon": -122.74782,
-   "sog_kn": 0,
-   "cog": 309.7,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-18 03:36:07.736955874 +0000 UTC"
+   "updated": "2026-12-18 03:41:09.135174817 +0000 UTC"
   },
   {
    "mmsi": 367708480,
    "name": "IRENE T",
-   "lat": 46.08917,
-   "lon": -122.92863,
+   "lat": 46.08915,
+   "lon": -122.92869,
+   "type_code": 52,
+   "updated": "2026-12-18 03:41:16.80650867 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.64738,
+   "lon": -122.73944,
    "sog_kn": 0,
-   "cog": 319.1,
-   "heading": 285,
-   "nav_status": 0,
-   "updated": "2026-12-18 03:36:10.479051876 +0000 UTC"
-  },
-  {
-   "mmsi": 367681630,
-   "name": "VICKI B",
-   "lat": 45.81662,
-   "lon": -122.79268,
-   "sog_kn": 4.7,
-   "cog": 183.8,
-   "heading": 182,
-   "nav_status": 0,
-   "updated": "2026-12-18 03:36:11.239883327 +0000 UTC"
-  },
-  {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 45.58727,
-   "lon": -122.77011,
-   "sog_kn": 0,
-   "cog": 291.4,
-   "heading": 139,
-   "nav_status": 0,
-   "updated": "2026-12-18 03:36:12.94516927 +0000 UTC"
-  },
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.62733,
-   "lon": -122.69877,
-   "sog_kn": 0,
-   "cog": 141,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-18 03:36:14.282054851 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09437,
-   "lon": -122.92609,
-   "sog_kn": 0.2,
-   "cog": 213.6,
-   "heading": 183,
-   "nav_status": 0,
-   "updated": "2026-12-18 03:36:14.816685257 +0000 UTC"
+   "cog": 0,
+   "heading": 287,
+   "nav_status": 5,
+   "updated": "2026-12-18 03:41:18.945461006 +0000 UTC"
   }
  ]
 }
