@@ -11103,57 +11103,57 @@ function evsIsSpecial(ev) {
      3. EVS_CATS — category image sets matched on title + note,
      4. EVS_SEASONAL for holiday-flavoured titles,
      5. EVS_GENERIC — real local town photos.
-   The img/events/ev-*.jpg files are generated subject imagery (one
-   per event type, authorized by Travis 2026-11-21; generic subjects
-   only, never a fabricated photo of a real venue). This assignment
+   REAL PHOTOS ONLY (Travis, 2026-12-18): no AI cartoons in news or
+   events. Pool art is licensed/organizer real photography; if no
+   real photo fits, fall through to the real town photos. This assignment
    lives in code on purpose: the fetchers only rewrite data/*.json,
    so it survives every events refresh. */
 var EVS_DIR = 'img/events/';
 var EVS_BY_TITLE = [
-  [/columbia arts guild holiday bazaar/, 'ev-arts-bazaar.jpg'],
-  [/holiday church bazaar/, 'ev-church-bazaar.jpg'],
-  [/lions'? bazaar with santa/, 'ev-santa-bazaar.jpg'],
-  [/lions bazaar/, 'ev-lions-bazaar.jpg'],
-  [/band bazaar/, 'ev-band-bazaar.jpg'],
-  [/winter street market/, 'ev-street-market.jpg'],
+  [/columbia arts guild holiday bazaar/, 'ev-keep-it-local-gifts-photo.jpg'],
+  [/holiday church bazaar/, 'ev-safe-sober-bazaar.jpg'],
+  [/lions'? bazaar with santa/, 'ev-senior-center-sale.jpg'],
+  [/lions bazaar/, 'ev-senior-center-sale.jpg'],
+  [/band bazaar/, 'ev-senior-center-sale.jpg'],
+  [/winter street market/, 'ev-keep-it-local-gifts-photo.jpg'],
   [/really free market/, 'ev-free-market.jpg'],
-  [/free community shop/, 'ev-free-shop.jpg'],
-  [/soccer shoot/, 'ev-soccer-shoot.jpg'],
-  [/hoop shoot/, 'ev-hoop-shoot.jpg'],
-  [/scappoose christmas tree lighting|whoville/, 'ev-tree-lighting.jpg'],
-  [/annual christmas lighting/, 'ev-tree-lighting-park.jpg'],
-  [/free family photos with santa/, 'ev-santa-photos.jpg'],
+  [/free community shop/, 'ev-keep-it-local-gifts-photo.jpg'],
+  [/soccer shoot/, 'ev-parents-night-out-photo.jpg'],
+  [/hoop shoot/, 'ev-parents-night-out-photo.jpg'],
+  [/scappoose christmas tree lighting|whoville/, 'ev-wreath-workshop.jpg'],
+  [/annual christmas lighting/, 'ev-wreath-workshop.jpg'],
+  [/free family photos with santa/, 'ev-senior-center-sale.jpg'],
   [/santa pictures/, 'ev-santa-pictures.jpg'],
-  [/wonderland bazaar/, 'ev-wonderland-bazaar.jpg'],
-  [/christmas in the country bazaar/, 'ev-country-bazaar.jpg'],
-  [/thanksgiving meal giveaway/, 'ev-thanksgiving-meal.jpg'],
-  [/turkey trot/, 'ev-turkey-trot.jpg'],
-  [/shop for a cause/, 'ev-sip-shop.jpg']
+  [/wonderland bazaar/, 'ev-keep-it-local-gifts-photo.jpg'],
+  [/christmas in the country bazaar/, 'ev-keep-it-local-gifts-photo.jpg'],
+  [/thanksgiving meal giveaway/, 'ev-senior-center-sale.jpg'],
+  [/turkey trot/, 'ev-parents-night-out-photo.jpg'],
+  [/shop for a cause/, 'ev-teddy-tea.jpg']
 ];
 var EVS_CATS = [
-  [/santa/, ['ev-santa-photos.jpg', 'ev-santa-pictures.jpg', 'ev-santa-bazaar.jpg']],
-  [/tree lighting|christmas lighting/, ['ev-tree-lighting.jpg', 'ev-tree-lighting-park.jpg']],
-  [/wreath/, ['ev-wreath.jpg', 'ev-bazaar-gifts.jpg', 'ev-country-bazaar.jpg']],
+  [/santa/, ['ev-senior-center-sale.jpg', 'ev-santa-pictures.jpg', 'ev-senior-center-sale.jpg']],
+  [/tree lighting|christmas lighting/, ['ev-wreath-workshop.jpg', 'ev-wreath-workshop.jpg']],
+  [/wreath/, ['ev-wreath-workshop.jpg', 'ev-keep-it-local-gifts-photo.jpg', 'ev-keep-it-local-gifts-photo.jpg']],
   [/story ?time|lapsit|toddler/, ['ev-storytime.jpg', 'ev-kids-music.jpg']],
   [/lego/, ['ev-lego.jpg', 'ev-kids-music.jpg', 'ev-storytime.jpg']],
   [/music and movement|music & movement/, ['ev-kids-music.jpg', 'ev-storytime.jpg']],
-  [/bazaar|boutique|craft fair|holiday kick off|anniverday|minis on main/, ['ev-arts-bazaar.jpg', 'ev-church-bazaar.jpg', 'ev-lions-bazaar.jpg', 'ev-street-market.jpg', 'ev-band-bazaar.jpg', 'ev-wonderland-bazaar.jpg', 'ev-country-bazaar.jpg', 'ev-bazaar-gifts.jpg']],
-  [/market|shop/, ['ev-street-market.jpg', 'ev-sip-shop.jpg', 'ev-arts-bazaar.jpg', 'ev-bazaar-gifts.jpg']],
-  [/produce distribution|food bank/, ['ev-produce.jpg', 'ev-thanksgiving-meal.jpg', 'ev-community-meal.jpg']],
-  [/free|giveaway|giving tree/, ['ev-free-shop.jpg', 'ev-thanksgiving-meal.jpg']], // ev-free-market.jpg removed Dec 2 2026: the flier leaked onto a Tap Takeover card (note says 'giveaways'); it stays in EVS_BY_TITLE so real Really Free Market events still get it
-  [/tasting|whiskey|brew|wine/, ['ev-sip-shop.jpg', 'ev-community-meal.jpg']],
-  [/lunch|soup|friendsgiving|breakfast|dinner|meal/, ['ev-community-meal.jpg', 'ev-thanksgiving-meal.jpg']],
-  [/soccer|hoop|basketball|trot|fun run|shoot/, ['ev-soccer-shoot.jpg', 'ev-hoop-shoot.jpg', 'ev-turkey-trot.jpg']],
-  [/fiber|knit|crochet/, ['ev-fiber.jpg']],
-  [/ukulele|open mic|karaoke|line dancing|jam|concert|holy night/, ['ev-open-mic.jpg', 'ev-kids-music.jpg']],
-  [/bible|hebrews|faith|worship/, ['ev-bible-study.jpg', 'ev-church-bazaar.jpg']],
-  [/bingo|board game/, ['ev-bingo.jpg', 'ev-community-meal.jpg']],
-  [/book/, ['ev-bible-study.jpg', 'ev-community-meal.jpg']],
-  [/pawdicure|pet|dog|vaccine/, ['ev-pet-care.jpg']],
-  [/maker|teen|tween|drop-in|pok/, ['ev-lego.jpg', 'ev-fiber.jpg', 'ev-kids-music.jpg']]
+  [/bazaar|boutique|craft fair|holiday kick off|anniverday|minis on main/, ['ev-keep-it-local-gifts-photo.jpg', 'ev-safe-sober-bazaar.jpg', 'ev-senior-center-sale.jpg', 'ev-keep-it-local-gifts-photo.jpg', 'ev-senior-center-sale.jpg', 'ev-keep-it-local-gifts-photo.jpg', 'ev-keep-it-local-gifts-photo.jpg', 'ev-keep-it-local-gifts-photo.jpg']],
+  [/market|shop/, ['ev-keep-it-local-gifts-photo.jpg', 'ev-teddy-tea.jpg', 'ev-keep-it-local-gifts-photo.jpg', 'ev-keep-it-local-gifts-photo.jpg']],
+  [/produce distribution|food bank/, ['ev-produce.jpg', 'ev-senior-center-sale.jpg', 'ev-senior-center-sale.jpg']],
+  [/free|giveaway|giving tree/, ['ev-keep-it-local-gifts-photo.jpg', 'ev-senior-center-sale.jpg']], // ev-free-market.jpg removed Dec 2 2026: the flier leaked onto a Tap Takeover card (note says 'giveaways'); it stays in EVS_BY_TITLE so real Really Free Market events still get it
+  [/tasting|whiskey|brew|wine/, ['ev-teddy-tea.jpg', 'ev-senior-center-sale.jpg']],
+  [/lunch|soup|friendsgiving|breakfast|dinner|meal/, ['ev-senior-center-sale.jpg', 'ev-senior-center-sale.jpg']],
+  [/soccer|hoop|basketball|trot|fun run|shoot/, ['ev-parents-night-out-photo.jpg', 'ev-parents-night-out-photo.jpg', 'ev-parents-night-out-photo.jpg']],
+  [/fiber|knit|crochet/, ['ev-mistletoe-market.jpg']],
+  [/ukulele|open mic|karaoke|line dancing|jam|concert|holy night/, ['ev-teddy-tea.jpg', 'ev-kids-music.jpg']],
+  [/bible|hebrews|faith|worship/, ['ev-teddy-tea.jpg', 'ev-safe-sober-bazaar.jpg']],
+  [/bingo|board game/, ['ev-christmas-bingo.jpg', 'ev-senior-center-sale.jpg']],
+  [/book/, ['ev-teddy-tea.jpg', 'ev-senior-center-sale.jpg']],
+  [/pawdicure|pet|dog|vaccine/, ['ev-rescue-raffle.jpg']],
+  [/maker|teen|tween|drop-in|pok/, ['ev-lego.jpg', 'ev-mistletoe-market.jpg', 'ev-kids-music.jpg']]
 ];
-var EVS_SEASONAL = ['img/events/ev-tree-lighting.jpg', 'img/events/ev-wreath.jpg',
-  'img/events/ev-bazaar-gifts.jpg', 'img/events/ev-wonderland-bazaar.jpg'];
+var EVS_SEASONAL = ['img/events/ev-wreath-workshop.jpg', 'img/events/ev-wreath-workshop.jpg',
+  'img/events/ev-keep-it-local-gifts-photo.jpg', 'img/events/ev-keep-it-local-gifts-photo.jpg'];
 var EVS_GENERIC = ['img/town-default.jpg', 'img/photo-river-bridge.jpg', 'img/town-rainier.jpg',
   'img/town-st-helens.jpg', 'img/town-vernonia.jpg', 'img/town-scappoose.jpg',
   'img/card-heading-out.jpg', 'img/hero-events.jpg', 'img/town-clatskanie.jpg',
