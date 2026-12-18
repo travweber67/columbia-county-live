@@ -1,6 +1,113 @@
 {
- "fetched_at": "2026-12-18T06:00:50Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T06:03:45Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368329050,
+   "name": "TOIVO T",
+   "lat": 45.612,
+   "lon": -122.64536,
+   "type_code": 52,
+   "destination": "US^0UUT>0T9D",
+   "updated": "2026-12-18 06:04:44.802790461 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 06:05:05.566030971 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35744,
+   "sog_kn": 0,
+   "cog": 336.4,
+   "heading": 132,
+   "nav_status": 15,
+   "updated": "2026-12-18 06:04:46.672598523 +0000 UTC"
+  },
+  {
+   "mmsi": 367424550,
+   "name": "MT ADAMS",
+   "lat": 45.65006,
+   "lon": -122.74677,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 06:04:50.77442816 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20002,
+   "lon": -123.38538,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-18 06:04:54.533114815 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 45.6281,
+   "lon": -122.69982,
+   "sog_kn": 0,
+   "cog": 178.8,
+   "heading": 122,
+   "nav_status": 12,
+   "updated": "2026-12-18 06:04:54.931311943 +0000 UTC"
+  },
+  {
+   "mmsi": 367667060,
+   "name": "GRANITE POINT",
+   "lat": 45.63228,
+   "lon": -122.70841,
+   "sog_kn": 5.5,
+   "cog": 117.7,
+   "heading": 115,
+   "nav_status": 12,
+   "updated": "2026-12-18 06:04:56.436253329 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09436,
+   "lon": -122.92609,
+   "sog_kn": 0.1,
+   "cog": 1.2,
+   "heading": 186,
+   "nav_status": 0,
+   "updated": "2026-12-18 06:04:57.006279665 +0000 UTC"
+  },
+  {
+   "mmsi": 368312940,
+   "name": "REBEKAH",
+   "lat": 45.58733,
+   "lon": -122.77047,
+   "sog_kn": 0,
+   "cog": 30.6,
+   "heading": 139,
+   "nav_status": 5,
+   "updated": "2026-12-18 06:05:03.921711807 +0000 UTC"
+  },
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.79311,
+   "lon": -122.84313,
+   "sog_kn": 0,
+   "cog": 180.3,
+   "heading": 216,
+   "nav_status": 12,
+   "updated": "2026-12-18 06:05:05.200144283 +0000 UTC"
+  }
+ ]
 }
