@@ -1,71 +1,80 @@
 {
- "fetched_at": "2026-12-18T13:31:44Z",
+ "fetched_at": "2026-12-18T13:33:56Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367598950,
-   "name": "LINCOLN",
-   "lat": 45.619,
-   "lon": -122.78953,
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.62731,
+   "lon": -122.69875,
+   "sog_kn": 0,
+   "cog": 141,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 13:34:43.358223671 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.3869,
    "type_code": 52,
-   "destination": "US^01WL>0T67",
-   "updated": "2026-12-18 13:32:18.887024212 +0000 UTC",
-   "sog_kn": 7.5,
-   "cog": 165.7,
-   "heading": 164,
-   "nav_status": 0
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 13:34:46.578716637 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.02185,
+   "lon": -122.86699,
+   "sog_kn": 10.5,
+   "cog": 318.1,
+   "heading": 317,
+   "nav_status": 0,
+   "updated": "2026-12-18 13:34:46.043943402 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64789,
+   "lon": -122.74099,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-18 13:34:47.961292804 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09124,
+   "lon": -122.91667,
+   "sog_kn": 0.3,
+   "cog": 177.9,
+   "heading": 87,
+   "nav_status": 0,
+   "updated": "2026-12-18 13:35:00.419872364 +0000 UTC"
   },
   {
    "mmsi": 367513230,
    "name": "WILLAMETTE",
    "lat": 45.63831,
    "lon": -122.72922,
-   "sog_kn": 0,
-   "cog": 46.2,
-   "heading": 115,
+   "sog_kn": 0.1,
+   "cog": 34,
+   "heading": 116,
    "nav_status": 12,
-   "updated": "2026-12-18 13:32:03.67298211 +0000 UTC"
+   "updated": "2026-12-18 13:35:04.172321432 +0000 UTC"
   },
   {
-   "mmsi": 636021351,
-   "name": "HSL VARNA",
-   "lat": 45.98401,
-   "lon": -122.83532,
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.19999,
+   "lon": -123.38544,
    "sog_kn": 0,
-   "cog": 53.6,
-   "heading": 153,
-   "nav_status": 5,
-   "updated": "2026-12-18 13:32:05.145287892 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20115,
-   "lon": -123.38688,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-18 13:32:13.027886591 +0000 UTC"
-  },
-  {
-   "mmsi": 368312940,
-   "name": "REBEKAH",
-   "lat": 45.58733,
-   "lon": -122.77043,
-   "sog_kn": 0,
-   "cog": 357,
-   "heading": 138,
-   "nav_status": 5,
-   "updated": "2026-12-18 13:32:07.831143917 +0000 UTC"
-  },
-  {
-   "mmsi": 367363590,
-   "name": "CLARKSTON",
-   "lat": 46.01043,
-   "lon": -122.8551,
-   "type_code": 57,
-   "destination": "VANCOUVER,WA",
-   "updated": "2026-12-18 13:32:11.444974243 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-18 13:35:04.339961515 +0000 UTC"
   }
  ]
 }
