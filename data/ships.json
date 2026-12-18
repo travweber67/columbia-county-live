@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-18T10:06:19Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-18T10:11:20Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 45.63874,
+   "lon": -122.72406,
+   "sog_kn": 0,
+   "cog": 97.2,
+   "heading": 112,
+   "nav_status": 1,
+   "updated": "2026-12-18 10:11:43.373621853 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-18 10:12:09.20496864 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.5877,
+   "lon": -122.77101,
+   "type_code": 52,
+   "destination": "US^0R88>0UJB",
+   "updated": "2026-12-18 10:11:52.796358652 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.6032,
+   "lon": -122.78272,
+   "sog_kn": 8.4,
+   "cog": 153.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-18 10:11:53.538164421 +0000 UTC"
+  }
+ ]
 }
