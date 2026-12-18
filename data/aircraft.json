@@ -1,47 +1,67 @@
 {
- "fetched_at": "2026-12-18T04:15:39Z",
+ "fetched_at": "2026-12-18T04:20:39Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "a30460",
+   "callsign": "ASA525",
+   "type": "B739",
+   "alt_ft": 3700,
+   "gs_kn": 187.0,
+   "track": 302.33,
+   "lat": 45.613907,
+   "lon": -122.906665
+  },
+  {
    "hex": "a880b0",
    "callsign": "QXE2080",
    "type": "E75L",
-   "alt_ft": 9000,
-   "gs_kn": 286.1,
-   "track": 113.7,
-   "lat": 45.924591,
-   "lon": -122.870826
+   "alt_ft": 3700,
+   "gs_kn": 185.6,
+   "track": 205.18,
+   "lat": 45.750934,
+   "lon": -122.827148
   },
   {
-   "hex": "aaf47a",
-   "callsign": "ASA783",
-   "type": "B38M",
-   "alt_ft": 2250,
-   "gs_kn": 189.9,
-   "track": 138.84,
-   "lat": 45.674542,
-   "lon": -122.80751
+   "hex": "c055d8",
+   "callsign": "JZA656",
+   "type": "DH8D",
+   "alt_ft": 2700,
+   "gs_kn": 184.2,
+   "track": 147.86,
+   "lat": 45.684783,
+   "lon": -122.804008
   },
   {
-   "hex": "aa4c3e",
-   "callsign": "UAL2159",
-   "type": "B738",
-   "alt_ft": 30100,
-   "gs_kn": 396.4,
-   "track": 350.56,
-   "lat": 46.0112,
-   "lon": -122.656793
+   "hex": "a2adf4",
+   "callsign": "ASA649",
+   "type": "B739",
+   "alt_ft": 1000,
+   "gs_kn": 127.6,
+   "track": 119.58,
+   "lat": 45.625259,
+   "lon": -122.69893
   },
   {
-   "hex": "a67f04",
-   "callsign": "SCX3062",
-   "type": "B738",
-   "alt_ft": "ground",
-   "gs_kn": 18.5,
-   "track": null,
-   "lat": 45.590515,
-   "lon": -122.615627
+   "hex": "a83f30",
+   "callsign": "QXE2407",
+   "type": "E75L",
+   "alt_ft": 5025,
+   "gs_kn": 215.6,
+   "track": 297.04,
+   "lat": 45.720861,
+   "lon": -122.680893
+  },
+  {
+   "hex": "a2e5ec",
+   "callsign": "SKW4031",
+   "type": "E75L",
+   "alt_ft": 35225,
+   "gs_kn": 366.3,
+   "track": 350.25,
+   "lat": 45.896317,
+   "lon": -122.628433
   }
  ]
 }
