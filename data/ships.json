@@ -1,8 +1,17 @@
 {
- "fetched_at": "2026-12-18T11:41:30Z",
+ "fetched_at": "2026-12-18T11:46:31Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.09048,
+   "lon": -122.93228,
+   "type_code": 52,
+   "destination": "COL RIVER",
+   "updated": "2026-12-18 11:46:52.167900153 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
@@ -10,91 +19,40 @@
    "lon": -123.38689,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-18 11:42:05.798561539 +0000 UTC"
+   "updated": "2026-12-18 11:47:07.5765453 +0000 UTC"
   },
   {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 45.63883,
-   "lon": -122.72402,
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.0088,
+   "lon": -122.84899,
    "sog_kn": 0,
-   "cog": 97.2,
-   "heading": 112,
-   "nav_status": 1,
-   "updated": "2026-12-18 11:41:43.29101922 +0000 UTC"
-  },
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.62736,
-   "lon": -122.69877,
-   "sog_kn": 0,
-   "cog": 141,
+   "cog": 360,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-18 11:41:52.926913484 +0000 UTC"
+   "updated": "2026-12-18 11:47:06.688900803 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64545,
+   "lon": -122.73503,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-18 11:47:13.783497596 +0000 UTC"
   },
   {
    "mmsi": 367513230,
    "name": "WILLAMETTE",
-   "lat": 45.62809,
-   "lon": -122.69982,
+   "lat": 45.62811,
+   "lon": -122.69983,
    "sog_kn": 0,
-   "cog": 16.2,
-   "heading": 123,
+   "cog": 301.1,
+   "heading": 122,
    "nav_status": 12,
-   "updated": "2026-12-18 11:41:54.298513669 +0000 UTC"
-  },
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 45.6612,
-   "lon": -122.76359,
-   "type_code": 52,
-   "destination": "US^02SX>02A3",
-   "updated": "2026-12-18 11:42:01.786415364 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09444,
-   "lon": -122.92598,
-   "sog_kn": 0.1,
-   "cog": 331.5,
-   "heading": 46,
-   "nav_status": 0,
-   "updated": "2026-12-18 11:42:00.441460146 +0000 UTC"
-  },
-  {
-   "mmsi": 367047170,
-   "name": "MAVERICK",
-   "lat": 45.63377,
-   "lon": -122.714,
-   "type_code": 90,
-   "destination": "VANCOUVER,WA,USA",
-   "updated": "2026-12-18 11:42:01.529187698 +0000 UTC"
-  },
-  {
-   "mmsi": 366934290,
-   "name": "SANDRA FOSS",
-   "lat": 45.58749,
-   "lon": -122.7703,
-   "sog_kn": 0,
-   "cog": 179.2,
-   "heading": 142,
-   "nav_status": 5,
-   "updated": "2026-12-18 11:42:02.717800163 +0000 UTC"
-  },
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19999,
-   "lon": -123.38549,
-   "sog_kn": 0,
-   "cog": 234,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-18 11:42:11.259635278 +0000 UTC"
+   "updated": "2026-12-18 11:47:14.61903101 +0000 UTC"
   }
  ]
 }
