@@ -444,7 +444,7 @@
       if (!s.slug) s.slug = slugify(s.title);
     });
     merged.sort(function (a, b) {
-      var da = a.date || '', db = b.date || '';
+      var da = a.published_at || a.date || '', db = b.published_at || b.date || '';
       if (da !== db) return da < db ? 1 : -1;
       return (b.summary || '').length - (a.summary || '').length;
     });
