@@ -1,6 +1,49 @@
 {
- "fetched_at": "2026-12-19T11:57:04Z",
+ "fetched_at": "2026-12-19T12:02:05Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 0 vessels with positions inside the county box.",
- "ships": []
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38688,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-19 12:02:35.745297849 +0000 UTC"
+  },
+  {
+   "mmsi": 338110000,
+   "name": "LOUISIANA",
+   "lat": 45.79364,
+   "lon": -122.78168,
+   "sog_kn": 13.8,
+   "cog": 328.7,
+   "heading": 328,
+   "nav_status": 0,
+   "updated": "2026-12-19 12:02:24.371422995 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 134,
+   "nav_status": 0,
+   "updated": "2026-12-19 12:02:30.602674071 +0000 UTC"
+  },
+  {
+   "mmsi": 548818000,
+   "name": "BULLION TRADER",
+   "lat": 45.68623,
+   "lon": -122.7723,
+   "sog_kn": 0,
+   "cog": 218.1,
+   "heading": 185,
+   "nav_status": 1,
+   "updated": "2026-12-19 12:02:31.022750827 +0000 UTC"
+  }
+ ]
 }
