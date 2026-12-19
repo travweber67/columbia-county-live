@@ -1,83 +1,97 @@
 {
- "fetched_at": "2026-12-19T13:52:49Z",
+ "fetched_at": "2026-12-19T13:57:49Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08922,
+   "lon": -122.92863,
+   "type_code": 52,
+   "updated": "2026-12-19 13:57:53.60494573 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38689,
+   "lat": 46.20114,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-19 13:53:09.358750276 +0000 UTC"
+   "updated": "2026-12-19 13:58:07.24454964 +0000 UTC"
   },
   {
-   "mmsi": 548818000,
-   "name": "BULLION TRADER",
-   "lat": 45.68624,
-   "lon": -122.77221,
-   "type_code": 0,
-   "destination": "US PDX",
-   "updated": "2026-12-19 13:52:59.211856779 +0000 UTC"
-  },
-  {
-   "mmsi": 368171270,
-   "name": "DR. RAY",
-   "lat": 45.58134,
-   "lon": -122.76065,
-   "type_code": 57,
-   "destination": "PORTLAND",
-   "updated": "2026-12-19 13:52:59.545685917 +0000 UTC"
-  },
-  {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 46.09024,
-   "lon": -122.93163,
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.09072,
+   "lon": -122.93198,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 296.6,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-19 13:58:10.72177887 +0000 UTC"
+  },
+  {
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.1841,
+   "lon": -123.18252,
+   "sog_kn": 12,
+   "cog": 244.1,
+   "heading": 244,
+   "nav_status": 0,
+   "updated": "2026-12-19 13:58:12.052808044 +0000 UTC",
+   "type_code": 70,
+   "destination": "AUKWI"
+  },
+  {
+   "mmsi": 367503980,
+   "name": "OCEAN FREEDOM",
+   "lat": 45.64226,
+   "lon": -122.75036,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-19 13:58:14.506878152 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15341,
+   "lon": -123.37715,
+   "sog_kn": 0,
+   "cog": 4.1,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-19 13:53:00.744000517 +0000 UTC"
+   "updated": "2026-12-19 13:58:16.492815861 +0000 UTC"
   },
   {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19953,
-   "lon": -123.38502,
-   "type_code": 30,
-   "destination": "CATHLAMET WA",
-   "updated": "2026-12-19 13:53:04.464814812 +0000 UTC"
+   "mmsi": 374407000,
+   "name": "CEPHEUS OCEAN",
+   "lat": 46.15451,
+   "lon": -123.39573,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-12-19 13:58:17.710295966 +0000 UTC"
+  },
+  {
+   "mmsi": 367598950,
+   "name": "LINCOLN",
+   "lat": 45.74373,
+   "lon": -122.76051,
+   "sog_kn": 6.9,
+   "cog": 355.3,
+   "heading": 350,
+   "nav_status": 0,
+   "updated": "2026-12-19 13:58:20.397208769 +0000 UTC"
   },
   {
    "mmsi": 368121540,
    "name": "RANDY S",
-   "lat": 45.64348,
-   "lon": -122.75241,
+   "lat": 45.64347,
+   "lon": -122.75242,
    "type_code": 52,
    "destination": "US^02AK>0T67",
-   "updated": "2026-12-19 13:53:09.91371979 +0000 UTC"
-  },
-  {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08925,
-   "lon": -122.92866,
-   "sog_kn": 0,
-   "cog": 339.8,
-   "heading": 197,
-   "nav_status": 0,
-   "updated": "2026-12-19 13:53:10.041665114 +0000 UTC"
-  },
-  {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.58775,
-   "lon": -122.77093,
-   "type_code": 52,
-   "destination": "US^0R88>0UJB",
-   "updated": "2026-12-19 13:53:21.953828992 +0000 UTC"
+   "updated": "2026-12-19 13:58:21.454163593 +0000 UTC"
   }
  ]
 }
