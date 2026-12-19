@@ -1,53 +1,38 @@
 {
- "fetched_at": "2026-12-19T08:05:21Z",
+ "fetched_at": "2026-12-19T08:06:08Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.63261,
+   "lon": -122.70664,
+   "sog_kn": 0.1,
+   "cog": 1,
+   "heading": 127,
+   "nav_status": 1,
+   "updated": "2026-12-19 08:06:59.978214518 +0000 UTC"
+  },
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.06827,
+   "lon": -122.8951,
+   "sog_kn": 6.2,
+   "cog": 331.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-19 08:07:08.773737906 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20112,
-   "lon": -123.38691,
+   "lon": -123.38692,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-19 08:05:33.284693283 +0000 UTC"
-  },
-  {
-   "mmsi": 368171270,
-   "name": "DR. RAY",
-   "lat": 45.58133,
-   "lon": -122.76068,
-   "type_code": 57,
-   "destination": "PORTLAND",
-   "updated": "2026-12-19 08:05:35.095772561 +0000 UTC"
-  },
-  {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61113,
-   "lon": -122.61291,
-   "type_code": 0,
-   "updated": "2026-12-19 08:05:36.359726636 +0000 UTC"
-  },
-  {
-   "mmsi": 367324020,
-   "name": "MAVERICK",
-   "lat": 46.19969,
-   "lon": -123.38514,
-   "sog_kn": 0,
-   "cog": 59.3,
-   "heading": 324,
-   "nav_status": 5,
-   "updated": "2026-12-19 08:05:51.967453019 +0000 UTC"
-  },
-  {
-   "mmsi": 366934290,
-   "name": "SANDRA FOSS",
-   "lat": 45.58745,
-   "lon": -122.77034,
-   "type_code": 31,
-   "destination": "VANCOUVER WA",
-   "updated": "2026-12-19 08:05:56.161493828 +0000 UTC"
+   "updated": "2026-12-19 08:07:17.640999927 +0000 UTC"
   }
  ]
 }
