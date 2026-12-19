@@ -640,6 +640,7 @@ def render_story(s, stories, cfg, today):
         '</div></footer>' % (esc(cfg['site_name']), esc(cfg['county']),
                              esc(cfg['host'])))
     parts.append(share_js)
+    parts.append('<script data-goatcounter="https://%s.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>' % cfg['host'].split('.')[0])
     parts.append('</body>\n</html>')
     return '\n'.join(parts) + '\n'
 
