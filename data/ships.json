@@ -1,6 +1,73 @@
 {
- "fetched_at": "2026-12-19T07:30:05Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-19T07:35:05Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 477297300,
+   "name": "JOSCO PINGZHOU",
+   "lat": 46.17377,
+   "lon": -123.10561,
+   "sog_kn": 0,
+   "cog": 299.8,
+   "heading": 142,
+   "nav_status": 1,
+   "updated": "2026-12-19 07:35:18.863087885 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-19 07:35:42.692088068 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60763,
+   "lon": -122.67762,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-19 07:35:23.477239623 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38549,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-19 07:35:24.38719357 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 45.64353,
+   "lon": -122.75233,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-19 07:35:35.571101938 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35744,
+   "type_code": 30,
+   "updated": "2026-12-19 07:35:38.395417815 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.58896,
+   "lon": -122.77201,
+   "type_code": 90,
+   "destination": "VANCOUVER,WA,USA",
+   "updated": "2026-12-19 07:35:39.05900126 +0000 UTC"
+  }
+ ]
 }
