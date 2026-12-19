@@ -1,64 +1,124 @@
 {
- "fetched_at": "2026-12-19T13:27:37Z",
+ "fetched_at": "2026-12-19T13:32:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.20003,
-   "lon": -123.38553,
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19957,
+   "lon": -123.38517,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-19 13:32:45.935837362 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17718,
+   "lon": -123.35743,
    "sog_kn": 0,
-   "cog": 27.4,
-   "heading": 511,
+   "cog": 318.1,
+   "heading": 136,
    "nav_status": 15,
-   "updated": "2026-12-19 13:27:41.38773332 +0000 UTC"
+   "updated": "2026-12-19 13:32:46.023370704 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
+   "lat": 46.20114,
    "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-19 13:28:05.55175053 +0000 UTC"
+   "updated": "2026-12-19 13:33:12.067849751 +0000 UTC"
   },
   {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 45.66274,
-   "lon": -122.76449,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
+   "mmsi": 367708380,
+   "name": "JOHNNY PETERSON",
+   "lat": 45.79401,
+   "lon": -122.84259,
+   "sog_kn": 0.1,
+   "cog": 35.5,
+   "heading": 207,
    "nav_status": 3,
-   "updated": "2026-12-19 13:27:54.517654811 +0000 UTC"
+   "updated": "2026-12-19 13:32:54.479252578 +0000 UTC"
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 45.63865,
+   "lon": -122.72411,
+   "sog_kn": 0,
+   "cog": 268.5,
+   "heading": 112,
+   "nav_status": 1,
+   "updated": "2026-12-19 13:32:55.508974818 +0000 UTC"
+  },
+  {
+   "mmsi": 338110000,
+   "name": "LOUISIANA",
+   "lat": 46.08459,
+   "lon": -122.90492,
+   "sog_kn": 12.6,
+   "cog": 308.2,
+   "heading": 305,
+   "nav_status": 0,
+   "updated": "2026-12-19 13:32:57.289791644 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.98996,
+   "lon": -122.84118,
+   "sog_kn": 0,
+   "cog": 88.4,
+   "heading": 336,
+   "nav_status": 0,
+   "updated": "2026-12-19 13:32:58.15127781 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61224,
+   "lon": -122.64624,
+   "sog_kn": 0,
+   "cog": 356.5,
+   "heading": 295,
+   "nav_status": 5,
+   "updated": "2026-12-19 13:32:58.316209241 +0000 UTC"
+  },
+  {
+   "mmsi": 367310520,
+   "name": "JAMES T",
+   "lat": 46.10361,
+   "lon": -122.91014,
+   "sog_kn": 0,
+   "cog": 84.7,
+   "heading": 75,
+   "nav_status": 5,
+   "updated": "2026-12-19 13:32:58.402498889 +0000 UTC"
   },
   {
    "mmsi": 367708480,
    "name": "IRENE T",
-   "lat": 46.08923,
-   "lon": -122.92865,
-   "type_code": 52,
-   "updated": "2026-12-19 13:27:56.171683577 +0000 UTC"
+   "lat": 46.08926,
+   "lon": -122.92864,
+   "sog_kn": 0,
+   "cog": 338.5,
+   "heading": 197,
+   "nav_status": 0,
+   "updated": "2026-12-19 13:33:11.192713823 +0000 UTC"
   },
   {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.2,
-   "lon": -123.38539,
-   "type_code": 99,
-   "destination": "NAKNEK",
-   "updated": "2026-12-19 13:28:04.853141522 +0000 UTC"
-  },
-  {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 45.5808,
-   "lon": -122.76008,
-   "type_code": 31,
-   "destination": "PTSI",
-   "updated": "2026-12-19 13:28:09.03146376 +0000 UTC"
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.1625,
+   "lon": -123.07671,
+   "sog_kn": 12,
+   "cog": 303.5,
+   "heading": 307,
+   "nav_status": 0,
+   "updated": "2026-12-19 13:33:12.89809475 +0000 UTC"
   }
  ]
 }
