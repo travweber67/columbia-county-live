@@ -1,18 +1,27 @@
 {
- "fetched_at": "2026-12-20T18:31:45Z",
+ "fetched_at": "2026-12-20T18:36:07Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15341,
-   "lon": -123.37718,
+   "mmsi": 374407000,
+   "name": "CEPHEUS OCEAN",
+   "lat": 46.09914,
+   "lon": -122.93933,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-20 18:31:58.000659474 +0000 UTC"
+   "cog": 29.9,
+   "heading": 111,
+   "nav_status": 5,
+   "updated": "2026-12-20 18:36:50.069763173 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09234,
+   "lon": -122.92103,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-20 18:36:51.047275888 +0000 UTC"
   },
   {
    "mmsi": 367573820,
@@ -21,16 +30,49 @@
    "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-20 18:32:11.766889262 +0000 UTC"
+   "updated": "2026-12-20 18:37:13.912438847 +0000 UTC"
   },
   {
-   "mmsi": 367047240,
-   "name": "DEFIANCE",
-   "lat": 46.15981,
-   "lon": -123.40533,
-   "type_code": 57,
-   "destination": "PASCO",
-   "updated": "2026-12-20 18:32:16.427644303 +0000 UTC"
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.70674,
+   "lon": -122.76847,
+   "sog_kn": 6.9,
+   "cog": 13.9,
+   "heading": 14,
+   "nav_status": 1,
+   "updated": "2026-12-20 18:36:55.214307121 +0000 UTC"
+  },
+  {
+   "mmsi": 538012586,
+   "name": "PALANCA TOKYO",
+   "lat": 45.62316,
+   "lon": -122.79169,
+   "sog_kn": 8.7,
+   "cog": 350.2,
+   "heading": 358,
+   "nav_status": 0,
+   "updated": "2026-12-20 18:37:00.33718768 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.09077,
+   "lon": -122.93211,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER OPS",
+   "updated": "2026-12-20 18:37:01.586896752 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58081,
+   "lon": -122.76007,
+   "sog_kn": 0,
+   "cog": 207.5,
+   "heading": 122,
+   "nav_status": 5,
+   "updated": "2026-12-20 18:37:10.443427781 +0000 UTC"
   }
  ]
 }
