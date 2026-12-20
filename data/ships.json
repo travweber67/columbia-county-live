@@ -1,47 +1,71 @@
 {
- "fetched_at": "2026-12-20T20:26:53Z",
+ "fetched_at": "2026-12-20T20:31:54Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
+   "lat": 46.20114,
    "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-20 20:27:08.003433688 +0000 UTC"
+   "updated": "2026-12-20 20:32:17.437514077 +0000 UTC"
   },
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64357,
-   "lon": -122.75275,
-   "type_code": 52,
-   "destination": "US^0UU4>02MR",
-   "updated": "2026-12-20 20:27:11.784022517 +0000 UTC"
-  },
-  {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08922,
-   "lon": -122.92866,
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09243,
+   "lon": -122.92095,
    "sog_kn": 0,
-   "cog": 220.6,
-   "heading": 196,
+   "cog": 360,
+   "heading": 302,
+   "nav_status": 3,
+   "updated": "2026-12-20 20:32:12.610943356 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00883,
+   "lon": -122.84883,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-20 20:27:20.185076812 +0000 UTC"
+   "updated": "2026-12-20 20:32:15.92681011 +0000 UTC"
   },
   {
-   "mmsi": 368121540,
-   "name": "RANDY S",
-   "lat": 45.64348,
-   "lon": -122.75242,
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35743,
    "sog_kn": 0,
-   "cog": 188.2,
-   "heading": 140,
-   "nav_status": 5,
-   "updated": "2026-12-20 20:27:22.766131422 +0000 UTC"
+   "cog": 332.6,
+   "heading": 136,
+   "nav_status": 15,
+   "updated": "2026-12-20 20:32:17.319629545 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.66817,
+   "lon": -122.76778,
+   "sog_kn": 0.5,
+   "cog": 239,
+   "heading": 146,
+   "nav_status": 1,
+   "updated": "2026-12-20 20:32:22.322219344 +0000 UTC"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58734,
+   "lon": -122.77007,
+   "sog_kn": 0,
+   "cog": 241.1,
+   "heading": 137,
+   "nav_status": 0,
+   "updated": "2026-12-20 20:32:34.023769236 +0000 UTC"
   }
  ]
 }
