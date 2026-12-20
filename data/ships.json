@@ -1,56 +1,6 @@
 {
- "fetched_at": "2026-12-20T21:26:58Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38693,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-20 21:27:37.774106165 +0000 UTC"
-  },
-  {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64346,
-   "lon": -122.75282,
-   "type_code": 52,
-   "destination": "US^0UU4>02MR",
-   "updated": "2026-12-20 21:27:12.401128961 +0000 UTC"
-  },
-  {
-   "mmsi": 367047080,
-   "name": "THE CHIEF",
-   "lat": 45.64753,
-   "lon": -122.7398,
-   "sog_kn": 0,
-   "cog": 298.1,
-   "heading": 109,
-   "nav_status": 5,
-   "updated": "2026-12-20 21:27:14.999973834 +0000 UTC"
-  },
-  {
-   "mmsi": 356972000,
-   "name": "PEARL IVY",
-   "lat": 45.63806,
-   "lon": -122.71043,
-   "sog_kn": 0,
-   "cog": 255.3,
-   "heading": 122,
-   "nav_status": 5,
-   "updated": "2026-12-20 21:27:23.124076009 +0000 UTC"
-  },
-  {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 45.58728,
-   "lon": -122.77005,
-   "type_code": 52,
-   "destination": "PORTLAND,OR",
-   "updated": "2026-12-20 21:27:35.559678496 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-20T21:31:59Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
