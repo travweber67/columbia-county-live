@@ -1,6 +1,31 @@
 {
- "fetched_at": "2026-12-20T19:26:49Z",
- "status": "error",
- "note": "AISStream error: timed out",
- "ships": []
+ "fetched_at": "2026-12-20T19:31:49Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20116,
+   "lon": -123.3869,
+   "sog_kn": 0,
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-20 19:32:25.176847862 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 45.6304,
+   "lon": -122.69565,
+   "sog_kn": 0,
+   "cog": 337.7,
+   "heading": 126,
+   "nav_status": 5,
+   "updated": "2026-12-20 19:32:23.611180021 +0000 UTC"
+  }
+ ]
 }
