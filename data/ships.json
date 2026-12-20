@@ -1,40 +1,100 @@
 {
- "fetched_at": "2026-12-20T06:20:49Z",
+ "fetched_at": "2026-12-20T06:25:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 45.63039,
-   "lon": -122.69564,
-   "type_code": 70,
-   "destination": "US VAN",
-   "updated": "2026-12-20 06:21:11.126487915 +0000 UTC"
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.58728,
+   "lon": -122.77009,
+   "sog_kn": 0,
+   "cog": 298.7,
+   "heading": 139,
+   "nav_status": 0,
+   "updated": "2026-12-20 06:25:54.444741733 +0000 UTC"
   },
   {
-   "mmsi": 352003804,
-   "name": "SEA GOAT",
-   "lat": 46.07187,
-   "lon": -122.89289,
+   "mmsi": 538010281,
+   "name": "CL JINGDEZHEN",
+   "lat": 46.09913,
+   "lon": -122.9397,
+   "sog_kn": 0.1,
+   "cog": 278.4,
+   "heading": 110,
+   "nav_status": 0,
+   "updated": "2026-12-20 06:25:57.941700175 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09253,
+   "lon": -122.92072,
+   "type_code": 33,
+   "updated": "2026-12-20 06:25:59.536480743 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08922,
+   "lon": -122.92865,
    "sog_kn": 0,
-   "cog": 171.8,
-   "heading": 140,
-   "nav_status": 1,
-   "updated": "2026-12-20 06:21:13.61416626 +0000 UTC"
+   "cog": 265.6,
+   "heading": 196,
+   "nav_status": 0,
+   "updated": "2026-12-20 06:26:01.717248783 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64569,
+   "lon": -122.73485,
+   "type_code": 79,
+   "updated": "2026-12-20 06:26:01.806988893 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20116,
-   "lon": -123.38689,
+   "lat": 46.20115,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-20 06:26:21.384450961 +0000 UTC",
    "sog_kn": 0,
    "cog": 337.4,
    "heading": 511,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 538008110,
+   "name": "BLUE HORIZON",
+   "lat": 46.25975,
+   "lon": -123.45378,
+   "sog_kn": 12.1,
+   "cog": 321,
+   "heading": 322,
    "nav_status": 0,
-   "updated": "2026-12-20 06:21:20.444161289 +0000 UTC",
-   "type_code": 52,
-   "destination": "SEATTLE WA"
+   "updated": "2026-12-20 06:26:07.207648321 +0000 UTC"
+  },
+  {
+   "mmsi": 431300000,
+   "name": "TRITON HIGHWAY",
+   "lat": 45.81434,
+   "lon": -122.79583,
+   "type_code": 70,
+   "destination": "CA NWE",
+   "updated": "2026-12-20 06:26:09.977973921 +0000 UTC"
+  },
+  {
+   "mmsi": 477297300,
+   "name": "JOSCO PINGZHOU",
+   "lat": 46.17325,
+   "lon": -123.10618,
+   "sog_kn": 0,
+   "cog": 93.4,
+   "heading": 107,
+   "nav_status": 1,
+   "updated": "2026-12-20 06:26:23.418440922 +0000 UTC"
   }
  ]
 }
