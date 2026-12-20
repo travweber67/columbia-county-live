@@ -1,49 +1,65 @@
 {
- "fetched_at": "2026-12-20T23:12:08Z",
+ "fetched_at": "2026-12-20T23:17:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19998,
-   "lon": -123.38553,
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
    "sog_kn": 0,
-   "cog": 297,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-20 23:12:21.307139881 +0000 UTC"
+   "cog": 360,
+   "heading": 129,
+   "nav_status": 0,
+   "updated": "2026-12-20 23:17:21.185111491 +0000 UTC"
+  },
+  {
+   "mmsi": 538010248,
+   "name": "SAFEEN AL AMAL",
+   "lat": 46.10376,
+   "lon": -122.95049,
+   "type_code": 70,
+   "destination": "US LOG",
+   "updated": "2026-12-20 23:17:24.947038463 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-20 23:17:40.892429932 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.72324,
+   "lon": -122.76209,
+   "sog_kn": 8.1,
+   "cog": 9.3,
+   "heading": 8,
+   "nav_status": 1,
+   "updated": "2026-12-20 23:17:41.217083677 +0000 UTC"
   },
   {
    "mmsi": 414148000,
    "name": "GUO YUAN 32",
-   "lat": 45.63037,
+   "lat": 45.63035,
    "lon": -122.69563,
    "type_code": 70,
    "destination": "US VAN",
-   "updated": "2026-12-20 23:12:22.654088237 +0000 UTC"
+   "updated": "2026-12-20 23:17:43.085711472 +0000 UTC"
   },
   {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.20003,
-   "lon": -123.38541,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-20 23:12:34.114899379 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09233,
-   "lon": -122.92103,
-   "sog_kn": 0.1,
-   "cog": 41.1,
-   "heading": 118,
-   "nav_status": 0,
-   "updated": "2026-12-20 23:12:40.085141117 +0000 UTC"
+   "mmsi": 241211000,
+   "name": "FIGALIA PRUDENCE",
+   "lat": 46.02721,
+   "lon": -122.86941,
+   "type_code": 70,
+   "destination": "USA KALAMA",
+   "updated": "2026-12-20 23:17:47.33494891 +0000 UTC"
   }
  ]
 }
