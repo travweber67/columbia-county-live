@@ -1,56 +1,84 @@
 {
- "fetched_at": "2026-12-20T16:56:37Z",
+ "fetched_at": "2026-12-20T17:01:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367513190,
-   "name": "PORTLAND",
-   "lat": 45.64348,
-   "lon": -122.7524,
+   "mmsi": 477297300,
+   "name": "JOSCO PINGZHOU",
+   "lat": 46.17077,
+   "lon": -123.10544,
+   "type_code": 70,
+   "destination": "US LONGVIEW",
+   "updated": "2026-12-20 17:01:47.784491744 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37715,
    "sog_kn": 0,
-   "cog": 275.2,
+   "cog": 0,
    "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-20 17:01:48.038417007 +0000 UTC"
+  },
+  {
+   "mmsi": 367503980,
+   "name": "OCEAN FREEDOM",
+   "lat": 45.64222,
+   "lon": -122.7503,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-20 17:01:50.174984282 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19972,
+   "lon": -123.38516,
+   "sog_kn": 0,
+   "cog": 176.6,
+   "heading": 323,
    "nav_status": 5,
-   "updated": "2026-12-20 16:56:50.139759663 +0000 UTC"
+   "updated": "2026-12-20 17:01:51.960603892 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38687,
+   "lat": 46.20113,
+   "lon": -123.38688,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-20 16:57:12.054421541 +0000 UTC"
+   "updated": "2026-12-20 17:02:05.794859812 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.6457,
+   "lon": -122.73489,
+   "type_code": 79,
+   "updated": "2026-12-20 17:02:03.733780565 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 130,
+   "nav_status": 0,
+   "updated": "2026-12-20 17:02:10.228762488 +0000 UTC"
   },
   {
    "mmsi": 352001188,
    "name": "NORD SANTOS",
-   "lat": 45.71041,
-   "lon": -122.76491,
-   "sog_kn": 0.1,
-   "cog": 174.4,
-   "heading": 214,
-   "nav_status": 1,
-   "updated": "2026-12-20 16:57:01.073963101 +0000 UTC"
-  },
-  {
-   "mmsi": 367363590,
-   "name": "CLARKSTON",
-   "lat": 45.64732,
-   "lon": -122.73972,
-   "type_code": 52,
-   "destination": "VANCOUVER,WA",
-   "updated": "2026-12-20 16:57:03.200888915 +0000 UTC"
-  },
-  {
-   "mmsi": 367047240,
-   "name": "DEFIANCE",
-   "lat": 46.14999,
-   "lon": -123.3824,
-   "type_code": 57,
-   "destination": "PASCO",
-   "updated": "2026-12-20 16:57:04.709250754 +0000 UTC"
+   "lat": 45.71029,
+   "lon": -122.76503,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-20 17:02:11.852622554 +0000 UTC"
   }
  ]
 }
