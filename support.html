@@ -99,13 +99,39 @@ const SUPPORT_LINKS = {
   .board-btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:.95rem;
     text-decoration:none;padding:.65rem 1.1rem;border-radius:12px;box-shadow:0 1px 4px rgba(30,66,40,.35)}
   @media (max-width:480px){ .amounts{grid-template-columns:repeat(2,1fr)} .support-head h2{font-size:1.32rem} }
+
+  /* Supporter Wall (Travis Dec 19 2026): script names, marbled orange/white plaques */
+  @font-face{font-family:'Great Vibes';src:url('fonts/great-vibes.woff2') format('woff2');font-display:swap}
+  .wall-card{margin-top:1.1rem;background:linear-gradient(180deg,#fffdf8,#fbf3e2);text-align:center;padding:1.6rem 1.2rem 1.4rem}
+  .wall-logo{width:118px;height:118px;object-fit:cover;border-radius:16px;background:#fff}
+  .wall-kicker{letter-spacing:.28em;font-size:.7rem;font-weight:700;color:#c65a08;text-transform:uppercase;margin:.8rem 0 .25rem}
+  .wall-title{font-family:var(--display);font-size:1.65rem;line-height:1.15;margin:0;color:var(--accent-dark)}
+  .wall-sub{max-width:520px;margin:.7rem auto 0;color:var(--muted);line-height:1.55;font-size:.95rem}
+  .wall-rule{height:5px;border-radius:99px;margin:1.2rem auto .2rem;max-width:460px;background:linear-gradient(90deg,#fff,#f6c90e 35%,#f97316 75%,#ea580c);border:1px solid #f0d9a8}
+  .wall-tier{margin-top:1.6rem}
+  .wall-tier h3{margin:0;letter-spacing:.22em;text-transform:uppercase;font-size:.92rem;font-family:var(--sans)}
+  .wall-tier .price{color:#7a6a55;font-size:.85rem;margin-top:.3rem}
+  .wall-tier.champion h3{color:#b45309;font-size:1.1rem} .wall-tier.premium h3{color:#92400e}
+  .wall-tier.supporter h3{color:#57534e} .wall-tier.neighbor h3{color:#78716c}
+  .plaques{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:14px}
+  .plaque{min-width:230px;max-width:330px;flex:1 1 230px;border-radius:16px;padding:20px 16px 16px;border:1px solid #f0c48f;background-color:#fff8f0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.02' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.96 0 0 0 0 0.45 0 0 0 0 0.05 0 0 0 0.55 -0.18'/%3E%3C/filter%3E%3Crect width='420' height='300' filter='url(%23m)'/%3E%3C/svg%3E"),linear-gradient(135deg,#ffffff 0%,#fff1de 38%,#ffd9ae 62%,#ffffff 100%);background-size:420px 300px,cover;box-shadow:0 6px 18px rgba(217,119,6,.14)}
+  .champion .plaque{border:2px solid #f59e0b;padding:26px 18px 20px;box-shadow:0 10px 26px rgba(217,119,6,.22)}
+  .plaque .pname{font-family:'Great Vibes','Segoe Script','Brush Script MT',cursive;font-size:2.45rem;line-height:1.15;color:#431407}
+  .champion .pname{font-size:3rem;color:#7c2d12}
+  .plaque .empty{color:#7c4a21;font-size:.87rem;line-height:1.5;margin-top:6px}
+  .plaque .badge{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:#ea580c;border-radius:99px;padding:5px 11px;margin-bottom:9px}
+  .premium .badge{background:#b45309} .supporter .badge{background:#78716c} .neighbor .badge{background:#a8a29e}
+  .wall-cta{display:inline-block;margin-top:1.7rem;background:#ea580c;color:#fff;text-decoration:none;font-weight:700;padding:.85rem 1.6rem;border-radius:99px}
+  .champion-held{display:inline-block;margin-top:1.7rem;margin-left:.5rem;background:#fff;color:#9a3412;border:2px dashed #f59e0b;font-weight:700;padding:.8rem 1.3rem;border-radius:99px}
+  .wall-fine{font-size:.78rem;color:#8a7a63;line-height:1.6;max-width:560px;margin:1rem auto 0}
+  @media(max-width:560px){.plaque{min-width:0;flex-basis:100%}.champion .pname{font-size:2.6rem}.plaque .pname{font-size:2.25rem}.champion-held{margin-left:0}}
 </style>
 </head>
 <body>
 
 <div class="sitebar"><a class="name" href="index.html">Columbia County Live</a><span class="tag">St. Helens · Scappoose · Rainier · Clatskanie · Vernonia</span></div>
 
-<main>
+<main id="top">
   <section class="support-card" aria-label="Support Columbia County Live">
     <div class="support-head">
       <div class="shade"></div>
@@ -130,8 +156,8 @@ const SUPPORT_LINKS = {
       </div>
 
       <div class="amounts monthly-set" id="amounts-monthly">
-        <button type="button" data-amt="1">$1<small>less than a coffee</small></button>
-        <button type="button" data-amt="5" class="active">$5<small>Most popular</small></button>
+        <button type="button" data-amt="1">$1<small>Neighbor</small></button>
+        <button type="button" data-amt="5" class="active">$5<small>Supporter</small></button>
         <button type="button" data-amt="20">$20<small>Premium Supporter</small></button>
       </div>
 
@@ -163,19 +189,23 @@ const SUPPORT_LINKS = {
     </div>
   </section>
 
-  <section class="support-card board-card" aria-label="Community Supporters board">
-    <div class="support-body">
-      <h2 class="board-title">Community Supporters</h2>
-      <p>Neighbors who chip in to keep Columbia County Live free for everyone — listed here with their permission.</p>
-      <div class="board-wall" id="supporter-board">
-        <p class="board-empty">The first supporters will be honored here. Support the site and add your name.</p>
-      </div>
-      <p class="board-verify">Names are added after we match your request to a real support payment.</p>
-      <div class="board-optin">
-        <h3>Want your name on the Community Supporters board?</h3>
-        <p>If you've supported the site, tell us the name you'd like shown and the email you used for your support payment. Your email is only used to check your support — it never appears on the board.</p>
-        <a class="board-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc1q1g0r9ML9p84aj5hHhW9tLrPeJacKSU8gnExn3f6LBsSWg/viewform" target="_blank" rel="noopener">Add my name to the board</a>
-      </div>
+  <section class="support-card wall-card" id="supporter-wall" aria-label="Columbia County Live Supporter Wall">
+    <img class="wall-logo" alt="Columbia County Live logo" src="img/logo-ccl.webp">
+    <div class="wall-kicker">Community Supporters</div>
+    <h2 class="wall-title">The Columbia County Live<br>Supporter Wall</h2>
+    <p class="wall-sub">Local journalism stays free because neighbors stand behind it. Supporters who say yes to being named are honored here, in the tier they chose.</p>
+    <div class="wall-rule"></div>
+    <section class="wall-tier champion" data-tier="champion"><h3>Champions</h3><div class="price">$100 once &middot; includes one County Live hoodie</div><div class="plaques"><div class="plaque"><span class="badge">Champion</span><div class="pname">Your Name Here</div><div class="empty">No Champions yet. The first name on this wall could be yours.</div></div></div></section>
+    <section class="wall-tier premium" data-tier="premium"><h3>Premium Supporters</h3><div class="price">$20 a month</div><div class="plaques"><div class="plaque"><span class="badge">Premium Supporter</span><div class="pname">Your Name Here</div><div class="empty">No Premium Supporters named yet.</div></div></div></section>
+    <section class="wall-tier supporter" data-tier="supporter"><h3>Supporters</h3><div class="price">$5 a month</div><div class="plaques"><div class="plaque"><span class="badge">Supporter</span><div class="pname">Your Name Here</div><div class="empty">No Supporters named yet.</div></div></div></section>
+    <section class="wall-tier neighbor" data-tier="neighbor"><h3>Neighbors</h3><div class="price">$1 a month</div><div class="plaques"><div class="plaque"><span class="badge">Neighbor</span><div class="pname">Your Name Here</div><div class="empty">No Neighbors named yet. Every dollar keeps local news free.</div></div></div></section>
+    <a class="wall-cta" href="#top">Become a supporter</a>
+    <span class="champion-held" aria-disabled="true">Champion signup opening soon</span>
+    <p class="wall-fine">Names appear only with permission, after a support payment is matched. Amounts are never shown. Ask any time and a name comes down. Support is a voluntary contribution to a for-profit local business, not a charitable donation, and is not tax-deductible. The Champion tier is part support payment and part purchase of one hoodie.</p>
+    <div class="board-optin" style="text-align:left;margin-top:1.2rem">
+      <h3>Already a supporter? Add your name</h3>
+      <p>Tell us the name you would like shown and the email you used for your support payment. Your email is only used to check your support. It never appears on the wall.</p>
+      <a class="board-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc1q1g0r9ML9p84aj5hHhW9tLrPeJacKSU8gnExn3f6LBsSWg/viewform" target="_blank" rel="noopener">Add my name to the wall</a>
     </div>
   </section>
 </main>
@@ -245,34 +275,26 @@ const SUPPORT_LINKS = {
 })();
 </script>
 <script>
-/* Community Supporters board: renders data/supporters.json — an array of
-   { "name": "...", "tier": "premium" | "monthly" | "onetime" } added ONLY
-   after an opt-in form request is matched to a real support payment.
-   Empty (or unreadable) data leaves the invitation text in place. */
+/* Supporter Wall: data/supporters.json [{name,tier:champion|premium|supporter|neighbor}]
+   legacy monthly/onetime map to supporter. Names only after opt-in + payment match. */
 (function(){
-  var wall = document.getElementById('supporter-board');
-  if (!wall) return;
-  var LABELS = { premium: 'Premium Supporter', monthly: 'Monthly Supporter', onetime: 'Supporter' };
-  fetch('data/supporters.json', { cache: 'no-store' })
-    .then(function(r){ return r.ok ? r.json() : []; })
-    .then(function(list){
-      if (!Array.isArray(list)) return;
-      var names = list.filter(function(s){ return s && s.name; });
-      if (!names.length) return;
-      wall.innerHTML = '';
-      names.forEach(function(s){
-        var tier = LABELS[s.tier] ? s.tier : 'onetime';
-        var item = document.createElement('span');
-        item.className = 'board-name';
-        item.textContent = s.name;
-        var badge = document.createElement('span');
-        badge.className = 'sup-badge ' + tier;
-        badge.textContent = LABELS[tier];
-        item.appendChild(badge);
-        wall.appendChild(item);
+  var MAP={champion:'champion',premium:'premium',supporter:'supporter',neighbor:'neighbor',monthly:'supporter',onetime:'supporter'};
+  var BADGE={champion:'Champion',premium:'Premium Supporter',supporter:'Supporter',neighbor:'Neighbor'};
+  fetch('data/supporters.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():[]}).then(function(list){
+    if(!Array.isArray(list))return;
+    var by={};
+    list.filter(function(x){return x&&x.name}).forEach(function(x){var t=MAP[x.tier]||'supporter';(by[t]=by[t]||[]).push(x.name)});
+    Object.keys(by).forEach(function(t){
+      var box=document.querySelector('.wall-tier[data-tier="'+t+'"] .plaques'); if(!box)return;
+      box.innerHTML='';
+      by[t].forEach(function(name){
+        var d=document.createElement('div');d.className='plaque';
+        var b=document.createElement('span');b.className='badge';b.textContent=BADGE[t];
+        var n=document.createElement('div');n.className='pname';n.textContent=name;
+        d.appendChild(b);d.appendChild(n);box.appendChild(d);
       });
-    })
-    .catch(function(){});
+    });
+  }).catch(function(){});
 })();
 </script>
 </body>
