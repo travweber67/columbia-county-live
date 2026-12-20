@@ -1,49 +1,88 @@
 {
- "fetched_at": "2026-12-20T07:06:32Z",
+ "fetched_at": "2026-12-20T07:10:54Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368070380,
-   "name": "TOKITAE",
-   "lat": 45.60763,
-   "lon": -122.67768,
-   "sog_kn": 0.1,
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-20 07:11:24.991586691 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19952,
+   "lon": -123.38503,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-20 07:11:03.052983357 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09255,
+   "lon": -122.92083,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 316,
+   "nav_status": 3,
+   "updated": "2026-12-20 07:11:03.435063097 +0000 UTC"
+  },
+  {
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 45.66325,
+   "lon": -122.76481,
+   "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-20 07:07:18.6035647 +0000 UTC"
+   "nav_status": 3,
+   "updated": "2026-12-20 07:11:15.129644206 +0000 UTC"
+  },
+  {
+   "mmsi": 477297300,
+   "name": "JOSCO PINGZHOU",
+   "lat": 46.17334,
+   "lon": -123.10627,
+   "sog_kn": 0,
+   "cog": 93.4,
+   "heading": 111,
+   "nav_status": 1,
+   "updated": "2026-12-20 07:11:23.49916137 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.60765,
+   "lon": -122.7847,
+   "type_code": 52,
+   "updated": "2026-12-20 07:11:24.33638873 +0000 UTC"
   },
   {
    "mmsi": 367384780,
    "name": "CAROLYN DOROTHY",
-   "lat": 45.81133,
-   "lon": -122.79328,
-   "type_code": 52,
-   "destination": "CSR OPS",
-   "updated": "2026-12-20 07:07:21.998100431 +0000 UTC"
+   "lat": 45.8012,
+   "lon": -122.78859,
+   "sog_kn": 9.3,
+   "cog": 148.6,
+   "heading": 145,
+   "nav_status": 0,
+   "updated": "2026-12-20 07:11:26.158137802 +0000 UTC"
   },
   {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.58776,
-   "lon": -122.77097,
-   "sog_kn": 0.1,
-   "cog": 175.6,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-20 07:07:23.713719506 +0000 UTC"
-  },
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 45.70538,
-   "lon": -122.76723,
-   "sog_kn": 7.5,
-   "cog": 7.1,
-   "heading": 5,
-   "nav_status": 1,
-   "updated": "2026-12-20 07:07:37.69757833 +0000 UTC"
+   "mmsi": 431300000,
+   "name": "TRITON HIGHWAY",
+   "lat": 45.96098,
+   "lon": -122.81382,
+   "sog_kn": 11.6,
+   "cog": 324.1,
+   "heading": 321,
+   "nav_status": 0,
+   "updated": "2026-12-20 07:11:26.210081893 +0000 UTC"
   }
  ]
 }
