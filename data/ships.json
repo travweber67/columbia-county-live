@@ -1,56 +1,71 @@
 {
- "fetched_at": "2026-12-20T17:51:42Z",
+ "fetched_at": "2026-12-20T17:56:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09237,
-   "lon": -122.92053,
-   "type_code": 52,
-   "destination": "US^03F8>02T9",
-   "updated": "2026-12-20 17:51:57.142316048 +0000 UTC"
-  },
   {
    "mmsi": 367047240,
    "name": "DEFIANCE",
-   "lat": 46.15982,
+   "lat": 46.15981,
    "lon": -123.40533,
+   "type_code": 57,
+   "destination": "PASCO",
+   "updated": "2026-12-20 17:57:01.106736275 +0000 UTC",
    "sog_kn": 0,
-   "cog": 135,
+   "cog": 135.1,
    "heading": 135,
-   "nav_status": 12,
-   "updated": "2026-12-20 17:52:01.040343727 +0000 UTC"
+   "nav_status": 12
   },
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38689,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-20 17:52:06.772286478 +0000 UTC"
-  },
-  {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 45.66364,
-   "lon": -122.76508,
-   "sog_kn": 0.1,
-   "cog": 360,
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.66322,
+   "lon": -122.7383,
+   "sog_kn": 0,
+   "cog": 0,
    "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-20 17:52:12.340191864 +0000 UTC"
+   "nav_status": 5,
+   "updated": "2026-12-20 17:57:00.765046547 +0000 UTC"
   },
   {
-   "mmsi": 374407000,
-   "name": "CEPHEUS OCEAN",
-   "lat": 46.09914,
-   "lon": -122.93936,
-   "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-12-20 17:52:17.192724756 +0000 UTC"
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15343,
+   "lon": -123.37716,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-20 17:57:07.760023709 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09235,
+   "lon": -122.92104,
+   "sog_kn": 0.1,
+   "cog": 144.7,
+   "heading": 118,
+   "nav_status": 0,
+   "updated": "2026-12-20 17:57:10.568962271 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20001,
+   "lon": -123.38541,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-12-20 17:57:14.712082352 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19956,
+   "lon": -123.38516,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-20 17:57:16.037971442 +0000 UTC"
   }
  ]
 }
