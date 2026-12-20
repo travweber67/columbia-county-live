@@ -1,40 +1,83 @@
 {
- "fetched_at": "2026-12-20T21:11:58Z",
+ "fetched_at": "2026-12-20T21:16:57Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 538012586,
+   "name": "PALANCA TOKYO",
+   "lat": 46.08361,
+   "lon": -122.90352,
+   "type_code": 80,
+   "destination": "FOR ORDERS",
+   "updated": "2026-12-20 21:17:12.992879884 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65032,
+   "lon": -122.74775,
+   "type_code": 33,
+   "updated": "2026-12-20 21:17:15.714843853 +0000 UTC"
+  },
   {
    "mmsi": 367425910,
    "name": "SEA HORSE",
-   "lat": 45.66374,
+   "lat": 45.66373,
    "lon": -122.76516,
-   "sog_kn": 0.1,
+   "type_code": 33,
+   "updated": "2026-12-20 21:17:16.129836671 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08976,
+   "lon": -122.92896,
+   "sog_kn": 0,
+   "cog": 315.2,
+   "heading": 103,
+   "nav_status": 5,
+   "updated": "2026-12-20 21:17:16.381085295 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38553,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-20 21:17:22.157846807 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60751,
+   "lon": -122.67766,
+   "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-20 21:12:22.152596363 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-20 21:17:24.49126771 +0000 UTC"
   },
   {
-   "mmsi": 368121540,
-   "name": "RANDY S",
-   "lat": 45.64348,
-   "lon": -122.75241,
-   "sog_kn": 0.1,
-   "cog": 344.5,
-   "heading": 138,
-   "nav_status": 5,
-   "updated": "2026-12-20 21:12:22.266051711 +0000 UTC"
-  },
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 45.66812,
-   "lon": -122.76816,
-   "sog_kn": 0.2,
-   "cog": 80.8,
-   "heading": 118,
+   "mmsi": 477297300,
+   "name": "JOSCO PINGZHOU",
+   "lat": 46.17302,
+   "lon": -123.10652,
+   "sog_kn": 0,
+   "cog": 217.7,
+   "heading": 114,
    "nav_status": 1,
-   "updated": "2026-12-20 21:12:26.593413534 +0000 UTC"
+   "updated": "2026-12-20 21:17:28.362768528 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64783,
+   "lon": -122.74097,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-20 21:17:38.739187731 +0000 UTC"
   }
  ]
 }
