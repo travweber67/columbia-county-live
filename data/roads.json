@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T14:11:25Z",
+ "fetched_at": "2026-12-20T14:16:26Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -16,6 +16,19 @@
   }
  ],
  "incidents": [
+  {
+   "title": "Road construction is occurring. Prepare to slow. Watch for workers.",
+   "desc": "",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "ORE6, 10 miles West of Glenwood",
+   "route": "OR6",
+   "milepost": 29.0,
+   "lat": 45.60644,
+   "lon": -123.44082,
+   "start": "2026-12-09T12:46:12.61-08:00",
+   "updated": "2026-12-18T11:40:41-08:00",
+   "source": "ODOT TripCheck"
+  },
   {
    "title": "Road construction is occurring. Prepare to slow. Watch for workers.",
    "desc": "Expect crews working during the day with shoulder closures as needed. OR 6 traffic will use the roundabout. Traffic entering and exiting the north side of NW Aerts Road will use the roundabout. The south side of NW Aerts Road will temporarily close at the roundabout. Link to Additional Information: https://www.oregon.gov/odot/projects/pages/project-details.aspx?project=OR6-Aerts",
@@ -40,19 +53,6 @@
    "lon": -122.67975,
    "start": "2026-09-09T13:52:01.003-07:00",
    "updated": "2026-12-11T12:03:41-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Road construction is occurring. Prepare to slow. Watch for workers.",
-   "desc": "",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "ORE6, 10 miles West of Glenwood",
-   "route": "OR6",
-   "milepost": 29.0,
-   "lat": 45.60644,
-   "lon": -123.44082,
-   "start": "2026-12-09T12:46:12.61-08:00",
-   "updated": "2026-12-18T11:40:41-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -134,7 +134,7 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 116,
+ "odot_active_statewide": 115,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
   "alerts": [],
