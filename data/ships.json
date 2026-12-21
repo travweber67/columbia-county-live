@@ -1,38 +1,56 @@
 {
- "fetched_at": "2026-12-21T17:36:25Z",
+ "fetched_at": "2026-12-21T17:48:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367604190,
+   "name": "RENE",
+   "lat": 45.60751,
+   "lon": -122.68383,
+   "type_code": 52,
+   "destination": "US^0UX0>0UU6",
+   "updated": "2026-12-21 17:48:36.166618687 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38688,
+   "lat": 46.20115,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-21 17:37:12.509831458 +0000 UTC"
+   "updated": "2026-12-21 17:49:04.41161602 +0000 UTC"
   },
   {
-   "mmsi": 367047270,
-   "name": "LIBERTY",
-   "lat": 45.64788,
-   "lon": -122.74098,
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64331,
+   "lon": -122.75281,
    "sog_kn": 0,
-   "cog": 112.1,
-   "heading": 112,
-   "nav_status": 5,
-   "updated": "2026-12-21 17:37:27.273789826 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-21 17:48:42.390575898 +0000 UTC"
   },
   {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09235,
-   "lon": -122.92015,
-   "sog_kn": 0.3,
-   "cog": 335.3,
-   "heading": 307,
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.0088,
+   "lon": -122.84888,
+   "type_code": 50,
+   "destination": "CR HARBOR OPS",
+   "updated": "2026-12-21 17:48:48.841661524 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.98717,
+   "lon": -122.83743,
+   "sog_kn": 0.1,
+   "cog": 308.3,
+   "heading": 149,
    "nav_status": 0,
-   "updated": "2026-12-21 17:37:31.052901095 +0000 UTC"
+   "updated": "2026-12-21 17:49:00.192436255 +0000 UTC"
   }
  ]
 }
