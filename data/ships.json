@@ -1,62 +1,69 @@
 {
- "fetched_at": "2026-12-21T12:18:06Z",
+ "fetched_at": "2026-12-21T12:23:07Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 45.63041,
+   "lon": -122.69565,
+   "sog_kn": 0,
+   "cog": 337.7,
+   "heading": 127,
+   "nav_status": 5,
+   "updated": "2026-12-21 12:23:31.06003936 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38688,
-   "sog_kn": 0,
-   "cog": 337.4,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-21 12:18:49.057192801 +0000 UTC",
+   "lat": 46.20112,
+   "lon": -123.3869,
    "type_code": 52,
-   "destination": "SEATTLE WA"
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-21 12:23:52.018732597 +0000 UTC"
+  },
+  {
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61218,
+   "lon": -122.64624,
+   "type_code": 33,
+   "destination": "VANCOUVER WA",
+   "updated": "2026-12-21 12:23:35.583317223 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08923,
+   "lon": -122.92866,
+   "sog_kn": 0,
+   "cog": 232,
+   "heading": 194,
+   "nav_status": 0,
+   "updated": "2026-12-21 12:23:40.573009705 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 45.6436,
+   "lon": -122.75291,
+   "sog_kn": 0,
+   "cog": 194.2,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-21 12:23:48.370980342 +0000 UTC"
   },
   {
    "mmsi": 367608420,
    "name": "PETER J BRIX",
-   "lat": 45.58777,
-   "lon": -122.77101,
+   "lat": 45.58773,
+   "lon": -122.77103,
    "sog_kn": 0,
-   "cog": 304,
+   "cog": 306.6,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-21 12:18:42.482006458 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09236,
-   "lon": -122.92053,
-   "sog_kn": 0,
-   "cog": 347.3,
-   "heading": 118,
-   "nav_status": 0,
-   "updated": "2026-12-21 12:18:47.24931332 +0000 UTC"
-  },
-  {
-   "mmsi": 366999010,
-   "name": "ISLAND VOYAGER",
-   "lat": 45.58056,
-   "lon": -122.76389,
-   "type_code": 32,
-   "destination": "SEATTLE",
-   "updated": "2026-12-21 12:18:49.078862554 +0000 UTC"
-  },
-  {
-   "mmsi": 368442720,
-   "name": "RUSTLER",
-   "lat": 45.60841,
-   "lon": -122.68617,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 1,
-   "updated": "2026-12-21 12:18:50.075172832 +0000 UTC"
+   "updated": "2026-12-21 12:23:52.336615079 +0000 UTC"
   }
  ]
 }
