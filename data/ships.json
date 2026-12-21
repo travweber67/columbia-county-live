@@ -1,69 +1,86 @@
 {
- "fetched_at": "2026-12-21T00:32:14Z",
+ "fetched_at": "2026-12-21T00:36:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09236,
-   "lon": -122.9205,
+   "mmsi": 366999010,
+   "name": "ISLAND VOYAGER",
+   "lat": 45.5806,
+   "lon": -122.76393,
+   "type_code": 32,
+   "destination": "SEATTLE",
+   "updated": "2026-12-21 00:36:48.253750734 +0000 UTC"
+  },
+  {
+   "mmsi": 374407000,
+   "name": "CEPHEUS OCEAN",
+   "lat": 46.0991,
+   "lon": -122.93933,
    "sog_kn": 0,
-   "cog": 310,
-   "heading": 120,
-   "nav_status": 0,
-   "updated": "2026-12-21 00:32:27.963823237 +0000 UTC"
+   "cog": 231.1,
+   "heading": 111,
+   "nav_status": 5,
+   "updated": "2026-12-21 00:36:50.324384217 +0000 UTC"
   },
   {
-   "mmsi": 352003804,
-   "name": "SEA GOAT",
-   "lat": 46.10631,
-   "lon": -122.95649,
-   "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-12-21 00:32:29.763903613 +0000 UTC"
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09245,
+   "lon": -122.92097,
+   "type_code": 33,
+   "updated": "2026-12-21 00:36:50.981638688 +0000 UTC"
   },
   {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00875,
-   "lon": -122.84899,
-   "sog_kn": 0.1,
-   "cog": 352.7,
+   "mmsi": 369990212,
+   "name": "CG29212",
+   "lat": 45.62688,
+   "lon": -122.68863,
+   "sog_kn": 2.2,
+   "cog": 138.7,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-21 00:32:36.429051138 +0000 UTC"
+   "updated": "2026-12-21 00:36:54.031864123 +0000 UTC"
   },
   {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08924,
-   "lon": -122.92865,
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.6325,
+   "lon": -122.70678,
    "sog_kn": 0,
-   "cog": 249.5,
-   "heading": 195,
-   "nav_status": 0,
-   "updated": "2026-12-21 00:32:41.275631566 +0000 UTC"
+   "cog": 93,
+   "heading": 126,
+   "nav_status": 1,
+   "updated": "2026-12-21 00:36:59.969403003 +0000 UTC"
   },
   {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15707,
-   "lon": -123.40233,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 134,
-   "nav_status": 0,
-   "updated": "2026-12-21 00:32:42.794717949 +0000 UTC"
-  },
-  {
-   "mmsi": 477297300,
-   "name": "JOSCO PINGZHOU",
-   "lat": 46.17354,
-   "lon": -123.10628,
+   "mmsi": 367503980,
+   "name": "OCEAN FREEDOM",
+   "lat": 45.64225,
+   "lon": -122.75036,
    "type_code": 70,
-   "destination": "US LONGVIEW",
-   "updated": "2026-12-21 00:32:48.694574018 +0000 UTC"
+   "destination": "USPDX",
+   "updated": "2026-12-21 00:37:03.953050882 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-21 00:37:04.444332174 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20001,
+   "lon": -123.38539,
+   "sog_kn": 0,
+   "cog": 165.1,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-21 00:37:15.294772898 +0000 UTC"
   }
  ]
 }
