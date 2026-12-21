@@ -1,69 +1,75 @@
 {
- "fetched_at": "2026-12-21T07:17:43Z",
+ "fetched_at": "2026-12-21T07:22:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15342,
+   "lon": -123.37711,
+   "sog_kn": 0,
+   "cog": 347.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-21 07:22:57.884477975 +0000 UTC"
+  },
   {
    "mmsi": 367309480,
    "name": "W E IVANOFF",
-   "lat": 46.09235,
+   "lat": 46.09233,
    "lon": -122.92105,
-   "sog_kn": 0.2,
-   "cog": 309.5,
-   "heading": 119,
+   "sog_kn": 0,
+   "cog": 174.6,
+   "heading": 118,
    "nav_status": 0,
-   "updated": "2026-12-21 07:17:49.700099258 +0000 UTC"
-  },
-  {
-   "mmsi": 366934290,
-   "name": "SANDRA FOSS",
-   "lat": 45.58749,
-   "lon": -122.7703,
-   "type_code": 31,
-   "destination": "VANCOUVER WA",
-   "updated": "2026-12-21 07:17:59.758920478 +0000 UTC"
+   "updated": "2026-12-21 07:23:00.567363289 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20115,
-   "lon": -123.38692,
+   "lat": 46.20113,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-21 07:18:08.256757575 +0000 UTC"
+   "updated": "2026-12-21 07:23:06.570916928 +0000 UTC"
   },
   {
-   "mmsi": 338925394,
-   "name": "USAV CARNEY ISLAND",
-   "lat": 45.61408,
-   "lon": -122.62665,
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.6433,
+   "lon": -122.75282,
    "sog_kn": 0,
-   "cog": 123.9,
-   "heading": 221,
-   "nav_status": 5,
-   "updated": "2026-12-21 07:18:02.149290539 +0000 UTC"
-  },
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 46.09077,
-   "lon": -122.93212,
-   "sog_kn": 0,
-   "cog": 160.9,
-   "heading": 106,
-   "nav_status": 5,
-   "updated": "2026-12-21 07:18:03.783477217 +0000 UTC"
-  },
-  {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09407,
-   "lon": -122.94275,
-   "sog_kn": 0,
-   "cog": 171,
+   "cog": 360,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-21 07:18:16.651957094 +0000 UTC"
+   "updated": "2026-12-21 07:23:10.032014077 +0000 UTC"
+  },
+  {
+   "mmsi": 368442390,
+   "name": "COWLITZ",
+   "lat": 46.09213,
+   "lon": -122.92062,
+   "type_code": 52,
+   "destination": "PORTLAND",
+   "updated": "2026-12-21 07:23:11.749358076 +0000 UTC"
+  },
+  {
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 45.98392,
+   "lon": -122.83529,
+   "type_code": 70,
+   "destination": "JP KWS",
+   "updated": "2026-12-21 07:23:15.409894419 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.65029,
+   "lon": -122.74778,
+   "type_code": 33,
+   "updated": "2026-12-21 07:23:17.215064204 +0000 UTC"
   }
  ]
 }
