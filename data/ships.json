@@ -1,66 +1,57 @@
 {
- "fetched_at": "2026-12-21T01:02:16Z",
+ "fetched_at": "2026-12-21T01:06:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 477297300,
-   "name": "JOSCO PINGZHOU",
-   "lat": 46.17348,
-   "lon": -123.10629,
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64571,
+   "lon": -122.73486,
+   "type_code": 79,
+   "updated": "2026-12-21 01:08:43.300178838 +0000 UTC"
+  },
+  {
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19972,
+   "lon": -123.38516,
+   "type_code": 30,
+   "destination": "CATIIAMET_WA",
+   "updated": "2026-12-21 01:08:51.98457018 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 46.0905,
+   "lon": -122.93181,
    "sog_kn": 0,
-   "cog": 209,
-   "heading": 121,
-   "nav_status": 1,
-   "updated": "2026-12-21 01:02:27.056751343 +0000 UTC"
+   "cog": 357.9,
+   "heading": 289,
+   "nav_status": 0,
+   "updated": "2026-12-21 01:08:54.716248079 +0000 UTC"
+  },
+  {
+   "mmsi": 367363590,
+   "name": "CLARKSTON",
+   "lat": 45.77957,
+   "lon": -122.73518,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-21 01:09:00.755419298 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38694,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-21 01:02:29.783960762 +0000 UTC"
-  },
-  {
-   "mmsi": 368442390,
-   "name": "COWLITZ",
-   "lat": 46.09214,
-   "lon": -122.92062,
+   "lat": 46.20115,
+   "lon": -123.38693,
    "sog_kn": 0,
-   "cog": 35.8,
-   "heading": 125,
-   "nav_status": 5,
-   "updated": "2026-12-21 01:02:40.114614225 +0000 UTC"
-  },
-  {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.64569,
-   "lon": -122.73488,
-   "type_code": 79,
-   "updated": "2026-12-21 01:02:43.157089367 +0000 UTC"
-  },
-  {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 45.58079,
-   "lon": -122.76002,
-   "type_code": 31,
-   "destination": "PTSI",
-   "updated": "2026-12-21 01:02:49.027975079 +0000 UTC"
-  },
-  {
-   "mmsi": 367513190,
-   "name": "PORTLAND",
-   "lat": 45.64353,
-   "lon": -122.75238,
-   "sog_kn": 0.1,
-   "cog": 268.3,
+   "cog": 337.4,
    "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-21 01:02:52.587116116 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-21 01:09:05.640079995 +0000 UTC"
   }
  ]
 }
