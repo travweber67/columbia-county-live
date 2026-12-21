@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T15:08:30Z",
+ "fetched_at": "2026-12-21T15:38:13Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -1478,7 +1478,7 @@
     {
      "label": "Wauna",
      "state": "rising",
-     "cur_ft": 3.3,
+     "cur_ft": 3.9,
      "next": {
       "type": "H",
       "v": 8.027,
@@ -1486,7 +1486,11 @@
      }
     }
    ],
-   "river": null,
+   "river": {
+    "label": "Columbia River at Port Westward",
+    "ft": 4.94,
+    "t": 1797864600000
+   },
    "zones": []
   },
   {
@@ -1495,11 +1499,11 @@
    "sub": "Buoy 10 and the river mouth \u2014 out here, the bar decides",
    "status": "ok",
    "wind_now": {
-    "mph": 31,
+    "mph": 34,
     "gust_mph": 45,
-    "dir_deg": 280,
+    "dir_deg": 290,
     "src": "buoy",
-    "t": 1797863400000
+    "t": 1797865200000
    },
    "wind_series": [
     {
@@ -2950,11 +2954,11 @@
     }
    ],
    "wave_now": {
-    "ft": 20.7,
-    "dir_deg": 303,
-    "period_s": 11.0,
+    "ft": 18.4,
+    "dir_deg": 299,
+    "period_s": 12.0,
     "src": "buoy",
-    "t": 1797862800000
+    "t": 1797864600000
    },
    "wave_series": [],
    "tides": [],
