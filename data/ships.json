@@ -1,44 +1,86 @@
 {
- "fetched_at": "2026-12-21T15:58:21Z",
+ "fetched_at": "2026-12-21T16:03:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.58767,
-   "lon": -122.77094,
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19948,
+   "lon": -123.38503,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-21 16:03:35.313411676 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38693,
    "type_code": 52,
-   "destination": "US^0R88>0UJB",
-   "updated": "2026-12-21 15:58:33.462317001 +0000 UTC"
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-21 16:04:05.439462596 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0
   },
   {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15343,
-   "lon": -123.37716,
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.72302,
+   "lon": -122.76401,
+   "sog_kn": 6.5,
+   "cog": 175.9,
+   "heading": 179,
+   "nav_status": 1,
+   "updated": "2026-12-21 16:03:39.34665938 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08978,
+   "lon": -122.9291,
+   "type_code": 31,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-21 16:03:44.03498485 +0000 UTC"
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20001,
+   "lon": -123.38541,
    "type_code": 99,
-   "updated": "2026-12-21 15:58:35.524501875 +0000 UTC"
+   "destination": "NAKNEK",
+   "updated": "2026-12-21 16:03:51.384365804 +0000 UTC"
   },
   {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.16006,
-   "lon": -123.40529,
-   "type_code": 99,
-   "destination": "",
-   "updated": "2026-12-21 15:58:44.14196404 +0000 UTC"
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35742,
+   "type_code": 30,
+   "updated": "2026-12-21 16:03:48.334956293 +0000 UTC"
   },
   {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09246,
-   "lon": -122.92062,
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09201,
+   "lon": -122.92031,
    "sog_kn": 0.1,
-   "cog": 46.4,
-   "heading": 280,
-   "nav_status": 3,
-   "updated": "2026-12-21 15:58:51.413544755 +0000 UTC"
+   "cog": 147.8,
+   "heading": 102,
+   "nav_status": 0,
+   "updated": "2026-12-21 16:03:52.215478256 +0000 UTC"
+  },
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59407,
+   "lon": -122.77213,
+   "type_code": 70,
+   "destination": "NOT AVAILABLE",
+   "updated": "2026-12-21 16:03:52.762084142 +0000 UTC"
   }
  ]
 }
