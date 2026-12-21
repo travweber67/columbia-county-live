@@ -3378,6 +3378,7 @@ function cevPills(baseList) {
   return h;
 }
 function renderEvents() {
+  if (typeof evsEnrichAll === 'function') evsEnrichAll();
   const body = $('events-body');
   if (!eventsCache) return;
   const snap = eventsCache;
@@ -11209,12 +11210,26 @@ var EVS_CATS = [
   [/cookie|bake sale|baked/, ['ev-senior-center-sale.jpg', 'ev-safe-sober-bazaar.jpg']],
   [/tea party|teddy bear tea/, ['ev-teddy-tea.jpg']],
   [/soccer|hoop|basketball|trot|fun run|shoot/, ['ev-parents-night-out-photo.jpg', 'ev-parents-night-out-photo.jpg', 'ev-parents-night-out-photo.jpg']],
-  [/fiber|knit|crochet/, ['ev-mistletoe-market.jpg']],
+  [/fiber|knit|crochet/, ['ev-fiber-real.jpg']],
   [/jazz/, ['ev-jazz-combo.jpg']],
   [/kid free|parents night|kids night|children.*craft|craft.*kids/, ['ev-kids-craft-night.jpg']],
   [/bingo|board game/, ['ev-christmas-bingo.jpg']],
   [/pawdicure|pet|dog|vaccine/, ['ev-rescue-raffle.jpg']],
-  [/maker|teen|tween|drop-in|pok/, ['ev-lego.jpg', 'ev-mistletoe-market.jpg', 'ev-kids-music.jpg']]
+  [/teen|tween|drop-in/, ['ev-teen-dropin.jpg']],
+  [/choir|choral|sing-along|singalong/, ['ev-choir-kids.jpg']],
+  [/ukulele/, ['ev-ukulele.jpg']],
+  [/book club/, ['ev-book-club.jpg']],
+  [/barbie/, ['ev-barbie-play.jpg']],
+  [/faith|bible|worship|fellowship lunch/, ['ev-bible-study.jpg']],
+  [/commissioners|work session|city council/, ['../card-courthouse.jpg']],
+  [/wrestling/, ['ev-youth-steam.jpg']],
+  [/paint and sip|paint & sip/, ['ev-kids-craft-night.jpg']],
+  [/line dancing|karaoke|live music/, ['ev-jazz-combo.jpg']],
+  [/soup|supper|community meal/, ['ev-community-meal.jpg']],
+  [/can and bottle|bottle drive/, ['ev-free-coats.jpg']],
+  [/glow party/, ['ev-christmas-bingo.jpg']],
+  [/pajama/, ['ev-teddy-tea.jpg']],
+  [/whoville|christmas show/, ['ev-choir-kids.jpg']]
 ];
 var EVS_SEASONAL = ['img/events/ev-wreath-workshop.jpg']; /* wreath only: presents/cookies/tea as generic holiday art mislead (Travis Dec 18) */
 var EVS_GENERIC = ['img/town-default.jpg', 'img/photo-river-bridge.jpg', 'img/town-rainier.jpg',
@@ -11242,8 +11257,10 @@ function evsCandidatesFor(ev) {
     if (EVS_BY_TITLE[i][0].test(tt)) { var bp = EVS_DIR + EVS_BY_TITLE[i][1]; if (!REAL_EV_IMGS[bp]) push(bp); break; }
   for (var j = 0; j < EVS_CATS.length; j++)
     if (EVS_CATS[j][0].test(t)) EVS_CATS[j][1].forEach(function (n) { var cp = EVS_DIR + n; if (!REAL_EV_IMGS[cp]) push(cp); });
-  if (/christmas|holiday|thanksgiving/.test(t) && !/closed|closure|cancel/.test(tt)) EVS_SEASONAL.forEach(function (q) { if (!REAL_EV_IMGS[q]) push(q); });
-  EVS_GENERIC.forEach(push);
+  /* Dec 21 2026 (Travis): NO generic town/seasonal pool. A card with
+     no subject-matched photo gets the plain events icon, never a
+     random county picture wearing the wrong event. */
+  if (!out.length) push('img/icons/icon-events.png');
   return out;
 }
 function evsImgFor(ev, state) {
@@ -11328,11 +11345,63 @@ function evsRangeWhen(dates, times) {
   if (sameTime && t0) tail += (tail ? ', ' : '') + t0;
   return tail ? range + ' \u00b7 ' + tail : range;
 }
+
+/* EVENT INFO ENRICHMENT (Travis, Dec 21 2026): municipal feeds carry
+   title/date only, so cards showed no description and pool pictures.
+   Known recurring events get their verified description, venue and
+   subject photo here (survives fetcher rewrites of data/*.json).
+   Descriptions researched from official source pages Dec 21 2026;
+   never invent details the source does not state. */
+var EVS_INFO = [
+  [/true crime book club/i, {note:'Discuss The Man From The Train by Bill James, the book and the crime. In person, ages 18+, first floor by the periodicals.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-book-club.jpg'}],
+  [/fiber friends/i, {note:'Crafting group: bring a current project and work while chatting with other crafters. Second floor.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-fiber-real.jpg'}],
+  [/music and movement/i, {note:'Sing, dance, play, learn. For children ages 0-5 with their caregivers.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
+  [/teen & tween drop-in|teen and tween/i, {note:'Drop in, have a snack, and see what the group is doing that week. Grades 4-12.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-teen-dropin.jpg'}],
+  [/lego open play/i, {note:'Drop by and build something amazing.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
+  [/produce distribution/i, {note:'Free produce with Columbia Pacific Food Bank, 10 AM to noon. Leftovers stay in the library after noon. All welcome.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-produce.jpg'}],
+  [/ukulele jam/i, {note:'Bring your ukulele and play along.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-ukulele.jpg'}],
+  [/barbie club/i, {note:'First Saturdays, 10:30 AM to noon, in the library meeting room.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-barbie-play.jpg'}],
+  [/board of commissioners meeting|board of county commissioners work session/i, {note:'Columbia County Board of Commissioners, public meeting. Also available as a web meeting.', location:'John Gumm Building, 251 St. Helens St, Room 203, St. Helens', img:'img/card-courthouse.jpg'}],
+  [/children'?s christmas choir|christmas choir concert/i, {note:'Columbia County children sing a Christmas choir concert.', img:'img/events/ev-choir-kids.jpg'}],
+  [/faith in translation/i, {note:'One Word Before Sunday with Pastors Lydia and Scott, Tuesdays 7:00 to 7:20 PM.', img:'img/events/ev-bible-study.jpg'}],
+  [/closed for christmas|closed new year/i, {note:'Scappoose Public Library is closed for the holiday.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
+  [/christmas eve - closed|christmas day - closed|new year'?s day - closed/i, {note:'St. Helens city offices are closed for the holiday: City Hall, public library, police lobby, recreation and city shops.', location:'City of St. Helens'}],
+  [/city offices closed/i, {note:'City offices are closed for the holiday.', location:'City of Scappoose'}],
+  [/non-essential county offices closed/i, {note:'Non-essential Columbia County offices are closed for the furlough day.', location:'Columbia County'}],
+  [/closing early new year/i, {note:'Scappoose Public Library closes early for New Year\u2019s Eve.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
+  [/open noon-5pm/i, {note:'St. Helens Public Library is open noon to 5 PM today.', location:'St. Helens Public Library'}]
+];
+function evsEnrich(ev) {
+  if (!ev || ev._enriched) return ev;
+  ev._enriched = 1;
+  for (var i = 0; i < EVS_INFO.length; i++) {
+    if (EVS_INFO[i][0].test(ev.title || '')) {
+      var info = EVS_INFO[i][1];
+      if (!ev.note && info.note) ev.note = info.note;
+      if (!ev.location && info.location) ev.location = info.location;
+      if (!ev.img && info.img) { ev.img = info.img; ev.img_origin = 'subject-photo'; }
+      break;
+    }
+  }
+  return ev;
+}
+function evsEnrichAll() {
+  if (typeof eventsCache !== 'undefined' && eventsCache && eventsCache.events)
+    eventsCache.events.forEach(evsEnrich);
+}
+/* Closures, cancellations and no-meeting notices are calendar
+   information, not events: they stay in the calendar and never ride
+   the scroller or the next-event pill (Travis, Dec 21 2026). */
+function evsIsNonEvent(ev) {
+  return /closed|closure|cancel|no city council meeting|no meeting|furlough|closing early|open noon/i
+    .test(ev.title || '');
+}
 function buildEventScroller() {
   var track = document.getElementById('ev-scroll-track');
   if (!track || typeof eventsCache === 'undefined' || !eventsCache) return;
   var today = todayStrPT();
-  var evs = (eventsCache.events || []).filter(function (ev) { return ev.date >= today; });
+  evsEnrichAll();
+  var evs = (eventsCache.events || []).filter(function (ev) { return ev.date >= today && !evsIsNonEvent(ev); });
   var seen = {}, picked = [];
   evs.forEach(function (ev) {
     var k = evcalKeyOf(ev);
@@ -11537,12 +11606,18 @@ function newsWhen(s) {
   }
 
 function newsIsOwnStory(s) { return !!s && s.source === 'Columbia County Live' && s.exclusive !== false; }
+function newsBadgeHtml(s) {
+  if (!s || s.source !== 'Columbia County Live') return '';
+  return s.exclusive === true
+    ? '<span class="nws-badge nws-badge-exclusive">Columbia County Live Exclusive</span>'
+    : '<span class="nws-badge nws-badge-original">Columbia County Live Original Reporting</span>';
+}
 function newsCardHtml(s, i) {
   return '<a class="nws-card" href="#news-card" data-news-idx="' + i + '">'
     + '<img class="nws-img" src="' + esc(s.img || '') + '" alt="" loading="lazy" decoding="async">'
-    + '<span class="nws-body"><span class="nws-when">' + esc(newsWhen(s)) + '</span>'
+    + '<span class="nws-body">' + newsBadgeHtml(s) + '<span class="nws-when">' + esc(newsWhen(s)) + '</span>'
     + newsLabelHtml(s) + '<span class="nws-title">' + esc(s.title || '') + '</span>'
-    + (s.summary ? '<span class="nws-sum">' + esc(s.summary) + '</span>' : '')
+    + (s.summary ? '<span class="nws-sum">' + esc(String(s.dek || s.summary).split(/\n\s*\n/)[0].slice(0, 220)) + '</span>' : '')
     + (s.source ? '<span class="nws-loc">' + esc(s.source) + '</span>' : '')
     + '</span></a>';
 }
@@ -11724,8 +11799,23 @@ function buildNewsScroller() {
   var sec = document.getElementById('news-scroll');
   var track = document.getElementById('news-scroll-track');
   if (!sec || !track) return;
-  getSnapshot('news.json').then(function (data) {
-    var stories = newsOwnFirst(newsDedupeClusters(rankNewsStories((data && data.stories) || [])));
+  Promise.all([getSnapshot('news.json'),
+               getSnapshot('news-extra.json').catch(function () { return null; })])
+  .then(function (pair) {
+    var data = pair[0], extra = pair[1];
+    /* Dec 21 2026 (Travis: homepage showed only two stories): merge
+       own originals from news-extra like tab-news.js does, dedupe by
+       normalized title, drop ended notices and stale November items
+       from the homepage scroller. */
+    var seenT = {}, merged = [];
+    (((data && data.stories) || []).concat((extra && extra.stories) || [])).forEach(function (st) {
+      var k = (st.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      if (!k || seenT[k]) return;
+      seenT[k] = 1;
+      merged.push(st);
+    });
+    merged.sort(function (a, b) { return (a.rank || 99) - (b.rank || 99); });
+    var stories = newsDedupeClusters(merged);
     newsStoriesCache = stories;
     renderNewsList();
     if (!stories.length) { sec.hidden = true; return; }

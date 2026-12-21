@@ -5987,3 +5987,18 @@ html[data-theme="dark"] body.rd-home .news-row-more{color:#ffa04d}
 .school-status.school-winter .school-dot{background:#2f8fd6;box-shadow:0 0 0 3px rgba(47,143,214,.18)}
 html[data-theme="dark"] .school-status.school-winter{color:#7cc4f5;background:transparent}
 .school-link{font-weight:700;color:var(--accent-2);text-decoration:underline;text-underline-offset:3px}
+/* Dec 21 2026 (Travis): scroller arrows OUTSIDE the cards at the
+   rail edges, vertically centered, same for events + news + tab-news. */
+.sc-rail{margin:0 44px}
+.sc-arrow.sc-edge{display:block;width:40px;height:84px;font-size:2.4rem;top:50%;transform:translateY(-50%)}
+.sc-edge-prev{left:-44px}
+.sc-edge-next{right:-44px}
+@media (min-width:900px){.sc-rail{margin:0 54px}.sc-edge-prev{left:-54px}.sc-edge-next{right:-54px}}
+#tab-news-card .sc-arrow.sc-edge{width:40px;height:84px;border-radius:0;border:none;background:none;box-shadow:none}
+@media (max-width:899px){#tab-news-card .sc-arrow.sc-edge{width:40px;height:84px;border-radius:0;border:none;background:none;box-shadow:none}}
+/* Badge system: Original Reporting small/green, Exclusive big/orange. */
+.nws-badge{display:inline-block;border-radius:999px;padding:2px 9px;margin:0 0 5px;font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.nws-badge-original{background:#dff2e2;color:#1d5c2e;border:1px solid #9fd3ab}
+.nws-badge-exclusive{background:linear-gradient(135deg,#ffd9a8,#ffb066);color:#42250a;border:1px solid #e85d04;font-size:.7rem;padding:4px 12px}
+.nwsx-obadge{display:inline-block;border-radius:999px;padding:2px 9px;margin:0 0 5px;font-size:.6rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#dff2e2;color:#1d5c2e;border:1px solid #9fd3ab}
+.nwsx-gmedia .nwsx-obadge{position:absolute;top:8px;left:8px;z-index:3}

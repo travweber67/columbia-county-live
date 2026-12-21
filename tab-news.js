@@ -135,6 +135,14 @@
     return 'Story from ' + (s.source || '') + '.';
   }
   function isOwn(s) { return !!s && s.source === OWN_SOURCE; }
+  /* Badge system (Travis, Dec 21 2026): small daily originals are
+     Original Reporting; only the big weekly story flagged
+     exclusive:true wears Exclusive. */
+  function isExclusive(s) { return isOwn(s) && s.exclusive === true; }
+  function originalBadgeHTML() {
+    return '<span class="nwsx-obadge"><span class="nwsx-xlong">' + esc(OWN_SOURCE) + ' Original Reporting</span><span class="nwsx-xshort">' + OWN_SHORT + ' Original</span></span>';
+  }
+  function anyBadgeHTML(s) { return isExclusive(s) ? badgeHTML() : (isOwn(s) ? originalBadgeHTML() : ''); }
   function longDate(dateStr) {
     var d = new Date((dateStr || '') + 'T12:00:00');
     if (isNaN(d.getTime())) return '';
@@ -265,9 +273,9 @@
 
     track.innerHTML = top.map(function (s, i) {
       var sp = splitStory(s);
-      return '<article class="nws-card nwsx-topcard' + (isOwn(s) ? ' nwsx-exclusive' : '') + '" data-top-idx="' + i + '" tabindex="0" role="button" aria-label="Read: ' + esc(s.title) + '">'
+      return '<article class="nws-card nwsx-topcard' + (isExclusive(s) ? ' nwsx-exclusive' : (isOwn(s) ? ' nwsx-original' : '')) + '" data-top-idx="' + i + '" tabindex="0" role="button" aria-label="Read: ' + esc(s.title) + '">'
         + (s.img ? '<img class="nws-img" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">' : '')
-        + '<span class="nws-body">' + (isOwn(s) ? badgeHTML() : '') + '<span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
+        + '<span class="nws-body">' + anyBadgeHTML(s) + '<span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
         + labelHtml(s) + '<span class="nws-title nwsx-clamp3">' + esc(s.title) + '</span>'
         + (sp.deck ? '<span class="nwsx-sum">' + esc(sp.deck) + '</span>' : '')
         + shareBtnHtml(s)
@@ -282,12 +290,12 @@
     grid.innerHTML = rest.map(function (s, i) {
       var sp = splitStory(s);
       var more = hasMore(sp);
-      return '<article class="nwsx-gcard' + (s.img ? '' : ' nwsx-gcard-text') + (isOwn(s) ? ' nwsx-exclusive' : '') + '" data-gidx="' + i + '">'
+      return '<article class="nwsx-gcard' + (s.img ? '' : ' nwsx-gcard-text') + (isExclusive(s) ? ' nwsx-exclusive' : (isOwn(s) ? ' nwsx-original' : '')) + '" data-gidx="' + i + '">'
         + (s.img ? '<div class="nwsx-gmedia"><img class="nwsx-gimg" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
           + (s.img_credit ? '<p class="news-photo-credit nwsx-gcredit">' + esc(s.img_credit) + '</p>' : '')
-          + (isOwn(s) ? badgeHTML() : '') + '</div>' : '')
+          + anyBadgeHTML(s) + '</div>' : '')
         + '<div class="nwsx-gbody">'
-        + (isOwn(s) && !s.img ? badgeHTML() : '')
+        + (!s.img ? anyBadgeHTML(s) : '')
         + '<p class="nwsx-meta">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</p>'
         + labelHtml(s) + '<h4 class="nwsx-gtitle">' + esc(s.title) + '</h4>'
         + (sp.deck ? '<p class="nwsx-deck">' + esc(sp.deck) + '</p>' : '')
@@ -448,7 +456,7 @@
       if (da !== db) return da < db ? 1 : -1;
       return (b.summary || '').length - (a.summary || '').length;
     });
-    stories = dedupeClusters(merged);
+    stories = dedupeClusters(merged); stories.sort(function(a,b){return (a.rank||99)-(b.rank||99);});
     if (!stories.length) {
       track.innerHTML = '<p class="loading">No stories right now.</p>';
       grid.innerHTML = '';
