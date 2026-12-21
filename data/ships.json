@@ -1,55 +1,67 @@
 {
- "fetched_at": "2026-12-21T06:42:40Z",
+ "fetched_at": "2026-12-21T06:47:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 45.64355,
+   "lon": -122.75235,
+   "sog_kn": 0.1,
+   "cog": 300.6,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-21 06:47:51.13160164 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.0908,
+   "lon": -122.93212,
+   "sog_kn": 0,
+   "cog": 200,
+   "heading": 105,
+   "nav_status": 5,
+   "updated": "2026-12-21 06:47:57.350401021 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58775,
+   "lon": -122.77099,
+   "type_code": 52,
+   "destination": "US^0R88>0UJB",
+   "updated": "2026-12-21 06:48:00.952729741 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38691,
+   "lat": 46.20116,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-21 06:43:08.150799751 +0000 UTC"
+   "updated": "2026-12-21 06:48:09.485835223 +0000 UTC"
   },
   {
-   "mmsi": 352001183,
-   "name": "PAN MAJESTY",
-   "lat": 45.63254,
-   "lon": -122.70674,
-   "sog_kn": 0.1,
-   "cog": 350.7,
-   "heading": 128,
-   "nav_status": 1,
-   "updated": "2026-12-21 06:43:00.032616195 +0000 UTC"
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20002,
+   "lon": -123.38552,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-21 06:48:04.53934775 +0000 UTC"
   },
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64346,
-   "lon": -122.75275,
-   "type_code": 52,
-   "destination": "US^0UU4>02MR",
-   "updated": "2026-12-21 06:43:02.17991489 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09245,
-   "lon": -122.92097,
-   "type_code": 33,
-   "updated": "2026-12-21 06:43:14.251439217 +0000 UTC"
-  },
-  {
-   "mmsi": 368171270,
-   "name": "DR. RAY",
-   "lat": 45.58133,
-   "lon": -122.76064,
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.09067,
+   "lon": -122.93208,
    "sog_kn": 0,
-   "cog": 47.1,
-   "heading": 124,
-   "nav_status": 5,
-   "updated": "2026-12-21 06:43:16.067097993 +0000 UTC"
+   "cog": 328.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-21 06:48:06.409483576 +0000 UTC"
   }
  ]
 }
