@@ -1,49 +1,80 @@
 {
- "fetched_at": "2026-12-21T16:53:23Z",
+ "fetched_at": "2026-12-21T16:58:23Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 46.0903,
-   "lon": -122.93167,
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 45.63376,
+   "lon": -122.78692,
+   "sog_kn": 9,
+   "cog": 204.3,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-21 16:58:33.991237309 +0000 UTC"
+  },
+  {
+   "mmsi": 367767410,
+   "name": "MULE",
+   "lat": 46.00882,
+   "lon": -122.84886,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-21 16:53:36.593748092 +0000 UTC"
+   "updated": "2026-12-21 16:58:40.101721379 +0000 UTC"
   },
   {
-   "mmsi": 368121540,
-   "name": "RANDY S",
-   "lat": 45.98715,
-   "lon": -122.83737,
-   "sog_kn": 0.1,
-   "cog": 238.8,
-   "heading": 153,
-   "nav_status": 0,
-   "updated": "2026-12-21 16:53:50.090128236 +0000 UTC"
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20112,
+   "lon": -123.38691,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-21 16:58:40.343463551 +0000 UTC"
   },
   {
-   "mmsi": 368171270,
-   "name": "DR. RAY",
-   "lat": 45.58136,
-   "lon": -122.76064,
-   "type_code": 57,
-   "destination": "PORTLAND",
-   "updated": "2026-12-21 16:54:01.764437111 +0000 UTC"
-  },
-  {
-   "mmsi": 338925394,
-   "name": "USAV CARNEY ISLAND",
-   "lat": 45.6141,
-   "lon": -122.62665,
+   "mmsi": 367425910,
+   "name": "SEA HORSE",
+   "lat": 45.66438,
+   "lon": -122.76542,
    "sog_kn": 0,
-   "cog": 233.7,
-   "heading": 221,
-   "nav_status": 5,
-   "updated": "2026-12-21 16:54:02.27279448 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 3,
+   "updated": "2026-12-21 16:58:41.301641347 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20001,
+   "lon": -123.38555,
+   "sog_kn": 0,
+   "cog": 24.7,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-21 16:58:41.333119325 +0000 UTC"
+  },
+  {
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.58756,
+   "lon": -122.77071,
+   "type_code": 52,
+   "destination": "CSR OPS",
+   "updated": "2026-12-21 16:58:42.931224713 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09266,
+   "lon": -122.92044,
+   "sog_kn": 0.3,
+   "cog": 216,
+   "heading": 310,
+   "nav_status": 3,
+   "updated": "2026-12-21 16:58:50.941867768 +0000 UTC"
   }
  ]
 }
