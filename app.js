@@ -7895,6 +7895,42 @@ function goCheckRoads(src, label) {
   return { state: "na", icon: "❔", label: label + " — status unknown",
     detail: "The snapshot doesn't carry a bridge status this time. Check TripCheck before you drive." };
 }
+
+/* Vernonia <-> Scappoose (Travis, Dec 21, 2026): the Scappoose-Vernonia
+   Highway is the direct link; if it is down the paved way around is long.
+   It is a county road, so ODOT TripCheck may carry no report for it at
+   all: no report is stated as no report, never as clear or snow-free.
+   Snow/ice/closure/chain wording only ever comes from an incident
+   record itself. Alternate ranking verified by map Dec 21, 2026:
+   direct 25.8 mi/36 min; Banks/US-26/Cornelius Pass/US-30 48.8 mi/60 min
+   (fastest paved alternate); Apiary Rd/Old Rainier/US-30 59.1 mi/77 min.
+   Conditions can change that ranking. */
+function goCheckVernoniaScappoose(src) {
+  const label = "Vernonia to Scappoose";
+  const alt = "If it is closed, the fastest paved way around is usually Banks, US-26, Cornelius Pass, then US-30 (about 49 miles, about an hour). Via Apiary Road and Rainier is longer (about 59 miles). Conditions can change that.";
+  const r = src.roads;
+  if (!r) return { state: "na", icon: "❔", label: label + " — couldn't check",
+    detail: "The road snapshot didn't load, so snow or a closure on the Scappoose-Vernonia Highway can't be ruled out. Check TripCheck before you go. " + alt };
+  const a = TOWNS.find(t => t.name === "Vernonia"), b = TOWNS.find(t => t.name === "Scappoose");
+  const hits = (r.incidents || []).filter(i => {
+    const text = ((i.title || "") + " " + (i.desc || "") + " " + (i.place || "")).toLowerCase();
+    return /scappoose[- ]vernonia|vernonia[- ]scappoose/.test(text) || (!/^(US|OR|I)/.test(i.route || "") && goOnRoute(i, a, b));
+  });
+  const stamp = (r.fetched_at && !isNaN(new Date(r.fetched_at)))
+    ? "ODOT TripCheck snapshot " + fmtTime(new Date(r.fetched_at)) + " (" + ago(new Date(r.fetched_at)) + "). " : "";
+  if (!hits.length) return { state: "na", info: true, icon: "❔", label: label + " — no TripCheck report",
+    detail: stamp + "No snow, ice, closure, or chain report for the Scappoose-Vernonia Highway in the snapshot. It is a county road and TripCheck may not report it, so no report does not mean clear. Direct is about 26 miles, about 36 minutes. " + alt };
+  const winter = hits.filter(i => /snow|ice|icy|chain|traction|closed|closure/.test(((i.title || "") + " " + (i.desc || "") + " " + (i.impact || "")).toLowerCase()));
+  const first = (winter[0] || hits[0]);
+  const closed = /closed|closure/.test(((first.title || "") + " " + (first.impact || "")).toLowerCase());
+  return { state: closed ? "bad" : "warn", block: closed ? "route" : undefined, icon: closed ? "⛔" : "⚠️",
+    label: label + (winter.length ? " — winter report posted" : " — report posted"),
+    detail: stamp + (first.title || "ODOT incident") + (first.place ? " · " + first.place : "")
+      + (first.impact ? " · " + first.impact : "") + ". " + alt,
+    notes: hits.map(i => ({ title: i.title || "ODOT incident",
+      meta: [i.place, i.impact].filter(Boolean).join(" · "), desc: (i.desc || "").slice(0, 240), on: true, rank: goImpactRank(i.impact) })) };
+}
+
 function goCheckForecast(src, dep) {
   if (!src.fc) return { state: "na", icon: "❔", label: "Forecast for that hour — couldn't check",
     detail: "The forecast didn't load. Glance at the Forecast card before you go." };
@@ -8008,12 +8044,12 @@ const GO_ICO = { "✅": "icon-check", "⚠️": "icon-alert", "⛔": "icon-block
 function goChecksFor(src, dep) {
   const town = goTown();
   if (goTrip === "ferry") return [goCheckAlerts(src), goCheckBoat(src, dep), goCheckRoads(src, "The road to the dock")];
-  return [goCheckAlerts(src), goCheckRoads(src, "The corridor"), goCheckForecast(src, dep), goCheckLight(dep, town, 1)];
+  return [goCheckAlerts(src), goCheckRoads(src, "The corridor"), goCheckVernoniaScappoose(src), goCheckForecast(src, dep), goCheckLight(dep, town, 1)];
 }
 function goVerdict(rows) {
   const sev = { ok: 0, na: 1, warn: 1, bad: 2 };
   let worst = 0;
-  rows.forEach(r => { worst = Math.max(worst, sev[r.state] || 0); });
+  rows.forEach(r => { if (!r.info) worst = Math.max(worst, sev[r.state] || 0); });
   if (worst === 2) {
     /* The headline names the blocker itself (Travis, 2026-11-12: "Not at
        that time" said nothing) — each bad check tags what kind it is. */
@@ -8041,7 +8077,7 @@ async function renderGo(force) {
   const dep = goDeparture();
   const rows = goChecksFor(src, dep);
   const v = goVerdict(rows);
-  const first = rows.find(r => r.state === "bad") || rows.find(r => r.state !== "ok");
+  const first = rows.find(r => r.state === "bad") || rows.find(r => r.state !== "ok" && !r.info);
   const sub = first ? first.label + "." : "Every check this page can run says go.";
   const vIco = v.cls === "go-bad" ? "icon-block" : v.cls === "go-warn" ? "icon-alert" : "icon-check";
   body.innerHTML = "<div class=\"go-verdict " + v.cls + "\"><div class=\"go-verdict-head\"><img class=\"verdict-ico\" src=\"img/icons/" + vIco + ".png\" alt=\"\" aria-hidden=\"true\">" + v.head + "</div>"
