@@ -3583,13 +3583,22 @@ function todayStrPT() {
   return new Intl.DateTimeFormat('en-CA',
     { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
 }
+
+/* Next-event pill only (Travis, Dec 21, 2026): closure, canceled,
+   no-meeting and furlough notices stay in the full calendar but never
+   get promoted as the next event. Asterisks from source titles are
+   stripped for display. */
+function glanceIsNotice(ev) {
+  return /(closed|closing early|cancell?ed|no [^ ]* ?meeting|furlough|offices closed)/i.test(ev.title || "");
+}
+function glanceEventTitle(ev) { return String(ev.title || "").replace(/\*+/g, "").trim(); }
 async function loadGlanceNextEvent() {
   // Next event tile — from the events snapshot, FB events merged in
   try {
     const snap = await getSnapshot('events.json');
     const fbSnap = await getFbEventsSnap();
     const today = todayStrPT();
-    const evs = mergeFbInto(snap.events || [], fbSnap).filter(ev => ev.date >= today).slice().sort((a, b) =>
+    const evs = mergeFbInto(snap.events || [], fbSnap).filter(ev => ev.date >= today && !glanceIsNotice(ev)).slice().sort((a, b) =>
       a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
                         : (a.date < b.date ? -1 : 1));
     const el = $('glance-events-val');
@@ -3598,8 +3607,8 @@ async function loadGlanceNextEvent() {
       glanceNextEvKey = evcalKeyOf(ev);
       const when = ev.date === today ? 'Today ' + (ev.time || '')
         : fmtDay(new Date(ev.date + 'T12:00:00')) + ' ' + (ev.time || '');
-      el.textContent = ev.title;
-      el.title = ev.title;
+      el.textContent = glanceEventTitle(ev);
+      el.title = glanceEventTitle(ev);
       el.closest('.glance-tile').querySelector('.glance-sub').textContent = when + (ev.source ? ' · ' + ev.source : '');
     } else {
       el.textContent = 'None scheduled';
@@ -4496,7 +4505,7 @@ function homeGlancePass() {
   if (!homeTown || !eventsCache || !eventsCache.events) return;
   const today = todayStrPT();
   const mine = eventsCache.events
-    .filter(ev => ev.date >= today && (ev.source || '').indexOf(homeTown.name) !== -1)
+    .filter(ev => ev.date >= today && !glanceIsNotice(ev) && (ev.source || '').indexOf(homeTown.name) !== -1)
     .sort((a, b) => a.date === b.date
       ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
       : (a.date < b.date ? -1 : 1));
@@ -4509,8 +4518,8 @@ function homeGlancePass() {
   const when = ev.date === today ? 'Today ' + (ev.time || '')
     : fmtDay(new Date(ev.date + 'T12:00:00')) + ' ' + (ev.time || '');
   const wantSub = when + ' · in ' + homeTown.name;
-  if (el.textContent !== ev.title) el.textContent = ev.title;
-  el.title = ev.title;
+  if (el.textContent !== glanceEventTitle(ev)) el.textContent = glanceEventTitle(ev);
+  el.title = glanceEventTitle(ev);
   if (sub && sub.textContent !== wantSub) sub.textContent = wantSub;
 }
 function homeApplyAll(flyMap) {
