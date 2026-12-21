@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T15:43:20Z",
+ "fetched_at": "2026-12-21T15:48:21Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -16,6 +16,19 @@
   }
  ],
  "incidents": [
+  {
+   "title": "A landslide has occurred causing minimal delay to traffic. Use caution.",
+   "desc": "",
+   "impact": "No to Minimum Delay",
+   "place": "US26, 7 miles East of Elsie",
+   "route": "US26",
+   "milepost": 26.5,
+   "lat": 45.81822,
+   "lon": -123.49342,
+   "start": "2026-12-21T07:44:50.237-08:00",
+   "updated": "2026-12-21T07:46:26-08:00",
+   "source": "ODOT TripCheck"
+  },
   {
    "title": "A crash has occurred with minimal delay to traffic. Prepare to slow or move over for worker safety.",
    "desc": "",
@@ -121,7 +134,7 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 158,
+ "odot_active_statewide": 161,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
   "alerts": [],
