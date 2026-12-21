@@ -1,38 +1,42 @@
 {
- "fetched_at": "2026-12-21T15:38:20Z",
+ "fetched_at": "2026-12-21T15:43:20Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
  "ships": [
   {
+   "mmsi": 538009278,
+   "name": "AKTI",
+   "lat": 46.01427,
+   "lon": -122.86047,
+   "type_code": 70,
+   "destination": "USAST",
+   "updated": "2026-12-21 15:43:58.137986636 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 223.7,
+   "heading": 146,
+   "nav_status": 1
+  },
+  {
    "mmsi": 367309480,
    "name": "W E IVANOFF",
-   "lat": 46.0922,
-   "lon": -122.92204,
-   "sog_kn": 0.9,
-   "cog": 92.9,
-   "heading": 111,
+   "lat": 46.09183,
+   "lon": -122.9211,
+   "sog_kn": 0.2,
+   "cog": 334,
+   "heading": 106,
    "nav_status": 0,
-   "updated": "2026-12-21 15:38:47.484345193 +0000 UTC"
+   "updated": "2026-12-21 15:43:41.573486644 +0000 UTC"
   },
   {
-   "mmsi": 368329050,
-   "name": "TOIVO T",
-   "lat": 45.61203,
-   "lon": -122.64538,
+   "mmsi": 314692000,
+   "name": "CENTURION JUKTAS",
+   "lat": 46.10181,
+   "lon": -122.94526,
    "sog_kn": 0,
-   "cog": 312.8,
-   "heading": 511,
+   "cog": 296.8,
+   "heading": 116,
    "nav_status": 5,
-   "updated": "2026-12-21 15:38:49.916244712 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.2011,
-   "lon": -123.38691,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-21 15:38:58.838902972 +0000 UTC"
+   "updated": "2026-12-21 15:43:56.097769728 +0000 UTC"
   }
  ]
 }
