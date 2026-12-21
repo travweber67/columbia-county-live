@@ -3589,7 +3589,7 @@ function todayStrPT() {
    get promoted as the next event. Asterisks from source titles are
    stripped for display. */
 function glanceIsNotice(ev) {
-  return /(closed|closing early|cancell?ed|no\b[^()]*\bmeeting|furlough|offices closed)/i.test(ev.title || "");
+  return /\\b(closed|closing early|cancell?ed|no\b[^()]*\bmeeting|furlough|offices closed)\\b/i.test(ev.title || "");
 }
 function glanceEventTitle(ev) { return String(ev.title || "").replace(/\*+/g, "").trim(); }
 async function loadGlanceNextEvent() {
