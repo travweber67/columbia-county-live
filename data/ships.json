@@ -1,62 +1,111 @@
 {
- "fetched_at": "2026-12-21T11:18:02Z",
+ "fetched_at": "2026-12-21T11:23:02Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-21 11:23:40.763512158 +0000 UTC"
+  },
+  {
+   "mmsi": 563077500,
+   "name": "AOM SVEVA",
+   "lat": 46.02859,
+   "lon": -122.87646,
+   "sog_kn": 11,
+   "cog": 159,
+   "heading": 149,
+   "nav_status": 0,
+   "updated": "2026-12-21 11:23:24.98971096 +0000 UTC"
+  },
   {
    "mmsi": 367669550,
    "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35742,
+   "lat": 46.1772,
+   "lon": -123.35743,
    "sog_kn": 0,
-   "cog": 357.8,
-   "heading": 137,
+   "cog": 203,
+   "heading": 136,
    "nav_status": 15,
-   "updated": "2026-12-21 11:18:26.755717302 +0000 UTC"
+   "updated": "2026-12-21 11:23:26.744165505 +0000 UTC"
   },
   {
-   "mmsi": 368470580,
-   "name": "ASSIST",
-   "lat": 45.6433,
-   "lon": -122.75281,
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.61224,
+   "lon": -122.64622,
+   "type_code": 33,
+   "destination": "VANCOUVER WA",
+   "updated": "2026-12-21 11:23:36.24671823 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.68798,
+   "lon": -122.7732,
+   "sog_kn": 9.4,
+   "cog": 0.8,
+   "heading": 4,
+   "nav_status": 12,
+   "updated": "2026-12-21 11:23:40.161372571 +0000 UTC"
+  },
+  {
+   "mmsi": 356972000,
+   "name": "PEARL IVY",
+   "lat": 45.63809,
+   "lon": -122.71044,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-21 11:23:41.378448241 +0000 UTC"
+  },
+  {
+   "mmsi": 367047150,
+   "name": "CAPTAIN BOB",
+   "lat": 45.64739,
+   "lon": -122.73945,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 189.8,
+   "heading": 287,
+   "nav_status": 5,
+   "updated": "2026-12-21 11:23:41.666841219 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19959,
+   "lon": -123.38517,
+   "sog_kn": 0,
+   "cog": 331.6,
+   "heading": 146,
+   "nav_status": 5,
+   "updated": "2026-12-21 11:23:43.519460463 +0000 UTC"
+  },
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.99084,
+   "lon": -122.84112,
+   "sog_kn": 0,
+   "cog": 215.8,
+   "heading": 151,
+   "nav_status": 12,
+   "updated": "2026-12-21 11:23:43.56118361 +0000 UTC"
+  },
+  {
+   "mmsi": 367513190,
+   "name": "PORTLAND",
+   "lat": 45.64354,
+   "lon": -122.75291,
+   "sog_kn": 0,
+   "cog": 233.2,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-21 11:18:30.342752683 +0000 UTC"
-  },
-  {
-   "mmsi": 366986380,
-   "name": "DREDGE OREGON",
-   "lat": 46.09243,
-   "lon": -122.92097,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 303,
-   "nav_status": 3,
-   "updated": "2026-12-21 11:18:42.528905896 +0000 UTC"
-  },
-  {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.20001,
-   "lon": -123.38543,
-   "sog_kn": 0,
-   "cog": 188,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-21 11:18:43.603767832 +0000 UTC"
-  },
-  {
-   "mmsi": 367425950,
-   "name": "SEA HAWK",
-   "lat": 45.65027,
-   "lon": -122.74777,
-   "sog_kn": 0,
-   "cog": 310.5,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-21 11:18:47.391588506 +0000 UTC"
+   "nav_status": 5,
+   "updated": "2026-12-21 11:23:47.845361604 +0000 UTC"
   }
  ]
 }
