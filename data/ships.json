@@ -1,18 +1,47 @@
 {
- "fetched_at": "2026-12-21T13:43:12Z",
+ "fetched_at": "2026-12-21T13:48:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 1 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.64568,
-   "lon": -122.73487,
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.2,
+   "lon": -123.38542,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 113,
+   "cog": 14.7,
+   "heading": 511,
+   "nav_status": 8,
+   "updated": "2026-12-21 13:48:36.066795537 +0000 UTC"
+  },
+  {
+   "mmsi": 367503980,
+   "name": "OCEAN FREEDOM",
+   "lat": 45.64235,
+   "lon": -122.75035,
+   "sog_kn": 0,
+   "cog": 298,
+   "heading": 136,
    "nav_status": 5,
-   "updated": "2026-12-21 13:43:30.13009813 +0000 UTC"
+   "updated": "2026-12-21 13:48:45.900686581 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-21 13:48:52.361074533 +0000 UTC"
+  },
+  {
+   "mmsi": 538009278,
+   "name": "AKTI",
+   "lat": 46.0143,
+   "lon": -122.86035,
+   "type_code": 70,
+   "destination": "USAST",
+   "updated": "2026-12-21 13:48:51.214855792 +0000 UTC"
   }
  ]
 }
