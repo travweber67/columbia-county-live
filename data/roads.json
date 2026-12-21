@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T02:17:21Z",
+ "fetched_at": "2026-12-21T02:22:22Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -17,9 +17,22 @@
  ],
  "incidents": [
   {
-   "title": "High water. Prepare to slow.",
+   "title": "Hazardous tree or vegetation. Prepare to slow.",
    "desc": "",
    "impact": "Estimated delay under 20 minutes",
+   "place": "US30, 5 miles West of Clatskanie",
+   "route": "US30",
+   "milepost": 67.0,
+   "lat": 46.11122,
+   "lon": -123.30709,
+   "start": "2026-12-20T18:11:13.36-08:00",
+   "updated": "2026-12-20T18:17:47-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "High water. Prepare to slow.",
+   "desc": "",
+   "impact": "No to Minimum Delay",
    "place": "US30, Portland",
    "route": "US30",
    "milepost": 10.0,
@@ -147,7 +160,7 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 153,
+ "odot_active_statewide": 155,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
   "alerts": [],
