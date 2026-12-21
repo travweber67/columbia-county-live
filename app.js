@@ -227,7 +227,7 @@ function quakeCard(f) {
     [popStr('Depth', 'Profundidad'), num(c[2], 1) + ' km'],
     [popStr('Time', 'Hora'), fmtDay(new Date(p.time)) + ' · ' + fmtTime(new Date(p.time)) + ' (' + ago(new Date(p.time)) + ')']
   ];
-  if (p.tsunami) pairs.push([popStr('Tsunami', 'Tsunami'), popStr('Flag set by USGS — check tsunami.gov', 'Alerta marcada por USGS — revise tsunami.gov')]);
+  if (p.tsunami) pairs.push([popStr('Tsunami', 'Tsunami'), popStr('Flag set by USGS, check tsunami.gov', 'Alerta marcada por USGS, revise tsunami.gov')]);
   if (p.updated) pairs.push([popStr('Report updated', 'Informe actualizado'), fmtDayTime(new Date(p.updated))]);
   pairs.push(coordPair(c[1], c[0]));
   return popCard('🫨 ' + popStr('Earthquake', 'Terremoto') + ' M' + num(p.mag, 1), esc(p.place), pairs,
@@ -365,15 +365,15 @@ function initMap() {
       '<a href="https://wsdot.com/traffic/" target="_blank" rel="noopener">WSDOT traffic →</a>'),
     'Lewis & Clark Bridge');
   bindCard(L.marker([46.1328, -123.3717], { icon: pin('⛴️') }).addTo(map),
-    () => popCard('⛴️ Oscar B Ferry — Westport landing', popStr('Oregon side', 'Lado de Oregón'),
+    () => popCard('⛴️ Oscar B Ferry: Westport landing', popStr('Oregon side', 'Lado de Oregón'),
       [[popStr('Departs', 'Salidas'), popStr(':15 past every hour', ':15 de cada hora')],
        coordPair(46.1328, -123.3717, popStr('Landing (approx.)', 'Embarcadero (aprox.)'))]),
-    'Oscar B Ferry — Westport');
+    'Oscar B Ferry: Westport');
   bindCard(L.marker([46.1597, -123.3797], { icon: pin('⛴️') }).addTo(map),
-    () => popCard('⛴️ Oscar B Ferry — Puget Island landing', popStr('Washington side', 'Lado de Washington'),
+    () => popCard('⛴️ Oscar B Ferry: Puget Island landing', popStr('Washington side', 'Lado de Washington'),
       [[popStr('Departs', 'Salidas'), popStr('On the hour', 'En punto, cada hora')],
        coordPair(46.1597, -123.3797, popStr('Landing (approx.)', 'Embarcadero (aprox.)'))]),
-    'Oscar B Ferry — Puget Island');
+    'Oscar B Ferry: Puget Island');
   L.polyline([[46.1328, -123.3717], [46.1597, -123.3797]],
     { color: '#fbbf24', weight: 2, dashArray: '5 6', interactive: false }).addTo(map);
 
@@ -432,7 +432,7 @@ function initMap() {
     const ctlLink = ctlBox && ctlBox.querySelector
       ? ctlBox.querySelector('.leaflet-control-layers-toggle') : null;
     if (ctlBox && ctlLink) {
-      ctlLink.setAttribute('aria-label', 'Map layers — show or hide the layer list');
+      ctlLink.setAttribute('aria-label', 'Map layers, show or hide the layer list');
       ctlBox.addEventListener('click', e => {
         if (e.target === ctlLink
             && ctlBox.classList.contains('leaflet-control-layers-expanded')) {
@@ -471,7 +471,7 @@ function initMapTools() {
           () => popCard('📍 ' + popStr('You are here', 'Estás aquí'),
             inBox(lat, lon)
               ? popStr('Inside the Columbia County box.', 'Dentro del área del condado de Columbia.')
-              : popStr('Outside the Columbia County box — the county is the blue outline.', 'Fuera del área del condado — el condado es el contorno azul.'),
+              : popStr('Outside the Columbia County box, the county is the blue outline.', 'Fuera del área del condado, el condado es el contorno azul.'),
             [coordPair(lat, lon)]));
         map.flyTo([lat, lon], 12, { duration: 0.8 });
         // Open the popup once the flight lands — bindPopup alone leaves the
@@ -536,7 +536,7 @@ async function loadAlerts() {
     setUpdated('alerts-updated');
   } catch (e) {
     body.innerHTML = '<p class="fallback">⚠️ Couldn\'t load alerts just now. Check the '
-      + '<a href="https://www.weather.gov/pqr/" target="_blank" rel="noopener">National Weather Service</a> directly — and treat any severe weather as in effect until you confirm otherwise.</p>';
+      + '<a href="https://www.weather.gov/pqr/" target="_blank" rel="noopener">National Weather Service</a> directly, and treat any severe weather as in effect until you confirm otherwise.</p>';
     setSpot('spot-weather', 'Weather bad', true);
   }
 }
@@ -762,7 +762,7 @@ async function loadQuakes() {
             fillColor: '#f87171', fillOpacity: 0.75
           }).addTo(quakeLayer),
           () => quakeCard(f),
-          'M' + num(p.mag, 1) + ' — ' + (p.place || ''));
+          'M' + num(p.mag, 1) + ', ' + (p.place || ''));
       });
     }
     body.innerHTML = feats.length ? feats.map(f => {
@@ -807,7 +807,7 @@ async function loadFires() {
               }
             } catch (e) { /* center row is a bonus; the card stands without it */ }
             bindCard(layer, () => popCard('🔥 ' + esc(p.poly_IncidentName || popStr('Wildfire perimeter', 'Perímetro del incendio')),
-              popStr('Reported fire perimeter — tap the 🔥 point for the incident card', 'Perímetro reportado — toque el punto 🔥 para la ficha del incidente'),
+              popStr('Reported fire perimeter, tap the 🔥 point for the incident card', 'Perímetro reportado, toque el punto 🔥 para la ficha del incidente'),
               [
                 p.attr_PercentContained != null ? [popStr('Contained', 'Contenido'), num(p.attr_PercentContained, 0) + '%'] : null,
                 p.poly_GISAcres != null ? [popStr('Size', 'Tamaño'), num(p.poly_GISAcres, 0) + ' acres'] : null,
@@ -868,7 +868,7 @@ function renderSkyList() {
   if (!skyCache) return;
   const list = skyCache.list, sourceLabel = skyCache.sourceLabel;
   if (!list.length) {
-    body.innerHTML = '<p class="no-alerts">No aircraft inside the county box at the last reading — normal for a rural county; Portland traffic passes just south and east.</p>';
+    body.innerHTML = '<p class="no-alerts">No aircraft inside the county box at the last reading, normal for a rural county; Portland traffic passes just south and east.</p>';
     return;
   }
   let shown, sortFn;
@@ -885,7 +885,7 @@ function renderSkyList() {
   if (!shown.length) {
     body.innerHTML = '<p class="sky-count"><strong>' + list.length + '</strong> aircraft over the county <span class="river-sub">(' + esc(sourceLabel) + ')</span></p>'
       + '<p class="no-alerts">' + (currentSkyFilter === 'low'
-        ? 'Nothing low and local right now — everything overhead is cruise traffic passing through.'
+        ? 'Nothing low and local right now, everything overhead is cruise traffic passing through.'
         : 'Nothing on the ground at a county strip right now.') + '</p>';
     return;
   }
@@ -944,8 +944,8 @@ async function loadISS() {
     body.innerHTML = '<p>🛰️ <strong>ISS</strong> is currently over <strong>'
       + num(Math.abs(lat), 1) + '° ' + (lat >= 0 ? 'N' : 'S') + ', '
       + num(Math.abs(lon), 1) + '° ' + (lon >= 0 ? 'E' : 'W') + '</strong>'
-      + (here ? ' — <strong>that\'s over Columbia County right now.</strong> Look up!'
-              : ' — not over the county at the moment; it circles the Earth every ~93 minutes.')
+      + (here ? ', <strong>that\'s over Columbia County right now.</strong> Look up!'
+              : ', not over the county at the moment; it circles the Earth every ~93 minutes.')
       + '</p>';
   } catch (e) {
     body.innerHTML = '<p class="fallback">ISS position unavailable right now.</p>';
@@ -1085,13 +1085,13 @@ function renderMyRoute(camerasSnap) {
   const bust = encodeURIComponent((camerasSnap && camerasSnap.fetched_at) || 'live');
   const src = u => esc(u + (u.indexOf('?') >= 0 ? '&' : '?') + 'snap=' + bust);
   const groups = [
-    { label: 'US-30 northwest — St. Helens → Rainier → the Lewis & Clark Bridge',
+    { label: 'US-30 northwest: St. Helens → Rainier → the Lewis & Clark Bridge',
       list: cams.filter(c => c.route === 'US30' && c.lon != null && c.lon <= -122.90)
                 .sort((a, b) => b.lon - a.lon) },
-    { label: 'US-30 southeast — St. Johns Bridge & the Portland end',
+    { label: 'US-30 southeast: St. Johns Bridge & the Portland end',
       list: cams.filter(c => c.route === 'US30' && c.lon != null && c.lon > -122.90)
                 .sort((a, b) => b.lat - a.lat) },
-    { label: 'Cornelius Pass Rd (OR-127) — the ridge detour',
+    { label: 'Cornelius Pass Rd (OR-127), the ridge detour',
       list: cams.filter(c => c.route === 'OR127')
                 .sort((a, b) => a.name.localeCompare(b.name)) }
   ].filter(g => g.list.length);
@@ -1133,7 +1133,7 @@ function renderRoads(roads, camerasSnap) {
   const bEl = $('bridge-body');
   const icon = { clear: 'icon-check', work: 'icon-alert', alert: 'icon-block', unknown: 'icon-unknown' }[b.status] || 'icon-unknown';
   let bh = '<div class="bridge-box bridge-' + esc(b.status || 'unknown') + '">'
-    + '<div class="bridge-title"><img class="inc-ico" src="img/icons/' + icon + '.png" alt="" aria-hidden="true"> Lewis &amp; Clark Bridge — '
+    + '<div class="bridge-title"><img class="inc-ico" src="img/icons/' + icon + '.png" alt="" aria-hidden="true"> Lewis &amp; Clark Bridge, '
     + ({ clear: 'no alerts', work: 'work scheduled', alert: 'ALERT posted', unknown: 'status unknown' }[b.status] || 'status unknown')
     + '</div>';
   /* v100: one glanceable why-line at the top of the card — the first
@@ -1160,7 +1160,7 @@ function renderRoads(roads, camerasSnap) {
       + (aD && aD !== aT ? '<p>' + esc(aD) + '</p>' : '') + '</div>';
   });
   (b.work_zones || []).forEach(z => {
-    bh += '<div class="incident-row"><strong><img class="inc-ico" src="img/icons/icon-alert.png" alt="" aria-hidden="true"> Work zone</strong> — ' + esc(z.description || (z.roads || []).join(', '))
+    bh += '<div class="incident-row"><strong><img class="inc-ico" src="img/icons/icon-alert.png" alt="" aria-hidden="true"> Work zone</strong>, ' + esc(z.description || (z.roads || []).join(', '))
       + (z.start ? '<p>' + esc(z.start) + (z.end ? ' → ' + esc(z.end) : '') + '</p>' : '')
       + '<div class="incident-meta">Source: WSDOT</div></div>';
   });
@@ -1188,7 +1188,7 @@ function renderRoads(roads, camerasSnap) {
     if (scEl) {
       if (typeof roads.odot_active_statewide === 'number') {
         scEl.innerHTML = 'ODOT lists ' + roads.odot_active_statewide
-          + ' active incidents across Oregon right now — these ' + roads.incidents.length
+          + ' active incidents across Oregon right now, these ' + roads.incidents.length
           + ' are the ones it locates in the county &amp; commute corridors.';
         scEl.hidden = false;
       } else {
@@ -1203,7 +1203,7 @@ function renderRoads(roads, camerasSnap) {
     iEl.innerHTML = '<p class="no-alerts">✅ No ODOT incidents reported in the county area in the latest snapshot.</p>';
   } else {
     if (scEl) { scEl.innerHTML = ''; scEl.hidden = true; }
-    iEl.innerHTML = '<p class="status-note">🛠️ The bridge status above and event/ferry panels are live now. ODOT\'s incident feed itself needs ODOT\'s free developer key added to our fetcher — the plumbing is built and waiting on that one signup (it\'s free; it just has to be done by a person). Until then, the snapshot above is WSDOT + county sources only for roads.</p>';
+    iEl.innerHTML = '<p class="status-note">🛠️ The bridge status above and event/ferry panels are live now. ODOT\'s incident feed itself needs ODOT\'s free developer key added to our fetcher, the plumbing is built and waiting on that one signup (it\'s free; it just has to be done by a person). Until then, the snapshot above is WSDOT + county sources only for roads.</p>';
   }
   // Cameras — batch Nov 15 (item 9): the main grid keeps only the cameras
   // that matter to county drivers — US-30, Cornelius Pass (OR-127) and
@@ -1250,7 +1250,7 @@ function renderRoads(roads, camerasSnap) {
       });
     }
   } else {
-    cEl.innerHTML = '<p class="status-note">📷 Camera inventory arrives with the same free ODOT key as incidents — one signup unlocks both.</p>';
+    cEl.innerHTML = '<p class="status-note">📷 Camera inventory arrives with the same free ODOT key as incidents, one signup unlocks both.</p>';
   }
   renderMyRoute(camerasSnap);
 }
@@ -1262,7 +1262,7 @@ async function loadRoads() {
     ]);
     renderRoads(roads, cams);
   } catch (e) {
-    $('bridge-body').innerHTML = '<p class="fallback">⚠️ Road snapshot unavailable right now — check <a href="https://www.tripcheck.com/" target="_blank" rel="noopener">TripCheck</a> and <a href="https://wsdot.com/traffic/" target="_blank" rel="noopener">WSDOT</a> directly before you drive.</p>';
+    $('bridge-body').innerHTML = '<p class="fallback">⚠️ Road snapshot unavailable right now, check <a href="https://www.tripcheck.com/" target="_blank" rel="noopener">TripCheck</a> and <a href="https://wsdot.com/traffic/" target="_blank" rel="noopener">WSDOT</a> directly before you drive.</p>';
     $('incidents-body').innerHTML = '';
     const scElErr = $('incidents-scope');
     if (scElErr) { scElErr.innerHTML = ''; scElErr.hidden = true; }
@@ -1282,7 +1282,7 @@ const CORRIDOR_POINTS = [
   { name: 'Rainier', lat: 46.0890, lon: -122.9360 },
   { name: 'St. Helens', lat: 45.8595, lon: -122.8210 },
   { name: 'Scappoose', lat: 45.7407, lon: -122.8773 },
-  { name: 'Portland end — St. Johns', lat: 45.5897, lon: -122.7730 }
+  { name: 'Portland end: St. Johns', lat: 45.5897, lon: -122.7730 }
 ];
 const routeHourlyCache = {};
 function wxFlags(periods) {
@@ -1344,8 +1344,8 @@ async function loadRouteAhead() {
    carry — with a 10-minute cache-bust bucket, and the card re-renders
    on the same 10-minute beat the Bend run used. */
 const MTHOOD_CAMS = [
-  { name: 'Government Camp — US-26 at Timberline Hwy · MP 54', url: 'https://www.TripCheck.com/roadcams/cams/GovernmentCamp_pid624.jpg' },
-  { name: 'Blue Box Pass Summit — US-26 · MP 64', url: 'https://www.TripCheck.com/roadcams/cams/Blue%20Box%20Pass_pid1919.JPG' }
+  { name: 'Government Camp: US-26 at Timberline Hwy · MP 54', url: 'https://www.TripCheck.com/roadcams/cams/GovernmentCamp_pid624.jpg' },
+  { name: 'Blue Box Pass Summit: US-26 · MP 64', url: 'https://www.TripCheck.com/roadcams/cams/Blue%20Box%20Pass_pid1919.JPG' }
 ];
 function loadMtHood() {
   const body = $('mthood-body');
@@ -1463,10 +1463,10 @@ function fishLadderLine(fish) {
   if (bon.latest_date && tda && tda.latest_date
       && Math.round((isoDay(bon.latest_date) - isoDay(tda.latest_date))
         / DAY_MS) >= 2) {
-    lag = ' The Dalles posts a few days behind Bonneville — its video'
+    lag = ' The Dalles posts a few days behind Bonneville, its video'
       + ' counts are reviewed before they publish.';
   }
-  return '<p class="fish-ladder">Up the ladder — ' + parts.join(' &nbsp;·&nbsp; ')
+  return '<p class="fish-ladder">Up the ladder, ' + parts.join(' &nbsp;·&nbsp; ')
     + '.' + lag + '</p>';
 }
 const FISH_RUNS = [
@@ -1487,7 +1487,7 @@ function runState(run, fish, month) {
   const timing = run.timing && fish.timing && fish.timing.by_species
     ? fish.timing.by_species[run.timing] : null;
   if (run.sp === 'steelhead') {
-    return 'Two runs a year (summer + winter) — counted, not wave-tracked:'
+    return 'Two runs a year (summer + winter), counted, not wave-tracked:'
       + ' their dam-to-dam travel was too erratic to project honestly'
       + ' (see the Tracker).'
       + (latestTxt ? ' Latest at Bonneville: ' + latestTxt + '.' : '');
@@ -1502,12 +1502,12 @@ function runState(run, fish, month) {
     return s;
   }
   if (timing && latest != null && latest > 0) {
-    return 'Winding down — in a typical year ~' + timing.pct_past_typical
+    return 'Winding down, in a typical year ~' + timing.pct_past_typical
       + '% of this run has passed Bonneville by now (' + timing.years
       + '), and the tail is still moving: ' + latestTxt + ' at Bonneville.';
   }
   if (ytd[run.sp] != null) {
-    return 'Done for this year — ' + num(ytd[run.sp])
+    return 'Done for this year, ' + num(ytd[run.sp])
       + ' past Bonneville for the season.';
   }
   return 'Outside its typical window.';
@@ -1533,7 +1533,7 @@ const HEAT_BIN_MI = 5, HEAT_MAX_RM = 230;
 const HEAT_COLORS = ['#fdeeda', '#fbd9a8', '#f5b74d', '#ee8f2e', '#c2540a'];
 const HEAT_WORDS = ['a few fish around', 'some fish moving through',
   'fish likely here', 'a strong push likely here',
-  'hot — fish likely here now'];
+  'hot, fish likely here now'];
 function heatBucket(score) {
   if (!(score > 0.02)) return -1;
   return Math.min(4, Math.floor(score * 5));
@@ -1622,12 +1622,12 @@ function verdictHTML(fish, model) {
   const d = model.driver;
   let clause;
   if (d && rating !== 'SLOW') {
-    clause = 'the ' + d.label + ' run is the story — ' + num(d.trend.latest)
+    clause = 'the ' + d.label + ' run is the story, ' + num(d.trend.latest)
       + ' counted at Bonneville on ' + fmtMD(d.trend.latestDate)
       + ', about ' + num(Math.round(d.trend.avg3)) + ' a day lately, '
       + d.trend.word + '.';
   } else if (d) {
-    clause = 'very little is moving — the latest ' + d.label
+    clause = 'very little is moving, the latest ' + d.label
       + ' count was ' + num(d.trend.latest) + ' at Bonneville on '
       + fmtMD(d.trend.latestDate) + '.';
   } else {
@@ -1640,7 +1640,7 @@ function verdictHTML(fish, model) {
   if (rating !== 'GOOD'
       && heatModel(fish, 1).homeScore(tref.rm) >= 0.45) {
     html += '<p class="verdict-tomorrow">Tomorrow looks better on your'
-      + ' stretch — the same math puts it at GOOD.</p>';
+      + ' stretch, the same math puts it at GOOD.</p>';
   }
   return html;
 }
@@ -1674,12 +1674,12 @@ function whyHTML(fish, model, slow, fast) {
     const sh = waveTownWindow(wd, 86, slow, fast);
     parts.push('The biggest recent surge: ' + num(w.count) + ' '
       + spLabel(w.species) + ' counted at Bonneville on ' + fmtDay(wd)
-      + ' — at the measured pace it passed St. Helens about '
+      + ', at the measured pace it passed St. Helens about '
       + winText(sh[0], sh[1]) + '.');
   }
   parts.push('The pace is measured, not guessed: in 2026\'s own counts,'
     + ' surges took about 2 days from Bonneville to The Dalles and 3 to'
-    + ' John Day — inside the published 13–26 miles a day for Columbia'
+    + ' John Day, inside the published 13–26 miles a day for Columbia'
     + ' Chinook.');
   let basis = '';
   const bm = fish.model || {};
@@ -1687,12 +1687,12 @@ function whyHTML(fish, model, slow, fast) {
     basis = '<p>How these estimates are made: a “wave” is a day whose'
       + ' Bonneville count is at least twice the median of the 14 days'
       + ' before it, and at least 100 fish. ' + esc(bm.basis)
-      + ' Positions are bands, never points — a real school spreads'
+      + ' Positions are bands, never points, a real school spreads'
       + ' over miles and days.</p>';
   }
-  return '<details class="why-box"><summary>Why this call? — the counts'
+  return '<details class="why-box"><summary>Why this call?, the counts'
     + ' behind it</summary><p>This call is an estimate built from the'
-    + ' dam counts on the card above — where the runs are, at the pace'
+    + ' dam counts on the card above, where the runs are, at the pace'
     + ' this year’s counts actually measured. Counted numbers are'
     + ' facts; positions and ratings are the honest math between'
     + ' them.</p><p>' + parts.join(' ') + '</p>' + basis + '</details>';
@@ -1717,7 +1717,7 @@ function renderSalmonLayer(model) {
         + ' (estimate)</div>'
         + popRows([coordPair((a[0] + b[0]) / 2, (a[1] + b[1]) / 2,
           popStr('Segment middle', 'Mitad del tramo'))])
-        + '<div class="mapcard-foot">From today\'s dam counts — the Salmon Tracker'
+        + '<div class="mapcard-foot">From today\'s dam counts, the Salmon Tracker'
         + ' card in Outdoors shows the work.</div></div>', POP_OPTS);
   }
 }
@@ -1765,7 +1765,7 @@ function heatStripHTML(model) {
     + 'A few · <span class="lg" style="background:#dde3ea"></span>'
     + 'No signal</p>'
     + '<p class="track-caption">Estimated from today’s dam counts, by'
-    + ' river mile. Gray means no signal from the counts — not that'
+    + ' river mile. Gray means no signal from the counts, not that'
     + ' the water is empty.</p>';
 }
 /* The no-overlap rule, enforced mechanically: once the strip is in
@@ -1818,7 +1818,7 @@ function waveList(fish, slow, fast) {
   const waves = (fish.waves || []).slice(0, 4);
   if (!waves.length) {
     return '<p class="status-note">No distinct surge in the last 45 days'
-      + ' of Bonneville counts — lately the runs have moved as a'
+      + ' of Bonneville counts, lately the runs have moved as a'
       + ' trickle, not in waves. The next surge day (a count at least'
       + ' twice the recent two-week median) will appear here with its'
       + ' estimated windows.</p>';
@@ -1839,7 +1839,7 @@ function waveList(fish, slow, fast) {
     else if (hi < 216) nowTxt = 'Today it is estimated between The Dalles and John Day.';
     else if (lo < 216) nowTxt = 'Today it is estimated around John Day.';
     else nowTxt = 'By now it is estimated past John Day.';
-    return '<li><strong>' + spLabel(w.species) + ' wave — ' + num(w.count)
+    return '<li><strong>' + spLabel(w.species) + ' wave, ' + num(w.count)
       + ' counted at Bonneville on ' + fmtDay(wd) + '.</strong><br>'
       + 'Estimated past St. Helens ' + winText(sh[0], sh[1])
       + ' · past Rainier ' + winText(ra[0], ra[1]) + '<br>'
@@ -1969,11 +1969,11 @@ const QUAD_CORNERS = {
   anchor: { name: 'Anchoring', cls: 'qc-br', icon: 'preview-icon-anchor.jpg',
     line: 'Anchor up and let the push work your gear.' },
   troll: { name: 'Trolling', cls: 'qc-tr', icon: 'preview-icon-troll.jpg',
-    line: 'Too rough to sit still — keep moving and troll through it.' },
+    line: 'Too rough to sit still, keep moving and troll through it.' },
   plunk: { name: 'Plunking', cls: 'qc-tl', icon: 'preview-icon-plunk.jpg',
-    line: 'Bank weather — plunk it with enough lead to hold bottom.' },
+    line: 'Bank weather, plunk it with enough lead to hold bottom.' },
   steel: { name: 'Bank steelhead', cls: 'qc-bl', icon: 'preview-icon-steel.jpg',
-    line: 'Soft water — work the bank and the creeks.' }
+    line: 'Soft water, work the bank and the creeks.' }
 };
 function quadCall(x, rough) {
   if (x >= 0.5) return rough >= 0.5 ? 'troll' : 'anchor';
@@ -1993,7 +1993,7 @@ function renderDayPlan() {
   if (!body) return;
   if (!currentEvents) {
     body.innerHTML = '<p class="status-note">🌊 The current predictions'
-      + ' didn\'t load — no fishing call right now. The tide card above'
+      + ' didn\'t load, no fishing call right now. The tide card above'
       + ' still shows the turns, and slack water is dead time for'
       + ' plunking and wobblers either way.</p>';
     return;
@@ -2060,14 +2060,14 @@ function renderDayPlan() {
   }
   const why = '<p class="quad-why"><strong>' + quadDayLabel(quadDay)
     + ': ' + QUAD_CORNERS[call].name + '.</strong> The river has '
-    + tidePhrase + ' at Walker Island, with ' + wxPhrase + ' — '
+    + tidePhrase + ' at Walker Island, with ' + wxPhrase + ', '
     + QUAD_CORNERS[call].line + '</p>';
   const src = currentMode === 'noaa'
     ? 'Currents: NOAA predictions for Walker Island (RM ~64), the'
       + ' county\'s lower-river reference. Weather: National Weather'
-      + ' Service for St. Helens. A rough guide, not a promise —'
+      + ' Service for St. Helens. A rough guide, not a promise,'
       + ' the river gets the last word.'
-    : 'Currents estimated from the St. Helens tide curve — NOAA\'s'
+    : 'Currents estimated from the St. Helens tide curve: NOAA\'s'
       + ' current station didn\'t answer. Weather: National Weather'
       + ' Service for St. Helens. A rough guide, not a promise.';
   body.innerHTML = '<div class="plan-chips">' + chips + '</div>'
@@ -2122,7 +2122,7 @@ async function loadFish() {
   try { fish = await getSnapshot('fish.json'); } catch (e) { /* below */ }
   if (!fish || !fish.dams || !fish.dams.BON) {
     const msg = '<p class="status-note">🐟 The dam counts didn\'t load'
-      + ' — the fish snapshot is missing from the latest collection.'
+      + ', the fish snapshot is missing from the latest collection.'
       + ' The counters\' numbers will be back with the next one.</p>';
     if (fbody) fbody.innerHTML = msg;
     if (tbody) tbody.innerHTML = msg;
@@ -2135,12 +2135,12 @@ async function loadFish() {
   if (fbody) {
     const bon = fish.dams.BON;
     fbody.innerHTML =
-      '<h3 class="subhead">Bonneville Dam — counted '
+      '<h3 class="subhead">Bonneville Dam, counted '
       + fmtDay(isoDay(bon.latest_date)) + '</h3>'
       + '<div class="fish-rows">' + fishCountRows(bon.counts || {}) + '</div>'
       + fishSeasonLine(bon.ytd)
       + fishLadderLine(fish)
-      + '<h3 class="subhead">Run timing — what\'s moving, what\'s next</h3>'
+      + '<h3 class="subhead">Run timing, what\'s moving, what\'s next</h3>'
       + '<div class="run-rows">' + FISH_RUNS.map(r =>
           '<div class="run-row"><span class="run-name">' + r.name
           + '</span><span class="run-win">' + r.win
@@ -2154,7 +2154,7 @@ async function loadFish() {
     tbody.innerHTML = verdictHTML(fish, heat)
       + heatStripHTML(heat)
       + whyHTML(fish, heat, slow, fast)
-      + '<details class="wave-details"><summary>Wave detail — the'
+      + '<details class="wave-details"><summary>Wave detail, the'
       + ' counted surges and their windows</summary>'
       + waveList(fish, slow, fast) + '</details>';
     renderSalmonLayer(heat);
@@ -2217,7 +2217,7 @@ const SH_RIVERS = [
   { id: 'big_creek', name: 'Big Creek', county: false, kind: 'rain',
     basin: 'big_creek', tau: 0.7,
     season: [[1110, 1119, 0.45], [1120, 1209, 0.72], [1210, 131, 1.0], [201, 215, 0.72], [216, 228, 0.45]],
-    window: 'it has the region\u2019s earliest hatchery run — fish from December into January',
+    window: 'it has the region\u2019s earliest hatchery run, fish from December into January',
     anchor: { key: 'knappa', lat: 46.13, lon: -123.60 },
     sun: { lat: 46.14, lon: -123.58 } },
   { id: 'gnat_creek', name: 'Gnat Creek', county: false, kind: 'rain',
@@ -2468,12 +2468,12 @@ function shRiverResult(river, ctx, env, fossAnalysis) {
        untouched; only the inputs are forecast, and the lines say so. */
     if (rainFlow) {
       flow = { state: rainFlow.state, score: rainFlow.score };
-      flowLine = 'Flow \u2014 forecast read: no gauge can measure a day that has not happened, so the rain expected over the basin runs through the same rain-to-river read the ungauged creeks use \u2014 '
+      flowLine = 'Flow, forecast read: no gauge can measure a day that has not happened, so the rain expected over the basin runs through the same rain-to-river read the ungauged creeks use, '
         + rainFlow.p24.toFixed(2) + ' in in 24 h, ' + rainFlow.p72.toFixed(2)
         + ' in in 72 h through that day: ' + rainFlow.state + '. Forecast estimate.';
     } else {
       flow = { state: 'unknown', score: 12 };
-      flowLine = 'Flow \u2014 the forecast feed carried no rain amounts for that day, so the river part of this call leans on timing and weather alone.';
+      flowLine = 'Flow, the forecast feed carried no rain amounts for that day, so the river part of this call leans on timing and weather alone.';
     }
   } else if (river.kind === 'gauge') {
     const g = env.gauges[river.gauge] ? shAnalyzeGauge(
@@ -2482,7 +2482,7 @@ function shRiverResult(river, ctx, env, fossAnalysis) {
     if (g) {
       flow = { state: g.state, score: g.score };
       daysSincePeak = g.hrsSincePeak / 24;
-      flowLine = 'Flow \u2014 ' + esc(river.gaugeLabel) + ': ' + Math.round(g.qNow)
+      flowLine = 'Flow, ' + esc(river.gaugeLabel) + ': ' + Math.round(g.qNow)
         + ' cfs right now, ' + g.state
         + (g.level ? ', ' + g.level + ' for this date' : '')
         + (g.peak > 0 && g.state === 'dropping'
@@ -2493,8 +2493,8 @@ function shRiverResult(river, ctx, env, fossAnalysis) {
       }
     } else if (rainFlow) {
       flow = { state: rainFlow.state, score: Math.round(rainFlow.score * 0.8) };
-      flowLine = 'Flow \u2014 the gauge feed did not answer, so this falls back to basin rain: '
-        + rainFlow.p24.toFixed(2) + ' in in the last 24 hours over the basin \u2014 read as ' + rainFlow.state + '.';
+      flowLine = 'Flow, the gauge feed did not answer, so this falls back to basin rain: '
+        + rainFlow.p24.toFixed(2) + ' in in the last 24 hours over the basin, read as ' + rainFlow.state + '.';
     }
   } else if (river.kind === 'proxy') {
     if (rainFlow) {
@@ -2503,20 +2503,20 @@ function shRiverResult(river, ctx, env, fossAnalysis) {
         flow.score = Math.round((rainFlow.score + fossAnalysis.score) / 2);
         if (fossAnalysis.state === 'rising' && rainFlow.p24 >= 0.3) flow.state = 'rising';
       }
-      flowLine = 'Flow \u2014 no gauge on this fork. Read from rain over its own basin ('
-        + rainFlow.p24.toFixed(2) + ' in in 24 h, ' + rainFlow.p72.toFixed(2) + ' in in 72 h \u2014 ' + rainFlow.state + ')'
+      flowLine = 'Flow, no gauge on this fork. Read from rain over its own basin ('
+        + rainFlow.p24.toFixed(2) + ' in in 24 h, ' + rainFlow.p72.toFixed(2) + ' in in 72 h, ' + rainFlow.state + ')'
         + (fossAnalysis ? ' and the Foss gauge on the main Nehalem (' + fossAnalysis.state + ' at '
           + Math.round(fossAnalysis.qNow) + ' cfs)' : '') + '. Estimate.';
     }
   } else if (rainFlow) {
     flow = { state: rainFlow.state, score: rainFlow.score };
-    flowLine = 'Flow \u2014 ungauged creek: no gauge exists here, so flow is read from rain over its basin \u2014 '
+    flowLine = 'Flow, ungauged creek: no gauge exists here, so flow is read from rain over its basin, '
       + rainFlow.p24.toFixed(2) + ' in in the last 24 hours, ' + rainFlow.p72.toFixed(2)
       + ' in in the last 72: ' + rainFlow.state + '. Rain-based estimate.';
   }
   if (!flow) {
     flow = { state: 'unknown', score: 12 };
-    flowLine = 'Flow \u2014 neither the env.gauges nor the basin-rain snapshot answered this time; the call leans on timing and weather alone.';
+    flowLine = 'Flow, neither the env.gauges nor the basin-rain snapshot answered this time; the call leans on timing and weather alone.';
   }
 
   const risingHard = flow.state === 'rising' && rainFlow && rainFlow.p24 >= 0.75;
@@ -2527,33 +2527,33 @@ function shRiverResult(river, ctx, env, fossAnalysis) {
   if (flow.state === 'rising') clarityScore = Math.min(clarityScore, 20);
   const clarityLine = clarity
     ? (fc
-      ? 'Clarity \u2014 forecast ' + clarity.band + ' (estimate). Modeled from the rain expected over the basin '
-        + 'and this creek\u2019s clearing speed \u2014 a forecast read, not measured water'
+      ? 'Clarity, forecast ' + clarity.band + ' (estimate). Modeled from the rain expected over the basin '
+        + 'and this creek\u2019s clearing speed, a forecast read, not measured water'
         + (basin && basin.first_flush
           ? '; this is the season\u2019s first big rain after a dry spell, which dirties the water longest' : '') + '.'
-      : 'Clarity \u2014 ' + clarity.band + ' (estimate). Modeled from basin rain, how long since the river peaked, '
+      : 'Clarity, ' + clarity.band + ' (estimate). Modeled from basin rain, how long since the river peaked, '
         + 'and this creek\u2019s clearing speed' + (basin && basin.first_flush
           ? '; this is the season\u2019s first big rain after a dry spell, which dirties the water longest' : '') + '.')
     : (fc
-      ? 'Clarity \u2014 no forecast rain data for that day, so clarity is not scored.'
-      : 'Clarity \u2014 no basin-rain data this time, so clarity is not scored.');
+      ? 'Clarity, no forecast rain data for that day, so clarity is not scored.'
+      : 'Clarity, no basin-rain data this time, so clarity is not scored.');
 
   const periods = env.forecasts[river.anchor.key];
   const wx = periods ? shDayWeather(periods, ctx.key) : null;
-  let freeze = 0, coldLine = 'Cold \u2014 forecast unavailable this time.';
+  let freeze = 0, coldLine = 'Cold, forecast unavailable this time.';
   if (wx && wx.tMin != null) {
     if (wx.tMin < 28) freeze = -40;
     else if (wx.tMin < 32) freeze = -15;
     else if (wx.tMin < 34) freeze = -5;
-    coldLine = 'Cold \u2014 ' + wx.tMin + '\u00b0F around first light. ' + (wx.tMin < 28
-      ? 'Below about 28\u00b0F the line, the rod guides and the reel all freeze \u2014 most anglers stay home. (Local knowledge, not an agency number.)'
+    coldLine = 'Cold, ' + wx.tMin + '\u00b0F around first light. ' + (wx.tMin < 28
+      ? 'Below about 28\u00b0F the line, the rod guides and the reel all freeze, most anglers stay home. (Local knowledge, not an agency number.)'
       : wx.tMin < 32
-        ? 'Below freezing the rod guides and line ice up \u2014 fishable, but you will be picking ice out of the guides. (Local knowledge, not an agency number.)'
+        ? 'Below freezing the rod guides and line ice up, fishable, but you will be picking ice out of the guides. (Local knowledge, not an agency number.)'
         : wx.tMin < 34
-          ? 'Right at the edge of icing \u2014 guides may skim over early.'
-          : 'Above freezing \u2014 no icing problem.');
+          ? 'Right at the edge of icing, guides may skim over early.'
+          : 'Above freezing, no icing problem.');
   }
-  let weatherPen = 0, weatherLine = 'Weather \u2014 forecast unavailable this time.';
+  let weatherPen = 0, weatherLine = 'Weather, forecast unavailable this time.';
   if (wx) {
     if (wx.hasQpf && wx.qpfIn >= 0.3) weatherPen -= 10;
     else if (wx.hasQpf && wx.qpfIn >= 0.15) weatherPen -= 6;
@@ -2561,9 +2561,9 @@ function shRiverResult(river, ctx, env, fossAnalysis) {
     else if (!wx.hasQpf && wx.pop >= 80) weatherPen -= 6;
     if (wx.gust >= 30) weatherPen -= 5; else if (wx.gust >= 22) weatherPen -= 2;
     weatherPen = Math.max(weatherPen, -14);
-    weatherLine = 'Weather \u2014 ' + (wx.hasQpf
+    weatherLine = 'Weather, ' + (wx.hasQpf
       ? (wx.qpfIn >= 0.05
-        ? 'about ' + wx.qpfIn.toFixed(2) + ' in of rain expected in daylight hours \u2014 the river may rise again'
+        ? 'about ' + wx.qpfIn.toFixed(2) + ' in of rain expected in daylight hours, the river may rise again'
         : 'little or no rain expected in daylight hours')
       : (wx.pop >= 50 ? wx.pop + '% chance of rain in daylight hours' : 'rain not expected in daylight hours'))
       + (wx.gust >= 22 ? '; gusts to ' + wx.gust + ' mph make casting work' : '') + '.';
@@ -2582,39 +2582,39 @@ function shRiverResult(river, ctx, env, fossAnalysis) {
        mid-April, so an out-of-season date from May on is BEFORE the
        next run; one in Jan–Apr is past this year's. */
     const before = ctx.md >= 501;
-    why = (before ? 'Too early for this river \u2014 ' : 'Past this river\u2019s run for the year \u2014 ') + river.window + '.'
+    why = (before ? 'Too early for this river, ' : 'Past this river\u2019s run for the year, ') + river.window + '.'
       + (base >= 55 ? ' The water itself is in decent shape.' : '');
   } else if (clarity && clarity.band === 'blown out') {
-    why = 'Blown out \u2014 too much color in the water after the rain. Wait for the drop.';
+    why = 'Blown out, too much color in the water after the rain. Wait for the drop.';
   } else if (freeze <= -40) {
-    why = 'Bitter cold at first light \u2014 line, guides and reel will freeze. Most anglers stay home.';
+    why = 'Bitter cold at first light, line, guides and reel will freeze. Most anglers stay home.';
   } else if (flow.state === 'dropping' && clarity && (clarity.band === 'steelhead green' || clarity.band === 'stained')) {
-    why = 'Dropping into ' + clarity.band + ' \u2014 the window every winter angler waits for'
+    why = 'Dropping into ' + clarity.band + ', the window every winter angler waits for'
       + (timing.mult >= 1 ? ', and the run is on' : '') + '.';
   } else if (flow.state === 'rising') {
-    why = 'On the rise \u2014 fresh fish push in on water like this; the fishing turns on as it starts to drop.';
+    why = 'On the rise, fresh fish push in on water like this; the fishing turns on as it starts to drop.';
   } else if (flow.state === 'low') {
-    why = 'Low water \u2014 what fish are here will be spooky. Go small, quiet, and early.';
+    why = 'Low water, what fish are here will be spooky. Go small, quiet, and early.';
   } else if (freeze === -15) {
-    why = 'Fishable water, but below freezing at first light \u2014 expect iced guides and stiff fingers.';
+    why = 'Fishable water, but below freezing at first light, expect iced guides and stiff fingers.';
   } else if (clarity && clarity.band === 'muddy') {
-    why = 'Still muddy from the last rain \u2014 it fishes better a day or two into the drop.';
+    why = 'Still muddy from the last rain, it fishes better a day or two into the drop.';
   } else {
-    why = 'A workable day \u2014 nothing blown out, nothing perfect. First light is your best shot.';
+    why = 'A workable day, nothing blown out, nothing perfect. First light is your best shot.';
   }
 
   const sun = almDay(ctx.tp, river.sun);
-  let lightLine = 'First light \u2014 ';
+  let lightLine = 'First light, ';
   if (sun.dawn && sun.rise && sun.set) {
     const legalStart = new Date(sun.rise.getTime() - 3600e3);
     const legalEnd = new Date(sun.set.getTime() + 3600e3);
     lightLine += almClock(sun.dawn) + ' (sunrise ' + almClock(sun.rise) + '). General Oregon rule: steelhead '
       + 'angling hours run ' + almClock(legalStart) + '\u2013' + almClock(legalEnd)
-      + ' here today \u2014 one hour before sunrise to one hour after sunset; check your river\u2019s regs for exceptions.';
+      + ' here today, one hour before sunrise to one hour after sunset; check your river\u2019s regs for exceptions.';
   } else {
     lightLine += 'sun times unavailable this time.';
   }
-  const timingLine = 'Timing \u2014 ' + (timing.inSeason
+  const timingLine = 'Timing, ' + (timing.inSeason
     ? (timing.mult >= 1 ? 'heart of the run: ' : timing.mult >= 0.7 ? 'in season: ' : 'edge of the season: ')
       + river.window + '.'
     : 'outside the run: ' + river.window + '.');
@@ -2675,7 +2675,7 @@ async function loadSteelhead() {
   const targetEl = $('steelhead-target');
   if (targetEl) {
     targetEl.textContent = (targetOffset === 0 ? 'Today\u2019s call' : 'Tomorrow\u2019s call')
-      + ' \u2014 ' + fmtDay(targetDateObj)
+      + ', ' + fmtDay(targetDateObj)
       + ' \u00b7 river state as of right now, weather from the forecast';
   }
 
@@ -2746,7 +2746,7 @@ async function loadSteelhead() {
   });
   const noteEl = $('steelhead-note');
   if (noteEl) {
-    noteEl.textContent = 'How this works: no fish counts exist for these creeks mid-season, so this judges the day, not the fish \u2014 '
+    noteEl.textContent = 'How this works: no fish counts exist for these creeks mid-season, so this judges the day, not the fish, '
       + 'run timing, flow, clarity, cold and weather. Gauges: USGS. Rain: NOAA MRMS over each creek\u2019s basin'
       + (snap && snap.valid_time ? ' (through ' + esc(almClock(new Date(snap.valid_time))) + ')' : '')
       + '. Clarity and ungauged flow are estimates, labeled as such.';
@@ -2838,7 +2838,7 @@ function renderShipEtas(ships, fetchedAt) {
   });
   const head = snapAgeMin > 20
     ? '<p class="incident-scope">This snapshot\'s positions are ' + Math.round(snapAgeMin)
-      + ' min old — too old for honest ETAs, so none are shown.</p>'
+      + ' min old, too old for honest ETAs, so none are shown.</p>'
     : '';
   return head + rows.map(({ s, info }) => {
     const dirTxt = info.dir === 'up' ? '▲ Upriver (toward Portland)'
@@ -2849,10 +2849,10 @@ function renderShipEtas(ships, fetchedAt) {
       etaTxt = info.etaMin < 2
         ? 'Passing ' + townRef.at + ' right about now'
         : 'Passes ' + townRef.at + ' ≈ ' + fmtTime(new Date(Date.now() + info.etaMin * 60000))
-          + ' — ' + fmtAway(Math.round(info.etaMin)) + ' at its current reported speed';
+          + ', ' + fmtAway(Math.round(info.etaMin)) + ' at its current reported speed';
     } else if (info.moving && info.dir) {
       etaTxt = info.toward
-        ? 'Heading toward ' + townRef.at + ' — no ETA shown (position too old or speed too low to call)'
+        ? 'Heading toward ' + townRef.at + ', no ETA shown (position too old or speed too low to call)'
         : 'Heading away from ' + townRef.at + ' for now';
     }
     return '<div class="ship-row"><div><div class="river-name">🚢 ' + esc(s.name || ('MMSI ' + s.mmsi)) + '</div>'
@@ -2882,9 +2882,9 @@ async function loadShips() {
     if (snap.status === 'ok' && ships.length) {
       body.innerHTML = renderShipEtas(ships, snap.fetched_at);
     } else if (snap.status === 'ok') {
-      body.innerHTML = '<p class="no-alerts">No vessels broadcasting AIS inside the county box at the last collection — the river has quiet stretches, especially at night.</p>';
+      body.innerHTML = '<p class="no-alerts">No vessels broadcasting AIS inside the county box at the last collection, the river has quiet stretches, especially at night.</p>';
     } else {
-      body.innerHTML = '<p class="status-note">🛠️ River traffic is wired end-to-end — the map layer, panel, and collector are built. Ship positions come from AISStream\'s free tier, which needs a free API key added to our fetcher (a person has to do the 2-minute signup; we don\'t create accounts silently). The moment that key lands, live Columbia River ships appear here and on the map.</p>';
+      body.innerHTML = '<p class="status-note">🛠️ River traffic is wired end-to-end, the map layer, panel, and collector are built. Ship positions come from AISStream\'s free tier, which needs a free API key added to our fetcher (a person has to do the 2-minute signup; we don\'t create accounts silently). The moment that key lands, live Columbia River ships appear here and on the map.</p>';
     }
   } catch (e) {
     body.innerHTML = '<p class="fallback">⚠️ River traffic snapshot unavailable right now.</p>';
@@ -2903,9 +2903,9 @@ async function loadFerry() {
     if (snap.status === 'ok' && snap.alert) {
       el.innerHTML = '<div class="alert-item severe"><h3>⚠️ Ferry closure alert posted</h3><p>' + esc(snap.alert) + '</p></div>';
     } else if (snap.status === 'ok') {
-      el.innerHTML = '<p class="no-alerts">✅ No ferry closure alerts posted on the county page at the last check — the Oscar B is running its normal schedule.</p>';
+      el.innerHTML = '<p class="no-alerts">✅ No ferry closure alerts posted on the county page at the last check, the Oscar B is running its normal schedule.</p>';
     } else {
-      el.innerHTML = '<p class="status-note">Ferry alert check didn\'t complete in the latest snapshot — if you\'re counting on the ferry, glance at the official page linked below.</p>';
+      el.innerHTML = '<p class="status-note">Ferry alert check didn\'t complete in the latest snapshot, if you\'re counting on the ferry, glance at the official page linked below.</p>';
     }
   } catch (e) {
     $('ferry-alert-body').innerHTML = '';
@@ -2948,7 +2948,7 @@ function tickFerryNext() {
   const el = $('ferry-next');
   if (!el) return;
   if (ferryAlertActive) {
-    el.innerHTML = '<div class="ferry-next-head">Sailings may be disrupted — see the closure alert above before heading to the landing.</div>';
+    el.innerHTML = '<div class="ferry-next-head">Sailings may be disrupted, see the closure alert above before heading to the landing.</div>';
     return;
   }
   const now = ptNowParts();
@@ -2982,11 +2982,11 @@ const FERRY_CROSS_MIN = 12;
 const FM_TXT = {
   en: { onRiver: 'On the river', left: 'left', arrives: 'gets in about', atDock: 'At the dock',
         nextFromHere: 'next boat from here', tomorrow: 'tomorrow',
-        disrupted: 'Sailings may be disrupted — see the closure alert on the big ferry card above before heading to the landing.',
+        disrupted: 'Sailings may be disrupted, see the closure alert on the big ferry card above before heading to the landing.',
         fromSide: 'From', departs: 'Departs', lastBoat: 'Last boat today' },
   es: { onRiver: 'En el río', left: 'salió a las', arrives: 'llega hacia las', atDock: 'En el muelle',
         nextFromHere: 'el próximo barco desde aquí sale a las', tomorrow: 'mañana',
-        disrupted: 'Los viajes pueden estar interrumpidos — mira el aviso de cierre en la tarjeta grande del ferry antes de ir al embarcadero.',
+        disrupted: 'Los viajes pueden estar interrumpidos, mira el aviso de cierre en la tarjeta grande del ferry antes de ir al embarcadero.',
         fromSide: 'Desde', departs: 'Sale', lastBoat: 'Último barco de hoy' }
 };
 function ferrySideShort(side) { return side.key === 'or' ? 'Westport' : 'Puget Island'; }
@@ -3019,14 +3019,14 @@ function tickFerryMini() {
   const ph = ferryPhase(now);
   let status, pos;
   if (ph.state === 'river') {
-    status = '⛴ ' + T.onRiver + ' — ' + ferrySideShort(ph.from) + ' → ' + ferrySideShort(ph.to)
+    status = '⛴ ' + T.onRiver + ', ' + ferrySideShort(ph.from) + ' → ' + ferrySideShort(ph.to)
       + ' · ' + T.left + ' ' + fmtClock(Math.floor(ph.dep / 60), ph.dep % 60)
       + ', ' + T.arrives + ' ' + fmtClock(Math.floor(ph.arr / 60), ph.arr % 60);
     pos = ph.from.key === 'or' ? ph.frac : 1 - ph.frac; // the track runs Westport (left) to Puget Island (right)
   } else {
     const atSide = FERRY_SIDES.find(s => s.key === ph.atKey);
     const nx = nextSailing(atSide, now);
-    status = '⚓ ' + T.atDock + ' — ' + ferrySideShort(atSide)
+    status = '⚓ ' + T.atDock + ', ' + ferrySideShort(atSide)
       + ' · ' + T.nextFromHere + ' ' + fmtClock(nx.hour, nx.minute) + (nx.tomorrow ? ' ' + T.tomorrow : '');
     pos = ph.atKey === 'or' ? 0 : 1;
   }
@@ -3444,19 +3444,19 @@ function renderEvents() {
       ? (langCur === 'es' ? 'No hay eventos de la comunidad por ahora.'
                           : 'No community events right now.')
       : ({
-      today: 'Nothing left on the calendars for today — the full two weeks are under "All".',
-      weekend: 'Nothing on the calendars this weekend in the current snapshot — try "Next 7 days".',
+      today: 'Nothing left on the calendars for today, the full two weeks are under "All".',
+      weekend: 'Nothing on the calendars this weekend in the current snapshot, try "Next 7 days".',
       week: 'Nothing on the calendars in the next 7 days in the current snapshot.'
     }[currentEventFilter] || 'No upcoming events found on the city calendars for the next two weeks.')) + '</p>';
   }
   const county = (snap.sources || []).find(s => /Columbia County/.test(s.name));
   if (county && county.status === 'blocked_needs_browser') {
-    html += '<p class="status-note">🏛️ Columbia County\'s own calendar is the one holdout: their website only reveals events inside a full web browser (no readable feed exists). Capturing it from Travis\'s computer is the next fetcher step — the city calendars above are already flowing.</p>';
+    html += '<p class="status-note">🏛️ Columbia County\'s own calendar is the one holdout: their website only reveals events inside a full web browser (no readable feed exists). Capturing it from Travis\'s computer is the next fetcher step, the city calendars above are already flowing.</p>';
   }
   if (shown.some(ev => ev.source === 'Facebook')) {
     html += '<p class="status-note">' + (langCur === 'es'
-      ? '📘 Además, eventos públicos de Facebook — los más grandes; no todos los volantes aparecen allí.'
-      : '📘 Plus public events from Facebook — the big ones; not every flyer gets listed there.') + '</p>';
+      ? '📘 Además, eventos públicos de Facebook, los más grandes; no todos los volantes aparecen allí.'
+      : '📘 Plus public events from Facebook, the big ones; not every flyer gets listed there.') + '</p>';
   }
   body.innerHTML = html;
   /* Keep the picked day's pill in view after a re-render. */
@@ -3669,7 +3669,7 @@ function initShare() {
     shareBtn.addEventListener('click', async () => {
       const payload = {
         title: 'Columbia County Live',
-        text: 'Roads, rivers, weather & the Oscar B ferry for Columbia County, Oregon — one live look:',
+        text: 'Roads, rivers, weather & the Oscar B ferry for Columbia County, Oregon, one live look:',
         url: 'https://columbiacountylive.com/'
       };
       if (navigator.share) {
@@ -3677,7 +3677,7 @@ function initShare() {
       } else if (navigator.clipboard) {
         try {
           await navigator.clipboard.writeText(payload.url);
-          shareBtn.textContent = '✅ Link copied — paste it anywhere';
+          shareBtn.textContent = '✅ Link copied, paste it anywhere';
           setTimeout(() => { shareBtn.textContent = 'Share this page'; }, 3500);
         } catch (e) { /* clipboard unavailable */ }
       }
@@ -3699,7 +3699,7 @@ function initShare() {
       } else if (/android/i.test(ua)) {
         help.textContent = 'On Android: open your browser menu (⋮) and choose "Add to Home screen" or "Install app".';
       } else {
-        help.textContent = 'On a computer: look for the install icon at the right of the address bar in Chrome or Edge, or just bookmark this page (Ctrl/Cmd + D) — it updates itself.';
+        help.textContent = 'On a computer: look for the install icon at the right of the address bar in Chrome or Edge, or just bookmark this page (Ctrl/Cmd + D), it updates itself.';
       }
       help.hidden = false;
     });
@@ -3902,24 +3902,24 @@ function initSignpost() {
 
 /* ---------- freshness board ---------- */
 const FRESH_ROWS = [
-  ['National Weather Service — alerts', 'alerts-updated', 'live'],
-  ['National Weather Service — town forecasts', 'forecast-updated', 'live'],
-  ['USGS — river gauges', 'rivers-updated', 'live'],
-  ['NOAA — river tide predictions', 'tides-updated', 'live'],
-  ['Sun & moon — computed on this page (almanac)', 'almanac-updated', 'live'],
-  ['USGS — earthquakes', 'quakes-updated', 'live'],
-  ['NIFC WFIGS — wildfires', 'fires-updated', 'live'],
-  ['Air quality — Open-Meteo model estimate', 'air-updated', 'live'],
-  ['ADS-B — aircraft overhead', 'sky-updated', 'mixed'],
-  ['ISS orbit data — pass predictions (CelesTrak)', 'iss-passes-updated', 'live'],
-  ['Tonight\u2019s sky — clouds & aurora (Open-Meteo / NOAA SWPC)', 'dark-updated', 'live'],
-  ['Fetcher — roads, bridge & cameras (ODOT/WSDOT)', 'roads-updated', 'snapshot'],
-  ['ODOT TripCheck — Mt. Hood cameras', 'mthood-updated', 'live'],
-  ['Fetcher — Oscar B ferry alerts (Wahkiakum Co.)', 'ferry-updated', 'snapshot'],
-  ['Fetcher — events (city & county calendars)', 'events-updated', 'snapshot'],
-  ['Fetcher — river traffic (AIS)', 'ships-updated', 'snapshot'],
-  ['Fetcher — fish counts & salmon tracker (FPC / DART)', 'fish-updated', 'snapshot'],
-  ['Fetcher — steelhead basin rain (NOAA MRMS)', 'steelhead-updated', 'snapshot']
+  ['National Weather Service, alerts', 'alerts-updated', 'live'],
+  ['National Weather Service, town forecasts', 'forecast-updated', 'live'],
+  ['USGS, river gauges', 'rivers-updated', 'live'],
+  ['NOAA, river tide predictions', 'tides-updated', 'live'],
+  ['Sun & moon, computed on this page (almanac)', 'almanac-updated', 'live'],
+  ['USGS, earthquakes', 'quakes-updated', 'live'],
+  ['NIFC WFIGS, wildfires', 'fires-updated', 'live'],
+  ['Air quality: Open-Meteo model estimate', 'air-updated', 'live'],
+  ['ADS-B, aircraft overhead', 'sky-updated', 'mixed'],
+  ['ISS orbit data, pass predictions (CelesTrak)', 'iss-passes-updated', 'live'],
+  ['Tonight\u2019s sky, clouds & aurora (Open-Meteo / NOAA SWPC)', 'dark-updated', 'live'],
+  ['Fetcher, roads, bridge & cameras (ODOT/WSDOT)', 'roads-updated', 'snapshot'],
+  ['ODOT TripCheck: Mt. Hood cameras', 'mthood-updated', 'live'],
+  ['Fetcher: Oscar B ferry alerts (Wahkiakum Co.)', 'ferry-updated', 'snapshot'],
+  ['Fetcher, events (city & county calendars)', 'events-updated', 'snapshot'],
+  ['Fetcher, river traffic (AIS)', 'ships-updated', 'snapshot'],
+  ['Fetcher, fish counts & salmon tracker (FPC / DART)', 'fish-updated', 'snapshot'],
+  ['Fetcher, steelhead basin rain (NOAA MRMS)', 'steelhead-updated', 'snapshot']
 ];
 function renderFreshness() {
   const body = $('freshness-body');
@@ -4026,7 +4026,7 @@ async function initSince() {
   } catch (e) { /* signal unavailable this visit */ }
 
   if (!prev) {
-    body.innerHTML = '<p class="since-welcome"><strong>First visit?</strong> This spot keeps watch between your visits. Come back later and it will tell you what changed while you were away — new weather alerts, river movement, and new events on the calendar.</p>';
+    body.innerHTML = '<p class="since-welcome"><strong>First visit?</strong> This spot keeps watch between your visits. Come back later and it will tell you what changed while you were away, new weather alerts, river movement, and new events on the calendar.</p>';
     card.hidden = false;
   } else if (cur.alerts || cur.riverFt != null || cur.evKeys) {
     const when = fmtDayTime(new Date(prev.t));
@@ -4035,7 +4035,7 @@ async function initSince() {
       const fresh = cur.alerts.filter(a => !prev.alerts.includes(a));
       const cleared = prev.alerts.filter(a => !cur.alerts.includes(a));
       fresh.slice(0, 2).forEach(a => items.push('⚠️ <strong>New alert:</strong> ' + esc(a)));
-      if (fresh.length > 2) items.push('⚠️ …and ' + (fresh.length - 2) + ' more new alerts — see Weather Alerts below.');
+      if (fresh.length > 2) items.push('⚠️ …and ' + (fresh.length - 2) + ' more new alerts, see Weather Alerts below.');
       if (!fresh.length && cleared.length) {
         items.push('✅ Cleared since then: ' + esc(cleared[0]) + (cleared.length > 1 ? ' and ' + (cleared.length - 1) + ' more' : '') + '.');
       }
@@ -4044,7 +4044,7 @@ async function initSince() {
       const delta = cur.riverFt - prev.riverFt;
       if (Math.abs(delta) >= 0.3) {
         items.push('🌊 The Columbia at Port Westward is <strong>' + (delta > 0 ? 'up ' : 'down ')
-          + num(Math.abs(delta), 1) + ' ft</strong> since your last visit — now ' + num(cur.riverFt, 2) + ' ft.');
+          + num(Math.abs(delta), 1) + ' ft</strong> since your last visit, now ' + num(cur.riverFt, 2) + ' ft.');
       }
     }
     if (prev.evKeys && cur.evKeys) {
@@ -4053,14 +4053,14 @@ async function initSince() {
         const first = (cur.evList || []).find(e => freshKeys.includes(e.key));
         items.push('📅 <strong>' + freshKeys.length + (freshKeys.length === 1 ? ' new event' : ' new events')
           + '</strong> added to the calendar' + (first
-            ? ' — soonest: ' + esc(first.title) + ' (' + esc(fmtDay(new Date(first.date + 'T12:00:00'))) + (first.time ? ' ' + esc(first.time) : '') + ')'
+            ? ', soonest: ' + esc(first.title) + ' (' + esc(fmtDay(new Date(first.date + 'T12:00:00'))) + (first.time ? ' ' + esc(first.time) : '') + ')'
             : '') + '.');
       }
     }
     body.innerHTML = '<p class="since-when">Since your last visit · ' + esc(when) + '</p>'
       + (items.length
         ? '<ul class="since-list">' + items.map(i => '<li>' + i + '</li>').join('') + '</ul>'
-        : '<p class="since-quiet">All quiet — no new alerts, the river is holding, and nothing new on the calendar. The good kind of boring.</p>');
+        : '<p class="since-quiet">All quiet, no new alerts, the river is holding, and nothing new on the calendar. The good kind of boring.</p>');
     card.hidden = false;
   }
   // This visit becomes the new baseline — per signal, so a feed that failed
@@ -4080,7 +4080,7 @@ function briefingClean(s) { return String(s == null ? '' : s).replace(/\s+/g, ' 
 function briefingPending(txt) { return !txt || /Loading|Checking|Locating|Working out|Putting/.test(txt); }
 function buildBriefing() {
   const now = new Date();
-  const lines = ['🌲 COLUMBIA COUNTY LIVE — ' + fmtDay(now) + ' · ' + fmtTime(now) + ' PT', ''];
+  const lines = ['🌲 COLUMBIA COUNTY LIVE, ' + fmtDay(now) + ' · ' + fmtTime(now) + ' PT', ''];
   // rows = the same gathered facts, structured for the card's visual front.
   // One pass over the panels feeds both renderings — the designed summary a
   // visitor reads and the plain-text note the Copy button produces — so the
@@ -4103,8 +4103,8 @@ function buildBriefing() {
         rows.push({ icon: '⚠️', label: 'Weather alerts in effect', items, alert: true });
         ready++;
       } else if (ab.querySelector('.fallback')) {
-        lines.push('⚠️ Weather alerts couldn\'t load just now — check weather.gov before heading out.');
-        rows.push({ icon: '⚠️', label: 'Weather', body: 'Alerts couldn\'t load just now — check weather.gov before heading out.' });
+        lines.push('⚠️ Weather alerts couldn\'t load just now, check weather.gov before heading out.');
+        rows.push({ icon: '⚠️', label: 'Weather', body: 'Alerts couldn\'t load just now, check weather.gov before heading out.' });
       }
     }
   }
@@ -4119,9 +4119,9 @@ function buildBriefing() {
       const short = paras.length ? briefingClean(paras[0].textContent) : '';
       const extra = paras.length > 1 ? briefingClean(paras[1].textContent) : '';
       lines.push('🌦️ ' + currentTown.name + (name ? ' · ' + name : '') + ': ' + temp
-        + (short ? ' — ' + short : '') + (extra ? ' (' + extra + ')' : ''));
+        + (short ? ', ' + short : '') + (extra ? ' (' + extra + ')' : ''));
       rows.push({ icon: '🌦️', label: currentTown.name + (name ? ' · ' + name : ''),
-        temp, body: (short ? ' — ' + short : '') + (extra ? ' (' + extra + ')' : '') });
+        temp, body: (short ? ', ' + short : '') + (extra ? ' (' + extra + ')' : '') });
       ready++;
     }
   }
@@ -4150,7 +4150,7 @@ function buildBriefing() {
       lines.push('📅 Today around the county (' + todays.length + (todays.length === 1 ? ' event' : ' events') + '):');
       const items = [];
       todays.slice(0, 4).forEach(ev => {
-        const t = (ev.time ? ev.time + ' — ' : '') + ev.title + (ev.source ? ' (' + ev.source + ')' : '');
+        const t = (ev.time ? ev.time + ', ' : '') + ev.title + (ev.source ? ' (' + ev.source + ')' : '');
         lines.push('• ' + t); items.push(t);
       });
       /* Item 2i (Travis, 2026-11-20): the card's visual front no
@@ -4158,8 +4158,8 @@ function buildBriefing() {
          individual clickable cards (row.evs, see briefingRowHtml).
          The copied/spoken text keeps its compact list form. */
       const row = { icon: '📅', label: 'Today around the county', evs: todays };
-      if (todays.length > 4) { const more = '…and ' + (todays.length - 4) + ' more — the full list is on the page.'; lines.push('• ' + more); }
-      if (todays.length > 6) { row.note = '…and ' + (todays.length - 6) + ' more today — the full list is in the events card.'; }
+      if (todays.length > 4) { const more = '…and ' + (todays.length - 4) + ' more, the full list is on the page.'; lines.push('• ' + more); }
+      if (todays.length > 6) { row.note = '…and ' + (todays.length - 6) + ' more today, the full list is in the events card.'; }
       rows.push(row);
     } else {
       lines.push('📅 Nothing on the city/county calendars today.');
@@ -4170,7 +4170,7 @@ function buildBriefing() {
   lines.push('');
   lines.push('Live page (updates all day): https://columbiacountylive.com/');
   lines.push('Sources: National Weather Service · USGS · ODOT/WSDOT snapshots · city & county calendars. Assembled '
-    + fmtTime(now) + ' PT — the live page always has the newest numbers.');
+    + fmtTime(now) + ' PT, the live page always has the newest numbers.');
   return { text: lines.join('\n'), ready, rows };
 }
 /* The card's visual front: the briefing rendered as designed rows, built
@@ -4221,7 +4221,7 @@ function refreshBriefing() {
   const html = b.ready
     ? b.rows.map(briefingRowHtml).join('')
       + '<p class="briefing-foot">Sources: National Weather Service · USGS · ODOT/WSDOT snapshots · city &amp; county calendars. The live page always has the newest numbers.</p>'
-    : '<p class="briefing-loading">Still gathering today\'s answers — the panels on this page update first, and this summary follows within the minute.</p>';
+    : '<p class="briefing-loading">Still gathering today\'s answers, the panels on this page update first, and this summary follows within the minute.</p>';
   if (html !== lastBriefingHtml) {
     lastBriefingHtml = html;
     view.innerHTML = html;
@@ -4251,15 +4251,15 @@ function initBriefing() {
       } catch (e) { ok = false; }
     }
     showNote(ok
-      ? '✅ Copied — paste it into a text, a post, anywhere. It is stamped with the time it was assembled; the live page stays newer.'
-      : 'Copy didn\'t work in this browser — try again, or use Share as text if that button shows above.');
+      ? '✅ Copied, paste it into a text, a post, anywhere. It is stamped with the time it was assembled; the live page stays newer.'
+      : 'Copy didn\'t work in this browser, try again, or use Share as text if that button shows above.');
   });
   const shareBtn = $('briefing-share-btn');
   if (shareBtn && navigator.share) {
     shareBtn.hidden = false;
     shareBtn.addEventListener('click', async () => {
       refreshBriefing();
-      try { await navigator.share({ title: 'Columbia County Live — today\'s briefing', text: buildBriefing().text }); }
+      try { await navigator.share({ title: 'Columbia County Live, today\'s briefing', text: buildBriefing().text }); }
       catch (e) { /* the visitor closed the share sheet — nothing to report */ }
     });
   }
@@ -4298,15 +4298,15 @@ function homeSavePref() {
    logged in ~/workspace/ccl-redesign/BUILD-LIST.md). No pick = the
    Beaver Falls scenic (Beaver Creek, Columbia County). */
 var TOWN_PHOTOS = {
-  'St. Helens': { src: 'img/town-st-helens.jpg', credit: 'Columbia View Park, St. Helens — photo by Cacophony, CC BY 3.0, Wikimedia Commons' },
-  'Scappoose': { src: 'img/town-scappoose.jpg', credit: 'Welcome to Scappoose — photo by Cacophony, CC BY 3.0, Wikimedia Commons' },
-  'Rainier': { src: 'img/town-rainier.jpg', credit: 'The Columbia River and Lewis & Clark Bridge from Rainier — photo by Kingofthedead, CC BY-SA 4.0, Wikimedia Commons' },
-  'Clatskanie': { src: 'img/town-clatskanie.jpg', credit: 'Clatskanie from the air (1930s) — U.S. Army aerial via the National Archives, public domain, Wikimedia Commons' },
-  'Vernonia': { src: 'img/town-vernonia.jpg', credit: 'The Welcome to Vernonia sign — photo by Geirfuglasker, CC BY-SA 4.0, Wikimedia Commons' },
-  'Columbia City': { src: 'img/town-columbia-city.jpg', credit: 'The railroad crossing, Columbia City — photo by M.O. Stevens, CC BY-SA 4.0, Wikimedia Commons' },
-  'Warren': { src: 'img/town-warren.jpg', credit: 'The Warren Elementary School sign, Warren — photo by Tedder, CC BY 3.0, Wikimedia Commons' }
+  'St. Helens': { src: 'img/town-st-helens.jpg', credit: 'Columbia View Park, St. Helens, photo by Cacophony, CC BY 3.0, Wikimedia Commons' },
+  'Scappoose': { src: 'img/town-scappoose.jpg', credit: 'Welcome to Scappoose, photo by Cacophony, CC BY 3.0, Wikimedia Commons' },
+  'Rainier': { src: 'img/town-rainier.jpg', credit: 'The Columbia River and Lewis & Clark Bridge from Rainier, photo by Kingofthedead, CC BY-SA 4.0, Wikimedia Commons' },
+  'Clatskanie': { src: 'img/town-clatskanie.jpg', credit: 'Clatskanie from the air (1930s): U.S. Army aerial via the National Archives, public domain, Wikimedia Commons' },
+  'Vernonia': { src: 'img/town-vernonia.jpg', credit: 'The Welcome to Vernonia sign, photo by Geirfuglasker, CC BY-SA 4.0, Wikimedia Commons' },
+  'Columbia City': { src: 'img/town-columbia-city.jpg', credit: 'The railroad crossing, Columbia City, photo by M.O. Stevens, CC BY-SA 4.0, Wikimedia Commons' },
+  'Warren': { src: 'img/town-warren.jpg', credit: 'The Warren Elementary School sign, Warren, photo by Tedder, CC BY 3.0, Wikimedia Commons' }
 };
-var TOWN_PHOTO_DEFAULT = { src: 'img/town-default.jpg', credit: 'Beaver Falls, Columbia County — photo by DJ Cane, CC BY-SA 4.0, Wikimedia Commons' };
+var TOWN_PHOTO_DEFAULT = { src: 'img/town-default.jpg', credit: 'Beaver Falls, Columbia County, photo by DJ Cane, CC BY-SA 4.0, Wikimedia Commons' };
 /* REDESIGN FIX BATCH item 3o (Travis, 2026-11-20 22:20): on a town
    pick the card's TEXT never moves — only the background picture
    changes, with motion: the old photo slides off to the LEFT and the
@@ -4421,7 +4421,7 @@ function renderHomePicker() {
     + '<div class="home-chips">' + TOWNS.map(t =>
         '<button class="home-chip' + (homeTown && homeTown.name === t.name ? ' active' : '')
         + '" type="button" data-home-town="' + esc(t.name) + '">' + esc(t.name) + '</button>').join('') + '</div>'
-    + '<p class="home-visit"><button class="home-linkbtn" id="home-visitor-btn" type="button">Just visiting — show me the whole county</button></p>';
+    + '<p class="home-visit"><button class="home-linkbtn" id="home-visitor-btn" type="button">Just visiting, show me the whole county</button></p>';
   body.querySelectorAll('.home-chip').forEach(b => b.addEventListener('click', () => {
     const t = TOWNS.find(x => x.name === b.dataset.homeTown);
     if (!t) return;
@@ -4449,9 +4449,9 @@ function homeRefreshCalNote() {
   const n = (eventsCache.events || []).filter(ev => (ev.source || '').indexOf(homeTown.name) !== -1).length;
   note.textContent = n
     ? (homeLang() === 'es'
-      ? homeTown.name + ' tiene ' + n + ' evento' + (n === 1 ? '' : 's') + ' próximo' + (n === 1 ? '' : 's') + ' — ' + (n === 1 ? 'lleva' : 'llevan') + ' una insignia 📍 en la pestaña de Eventos.'
-      : homeTown.name + ' has ' + n + ' upcoming event' + (n === 1 ? '' : 's') + ' — ' + (n === 1 ? 'it wears' : 'they wear') + ' a 📍 Your town badge over in Events.')
-    : homeTown.name + '\'s calendar is in our sources — it\'s quiet right now, and its events will wear a 📍 badge when they appear.';
+      ? homeTown.name + ' tiene ' + n + ' evento' + (n === 1 ? '' : 's') + ' próximo' + (n === 1 ? '' : 's') + ', ' + (n === 1 ? 'lleva' : 'llevan') + ' una insignia 📍 en la pestaña de Eventos.'
+      : homeTown.name + ' has ' + n + ' upcoming event' + (n === 1 ? '' : 's') + ', ' + (n === 1 ? 'it wears' : 'they wear') + ' a 📍 Your town badge over in Events.')
+    : homeTown.name + '\'s calendar is in our sources, it\'s quiet right now, and its events will wear a 📍 badge when they appear.';
 }
 // Switch the forecast once the boot-time load has settled, so the two loads
 // never race to paint the card. Gives up if the visitor picks a forecast
@@ -4583,7 +4583,7 @@ function initOffline() {
         bar.setAttribute('role', 'status');
         const msg = document.createElement('span');
         msg.className = 'update-toast-msg';
-        msg.textContent = es ? 'Hay una versión nueva del sitio.' : 'A fresh version is ready — tap to refresh';
+        msg.textContent = es ? 'Hay una versión nueva del sitio.' : 'A fresh version is ready, tap to refresh';
         const go = document.createElement('button');
         go.type = 'button';
         go.className = 'update-toast-go';
@@ -4674,7 +4674,7 @@ async function planForecastLines(town) {
       ? ' · rain ' + morning.probabilityOfPrecipitation.value + '%' : '';
     let warn = '';
     if (/(snow|ice|icy|frost|freez)/i.test(morning.shortForecast || '')) {
-      warn = ' <span class="plan-warn">⚠️ The forecast itself mentions it — that can mean slick roads before sunrise; leave extra margin.</span>';
+      warn = ' <span class="plan-warn">⚠️ The forecast itself mentions it, that can mean slick roads before sunrise; leave extra margin.</span>';
     }
     lines.push('<li><span class="plan-ico">🌅</span><span><strong>Tomorrow morning ('
       + esc(fmtDay(new Date(morning.startTime))) + '):</strong> ' + esc(morning.shortForecast)
@@ -4694,7 +4694,7 @@ async function planFerryLine() {
   }).sort((a, b) => parseTimeToMinutes(a.when) - parseTimeToMinutes(b.when));
   let html = '<li><span class="plan-ico">⛴️</span><span><strong>First Oscar B sailings tomorrow:</strong> '
     + firsts.map(f => esc(f.label) + ' ' + esc(f.when)).join(' · ') + '.';
-  if (alert) html += ' <span class="plan-warn">⚠️ A ferry closure alert is posted — check the ferry card below before counting on them.</span>';
+  if (alert) html += ' <span class="plan-warn">⚠️ A ferry closure alert is posted, check the ferry card below before counting on them.</span>';
   return html + '</span></li>';
 }
 async function planEventsLine() {
@@ -4714,7 +4714,7 @@ async function planEventsLine() {
     (ev.time ? esc(ev.time) + ' ' : '') + esc(ev.title)).join(' · ');
   const more = list.length > 3 ? ' · +' + (list.length - 3) + ' more in the events card' : '';
   return '<li><span class="plan-ico">📅</span><span><strong>Tomorrow (' + esc(label) + '):</strong> '
-    + list.length + (list.length === 1 ? ' event' : ' events') + ' around the county — ' + named + more + '.</span></li>';
+    + list.length + (list.length === 1 ? ' event' : ' events') + ' around the county, ' + named + more + '.</span></li>';
 }
 async function planRiverLine() {
   const d = await getJSON(USGS_IV_URL);
@@ -4756,7 +4756,7 @@ async function buildPlan() {
   if (ferry) lines.push(ferry);
   if (events) lines.push(events);
   if (!lines.length) {
-    body.innerHTML = '<p class="fallback">Tonight\'s brief couldn\'t be assembled just now — the panels below carry the live numbers as always.</p>';
+    body.innerHTML = '<p class="fallback">Tonight\'s brief couldn\'t be assembled just now, the panels below carry the live numbers as always.</p>';
     return;
   }
   body.innerHTML = '<ul class="plan-lines">' + lines.join('') + '</ul>'
@@ -4853,8 +4853,8 @@ function evcalIcs(ev) {
   const desc = 'Listed by ' + (ev.source || 'a local calendar')
     + ' and collected by Columbia County Live.'
     + (evcalHasTime(ev)
-      ? ' The calendar block is set to one hour — check the official event page for the real end time, the place, and any changes: '
-      : ' No start time was listed — this is an all-day entry. Check the official event page for the time, the place, and any changes: ')
+      ? ' The calendar block is set to one hour, check the official event page for the real end time, the place, and any changes: '
+      : ' No start time was listed, this is an all-day entry. Check the official event page for the time, the place, and any changes: ')
     + (ev.url || '');
   const lines = [
     'BEGIN:VCALENDAR', 'VERSION:2.0',
@@ -4895,7 +4895,7 @@ function evcalDownload(ev, btn) {
     setTimeout(() => { try { URL.revokeObjectURL(url); } catch (e) {} }, 4000);
     if (btn) {
       const old = btn.textContent;
-      btn.textContent = '✓ Added — open the file';
+      btn.textContent = '✓ Added, open the file';
       btn.classList.add('evcal-added');
       setTimeout(() => { btn.textContent = old; btn.classList.remove('evcal-added'); }, 3500);
     }
@@ -5192,7 +5192,7 @@ function renderTides() {
     const preds = tideData[st.id];
     if (!preds || !preds.length) {
       return '<div class="tide-station">' + head
-        + '<p class="fallback">Tide predictions couldn\'t load just now — the official numbers live at '
+        + '<p class="fallback">Tide predictions couldn\'t load just now, the official numbers live at '
         + '<a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=' + st.id
         + '" target="_blank" rel="noopener">NOAA Tides &amp; Currents</a>.</p></div>';
     }
@@ -5200,17 +5200,17 @@ function renderTides() {
     const next = nextIdx >= 0 ? preds[nextIdx] : null;
     if (!next) {
       return '<div class="tide-station">' + head
-        + '<p class="tide-line">The prediction window ran out — a reload brings the next turns.</p></div>';
+        + '<p class="tide-line">The prediction window ran out, a reload brings the next turns.</p></div>';
     }
     const kind = next.type === 'H' ? 'High tide' : 'Low tide';
     let line;
     if (next.t - now <= 30 * 60000) {
-      line = '🌊 About <strong>slack water</strong> now — ' + kind.toLowerCase() + ' '
+      line = '🌊 About <strong>slack water</strong> now, ' + kind.toLowerCase() + ' '
         + num(next.v, 1) + ' ft at ' + fmtTime(new Date(next.t))
         + ' (' + tideAway(next.t - now) + ').';
     } else {
       line = 'The tide is <strong>' + (next.type === 'H' ? 'coming in' : 'going out')
-        + '</strong> — next, <strong>' + kind.toLowerCase() + ' ' + num(next.v, 1)
+        + '</strong>, next, <strong>' + kind.toLowerCase() + ' ' + num(next.v, 1)
         + ' ft</strong> at ' + fmtTime(new Date(next.t))
         + ' (' + tideAway(next.t - now) + ').';
     }
@@ -5245,8 +5245,8 @@ initTides();
 const TCHART_L = {
   en: {
     loading: 'Loading the tide curve…',
-    fail: 'The tide curve couldn\'t load just now — the official predictions live at <a href="https://tidesandcurrents.noaa.gov/" target="_blank" rel="noopener">NOAA Tides &amp; Currents</a>.',
-    stnFail: 'Tide predictions couldn\'t load for this station just now — the official numbers live at ',
+    fail: 'The tide curve couldn\'t load just now, the official predictions live at <a href="https://tidesandcurrents.noaa.gov/" target="_blank" rel="noopener">NOAA Tides &amp; Currents</a>.',
+    stnFail: 'Tide predictions couldn\'t load for this station just now, the official numbers live at ',
     rising: 'coming in', falling: 'going out',
     highWord: 'high tide', lowWord: 'low tide',
     nextHigh: 'Next high tide', nextLow: 'Next low tide',
@@ -5255,8 +5255,8 @@ const TCHART_L = {
   },
   es: {
     loading: 'Cargando la curva de mareas…',
-    fail: 'La curva de mareas no cargó esta vez — las predicciones oficiales están en <a href="https://tidesandcurrents.noaa.gov/" target="_blank" rel="noopener">NOAA Tides &amp; Currents</a>.',
-    stnFail: 'Las predicciones no cargaron para esta estación — los números oficiales están en ',
+    fail: 'La curva de mareas no cargó esta vez, las predicciones oficiales están en <a href="https://tidesandcurrents.noaa.gov/" target="_blank" rel="noopener">NOAA Tides &amp; Currents</a>.',
+    stnFail: 'Las predicciones no cargaron para esta estación, los números oficiales están en ',
     rising: 'subiendo', falling: 'bajando',
     highWord: 'pleamar', lowWord: 'bajamar',
     nextHigh: 'Próxima pleamar', nextLow: 'Próxima bajamar',
@@ -5352,12 +5352,12 @@ function renderTideChart() {
     if (next.t - now <= 30 * 60000) {
       html += '<p class="tide-line tchart-now">🌊 ' + (es ? 'Casi ' : 'About ')
         + '<strong>' + (es ? 'aguas en calma' : 'slack water') + '</strong> '
-        + (es ? 'ahora — ' : 'now — ') + '<strong>' + kind + ' ' + num(next.v, 1) + ' ' + L.ft + '</strong> '
+        + (es ? 'ahora, ' : 'now, ') + '<strong>' + kind + ' ' + num(next.v, 1) + ' ' + L.ft + '</strong> '
         + (es ? 'a las ' : 'at ') + fmtTime(new Date(next.t))
         + ' (' + tchartAway(next.t - now, es) + ').' + kingNote + '</p>';
     } else {
       html += '<p class="tide-line tchart-now">' + (es ? 'La marea está ' : 'The tide is ')
-        + '<strong>' + (next.type === 'H' ? L.rising : L.falling) + '</strong> — '
+        + '<strong>' + (next.type === 'H' ? L.rising : L.falling) + '</strong>, '
         + (es ? 'unas ' : 'about ') + '<strong>' + num(cur, 1) + ' ' + L.ft + '</strong> '
         + (es ? 'ahora mismo, rumbo a la ' : 'right now, headed for ')
         + '<strong>' + kind + ' ' + num(next.v, 1) + ' ' + L.ft + '</strong> '
@@ -5470,7 +5470,7 @@ initTideChart();
    promises, the numbers and the official outlook, plainly labeled. */
 const FISH_L = {
   en: {
-    fail: 'Fishing conditions couldn\'t load just now — try again in a bit.',
+    fail: 'Fishing conditions couldn\'t load just now, try again in a bit.',
     compass: ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'],
     from: 'from the', wind: 'Wind', waves: 'Waves', tide: 'Tide',
     gustsTo: 'gusts to', mph: 'mph', ft: 'ft', king: 'King tide',
@@ -5478,16 +5478,16 @@ const FISH_L = {
     rising: 'coming in', falling: 'going out',
     highWord: 'high tide', lowWord: 'low tide',
     riverLevel: 'River level',
-    windChartT: 'Wind — the next 24 hours',
-    windChart10T: 'Wind — the next 10 days',
+    windChartT: 'Wind, the next 24 hours',
+    windChart10T: 'Wind, the next 10 days',
     range24: '24 hours', range10: '10 days',
-    waveChartT: 'Waves — the next day and a half',
+    waveChartT: 'Waves, the next day and a half',
     windWord: 'Wind', gustWord: 'Gusts', nowMark: 'now',
     waveEvery: 'about every', sec: 'sec',
     outlook: 'The official outlook'
   },
   es: {
-    fail: 'Las condiciones de pesca no cargaron esta vez — inténtelo de nuevo en un rato.',
+    fail: 'Las condiciones de pesca no cargaron esta vez, inténtelo de nuevo en un rato.',
     compass: ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'],
     from: 'desde el', wind: 'Viento', waves: 'Olas', tide: 'Marea',
     gustsTo: 'ráfagas de', mph: 'mph', ft: 'pies', king: 'Marea real',
@@ -5495,10 +5495,10 @@ const FISH_L = {
     rising: 'subiendo', falling: 'bajando',
     highWord: 'pleamar', lowWord: 'bajamar',
     riverLevel: 'Nivel del río',
-    windChartT: 'Viento — las próximas 24 horas',
-    windChart10T: 'Viento — los próximos 10 días',
+    windChartT: 'Viento, las próximas 24 horas',
+    windChart10T: 'Viento, los próximos 10 días',
     range24: '24 horas', range10: '10 días',
-    waveChartT: 'Olas — el próximo día y medio',
+    waveChartT: 'Olas, el próximo día y medio',
     windWord: 'Viento', gustWord: 'Ráfagas', nowMark: 'ahora',
     waveEvery: 'cada', sec: 'seg',
     outlook: 'El pronóstico oficial'
@@ -5787,11 +5787,11 @@ initFishwx();
    displayed on the card (Travis, 2026-11-26: no counter on it). */
 const HERITAGE_L = {
   en: {
-    failed: 'The heritage list could not load just now — try again in a bit.',
+    failed: 'The heritage list could not load just now, try again in a bit.',
     src: 'Source'
   },
   es: {
-    failed: 'La lista patrimonial no pudo cargar en este momento — inténtelo de nuevo en un rato.',
+    failed: 'La lista patrimonial no pudo cargar en este momento, inténtelo de nuevo en un rato.',
     src: 'Fuente'
   }
 };
@@ -5986,12 +5986,12 @@ function renderPasses() {
     + '</strong> <span class="updated" id="iss-passes-updated">' + esc(passStampText) + '</span></div>';
   if (passState === 'nolib') {
     box.innerHTML = head + '<p class="fallback">Pass predictions need a small orbit library that '
-      + 'couldn\'t load just now — the live position above still updates every few seconds.</p>';
+      + 'couldn\'t load just now, the live position above still updates every few seconds.</p>';
     return;
   }
   if (passState === 'notle') {
     box.innerHTML = head + '<p class="fallback">The station\'s orbit data couldn\'t load just now, '
-      + 'so pass times are unavailable — the live position above still updates.</p>';
+      + 'so pass times are unavailable, the live position above still updates.</p>';
     return;
   }
   if (!passPasses) {
@@ -6004,8 +6004,8 @@ function renderPasses() {
   const vis = upcoming.find(p => p.kind === 'visible');
   if (vis) {
     let count = '';
-    if (vis.start <= now) count = ' — <strong>it\'s overhead right now, look up!</strong>';
-    else if (vis.start - now < 3 * 3600e3) count = ' — starts <strong>' + passAway(vis.start - now) + '</strong>';
+    if (vis.start <= now) count = ', <strong>it\'s overhead right now, look up!</strong>';
+    else if (vis.start - now < 3 * 3600e3) count = ', starts <strong>' + passAway(vis.start - now) + '</strong>';
     h += '<p class="iss-pass-hero"><strong>Next pass you can actually see: '
       + esc(fmtDayTime(new Date(vis.start))) + '</strong>' + count + '<br>'
       + 'Rises in the ' + passCompass(vis.riseAz) + ' at ' + fmtTime(new Date(vis.start))
@@ -6013,12 +6013,12 @@ function renderPasses() {
       + ', and slips away in the ' + passCompass(vis.setAz) + ' by ' + fmtTime(new Date(vis.end)) + '.</p>';
   } else {
     h += '<p class="iss-pass-hero">No naked-eye passes from ' + esc(town.name)
-      + ' in the next two days — the station still crosses overhead, just in daylight or in the '
+      + ' in the next two days, the station still crosses overhead, just in daylight or in the '
       + 'Earth\'s shadow. The next crossings:</p>';
   }
   const rows = upcoming.slice(0, 3).map(p => {
-    const label = p.kind === 'visible' ? '👀 Visible — look up'
-      : p.kind === 'daylight' ? '☀️ Daylight at its peak — too bright to spot'
+    const label = p.kind === 'visible' ? '👀 Visible, look up'
+      : p.kind === 'daylight' ? '☀️ Daylight at its peak, too bright to spot'
       : '🌑 In Earth\'s shadow at its peak';
     return '<li><span class="iss-pass-t">' + esc(fmtDayTime(new Date(p.start))) + ' – '
       + esc(fmtTime(new Date(p.end))) + '</span>'
@@ -6027,10 +6027,10 @@ function renderPasses() {
       + '<span class="iss-pass-k">' + label + '</span></li>';
   }).join('');
   h += '<ul class="iss-pass-list">' + rows + '</ul>'
-    + '<p class="card-note small">Crossings climbing at least 20° — high enough to clear the '
+    + '<p class="card-note small">Crossings climbing at least 20°, high enough to clear the '
     + 'treeline. Figured in your browser from the station\'s published orbit (NORAD data via '
     + 'CelesTrak), for ' + esc(town.name) + '; times are good to about a minute. A visible pass '
-    + 'looks like a bright star gliding across — no blinking, about as bright as Venus.</p>';
+    + 'looks like a bright star gliding across, no blinking, about as bright as Venus.</p>';
   box.innerHTML = h;
 }
 async function computePasses() {
@@ -6136,7 +6136,7 @@ function renderFerryPlan(force) {
   });
   fpRenderTowns();
   if (ferryAlertActive) {
-    body.innerHTML = '<div class="fp-verdict fp-alert">⛔ The county is reporting a ferry alert — read the closure notice above before planning around the boat. No leave-by math while sailings are in doubt.</div>';
+    body.innerHTML = '<div class="fp-verdict fp-alert">⛔ The county is reporting a ferry alert, read the closure notice above before planning around the boat. No leave-by math while sailings are in doubt.</div>';
     return;
   }
   const side = fpSide();
@@ -6148,7 +6148,7 @@ function renderFerryPlan(force) {
       .filter(l => l.leaveBy >= nowMin);
     if (!legs.length) {
       body.innerHTML = '<div class="fp-verdict fp-done">No more boats you can still catch from ' + esc(fpTownName) + ' today.</div>'
-        + '<p class="fp-next">First boat tomorrow: <strong>' + fpClock(deps[0]) + '</strong> from Westport — you\'d leave ' + esc(fpTownName) + ' by <strong>' + fpClock(deps[0] - drive - FP_BUFFER) + '</strong>.</p>';
+        + '<p class="fp-next">First boat tomorrow: <strong>' + fpClock(deps[0]) + '</strong> from Westport, you\'d leave ' + esc(fpTownName) + ' by <strong>' + fpClock(deps[0] - drive - FP_BUFFER) + '</strong>.</p>';
       return;
     }
     const leg = legs[0];
@@ -6157,11 +6157,11 @@ function renderFerryPlan(force) {
     let html = '<div class="fp-verdict' + (tight ? ' fp-tight' : '') + '">'
       + '<div class="fp-leave">Leave ' + esc(fpTownName) + ' by <span class="fp-time">' + fpClock(leg.leaveBy) + '</span> <span class="fp-away">(' + esc(fmtAway(minsLeft)) + ')</span></div>'
       + '<div class="fp-sub">Catch the <strong>' + fpClock(leg.dep) + '</strong> boat from Westport → across in about ' + FP_CROSS + ' minutes, docking at Puget Island around <strong>' + fpClock(leg.dep + FP_CROSS) + '</strong>.'
-      + (tight ? ' That\'s tight — go now, and don\'t stop on the way.' : '') + '</div></div>';
+      + (tight ? ' That\'s tight, go now, and don\'t stop on the way.' : '') + '</div></div>';
     if (legs.length > 1) {
       html += '<p class="fp-next">Miss it? Next chance: leave by <strong>' + fpClock(legs[1].leaveBy) + '</strong> for the ' + fpClock(legs[1].dep) + ' boat.</p>';
     } else {
-      html += '<p class="fp-next fp-last">That\'s the <strong>last boat today</strong> — miss it and the ferry is done until ' + fpClock(deps[0]) + ' tomorrow.</p>';
+      html += '<p class="fp-next fp-last">That\'s the <strong>last boat today</strong>, miss it and the ferry is done until ' + fpClock(deps[0]) + ' tomorrow.</p>';
     }
     body.innerHTML = html;
   } else {
@@ -6169,7 +6169,7 @@ function renderFerryPlan(force) {
       .filter(l => l.dockBy >= nowMin);
     if (!legs.length) {
       body.innerHTML = '<div class="fp-verdict fp-done">No more boats from Puget Island today.</div>'
-        + '<p class="fp-next">First boat tomorrow: <strong>' + fpClock(deps[0]) + '</strong> — be at the dock by <strong>' + fpClock(deps[0] - FP_BUFFER) + '</strong>.</p>';
+        + '<p class="fp-next">First boat tomorrow: <strong>' + fpClock(deps[0]) + '</strong>, be at the dock by <strong>' + fpClock(deps[0] - FP_BUFFER) + '</strong>.</p>';
       return;
     }
     const leg = legs[0];
@@ -6177,12 +6177,12 @@ function renderFerryPlan(force) {
     const tight = minsLeft <= 15;
     let html = '<div class="fp-verdict' + (tight ? ' fp-tight' : '') + '">'
       + '<div class="fp-leave">Be at the Puget Island dock by <span class="fp-time">' + fpClock(leg.dockBy) + '</span> <span class="fp-away">(' + esc(fmtAway(minsLeft)) + ')</span></div>'
-      + '<div class="fp-sub">For the <strong>' + fpClock(leg.dep) + '</strong> boat to Westport — across in about ' + FP_CROSS + ' minutes, docking around <strong>' + fpClock(leg.dep + FP_CROSS) + '</strong>. Fares are cash only.'
-      + (tight ? ' That\'s tight — head for the dock now.' : '') + '</div></div>';
+      + '<div class="fp-sub">For the <strong>' + fpClock(leg.dep) + '</strong> boat to Westport, across in about ' + FP_CROSS + ' minutes, docking around <strong>' + fpClock(leg.dep + FP_CROSS) + '</strong>. Fares are cash only.'
+      + (tight ? ' That\'s tight, head for the dock now.' : '') + '</div></div>';
     if (legs.length > 1) {
-      html += '<p class="fp-next">Running late? Next boat: <strong>' + fpClock(legs[1].dep) + '</strong> — be at the dock by ' + fpClock(legs[1].dockBy) + '.</p>';
+      html += '<p class="fp-next">Running late? Next boat: <strong>' + fpClock(legs[1].dep) + '</strong>, be at the dock by ' + fpClock(legs[1].dockBy) + '.</p>';
     } else {
-      html += '<p class="fp-next fp-last">That\'s the <strong>last boat today</strong> — miss it and the ferry is done until ' + fpClock(deps[0]) + ' tomorrow.</p>';
+      html += '<p class="fp-next fp-last">That\'s the <strong>last boat today</strong>, miss it and the ferry is done until ' + fpClock(deps[0]) + ' tomorrow.</p>';
     }
     body.innerHTML = html;
   }
@@ -6344,7 +6344,7 @@ function renderAlmanac() {
   const now = new Date();
   const today = almDay(almPtDate(0), town);
   if (!today.rise || !today.set || !today.dawn || !today.dusk) {
-    body.innerHTML = '<p class="fallback">⚠️ The almanac could not compute today\'s light — the rest of the page is unaffected.</p>';
+    body.innerHTML = '<p class="fallback">⚠️ The almanac could not compute today\'s light, the rest of the page is unaffected.</p>';
     return;
   }
   const yest = almDay(almPtDate(-1), town);
@@ -6359,16 +6359,16 @@ function renderAlmanac() {
     head = '🌌 Night over ' + esc(town.name);
     sub = 'First light ' + almClock(today.dawn) + ' · sunrise <strong>' + almClock(today.rise) + '</strong> (' + almDur(today.rise - now) + ' away)';
   } else if (now < today.rise) {
-    head = '🌅 First light — sunrise ' + almClock(today.rise);
+    head = '🌅 First light, sunrise ' + almClock(today.rise);
     sub = 'The sun clears the horizon in <strong>' + almDur(today.rise - now) + '</strong> over ' + esc(town.name) + '.';
   } else if (now < today.set) {
-    head = '☀️ Sun sets ' + almClock(today.set) + ' — <span class="alm-away">' + almDur(today.set - now) + ' of light left</span>';
+    head = '☀️ Sun sets ' + almClock(today.set) + ', <span class="alm-away">' + almDur(today.set - now) + ' of light left</span>';
     sub = 'Fully dark by <strong>' + almClock(today.dusk) + '</strong> over ' + esc(town.name) + '.';
-    if ((now - today.rise) <= 3600000) sub += ' It\'s <strong>morning golden hour</strong> — the best light of the day is on now.';
-    else if ((today.set - now) <= 3600000) sub += ' It\'s <strong>golden hour</strong> — the best light of the day is on now.';
+    if ((now - today.rise) <= 3600000) sub += ' It\'s <strong>morning golden hour</strong>, the best light of the day is on now.';
+    else if ((today.set - now) <= 3600000) sub += ' It\'s <strong>golden hour</strong>, the best light of the day is on now.';
   } else if (now < today.dusk) {
     head = '🌇 The sun is down over ' + esc(town.name);
-    sub = 'Last light is fading — fully dark by <strong>' + almClock(today.dusk) + '</strong> (' + almDur(today.dusk - now) + ').';
+    sub = 'Last light is fading, fully dark by <strong>' + almClock(today.dusk) + '</strong> (' + almDur(today.dusk - now) + ').';
   } else {
     head = '🌌 Dark over ' + esc(town.name);
     sub = 'Sunrise tomorrow <strong>' + almClock(tmrw.rise) + '</strong> (' + almDur(tmrw.rise - now) + ' away) · first light ' + almClock(tmrw.dawn) + '.';
@@ -6432,8 +6432,8 @@ function wallAlertScenes() {
     if (!name) return;
     const isSev = ((it.className || '').indexOf('severe') >= 0) || /warning/i.test(name);
     if (isSev) severe = true;
-    out.push({ kind: 'alert', severe: isSev, kicker: '⚠️ Weather alert — in effect for Columbia County',
-      head: name, sub: 'The full details are on this page’s weather panel — and on the radio. Take it seriously before you travel.',
+    out.push({ kind: 'alert', severe: isSev, kicker: '⚠️ Weather alert, in effect for Columbia County',
+      head: name, sub: 'The full details are on this page’s weather panel, and on the radio. Take it seriously before you travel.',
       src: 'National Weather Service' });
   });
   return { scenes: out, severe };
@@ -6451,7 +6451,7 @@ function wallNowScene() {
       const temp = wallTxt(per.querySelector('.temp'));
       const paras = per.querySelectorAll('p');
       const short = paras.length ? wallTxt(paras[0]) : '';
-      if (temp || short) sub += ' · ' + currentTown.name + (temp ? ' ' + temp : '') + (short ? ' — ' + short : '');
+      if (temp || short) sub += ' · ' + currentTown.name + (temp ? ' ' + temp : '') + (short ? ', ' + short : '');
     }
   }
   return { kind: 'now', kicker: '🌲 Columbia County Live', head: time, sub: sub, src: 'National Weather Service forecast' };
@@ -6475,7 +6475,7 @@ function wallFerryScene() {
   const head = fn ? wallTxt(fn.querySelector('.ferry-next-head')) : '';
   if (!head || briefingPending(head)) return null;
   return { kind: 'ferry', kicker: '⛴️ The Oscar B ferry', head: head,
-    sub: 'Westport, Oregon ↔ Puget Island, Washington — the last ferry on the Lower Columbia', src: 'Wahkiakum County ferry schedule' };
+    sub: 'Westport, Oregon ↔ Puget Island, Washington, the last ferry on the Lower Columbia', src: 'Wahkiakum County ferry schedule' };
 }
 
 function wallLightScene() {
@@ -6483,8 +6483,8 @@ function wallLightScene() {
   if (!ab) return null;
   const head = wallTxt(ab.querySelector('.alm-head'));
   if (!head) return null;
-  return { kind: 'light', kicker: '🌅 Daylight — the county almanac', head: head,
-    sub: wallTxt(ab.querySelector('.alm-sub')), src: 'Computed on this page — no feed, never stale' };
+  return { kind: 'light', kicker: '🌅 Daylight, the county almanac', head: head,
+    sub: wallTxt(ab.querySelector('.alm-sub')), src: 'Computed on this page, no feed, never stale' };
 }
 
 function wallEventScene() {
@@ -6698,11 +6698,11 @@ function watchRenderState() {
   let notifLine;
   if (!('Notification' in window)) notifLine = 'This browser doesn\'t offer notifications to web pages, so the watch reports in the log' + (watchVoiceOn() ? ' and out loud' : '') + ' only.';
   else if (Notification.permission === 'granted') notifLine = 'Device notifications are on for this page.';
-  else if (Notification.permission === 'denied') notifLine = 'Device notifications are blocked for this page in the browser — the log' + (watchVoiceOn() ? ' and the voice' : '') + ' still report everything.';
-  else notifLine = 'Device notifications haven\'t been allowed yet — starting the watch will ask.';
+  else if (Notification.permission === 'denied') notifLine = 'Device notifications are blocked for this page in the browser, the log' + (watchVoiceOn() ? ' and the voice' : '') + ' still report everything.';
+  else notifLine = 'Device notifications haven\'t been allowed yet, starting the watch will ask.';
   if (watching) {
     status.innerHTML = '<p class="watch-live-line"><span class="pulse-dot" aria-hidden="true"></span> Watching since '
-      + esc(fmtTime(new Date(watchStartedAt))) + ' — checking every 2 minutes'
+      + esc(fmtTime(new Date(watchStartedAt))) + ', checking every 2 minutes'
       + (watchLastCheck ? ', last check ' + esc(fmtTime(new Date(watchLastCheck))) : '') + '. '
       + esc(notifLine) + '</p>';
   } else {
@@ -6731,7 +6731,7 @@ async function watchPoll(first) {
     if (names.length) {
       watchLog('Watch started. Already posted, so you won\'t be re-alerted for ' + (names.length === 1 ? 'it' : 'them') + ': ' + esc(names.join(', ')) + '.', 'watch-note');
     } else {
-      watchLog('Watch started. No alerts posted right now — the next one that posts will be announced here.', 'watch-note');
+      watchLog('Watch started. No alerts posted right now, the next one that posts will be announced here.', 'watch-note');
     }
     watchRenderState();
     return;
@@ -6742,7 +6742,7 @@ async function watchPoll(first) {
         const name = cur.alerts[id];
         const isWarn = /warning/i.test(name);
         watchFire(isWarn ? 'New weather warning' : 'New weather alert',
-          name + ' — see Weather Alerts on this page for the official wording.', isWarn);
+          name + ', see Weather Alerts on this page for the official wording.', isWarn);
       }
     });
     Object.keys(watchBase.alerts).forEach(id => {
@@ -6753,7 +6753,7 @@ async function watchPoll(first) {
   if (cur.bStatus !== null && watchBase.bStatus !== null
       && (cur.bStatus !== watchBase.bStatus || cur.bAlerts !== watchBase.bAlerts)) {
     const problem = cur.bStatus !== 'clear' || cur.bAlerts !== '[]';
-    if (problem) watchFire('Lewis & Clark Bridge', 'The bridge status just changed — check Roads & the Bridge on this page before you head out.', true);
+    if (problem) watchFire('Lewis & Clark Bridge', 'The bridge status just changed, check Roads & the Bridge on this page before you head out.', true);
     else watchLog('✅ The bridge is clear again.', 'watch-note');
     watchBase.bStatus = cur.bStatus;
     watchBase.bAlerts = cur.bAlerts;
@@ -6811,34 +6811,34 @@ initWatch();
    switch the forecast), and every event on the calendars (jump + flash the
    exact row). The index is built client-side. */
 const FINDER_SECTIONS = [
-  { id: 'map',           title: 'Live map',                  sub: 'Radar, planes, ships, fires, the ISS — on one map', keys: 'map radar layers explore' },
+  { id: 'map',           title: 'Live map',                  sub: 'Radar, planes, ships, fires, the ISS, on one map', keys: 'map radar layers explore' },
   { id: 'roads-card',    title: 'US-30, the Bridge & Roads', sub: 'Bridge status, work zones and corridor alerts', keys: 'bridge road highway us-30 commute drive driving closure closed traffic longview detour cornelius pass' },
   { id: 'cameras-card',  title: 'Road cameras',              sub: 'My Route cameras and the county camera grid', keys: 'camera cameras cam photos stills us-30 cornelius pass i-5 interstate st johns rainier millard' },
-  { id: 'drive-card',    title: 'Your Commute — drive times', sub: 'How long the drive takes, from your town to St. Johns, Portland or Longview', keys: 'commute drive time minutes how long portland st johns longview traffic trip' },
+  { id: 'drive-card',    title: 'Your Commute, drive times', sub: 'How long the drive takes, from your town to St. Johns, Portland or Longview', keys: 'commute drive time minutes how long portland st johns longview traffic trip' },
   { id: 'ships-card',    title: 'Columbia River Traffic',    sub: 'Ships under way on the river right now', keys: 'ship ships vessel ais river traffic boat freighter' },
   { id: 'ferry-card',    title: 'Oscar B Ferry',             sub: 'Next-boat countdown and the leave-by planner', keys: 'ferry boat oscar westport cathlamet puget island sailing crossing leave' },
-  { id: 'ferry-mini-card', title: 'Oscar B Ferry — At a Glance', sub: 'Where the boat is, the next sailings and the last boat', keys: 'ferry boat oscar westport cathlamet puget island next last schedule glance where' },
-  { id: 'events-card',   title: 'Events — Next Two Weeks',   sub: 'City and county calendars, with add-to-calendar', keys: 'events calendar meeting meetings library storytime tonight weekend happening' },
+  { id: 'ferry-mini-card', title: 'Oscar B Ferry: At a Glance', sub: 'Where the boat is, the next sailings and the last boat', keys: 'ferry boat oscar westport cathlamet puget island next last schedule glance where' },
+  { id: 'events-card',   title: 'Events: Next Two Weeks',   sub: 'City and county calendars, with add-to-calendar', keys: 'events calendar meeting meetings library storytime tonight weekend happening' },
   { id: 'alerts-card',   title: 'Weather Alerts',            sub: 'National Weather Service warnings and watches', keys: 'alert alerts warning warnings watch storm flood weather severe' },
   { id: 'forecast-card', title: 'Forecast',                  sub: 'Town forecasts from the National Weather Service', keys: 'forecast weather rain snow temperature wind weekend' },
-  { id: 'forecast-week-card', title: 'Forecast — the week',  sub: 'The seven-day forecast pills', keys: 'forecast week seven day pills outlook weather' },
+  { id: 'forecast-week-card', title: 'Forecast, the week',  sub: 'The seven-day forecast pills', keys: 'forecast week seven day pills outlook weather' },
   { id: 'aircraft-card', title: 'Aircraft Overhead',         sub: 'Planes over the county right now, from community ADS-B receivers', keys: 'plane planes aircraft flight flights overhead adsb low local ground traffic' },
   { id: 'sky-card',      title: 'In the Sky Right Now',      sub: 'The ISS, and when to see the station pass', keys: 'iss station satellite sky look up passes pass' },
   { id: 'rivers-card',   title: 'River Levels',              sub: 'USGS gauges on the Columbia and Nehalem', keys: 'river rivers level levels gauge gauges flood height columbia nehalem' },
   { id: 'fishwx-card',   title: 'Fishing Conditions',        sub: 'Wind, waves and tide for the river and the Columbia River Bar', keys: 'fishing wind waves gusts buoy bar tide conditions surf swell' },
-  { id: 'quakes-card',   title: 'Earthquakes — last 30 days', sub: 'USGS earthquakes near the county', keys: 'earthquake earthquakes quake quakes tremor seismic shook' },
+  { id: 'quakes-card',   title: 'Earthquakes, last 30 days', sub: 'USGS earthquakes near the county', keys: 'earthquake earthquakes quake quakes tremor seismic shook' },
   { id: 'fires-card',    title: 'Wildfires',                 sub: 'Interagency wildfire incidents', keys: 'fire fires wildfire wildfires smoke burn burning' },
   { id: 'air-card',      title: 'Air & Smoke',               sub: 'Air Quality Index, fine particles, and the day\u2019s smoke outlook', keys: 'air quality aqi smoke breathe breathing pm25 lungs asthma dust wood stove' },
   { id: 'almanac-card',  title: 'The County Almanac',        sub: 'Sunrise, sunset, daylight left, and the moon', keys: 'sunset sunrise dark daylight day length moon golden hour light' },
-  { id: 'today-wx-card', title: 'Forecast — the week',       sub: 'The seven-day forecast pills, on Today', keys: 'forecast week seven day pills outlook weather tonight tomorrow plan morning evening ahead' },
-  { id: 'go-card',       title: 'Heading out? — Trip Check', sub: 'A go / no-go verdict for the drive or the ferry', keys: 'trip check before you go leave leaving go no-go ready set out outing commute drive ferry boat ramp fishing launch departure verdict should i go' },
-  { id: 'briefing-card', title: 'The County Briefing',       sub: 'Today in one copyable note — or hear it read aloud', keys: 'briefing summary copy share text listen hear read aloud voice' },
+  { id: 'today-wx-card', title: 'Forecast, the week',       sub: 'The seven-day forecast pills, on Today', keys: 'forecast week seven day pills outlook weather tonight tomorrow plan morning evening ahead' },
+  { id: 'go-card',       title: 'Heading out?: Trip Check', sub: 'A go / no-go verdict for the drive or the ferry', keys: 'trip check before you go leave leaving go no-go ready set out outing commute drive ferry boat ramp fishing launch departure verdict should i go' },
+  { id: 'briefing-card', title: 'The County Briefing',       sub: 'Today in one copyable note, or hear it read aloud', keys: 'briefing summary copy share text listen hear read aloud voice' },
   { id: 'watch-card',    title: 'The County Watch',          sub: 'Get told when a warning posts or the bridge closes', keys: 'notify notification notifications alarm alert me tell me watch monitor' },
   { id: 'since-card',    title: 'Since you were away',       sub: 'What changed since your last visit', keys: 'changed new since missed away difference' },
-  { id: 'home-card',     title: 'Your town',                   sub: 'Your town at a glance — forecast, river, and its next events', keys: 'my town home town personalize personalise settings set town' },
+  { id: 'home-card',     title: 'Your town',                   sub: 'Your town at a glance, forecast, river, and its next events', keys: 'my town home town personalize personalise settings set town' },
   { id: 'freshness-card', title: 'How fresh is this page?',  sub: 'Every source, its age, in the open', keys: 'fresh freshness stale updated sources trust age old' },
   { id: 'share-card',    title: 'Keep it handy / Wall display', sub: 'Home-screen install, sharing, and the big-screen wall', keys: 'install home screen app share wall display tv screen handy keep' },
-  { id: 'share-card',    title: 'Print the county sheet',    sub: 'One paper page with today\u2019s answers — fridge, bulletin board, shop counter', keys: 'print printed paper fridge bulletin board poster sheet hard copy post pin up' }
+  { id: 'share-card',    title: 'Print the county sheet',    sub: 'One paper page with today\u2019s answers, fridge, bulletin board, shop counter', keys: 'print printed paper fridge bulletin board poster sheet hard copy post pin up' }
 ];
 let finderHits = [];
 let finderActive = -1;
@@ -6874,7 +6874,7 @@ function finderSearch(q) {
   });
   TOWNS.forEach((t, i) => {
     const sc = finderScore({ title: t.name, sub: '', keys: 'town forecast weather' }, words);
-    if (sc) hits.push({ kind: 'town', title: t.name, sub: 'Jump to the forecast — switched to ' + t.name, town: t, score: sc, ord: 100 + i });
+    if (sc) hits.push({ kind: 'town', title: t.name, sub: 'Jump to the forecast, switched to ' + t.name, town: t, score: sc, ord: 100 + i });
   });
   if (eventsCache && (eventsCache.events || []).length) {
     eventsCache.events.forEach((ev, i) => {
@@ -6935,7 +6935,7 @@ function renderFinder(q) {
   if (!finderNorm(q)) { box.hidden = true; box.innerHTML = ''; return; }
   if (!finderHits.length) {
     box.innerHTML = '<p class="finder-empty">Nothing on this page matches &ldquo;' + esc(q) + '&rdquo;. '
-      + 'Try a shorter word — &ldquo;ferry&rdquo;, &ldquo;river&rdquo;, &ldquo;rain&rdquo; — or an event name from the calendars below.</p>';
+      + 'Try a shorter word, &ldquo;ferry&rdquo;, &ldquo;river&rdquo;, &ldquo;rain&rdquo;, or an event name from the calendars below.</p>';
     box.hidden = false;
     return;
   }
@@ -7004,17 +7004,17 @@ initFinder();
    at a cause for the number. */
 const AIR_CATS = [
   { max: 50,       name: 'Good',                           color: '#34d399',
-    advice: 'The air is clean — get outside and enjoy it.' },
+    advice: 'The air is clean, get outside and enjoy it.' },
   { max: 100,      name: 'Moderate',                       color: '#ffd23f',
     advice: 'Fine for nearly everyone. If smoke or dust usually bothers you, ease off a little on long, hard outdoor work.' },
   { max: 150,      name: 'Unhealthy for Sensitive Groups', color: '#ff8c42',
-    advice: 'Touchy for sensitive lungs — kids, grandparents, and anyone with asthma or heart or lung trouble should keep heavy outdoor effort short, or move it inside.' },
+    advice: 'Touchy for sensitive lungs, kids, grandparents, and anyone with asthma or heart or lung trouble should keep heavy outdoor effort short, or move it inside.' },
   { max: 200,      name: 'Unhealthy',                      color: '#f87171',
     advice: 'Not good for anyone, really. Keep outdoor exertion lighter and shorter; sensitive folks should stay in and keep the windows shut.' },
   { max: 300,      name: 'Very Unhealthy',                 color: '#c084fc',
     advice: 'Health-alert air. Stay inside if you can, run an air cleaner if you have one, and keep the windows closed.' },
   { max: Infinity, name: 'Hazardous',                      color: '#fb7185',
-    advice: 'Stay indoors and seal the house up — and check on your neighbors. This is emergency-level air.' }
+    advice: 'Stay indoors and seal the house up, and check on your neighbors. This is emergency-level air.' }
 ];
 let airData = null;   // { town, cur: { aqi, pm25, pm10 }, hours: [{ t, aqi }] }
 let airTownName = '';
@@ -7071,7 +7071,7 @@ function renderAir() {
   const body = $('air-body');
   if (!body) return;
   if (!airData) {
-    body.innerHTML = '<p class="fallback">The air-quality model couldn\'t be reached just now — '
+    body.innerHTML = '<p class="fallback">The air-quality model couldn\'t be reached just now, '
       + 'official readings and the smoke outlook live at '
       + '<a href="https://www.airnow.gov/" target="_blank" rel="noopener">AirNow</a>.</p>';
     return;
@@ -7111,11 +7111,11 @@ function renderAir() {
   const markerPct = Math.min(aqi, 300) / 300 * 100;
   const readings = [];
   if (airData.cur.pm25 != null) {
-    readings.push('<span>PM2.5 — the fine particles in smoke: <strong>'
+    readings.push('<span>PM2.5 to the fine particles in smoke: <strong>'
       + num(airData.cur.pm25, 1) + ' µg/m³</strong></span>');
   }
   if (airData.cur.pm10 != null) {
-    readings.push('<span>PM10 — the coarser dust-sized particles: <strong>'
+    readings.push('<span>PM10, the coarser dust-sized particles: <strong>'
       + num(airData.cur.pm10, 1) + ' µg/m³</strong></span>');
   }
   body.innerHTML =
@@ -7184,21 +7184,21 @@ const LANG_ES = {
   supbadge_premium: 'Colaborador Premium',
   supbadge_monthly: 'Colaborador Mensual',
   supbadge_onetime: 'Colaborador',
-  __title: 'Columbia County Live — Carreteras, ríos, clima y ferry para el condado de Columbia, Oregón',
+  __title: 'Columbia County Live: Carreteras, ríos, clima y ferry para el condado de Columbia, Oregón',
   tabtoday: 'Hoy',
   helpview: 'Ayuda comunitaria',
   helph2: 'Ayuda comunitaria',
-  helpintro: 'Comida gratuita, líneas de crisis, ayuda con el alquiler, las facturas de servicios y los pañales, apoyo para familias, veteranos y recuperación — la ayuda que este condado ya ofrece, reunida en un solo lugar. Todo aquí es gratuito, con una excepción honesta: el centro de salud cobra según los ingresos, y su anuncio lo dice. Toca cualquier número de teléfono para llamar. Cada anuncio se verificó contra el sitio web propio del servicio.',
+  helpintro: 'Comida gratuita, líneas de crisis, ayuda con el alquiler, las facturas de servicios y los pañales, apoyo para familias, veteranos y recuperación, la ayuda que este condado ya ofrece, reunida en un solo lugar. Todo aquí es gratuito, con una excepción honesta: el centro de salud cobra según los ingresos, y su anuncio lo dice. Toca cualquier número de teléfono para llamar. Cada anuncio se verificó contra el sitio web propio del servicio.',
   help911: 'En una emergencia, llama al 911.',
-  helpsafe: 'Línea de crisis de SAFE — (503) 397-6161 · 24/7',
-  ebth3: 'Tarjeta EBT de Oregon — la app ebtEDGE',
-  ebtdesc: 'La app oficial para las tarjetas EBT Oregon Trail: revisa tus saldos de comida y efectivo, mira tus depósitos y cambia tu PIN. El DHS de Oregon señala solo a ebtEDGE — las demás apps de EBT no son oficiales, no les confíes tu tarjeta.',
+  helpsafe: 'Línea de crisis de SAFE, (503) 397-6161 · 24/7',
+  ebth3: 'Tarjeta EBT de Oregon, la app ebtEDGE',
+  ebtdesc: 'La app oficial para las tarjetas EBT Oregon Trail: revisa tus saldos de comida y efectivo, mira tus depósitos y cambia tu PIN. El DHS de Oregon señala solo a ebtEDGE, las demás apps de EBT no son oficiales, no les confíes tu tarjeta.',
   ebtplay: 'Descargarla en Google Play',
   ebtapple: 'Descargarla en el App Store',
   ebtweb: 'Sitio web de ebtEDGE',
   ebtphone: 'Saldo por teléfono, sin necesidad de smartphone',
-  helpmh: 'Crisis de salud mental — (503) 782-4499 · 24/7',
-  helpfoodh: 'Comida — despensas y comidas gratuitas',
+  helpmh: 'Crisis de salud mental, (503) 782-4499 · 24/7',
+  helpfoodh: 'Comida, despensas y comidas gratuitas',
   helpcrisish: 'Crisis y seguridad',
   helpmoneyh: 'Ayuda con dinero y vivienda',
   helpfamilyh: 'Familia y salud',
@@ -7219,7 +7219,7 @@ const LANG_ES = {
   newsentryh: 'Noticias locales',
   newsentrysub: 'Buenas noticias del condado: lee las historias aquí, en vista completa.',
   newsbackview: '‹ Volver',
-  addeventh: 'Agrega un evento — es gratis',
+  addeventh: 'Agrega un evento, es gratis',
   addeventsub: '¿Tienes un negocio o grupo local? Ponlo en el calendario del condado.',
   fseyebrow: 'Presentado por nuestros patrocinadores fundadores',
   fslogohere: 'Tu logo aquí',
@@ -7232,32 +7232,32 @@ const LANG_ES = {
   fs3p: 'Patrocinador fundador, con su lugar e insignia permanentes en la página Hoy que todo visitante abre primero.',
   fs3cta: 'Reclama el lugar 3 &rarr;',
   sscta: 'Reclama este lugar &rarr;',
-  sst1: 'Patrocinador de sección · Viajes · Lugar 1 de 4 — Disponible',
-  sst2: 'Patrocinador de sección · Viajes · Lugar 2 de 4 — Disponible',
-  sst3: 'Patrocinador de sección · Viajes · Lugar 3 de 4 — Disponible',
-  sst4: 'Patrocinador de sección · Viajes · Lugar 4 de 4 — Disponible',
-  sso1: 'Patrocinador de sección · Aire libre · Lugar 1 de 4 — Disponible',
-  sso2: 'Patrocinador de sección · Aire libre · Lugar 2 de 4 — Disponible',
-  sso3: 'Patrocinador de sección · Aire libre · Lugar 3 de 4 — Disponible',
-  sso4: 'Patrocinador de sección · Aire libre · Lugar 4 de 4 — Disponible',
-  ssm1: 'Patrocinador de sección · Eventos y noticias · Lugar 1 de 4 — Disponible',
-  ssm2: 'Patrocinador de sección · Eventos y noticias · Lugar 2 de 4 — Disponible',
-  ssm3: 'Patrocinador de sección · Eventos y noticias · Lugar 3 de 4 — Disponible',
-  ssm4: 'Patrocinador de sección · Eventos y noticias · Lugar 4 de 4 — Disponible',
-  sstb: 'Socio del Condado — tu nombre y logo entre el mapa, el puente y el ferri que todos revisan antes de manejar. $119/mes o $1,199/año. Incluye anuncio en el directorio y espacios en el boletín.',
-  ssob: 'Socio del Condado — tu nombre y logo entre el clima, los ríos y la pesca que todos revisan antes de salir. $119/mes o $1,199/año. Incluye anuncio en el directorio y espacios en el boletín.',
-  ssmb: 'Socio del Condado — tu nombre y logo entre los eventos, el directorio y el fin de semana que todos revisan antes de hacer planes. $119/mes o $1,199/año. Incluye anuncio en el directorio y espacios en el boletín.',
-  driveh2: 'Tu viaje — ¿cuánto dura el manejo?',
+  sst1: 'Patrocinador de sección · Viajes · Lugar 1 de 4, Disponible',
+  sst2: 'Patrocinador de sección · Viajes · Lugar 2 de 4, Disponible',
+  sst3: 'Patrocinador de sección · Viajes · Lugar 3 de 4, Disponible',
+  sst4: 'Patrocinador de sección · Viajes · Lugar 4 de 4, Disponible',
+  sso1: 'Patrocinador de sección · Aire libre · Lugar 1 de 4, Disponible',
+  sso2: 'Patrocinador de sección · Aire libre · Lugar 2 de 4, Disponible',
+  sso3: 'Patrocinador de sección · Aire libre · Lugar 3 de 4, Disponible',
+  sso4: 'Patrocinador de sección · Aire libre · Lugar 4 de 4, Disponible',
+  ssm1: 'Patrocinador de sección · Eventos y noticias · Lugar 1 de 4, Disponible',
+  ssm2: 'Patrocinador de sección · Eventos y noticias · Lugar 2 de 4, Disponible',
+  ssm3: 'Patrocinador de sección · Eventos y noticias · Lugar 3 de 4, Disponible',
+  ssm4: 'Patrocinador de sección · Eventos y noticias · Lugar 4 de 4, Disponible',
+  sstb: 'Socio del Condado, tu nombre y logo entre el mapa, el puente y el ferri que todos revisan antes de manejar. $119/mes o $1,199/año. Incluye anuncio en el directorio y espacios en el boletín.',
+  ssob: 'Socio del Condado, tu nombre y logo entre el clima, los ríos y la pesca que todos revisan antes de salir. $119/mes o $1,199/año. Incluye anuncio en el directorio y espacios en el boletín.',
+  ssmb: 'Socio del Condado, tu nombre y logo entre los eventos, el directorio y el fin de semana que todos revisan antes de hacer planes. $119/mes o $1,199/año. Incluye anuncio en el directorio y espacios en el boletín.',
+  driveh2: 'Tu viaje, ¿cuánto dura el manejo?',
   drivefrom: 'Desde',
   driveto: 'Hasta',
-  drivenote: 'Tiempo típico — sin tráfico en vivo. El tiempo viene del servicio gratuito de rutas OSRM, recorriendo la ruta a las velocidades señaladas en condiciones normales — un cierre, una apertura del puente o un choque en la US-30 cambiarán el viaje real.',
+  drivenote: 'Tiempo típico, sin tráfico en vivo. El tiempo viene del servicio gratuito de rutas OSRM, recorriendo la ruta a las velocidades señaladas en condiciones normales, un cierre, una apertura del puente o un choque en la US-30 cambiarán el viaje real.',
   aircrafth2: 'Aviones sobre el condado',
   aircraftnote: 'Aviones: receptores ADS-B de la comunidad vía adsb.fi. Se actualiza automáticamente.',
-  __finderPh: 'Busca lo que sea — prueba «ferry», «marea alta», «hora de cuentos», un pueblo…',
-  tagline: 'Carreteras · Ríos · El clima · El ferry — Condado de Columbia, Oregón',
+  __finderPh: 'Busca lo que sea, prueba «ferry», «marea alta», «hora de cuentos», un pueblo…',
+  tagline: 'Carreteras · Ríos · El clima · El ferry, Condado de Columbia, Oregón',
   clocklabel: 'Hora del Pacífico',
   herotitle: 'Todo lo que pasa en el condado, <em>en una sola mirada en vivo.</em>',
-  heropromise: 'La US-30 y el puente Lewis &amp; Clark, los niveles del río Columbia, las alertas del clima, el ferry Oscar B y los eventos de esta semana — reunidos de fuentes públicas oficiales y actualizados todo el día.',
+  heropromise: 'La US-30 y el puente Lewis &amp; Clark, los niveles del río Columbia, las alertas del clima, el ferry Oscar B y los eventos de esta semana, reunidos de fuentes públicas oficiales y actualizados todo el día.',
   striproads: '<span class="pulse-dot" aria-hidden="true"></span>Carreteras y puente',
   striprivers: 'Niveles del río',
   stripalerts: 'Alertas del clima',
@@ -7269,30 +7269,30 @@ const LANG_ES = {
   stickyevents: 'Eventos',
   stickybiz: 'Negocios',
   stickysky: 'Cielo',
-  offlinenote: "📶 No tienes conexión — este teléfono muestra las últimas lecturas que recogió. Sus edades reales están en el <a href=\"#freshness-card\">tablero de frescura</a> más abajo; confirma con las fuentes oficiales antes de viajar.",
+  offlinenote: "📶 No tienes conexión, este teléfono muestra las últimas lecturas que recogió. Sus edades reales están en el <a href=\"#freshness-card\">tablero de frescura</a> más abajo; confirma con las fuentes oficiales antes de viajar.",
   glbridge: 'Puente',
   glbridgesub: 'Puente Lewis &amp; Clark',
   glalerts: 'Alertas del clima',
   glalertssub: 'Servicio Meteorológico Nacional',
-  glriver: 'Río Columbia — Mareas',
+  glriver: 'Río Columbia: Mareas',
   glriversub: 'Medidor de Port Westward · USGS',
   glevents: 'Próximo evento',
-  finderhint: 'Una sola búsqueda en todas las tarjetas de esta página, los siete pueblos y los calendarios de eventos — toca un resultado y la página te lleva directo.',
+  finderhint: 'Una sola búsqueda en todas las tarjetas de esta página, los siete pueblos y los calendarios de eventos, toca un resultado y la página te lleva directo.',
   homeh2: 'Tu pueblo',
   sinceh2: 'Mientras no estabas',
   watchh2: 'La Vigilancia del Condado',
-  watchnote: 'Todo lo demás en esta página espera a que vengas a mirar. La vigilancia no. Deja esta página abierta — en una pestaña, instalada en tu pantalla de inicio o en la pared — y revisa el Servicio Meteorológico Nacional, el puente y el ferry cada dos minutos. Si se publica una alerta nueva, el puente cierra o el ferry anuncia algo mientras no estás mirando, te avisa: una notificación en este dispositivo donde el navegador las ofrece, una línea en el registro de abajo y — si marcas la casilla — dice las alertas nuevas en voz alta.',
+  watchnote: 'Todo lo demás en esta página espera a que vengas a mirar. La vigilancia no. Deja esta página abierta, en una pestaña, instalada en tu pantalla de inicio o en la pared, y revisa el Servicio Meteorológico Nacional, el puente y el ferry cada dos minutos. Si se publica una alerta nueva, el puente cierra o el ferry anuncia algo mientras no estás mirando, te avisa: una notificación en este dispositivo donde el navegador las ofrece, una línea en el registro de abajo y, si marcas la casilla, dice las alertas nuevas en voz alta.',
   watchbtn: 'Empezar a vigilar',
-  watchlimits: 'Límites honestos: la vigilancia solo funciona mientras esta página está abierta en este dispositivo — cerrar la pestaña la detiene, y un teléfono puede pausar una pestaña en segundo plano. Es una ayuda, nunca un reemplazo del Servicio Meteorológico Nacional, la Radio Meteorológica de NOAA ni las alertas de emergencia del condado de Columbia.',
+  watchlimits: 'Límites honestos: la vigilancia solo funciona mientras esta página está abierta en este dispositivo, cerrar la pestaña la detiene, y un teléfono puede pausar una pestaña en segundo plano. Es una ayuda, nunca un reemplazo del Servicio Meteorológico Nacional, la Radio Meteorológica de NOAA ni las alertas de emergencia del condado de Columbia.',
   briefh2: 'El Resumen del Condado',
-  briefnote: 'Las respuestas de hoy en un solo lugar — armadas desde los paneles en vivo de esta página y marcadas con la hora en que se preparó. Cópialas como una nota para un mensaje familiar, el grupo del vecindario, donde se reúna el condado. ¿Vas a manejar? Toca <strong>🔊 Escuchar el resumen</strong> y tu teléfono te lo lee en voz alta — primero las alertas del clima.',
+  briefnote: 'Las respuestas de hoy en un solo lugar, armadas desde los paneles en vivo de esta página y marcadas con la hora en que se preparó. Cópialas como una nota para un mensaje familiar, el grupo del vecindario, donde se reúna el condado. ¿Vas a manejar? Toca <strong>🔊 Escuchar el resumen</strong> y tu teléfono te lo lee en voz alta, primero las alertas del clima.',
   briefcopy: 'Copiar el resumen',
   briefshare: 'Compartir como texto',
   brieflisten: 'Escuchar el resumen',
   planh2: 'Esta noche y mañana',
-  plannote: 'La revisión de la noche — lo que hay que dejar listo antes de dormir: el clima de esta noche, el manejo de mañana por la mañana, las primeras salidas del Oscar B y lo que hay mañana. Armado de las mismas fuentes oficiales que el resto de esta página.',
+  plannote: 'La revisión de la noche, lo que hay que dejar listo antes de dormir: el clima de esta noche, el manejo de mañana por la mañana, las primeras salidas del Oscar B y lo que hay mañana. Armado de las mismas fuentes oficiales que el resto de esta página.',
   almanach2: 'El Almanaque del Condado',
-  almanacnote: 'La salida y la puesta del sol, el crepúsculo y la luna se calculan en esta página desde las posiciones del sol y la luna — no hay ninguna fuente detrás que pueda quedarse vieja, y como todo almanaque impreso son buenos con unos minutos de margen. Las horas son para el pueblo nombrado en el panel; elige un pueblo de residencia arriba y el almanaque lo sigue.',
+  almanacnote: 'La salida y la puesta del sol, el crepúsculo y la luna se calculan en esta página desde las posiciones del sol y la luna, no hay ninguna fuente detrás que pueda quedarse vieja, y como todo almanaque impreso son buenos con unos minutos de margen. Las horas son para el pueblo nombrado en el panel; elige un pueblo de residencia arriba y el almanaque lo sigue.',
   mapnear: 'Cerca de mí',
   mapfull: 'Pantalla completa',
   legtown: '<i class="dot dot-town"></i> Pueblo',
@@ -7310,45 +7310,45 @@ const LANG_ES = {
   mapreportguard: 'Cada reporte se revisa contra los registros del condado antes de que cambie algo. Un reporte no garantiza que un camino se elimine o se le cambie el nombre.',
   mapreportbtn: 'Enviar un reporte →',
   roadsh2: 'La US-30, el puente y las carreteras',
-  incidentsh3: 'Incidentes en la carretera — ODOT TripCheck',
-  myrouteh3: 'Mi ruta — las cámaras de tu viaje, en orden de manejo',
-  routeaheadh2: 'Ruta por delante — el pronóstico del corredor',
-  routeaheadnote: 'Las próximas horas en el corredor de la US-30, pueblo por pueblo — para que el hielo, la niebla o la nieve del camino aparezcan aquí antes que en el parabrisas. Pronóstico por hora del Servicio Meteorológico Nacional.',
-  mthoodh2: 'Monte Hood — cámaras de la US-26',
-  mthoodnote: 'Fuera del condado, se mantiene porque el viaje empieza aquí: las dos cámaras de la US-26 que muestran cómo está la montaña — Government Camp (MP 54) y Blue Box Pass (MP 64), el tramo alto camino a Bend. Imágenes en vivo de ODOT TripCheck, actualizadas cada 10 minutos.',
+  incidentsh3: 'Incidentes en la carretera: ODOT TripCheck',
+  myrouteh3: 'Mi ruta, las cámaras de tu viaje, en orden de manejo',
+  routeaheadh2: 'Ruta por delante, el pronóstico del corredor',
+  routeaheadnote: 'Las próximas horas en el corredor de la US-30, pueblo por pueblo, para que el hielo, la niebla o la nieve del camino aparezcan aquí antes que en el parabrisas. Pronóstico por hora del Servicio Meteorológico Nacional.',
+  mthoodh2: 'Monte Hood, cámaras de la US-26',
+  mthoodnote: 'Fuera del condado, se mantiene porque el viaje empieza aquí: las dos cámaras de la US-26 que muestran cómo está la montaña, Government Camp (MP 54) y Blue Box Pass (MP 64), el tramo alto camino a Bend. Imágenes en vivo de ODOT TripCheck, actualizadas cada 10 minutos.',
   camerash3: 'Cámaras de carretera',
-  roadsnote: "Los datos de carreteras los recoge nuestro recolector de ODOT TripCheck y WSDOT cada pocos minutos y se muestran con su hora de captura — nunca fingen ser más frescos de lo que son. Detalle oficial completo: <a href=\"https://www.tripcheck.com/\" target=\"_blank\" rel=\"noopener\">TripCheck</a> · <a href=\"https://wsdot.com/traffic/\" target=\"_blank\" rel=\"noopener\">Tráfico de WSDOT</a>. ¿Viajas a Portland? Un cierre de la US-30 suele significar Cornelius Pass o el puente St. Johns — revisa antes de salir, no después.",
+  roadsnote: "Los datos de carreteras los recoge nuestro recolector de ODOT TripCheck y WSDOT cada pocos minutos y se muestran con su hora de captura, nunca fingen ser más frescos de lo que son. Detalle oficial completo: <a href=\"https://www.tripcheck.com/\" target=\"_blank\" rel=\"noopener\">TripCheck</a> · <a href=\"https://wsdot.com/traffic/\" target=\"_blank\" rel=\"noopener\">Tráfico de WSDOT</a>. ¿Viajas a Portland? Un cierre de la US-30 suele significar Cornelius Pass o el puente St. Johns, revisa antes de salir, no después.",
   shipsh2: 'Tráfico del río Columbia',
-  shipsnote: 'Barcos ordenados por cuándo pasarán por tu pueblo de residencia — St. Helens hasta que elijas uno en «Hazlo tuyo» en la pestaña Hoy. Los tiempos estimados usan la velocidad actual reportada por cada barco, así que un barco que reduce la velocidad llega más tarde. Posiciones en vivo de AISStream, actualizadas más o menos cada cinco minutos.',
-  ferryh2: 'El ferry Oscar B — Westport, OR ↔ Cathlamet, WA',
-  ferryminih2: 'El ferry Oscar B — de un vistazo',
+  shipsnote: 'Barcos ordenados por cuándo pasarán por tu pueblo de residencia, St. Helens hasta que elijas uno en «Hazlo tuyo» en la pestaña Hoy. Los tiempos estimados usan la velocidad actual reportada por cada barco, así que un barco que reduce la velocidad llega más tarde. Posiciones en vivo de AISStream, actualizadas más o menos cada cinco minutos.',
+  ferryh2: 'El ferry Oscar B: Westport, OR ↔ Cathlamet, WA',
+  ferryminih2: 'El ferry Oscar B, de un vistazo',
   ferryminnote: 'Dónde está el barco sale de su horario impreso: el cruce toma unos 12 minutos y el ferry no tiene rastreador en vivo.',
-  ferryplanh3: 'No pierdas el barco — ¿a qué hora tienes que salir?',
+  ferryplanh3: 'No pierdas el barco, ¿a qué hora tienes que salir?',
   fpdiror: 'Hacia Washington',
   fpdirwa: 'De regreso a Oregón',
-  fpnote: 'Los tiempos de manejo son típicos para la US-30 / OR-47 en condiciones normales — tu viaje variará, y el barco no espera. El plan añade 10 minutos de margen en el muelle para estacionar, pagar (solo efectivo) y cargar.',
-  ferrynote: 'El último ferry del Bajo Columbia, operado por el condado de Wahkiakum. Navega con horario fijo — no hay rastreador en vivo, así que el horario de abajo <em>es</em> el estado, todos los días del año. La línea de alertas de arriba la lee nuestro recolector de la página oficial del ferry del condado.',
+  fpnote: 'Los tiempos de manejo son típicos para la US-30 / OR-47 en condiciones normales, tu viaje variará, y el barco no espera. El plan añade 10 minutos de margen en el muelle para estacionar, pagar (solo efectivo) y cargar.',
+  ferrynote: 'El último ferry del Bajo Columbia, operado por el condado de Wahkiakum. Navega con horario fijo, no hay rastreador en vivo, así que el horario de abajo <em>es</em> el estado, todos los días del año. La línea de alertas de arriba la lee nuestro recolector de la página oficial del ferry del condado.',
   ferrybox1h: 'Desde Puget Island (lado de WA)',
   ferrybox1p: 'Cada hora en punto, <strong>5:00 AM – 10:00 PM</strong>',
   ferrybox2h: 'Desde Westport (lado de OR)',
   ferrybox2p: 'Cada hora y cuarto, <strong>5:15 AM – 10:15 PM</strong>',
   ferrybox3h: 'Tarifas (solo efectivo)',
   ferrybox3p: 'Auto $6 · Motocicleta $4 · Bicicleta $3 · A pie $2',
-  ferrybridge: '¿Puente cerrado? El ferry históricamente extiende su horario durante los cierres del puente Lewis &amp; Clark — confirma en la página del condado antes de contar con ello.',
-  ferrylink: 'Página oficial del ferry — Condado de Wahkiakum →',
-  eventsh2: 'Eventos — Próximas dos semanas',
+  ferrybridge: '¿Puente cerrado? El ferry históricamente extiende su horario durante los cierres del puente Lewis &amp; Clark, confirma en la página del condado antes de contar con ello.',
+  ferrylink: 'Página oficial del ferry: Condado de Wahkiakum →',
+  eventsh2: 'Eventos: Próximas dos semanas',
   heritageh2: 'Patrimonio e Historia',
-  heritagenote: 'Los lugares que guardan la historia del condado — museos, edificios históricos, cementerios pioneros y sitios emblemáticos, reunidos para el conteo cultural de la Coalición Cultural del Condado de Columbia.',
+  heritagenote: 'Los lugares que guardan la historia del condado, museos, edificios históricos, cementerios pioneros y sitios emblemáticos, reunidos para el conteo cultural de la Coalición Cultural del Condado de Columbia.',
   heritagenote2: 'Cada entrada fue verificada con la fuente enlazada.',
   evall: 'Todos',
   evtoday: 'Hoy',
   evweekend: 'Este fin de semana',
   evweek: 'Próximos 7 días',
-  evcalnote: '¿Vas a ir? Toca <strong>＋ Agregar</strong> en cualquier evento y llega a tu propio calendario — con la hora convertida y la página oficial adjunta — para que tu teléfono te lo recuerde el mismo día.',
+  evcalnote: '¿Vas a ir? Toca <strong>＋ Agregar</strong> en cualquier evento y llega a tu propio calendario, con la hora convertida y la página oficial adjunta, para que tu teléfono te lo recuerde el mismo día.',
   eventsnote: "Recogido por nuestro recolector de los calendarios oficiales de las ciudades. Fuentes oficiales: <a href=\"https://www.sthelensoregon.gov/calendar.aspx\" target=\"_blank\" rel=\"noopener\">St. Helens</a> · <a href=\"https://www.scappoose.gov/calendar.aspx\" target=\"_blank\" rel=\"noopener\">Scappoose</a> · <a href=\"https://www.columbiacountyor.gov/calendar\" target=\"_blank\" rel=\"noopener\">Condado de Columbia</a>",
   eventadd: '¿Tiene un negocio o grupo local? Agregue su evento →',
   alertsh2: 'Alertas del clima',
-  alertslink: 'Servicio Meteorológico Nacional — oficina de Portland →',
+  alertslink: 'Servicio Meteorológico Nacional, oficina de Portland →',
   forecasth2: 'Pronóstico',
   skyh2: 'En el cielo ahora mismo',
   skyall: 'Todo el tráfico',
@@ -7358,64 +7358,64 @@ const LANG_ES = {
   riversh2: 'Niveles del río',
   riversnote: 'Las alertas de inundación, cuando se emiten, aparecen en Alertas del clima, arriba. Las lecturas son datos provisionales del USGS.',
   tidesh2: 'Mareas del río',
-  tidesnote: 'El Columbia es un río de mareas en todo su paso por St. Helens — el océano sube por el canal dos veces al día. Para la rampa de botes, el muelle, la playa del río o una hora de pesca, aquí está el próximo cambio de marea en las dos estaciones de NOAA del condado.',
-  tidesnote2: 'Las <em>predicciones</em> de marea de NOAA Tides &amp; Currents (estación 9439201 en St. Helens, estación 9439099 en Wauna), en pies sobre el nivel medio de la bajamar. El caudal del río empuja el agua real fuera de la predicción — un río alto corre más alto y más tarde — así que toma las horas como el plan, no como una promesa.',
+  tidesnote: 'El Columbia es un río de mareas en todo su paso por St. Helens, el océano sube por el canal dos veces al día. Para la rampa de botes, el muelle, la playa del río o una hora de pesca, aquí está el próximo cambio de marea en las dos estaciones de NOAA del condado.',
+  tidesnote2: 'Las <em>predicciones</em> de marea de NOAA Tides &amp; Currents (estación 9439201 en St. Helens, estación 9439099 en Wauna), en pies sobre el nivel medio de la bajamar. El caudal del río empuja el agua real fuera de la predicción, un río alto corre más alto y más tarde, así que toma las horas como el plan, no como una promesa.',
   tcharth2: 'Gráfico de mareas',
   fishwxh2: 'Condiciones de pesca',
-  fishwxnote: 'Antes de lanzar: el viento, las olas y la marea en un solo lugar — los números que deciden una hora de pesca, explicados con claridad. El Columbia es un río de mareas en todo su paso por St. Helens; el océano sube por el canal dos veces al día.',
-  fishwxnote2: 'Pronósticos de viento y olas del Servicio Meteorológico Nacional, con el pronóstico de viento a 10 días de Open-Meteo; mediciones de boyas del Centro Nacional de Boyas de la NOAA; mareas de NOAA Tides & Currents; el nivel del río es del USGS. Un pronóstico es un plan, no una promesa — revise el reporte de la barra antes de cruzar.',
-  tchartnote: 'La curva completa, no solo los cambios — la altura predicha por NOAA hora a hora, desde hoy y por dos días más, en las dos estaciones del río. Elige una estación y mira cómo se mueve el agua.',
-  tchartnote2: 'Las <em>predicciones</em> de marea de NOAA Tides &amp; Currents (St. Helens 9439201, Wauna 9439099), en pies sobre el nivel medio de la bajamar. La etiqueta <strong>Marea real</strong> marca una pleamar entre las más altas de todo el año para esa estación. Son predicciones, no mediciones — un río alto corre más alto y más tarde que la curva.',
-  fishh2: 'Conteos de peces — las presas',
-  fishnote: 'Cada salmón que va hacia el alto Columbia pasa por la presa Bonneville, donde el Cuerpo de Ingenieros los cuenta en las escalas de peces. El día publicado más reciente suele ir uno o dos días detrás del calendario — los conteos se registran en video y se revisan antes de publicarse.',
-  fishnote2: 'Conteos: Cuerpo de Ingenieros del Ejército de EE. UU., publicados por el Fish Passage Center y Columbia Basin Research (DART). Un cero es una respuesta real, no un vacío — significa que los contadores no vieron ninguno ese día.',
+  fishwxnote: 'Antes de lanzar: el viento, las olas y la marea en un solo lugar, los números que deciden una hora de pesca, explicados con claridad. El Columbia es un río de mareas en todo su paso por St. Helens; el océano sube por el canal dos veces al día.',
+  fishwxnote2: 'Pronósticos de viento y olas del Servicio Meteorológico Nacional, con el pronóstico de viento a 10 días de Open-Meteo; mediciones de boyas del Centro Nacional de Boyas de la NOAA; mareas de NOAA Tides & Currents; el nivel del río es del USGS. Un pronóstico es un plan, no una promesa, revise el reporte de la barra antes de cruzar.',
+  tchartnote: 'La curva completa, no solo los cambios, la altura predicha por NOAA hora a hora, desde hoy y por dos días más, en las dos estaciones del río. Elige una estación y mira cómo se mueve el agua.',
+  tchartnote2: 'Las <em>predicciones</em> de marea de NOAA Tides &amp; Currents (St. Helens 9439201, Wauna 9439099), en pies sobre el nivel medio de la bajamar. La etiqueta <strong>Marea real</strong> marca una pleamar entre las más altas de todo el año para esa estación. Son predicciones, no mediciones, un río alto corre más alto y más tarde que la curva.',
+  fishh2: 'Conteos de peces, las presas',
+  fishnote: 'Cada salmón que va hacia el alto Columbia pasa por la presa Bonneville, donde el Cuerpo de Ingenieros los cuenta en las escalas de peces. El día publicado más reciente suele ir uno o dos días detrás del calendario, los conteos se registran en video y se revisan antes de publicarse.',
+  fishnote2: 'Conteos: Cuerpo de Ingenieros del Ejército de EE. UU., publicados por el Fish Passage Center y Columbia Basin Research (DART). Un cero es una respuesta real, no un vacío, significa que los contadores no vieron ninguno ese día.',
   trackerh2: 'Rastreador de salmones',
-  methodh3: 'El plan del día — pesca con la corriente',
+  methodh3: 'El plan del día, pesca con la corriente',
   methodnote: 'Con corriente fuerte es hora del plunking y del ancla; cuando la corriente muere, es hora del curricán (trolling). Elige tu método y el plan resalta tus horarios.',
-  steelh2: 'Steelhead — los ríos pequeños',
-  steelnote: '¿Es hoy un buen día para pescar steelhead? No hay conteos para estos arroyos a mitad de temporada — las trampas de los criaderos se cuentan, pero los números se publican después — así que esto juzga el día, no los peces: temporada, caudal, claridad del agua, frío y clima. Toca un río para ver el desglose completo.',
-  steelhours: 'Regla general de Oregón: la pesca de steelhead es legal desde una hora antes del amanecer hasta una hora después del atardecer — el reglamento de cada río puede añadir excepciones, así que revisa el tuyo.',
-  quakesh2: 'Terremotos — últimos 30 días',
+  steelh2: 'Steelhead, los ríos pequeños',
+  steelnote: '¿Es hoy un buen día para pescar steelhead? No hay conteos para estos arroyos a mitad de temporada, las trampas de los criaderos se cuentan, pero los números se publican después, así que esto juzga el día, no los peces: temporada, caudal, claridad del agua, frío y clima. Toca un río para ver el desglose completo.',
+  steelhours: 'Regla general de Oregón: la pesca de steelhead es legal desde una hora antes del amanecer hasta una hora después del atardecer, el reglamento de cada río puede añadir excepciones, así que revisa el tuyo.',
+  quakesh2: 'Terremotos, últimos 30 días',
   firesh2: 'Incendios forestales',
   firesnote: 'Datos oficiales de incidentes del Centro Nacional Interagencial de Incendios (WFIGS). Para avisos de evacuación, sigue siempre a la Oficina de Manejo de Emergencias del Condado de Columbia e InciWeb.',
   airh2: 'Aire y humo',
-  airnote: 'La otra cosa invisible sobre el condado — lo que lleva el aire que respiras. Humo de estufas de leña en las noches quietas de invierno, humo de incendios en verano. Aquí está el Índice de Calidad del Aire para el pueblo de la tarjeta de Pronóstico de arriba, y hacia dónde dice el modelo que va.',
-  airnote2: "Una estimación modelada del modelo atmosférico de Open-Meteo (Copernicus CAMS) — no hay un monitor oficial de calidad del aire en el condado, así que léelo como una buena guía, no como un medidor en un poste. Lecturas y alertas oficiales: <a href=\"https://www.airnow.gov/\" target=\"_blank\" rel=\"noopener\">AirNow</a>.",
-  schoolsh2: 'Escuelas — Cierres y retrasos',
+  airnote: 'La otra cosa invisible sobre el condado, lo que lleva el aire que respiras. Humo de estufas de leña en las noches quietas de invierno, humo de incendios en verano. Aquí está el Índice de Calidad del Aire para el pueblo de la tarjeta de Pronóstico de arriba, y hacia dónde dice el modelo que va.',
+  airnote2: "Una estimación modelada del modelo atmosférico de Open-Meteo (Copernicus CAMS), no hay un monitor oficial de calidad del aire en el condado, así que léelo como una buena guía, no como un medidor en un poste. Lecturas y alertas oficiales: <a href=\"https://www.airnow.gov/\" target=\"_blank\" rel=\"noopener\">AirNow</a>.",
+  schoolsh2: 'Escuelas: Cierres y retrasos',
   schoolsnote1: 'En las mañanas de tormenta, los distritos deciden temprano y publican primero en sus propios sitios; este tablero refleja su decisión para cada distrito del condado.',
   seemore: 'Ver más',
-  schoolsnote: 'En las mañanas de tormenta, los distritos deciden temprano — St. Helens procura decidir antes de las 6:00 AM — y publican primero en sus propios sitios y aplicaciones. Esta tarjeta es un tablero de tormenta actualizado a mano: con clima tranquilo está en espera y muestra dónde publica cada distrito; en una mañana de tormenta lleva el reporte de ese día para cada distrito, verificado contra la publicación del propio distrito antes de subirlo aquí.',
-  schoolsnote2: 'No existe ninguna fuente automática de cierres para estos distritos, así que este tablero se actualiza a mano en las mañanas de tormenta — y el sitio del propio distrito es siempre la última palabra para tu familia.',
+  schoolsnote: 'En las mañanas de tormenta, los distritos deciden temprano, St. Helens procura decidir antes de las 6:00 AM, y publican primero en sus propios sitios y aplicaciones. Esta tarjeta es un tablero de tormenta actualizado a mano: con clima tranquilo está en espera y muestra dónde publica cada distrito; en una mañana de tormenta lleva el reporte de ese día para cada distrito, verificado contra la publicación del propio distrito antes de subirlo aquí.',
+  schoolsnote2: 'No existe ninguna fuente automática de cierres para estos distritos, así que este tablero se actualiza a mano en las mañanas de tormenta, y el sitio del propio distrito es siempre la última palabra para tu familia.',
   abouth2: 'Acerca de Columbia County Live',
-  aboutp1: 'Columbia County Live es una sola mirada en vivo al condado de Columbia, Oregón — la US-30 y el puente Lewis &amp; Clark, los ríos Columbia y Nehalem, las alertas del clima, el ferry Oscar B y lo que hay en el condado — reunido de fuentes públicas oficiales y actualizado todo el día. Lo construye y lo opera <strong>Nomad Development Group</strong>, un pequeño estudio local, con datos públicos gratuitos y alojamiento gratuito — así es como una página como esta puede existir para un condado de 54,000 personas.',
-  aboutp2: '<strong>Por qué es gratis — y qué se queda gratis.</strong> El centro de esta página son datos de seguridad pública: alertas del clima, niveles de los ríos, estado del puente y del ferry, condiciones de las carreteras. Ese centro es gratis, no lleva patrocinadores, y así se queda — nunca estará detrás de un muro de pago. Esa promesa es la razón de ser de esta página. La sección de Ayuda comunitaria mantiene esa misma promesa: la ayuda gratuita del condado — despensas de comida, líneas de crisis, ayuda con el alquiler y las facturas de servicios, apoyo para familias y veteranos — reunida en un solo lugar, gratis para todo el que la necesite.',
-  aboutsupporth: 'Apoya este servicio — patrocinadores fundadores',
-  aboutp3: 'Los patrocinios fundadores ya están completos. Solo existirán tres lugares de fundador, y los negocios locales que los ocupen son quienes financian esta página — su apoyo es lo que mantiene gratis para todos el centro de seguridad de arriba. A cambio, cada patrocinador fundador recibe un lugar con su nombre en esta página, una insignia permanente de &ldquo;Patrocinador fundador &middot; 2026&rdquo; y un lugar en el muro de Socios comunitarios de abajo. <strong>Oregon Trail Lanes</strong>, de St. Helens, <strong>Kneeland Brothers LLC</strong> y <strong>C&amp;M Renovations</strong>, de St. Helens, ocupan los tres lugares — gracias. Los tres lugares de fundador están llenos, y el patrocinio fundador cierra el 31 de enero de 2027; después de esa fecha, no habrá nuevos patrocinadores fundadores, nunca.',
+  aboutp1: 'Columbia County Live es una sola mirada en vivo al condado de Columbia, Oregón, la US-30 y el puente Lewis &amp; Clark, los ríos Columbia y Nehalem, las alertas del clima, el ferry Oscar B y lo que hay en el condado, reunido de fuentes públicas oficiales y actualizado todo el día. Lo construye y lo opera <strong>Nomad Development Group</strong>, un pequeño estudio local, con datos públicos gratuitos y alojamiento gratuito, así es como una página como esta puede existir para un condado de 54,000 personas.',
+  aboutp2: '<strong>Por qué es gratis, y qué se queda gratis.</strong> El centro de esta página son datos de seguridad pública: alertas del clima, niveles de los ríos, estado del puente y del ferry, condiciones de las carreteras. Ese centro es gratis, no lleva patrocinadores, y así se queda, nunca estará detrás de un muro de pago. Esa promesa es la razón de ser de esta página. La sección de Ayuda comunitaria mantiene esa misma promesa: la ayuda gratuita del condado, despensas de comida, líneas de crisis, ayuda con el alquiler y las facturas de servicios, apoyo para familias y veteranos, reunida en un solo lugar, gratis para todo el que la necesite.',
+  aboutsupporth: 'Apoya este servicio, patrocinadores fundadores',
+  aboutp3: 'Los patrocinios fundadores ya están completos. Solo existirán tres lugares de fundador, y los negocios locales que los ocupen son quienes financian esta página, su apoyo es lo que mantiene gratis para todos el centro de seguridad de arriba. A cambio, cada patrocinador fundador recibe un lugar con su nombre en esta página, una insignia permanente de &ldquo;Patrocinador fundador &middot; 2026&rdquo; y un lugar en el muro de Socios comunitarios de abajo. <strong>Oregon Trail Lanes</strong>, de St. Helens, <strong>Kneeland Brothers LLC</strong> y <strong>C&amp;M Renovations</strong>, de St. Helens, ocupan los tres lugares, gracias. Los tres lugares de fundador están llenos, y el patrocinio fundador cierra el 31 de enero de 2027; después de esa fecha, no habrá nuevos patrocinadores fundadores, nunca.',
   aboutbtn: 'Pregunta por el patrocinio',
-  aboutnote: 'Ese botón abre un formulario corto de interés: el nombre de tu negocio u organización, un nombre de contacto, tu pueblo y lo que te interesa — un lugar de patrocinador fundador, anunciar un negocio u otra cosa. Te responderemos. Preguntar no cuesta nada y no compromete a nada.',
+  aboutnote: 'Ese botón abre un formulario corto de interés: el nombre de tu negocio u organización, un nombre de contacto, tu pueblo y lo que te interesa, un lugar de patrocinador fundador, anunciar un negocio u otra cosa. Te responderemos. Preguntar no cuesta nada y no compromete a nada.',
   freshh2: '¿Qué tan fresca es esta página?',
   freshspan: 'las edades se actualizan cada 30 s',
   freshnote: 'Cada número aquí nombra su fuente y su edad. Verde es fresco, ámbar está envejeciendo, rojo significa tratar el panel como viejo y revisar la fuente oficial. Si una fuente se queda callada, este tablero lo muestra en vez de esconderlo.',
   shareh2: 'Ten Columbia County Live a la mano',
-  sharep: 'Gratis, sin anuncios, sin registro. Ponla en tu pantalla de inicio como una app, envíasela a un vecino que maneja por la US-30 — o apoya una tableta en el mostrador y toca <strong>Pantalla en pared</strong>: las respuestas del condado, grandes y rotando, hechas para la pantalla que ya está encendida.',
+  sharep: 'Gratis, sin anuncios, sin registro. Ponla en tu pantalla de inicio como una app, envíasela a un vecino que maneja por la US-30, o apoya una tableta en el mostrador y toca <strong>Pantalla en pared</strong>: las respuestas del condado, grandes y rotando, hechas para la pantalla que ya está encendida.',
   sharebtn: 'Compartir esta página',
   installbtn: 'Agregar a pantalla de inicio',
   wallbtn: 'Pantalla en pared',
   saverbtn: 'Protector de pantalla',
   saverh2: 'El protector de pantalla de la comunidad',
-  saverp1: 'La pantalla en pared rota las respuestas del condado. El protector de pantalla es el cuarto más tranquilo: fotografías del condado, cambiando despacio, con el reloj y solo las respuestas que tú fijas — hecho para quedarse encendido en una tableta de cocina, un mostrador o el televisor de una sala de espera. Se actualiza solo desde las mismas fuentes en vivo que esta página, nunca pide nada, y se va con un solo toque.',
+  saverp1: 'La pantalla en pared rota las respuestas del condado. El protector de pantalla es el cuarto más tranquilo: fotografías del condado, cambiando despacio, con el reloj y solo las respuestas que tú fijas, hecho para quedarse encendido en una tableta de cocina, un mostrador o el televisor de una sala de espera. Se actualiza solo desde las mismas fuentes en vivo que esta página, nunca pide nada, y se va con un solo toque.',
   saverstart: 'Iniciar el protector de pantalla',
-  savertip: '¿Lo vas a poner en un televisor o en una pantalla de oficina? Abre esta página con <strong>?display=1</strong> al final de la dirección y el protector de pantalla inicia solo — guarda esa dirección en el navegador del televisor y aparecerá sin más.',
+  savertip: '¿Lo vas a poner en un televisor o en una pantalla de oficina? Abre esta página con <strong>?display=1</strong> al final de la dirección y el protector de pantalla inicia solo, guarda esa dirección en el navegador del televisor y aparecerá sin más.',
   saverpinsh: 'Tus respuestas en la pantalla',
   saverspinsp: 'Fija las respuestas que te importan con los botones de aquí abajo. El protector de pantalla muestra tus fijadas, lo bastante grandes para leerse desde el otro lado del cuarto. Las fijadas se guardan solo en este aparato, y puedes cambiarlas cuando quieras.',
   savershareh: 'Comparte tu foto del condado',
-  saversharep: 'Las fotografías del protector de pantalla vienen del propio condado — y la tuya podría ser una de ellas. Envía una foto que hayas tomado en cualquier lugar del condado de Columbia y, una vez aprobada, se une al conjunto por el que pasan todos los protectores de pantalla, con tu nombre. Gratis, siempre.',
+  saversharep: 'Las fotografías del protector de pantalla vienen del propio condado, y la tuya podría ser una de ellas. Envía una foto que hayas tomado en cualquier lugar del condado de Columbia y, una vez aprobada, se une al conjunto por el que pasan todos los protectores de pantalla, con tu nombre. Gratis, siempre.',
   saverways: 'Dos maneras fáciles, sin cuenta y sin iniciar sesión: envía tu foto por correo a travis@columbiacountylive.com con tu nombre y dónde la tomaste, o responde 3 preguntas rápidas en el formulario de fotos y luego envía la foto por correo. Eso es todo.',
   saveremailbtn: 'Envía tu foto por correo',
   saverformbtn: 'Usa el formulario rápido de fotos &rarr;',
-  saverreview: 'Una puerta honesta: cada foto la mira una persona antes de unirse al conjunto — el lugar, la imagen y el permiso. Nada aparece automáticamente, y una foto que no es tuya para compartir nunca se publica.',
-  dirh2: 'Servicios locales — los pequeños',
-  dirintro: 'Niñeras, limpieza, manitas, cuidadores de mascotas, tutores — los negocios de una sola persona que mueven este condado, en una lista sencilla. Los locales con tienda están arriba como patrocinadores y negocios destacados; este estante es para los operadores más pequeños. Toca una categoría para acotar la lista.',
+  saverreview: 'Una puerta honesta: cada foto la mira una persona antes de unirse al conjunto, el lugar, la imagen y el permiso. Nada aparece automáticamente, y una foto que no es tuya para compartir nunca se publica.',
+  dirh2: 'Servicios locales, los pequeños',
+  dirintro: 'Niñeras, limpieza, manitas, cuidadores de mascotas, tutores, los negocios de una sola persona que mueven este condado, en una lista sencilla. Los locales con tienda están arriba como patrocinadores y negocios destacados; este estante es para los operadores más pequeños. Toca una categoría para acotar la lista.',
   dirall: 'Todos los servicios',
   dirchildcare: 'Cuidado infantil',
   dircleaning: 'Limpieza',
@@ -7439,7 +7439,7 @@ const LANG_ES = {
   dirfreehelp: 'Ayuda gratuita / apoyo comunitario',
   dirfounding: 'Negocio fundador',
   dirotldesc: 'Boliche, ligas y fiestas de cumpleaños sobre Columbia River Highway.',
-  dirflcdesc: 'Cena comunitaria gratuita todos los martes en la iglesia First Lutheran — las puertas abren a las 5 y la cena se sirve a las 5:30. Todos son bienvenidos: solo tienes que venir, sin trámites ni preguntas. Organizado por Community Meals of Columbia County.',
+  dirflcdesc: 'Cena comunitaria gratuita todos los martes en la iglesia First Lutheran, las puertas abren a las 5 y la cena se sirve a las 5:30. Todos son bienvenidos: solo tienes que venir, sin trámites ni preguntas. Organizado por Community Meals of Columbia County.',
   dirfh1desc: 'Despensa de alimentos gratuita para las personas del área de St. Helens que necesitan ayuda con alimentos. Abierta de lunes a jueves, de 9 AM a 1 PM, y el primer miércoles del mes por la tarde, de 5 a 7 PM.',
   dirfh2desc: 'Despensa de alimentos gratuita para el área de Scappoose. Abierta los martes y jueves, de 1 a 3 PM.',
   dirfh3desc: 'Despensa de alimentos gratuita en la iglesia Scappoose Foursquare. Abierta los miércoles a las 12 PM.',
@@ -7468,38 +7468,38 @@ const LANG_ES = {
   dirfh26desc: 'La tienda gratuita de este grupo de Rainier reparte ropa a adultos mayores y familias de bajos ingresos, y las donaciones la han llenado por completo. Ahora necesitan ganchos para ropa, estantes y percheros para poder exhibirlo todo. Son una organización 501(c)(3), así que los artículos donados incluyen recibo para impuestos.',
   dirfh27desc: 'La pequeña despensa de alimentos de la Iglesia Bautista Columbia River está casi vacía: una vecina que pasó a dejar comida encontró solo dos latas en los estantes. Se necesitan y se agradecen donaciones de alimentos no perecederos. La iglesia está en la esquina de Columbia Blvd y N Vernonia Rd en St. Helens.',
   dirinviteh: 'Tu servicio aquí',
-  dirinvitep: '¿Limpias casas, cuidas niños, paseas perros, arreglas lo que se rompe? Sé uno de los primeros nombres del directorio — los anuncios son gratis.',
+  dirinvitep: '¿Limpias casas, cuidas niños, paseas perros, arreglas lo que se rompe? Sé uno de los primeros nombres del directorio, los anuncios son gratis.',
   dirlistcta: 'Anuncia tu servicio &rarr;',
-  dirhonest: '<strong>Los anuncios son publicidad, no recomendaciones.</strong> No hemos verificado estos servicios — en especial para servicios dentro del hogar, pide referencias antes de contratar.',
-  dircta: 'Anuncia tu servicio — es gratis &rarr;',
+  dirhonest: '<strong>Los anuncios son publicidad, no recomendaciones.</strong> No hemos verificado estos servicios, en especial para servicios dentro del hogar, pide referencias antes de contratar.',
+  dircta: 'Anuncia tu servicio, es gratis &rarr;',
   dirmaphint: 'Toca un pin para ver el negocio en la lista de abajo.',
-  diradd: '¿Tienes un negocio de una sola persona? Agrégate — es gratis &rarr;',
-  dirctanote: 'Un formulario corto hecho solo para este estante. Cada anuncio lo lee una persona y se revisa antes de aparecer — nada se publica automáticamente y no hay ningún pago.',
+  diradd: '¿Tienes un negocio de una sola persona? Agrégate, es gratis &rarr;',
+  dirctanote: 'Un formulario corto hecho solo para este estante. Cada anuncio lo lee una persona y se revisa antes de aparecer, nada se publica automáticamente y no hay ningún pago.',
   diraddrib: 'Anuncio gratis',
   diraddh: '¿Tienes un negocio local?',
   diraddp: 'Los anuncios de negocios son gratis hasta el 31 de enero de 2027. Solo es un formulario corto, y cada anuncio lo lee una persona antes de aparecer. Después, el anuncio está incluido con Socio Comunitario, $59/mes o $599/año.',
-  diraddcta: 'Agrega tu negocio — gratis',
+  diraddcta: 'Agrega tu negocio, gratis',
   displaybtn: 'Pantalla',
-  displaylabel: 'Abrir el modo pantalla — el salvapantallas comunitario',
-  footerbyline: '<strong>Columbia County Live</strong> — por <strong>Nomad Development Group</strong>',
+  displaylabel: 'Abrir el modo pantalla, el salvapantallas comunitario',
+  footerbyline: '<strong>Columbia County Live</strong>, por <strong>Nomad Development Group</strong>',
   footercredits: 'Fuentes de datos y créditos de fotos',
   footercreditsmeta: 'Los datos públicos detrás de esta página y los fotógrafos detrás de sus fotos',
-  footerdata: 'Datos: Servicio Meteorológico Nacional · Servicio Geológico de EE. UU. (USGS) · NOAA Tides &amp; Currents (mareas del río) · NOAA nowCOAST (radar) · NIFC WFIGS (incendios forestales) · colaboradores de adsb.fi (aviones, ODbL) · wheretheiss.at (posición de la EEI) · CelesTrak / NORAD (órbita de la EEI, para predicciones de paso) · Open-Meteo / Copernicus CAMS (modelo de calidad del aire) · Fish Passage Center y Columbia Basin Research DART (conteos de peces en las presas — datos del Cuerpo de Ingenieros del Ejército de EE. UU.) · colaboradores de OpenStreetMap. Los datos de captura (carreteras, cámaras, puente, alertas del ferry, eventos, tráfico del río) los recoge un pequeño programa recolector de los operadores oficiales — ODOT TripCheck, WSDOT, el condado de Wahkiakum y los calendarios de las ciudades y el condado — y se etiquetan con la hora en que se recogieron. El modelo de capas de rastreo en vivo está inspirado en God&rsquo;s Eye View (código abierto, de Bilawal Sidhu), cuyo DATA_SOURCES.md nos señaló varias de estas fuentes públicas.',
+  footerdata: 'Datos: Servicio Meteorológico Nacional · Servicio Geológico de EE. UU. (USGS) · NOAA Tides &amp; Currents (mareas del río) · NOAA nowCOAST (radar) · NIFC WFIGS (incendios forestales) · colaboradores de adsb.fi (aviones, ODbL) · wheretheiss.at (posición de la EEI) · CelesTrak / NORAD (órbita de la EEI, para predicciones de paso) · Open-Meteo / Copernicus CAMS (modelo de calidad del aire) · Fish Passage Center y Columbia Basin Research DART (conteos de peces en las presas, datos del Cuerpo de Ingenieros del Ejército de EE. UU.) · colaboradores de OpenStreetMap. Los datos de captura (carreteras, cámaras, puente, alertas del ferry, eventos, tráfico del río) los recoge un pequeño programa recolector de los operadores oficiales, ODOT TripCheck, WSDOT, el condado de Wahkiakum y los calendarios de las ciudades y el condado, y se etiquetan con la hora en que se recogieron. El modelo de capas de rastreo en vivo está inspirado en God&rsquo;s Eye View (código abierto, de Bilawal Sidhu), cuyo DATA_SOURCES.md nos señaló varias de estas fuentes públicas.',
   footerdisc: 'Esta página reúne datos públicos por conveniencia. Antes de viajar con clima severo o agua alta, confirma las condiciones con las fuentes oficiales enlazadas arriba.',
   pinsh2: 'Tus fijadas',
   pinsclear: 'Desfijar todo',
   installh2: 'Pon Columbia County Live en tu pantalla de inicio',
-  installp: 'Instalada, se abre en pantalla completa como una app — sin barra de direcciones, con su propio ícono y el condado a un toque. Gratis, y se sigue actualizando todo el día.',
+  installp: 'Instalada, se abre en pantalla completa como una app, sin barra de direcciones, con su propio ícono y el condado a un toque. Gratis, y se sigue actualizando todo el día.',
   installcardbtn: 'Instalar la app',
   getappbtn: 'Obtén la app',
   getapptitle: 'Pon Columbia County Live en tu pantalla de inicio',
-  getappinstall: 'Instalar ahora — un toque',
-  gastep0fb: '<strong>Primero — estás dentro del navegador de Facebook, y ese no puede agregar apps a la pantalla de inicio.</strong> Toca los <strong>tres puntos</strong> en la esquina superior y elige <strong>Abrir en el navegador externo</strong> o <strong>Abrir en Chrome</strong>. Luego sigue los pasos de abajo.',
-  gastep0ios: '<strong>Primero — abre esta página en Safari.</strong> Estás dentro del navegador de otra app, y agregar desde ahí parece que funcionó, pero el ícono nunca aparece — es una regla de Apple, no un error tuyo. Toca el ícono de compartir y elige <strong>Abrir en Safari</strong>, luego sigue los pasos de abajo.',
+  getappinstall: 'Instalar ahora, un toque',
+  gastep0fb: '<strong>Primero, estás dentro del navegador de Facebook, y ese no puede agregar apps a la pantalla de inicio.</strong> Toca los <strong>tres puntos</strong> en la esquina superior y elige <strong>Abrir en el navegador externo</strong> o <strong>Abrir en Chrome</strong>. Luego sigue los pasos de abajo.',
+  gastep0ios: '<strong>Primero, abre esta página en Safari.</strong> Estás dentro del navegador de otra app, y agregar desde ahí parece que funcionó, pero el ícono nunca aparece, es una regla de Apple, no un error tuyo. Toca el ícono de compartir y elige <strong>Abrir en Safari</strong>, luego sigue los pasos de abajo.',
   gaiosh: 'En iPhone y iPad (en Safari)',
-  gaios1: 'Toca el botón <strong>Compartir</strong> — el cuadrado con una flecha hacia arriba, en la parte inferior de la pantalla.',
+  gaios1: 'Toca el botón <strong>Compartir</strong>, el cuadrado con una flecha hacia arriba, en la parte inferior de la pantalla.',
   gaios2: 'Desplázate por la lista que aparece y toca <strong>Agregar a pantalla de inicio</strong>.',
-  gaios3: 'Toca <strong>Agregar</strong> en la esquina superior. Listo — el condado queda a un toque.',
+  gaios3: 'Toca <strong>Agregar</strong> en la esquina superior. Listo, el condado queda a un toque.',
   gaandh: 'En Android',
   gaandchrome: '<strong>En Chrome:</strong>',
   gaand1: 'Toca <strong>⋮</strong> en la esquina superior derecha.',
@@ -7508,14 +7508,14 @@ const LANG_ES = {
   gaandsam: '<strong>En Samsung Internet:</strong> toca el menú (☰), luego <strong>Agregar página a</strong> → <strong>Pantalla de inicio</strong>.',
   gaandff: '<strong>En Firefox:</strong> toca <strong>⋮</strong>, luego <strong>Agregar a pantalla de inicio</strong>.',
   gadeskh: 'En una computadora',
-  gadesk1: 'En Chrome o Edge, haz clic en el ícono de instalar al final de la barra de direcciones — o simplemente guarda esta página en favoritos (Ctrl/Cmd + D). Se actualiza sola todo el día.',
+  gadesk1: 'En Chrome o Edge, haz clic en el ícono de instalar al final de la barra de direcciones, o simplemente guarda esta página en favoritos (Ctrl/Cmd + D). Se actualiza sola todo el día.',
   gaother: '¿Otro teléfono o navegador? Mira las demás instrucciones',
-  ganosee: '<strong>¿No ves el ícono?</strong> Revisa tu última página de inicio — los íconos nuevos suelen caer ahí. En iPhone también puedes deslizar hasta la Biblioteca de apps y buscar «Columbia».',
-  signpostline: 'Eso es todo por Hoy — el resto del condado está a un toque:',
+  ganosee: '<strong>¿No ves el ícono?</strong> Revisa tu última página de inicio, los íconos nuevos suelen caer ahí. En iPhone también puedes deslizar hasta la Biblioteca de apps y buscar «Columbia».',
+  signpostline: 'Eso es todo por Hoy, el resto del condado está a un toque:',
   signposttravel: 'Ferry y carreteras en Viajes',
   signpostoutdoors: 'Aire libre',
   signpostmore: 'Eventos y noticias',
-  dwdrive: 'Tu viaje — tiempos de manejo',
+  dwdrive: 'Tu viaje, tiempos de manejo',
   dwgo: '¿Vas a salir?',
   goh2: '¿Vas a salir?',
   godrive: 'Manejando',
@@ -7523,7 +7523,7 @@ const LANG_ES = {
   evscrollh2: 'Eventos en el condado',
   newsscrollh2: 'Buenas noticias del condado',
   dwplan: 'Esta noche y mañana',
-  dwschools: 'Escuelas — cierres y retrasos',
+  dwschools: 'Escuelas, cierres y retrasos',
   dwbriefing: 'El Resumen del Condado',
   dwhome: 'Hazlo tuyo',
   dwmap: 'El mapa en vivo',
@@ -7554,17 +7554,17 @@ const LANG_ES = {
   dwfresh: '¿Qué tan fresca es esta página?',
   dwabout: 'Acerca de',
   dwbecome: 'Hazte patrocinador',
-  sisEyebrow: 'De Nomad Development Group — nuestro sitio hermano',
+  sisEyebrow: 'De Nomad Development Group, nuestro sitio hermano',
   sisTitle: 'Tillamook County Live',
   sisCopy: '¿Vas a la costa? La página en vivo del condado de Tillamook: condiciones de la barra, mareas, cámaras de carretera, eventos y noticias de los pueblos de playa, de Rockaway Beach a Pacific City.',
   sisCta: 'Visita Tillamook County Live &rarr;',
-  sisFooter: 'También de Nomad: Tillamook County Live — la página en vivo de la costa: barra, mareas, eventos y más &rarr;',
+  sisFooter: 'También de Nomad: Tillamook County Live, la página en vivo de la costa: barra, mareas, eventos y más &rarr;',
   sisDrawerLink: 'También nuestro: Tillamook County Live &rarr;',
   webPromoHead: '¿Necesita un sitio web?',
   webPromoLink: 'Vea otros sitios creados por Nomad Development Group &rarr;',
   dwphototitle: 'Comparte tu foto del condado',
-  dwphotoline: '¿Tienes una foto del condado que te encanta? Envíala — las buenas se unen al protector de pantalla de la comunidad, con tu nombre firmado como en una pintura.',
-  langnote: "🌎 This page is showing its headings, buttons and notes in Spanish — tap the courthouse logo up top to open the menu, then tap <strong>English</strong> to switch back. Live readings, alerts and event listings keep arriving in English from their official sources."
+  dwphotoline: '¿Tienes una foto del condado que te encanta? Envíala, las buenas se unen al protector de pantalla de la comunidad, con tu nombre firmado como en una pintura.',
+  langnote: "🌎 This page is showing its headings, buttons and notes in Spanish, tap the courthouse logo up top to open the menu, then tap <strong>English</strong> to switch back. Live readings, alerts and event listings keep arriving in English from their official sources."
 };
 let langCur = 'en';
 let langEls = null;
@@ -7749,7 +7749,7 @@ async function goFetchSources() {
 
 /* ----- the checks: each returns { state: ok|warn|bad|na, icon, label, detail } ----- */
 function goCheckAlerts(src) {
-  if (!src.alerts) return { state: "na", icon: "❔", label: "Weather alerts — couldn't check",
+  if (!src.alerts) return { state: "na", icon: "❔", label: "Weather alerts, couldn't check",
     detail: "The alert feed didn't answer, so this card won't call the trip good. Check weather.gov before you go." };
   if (!src.alerts.length) return { state: "ok", icon: "✅", label: "No active weather alerts",
     detail: "Nothing posted for Columbia County right now." };
@@ -7758,7 +7758,7 @@ function goCheckAlerts(src) {
   return { state: severe ? "bad" : "warn", block: "weather", icon: severe ? "⛔" : "⚠️",
     label: names.length + (names.length === 1 ? " weather alert" : " weather alerts") + " posted",
     detail: names.slice(0, 2).join(" · ") + (names.length > 2 ? " · +" + (names.length - 2) + " more" : "")
-      + " — read the Weather Alerts card before you leave." };
+      + ", read the Weather Alerts card before you leave." };
 }
 
 /* v110: the corridor row's notes — the actual incidents behind the
@@ -7814,7 +7814,7 @@ function goRoadNotes(r) {
       on: goOnRoute(i, a, b), rank: goImpactRank(i.impact) });
   });
   ((r.bridge || {}).work_zones || []).forEach(z => {
-    items.push({ title: "🚧 Work zone — Lewis & Clark Bridge", meta: "SR 433 · Rainier ↔ Longview",
+    items.push({ title: "🚧 Work zone: Lewis & Clark Bridge", meta: "SR 433 · Rainier ↔ Longview",
       desc: z.description || "", on: goToName === "Longview" || goToName === "Kelso", rank: 1 });
   });
   items.sort((x, y) => (y.on - x.on) || (x.rank - y.rank));
@@ -7872,7 +7872,7 @@ function goWireNotes(body, v) {
 
 function goCheckRoads(src, label) {
   const r = src.roads;
-  if (!r) return { state: "na", icon: "❔", label: label + " — couldn't check",
+  if (!r) return { state: "na", icon: "❔", label: label + ", couldn't check",
     detail: "The road snapshot didn't load. Check TripCheck or WSDOT directly before you drive." };
   const b = r.bridge || {};
   const inc = (r.incidents || []).length, wz = (b.work_zones || []).length, al = (b.alerts || []).length;
@@ -7882,7 +7882,7 @@ function goCheckRoads(src, label) {
        headline wall used to sit here, and the verdict head named no
        bridge at all. */
     const why = bridgeWhy(first.title || first.desc || '');
-    return { state: "bad", block: "bridge", icon: "⛔", label: label + " — Lewis & Clark Bridge alert",
+    return { state: "bad", block: "bridge", icon: "⛔", label: label + ": Lewis & Clark Bridge alert",
       detail: "Lewis & Clark Bridge: " + (why || b.note || "An alert is posted.")
         + (al > 1 ? " · +" + (al - 1) + " more" : "")
         + " If US-30 is blocked: Cornelius Pass or the St. Johns Bridge are the usual detours." };
@@ -7892,16 +7892,16 @@ function goCheckRoads(src, label) {
     if (inc) bits.push(inc + " ODOT incident" + (inc === 1 ? "" : "s"));
     if (wz) bits.push(wz + " work zone" + (wz === 1 ? "" : "s"));
     if (b.status === "work") bits.push("bridge work scheduled");
-    return { state: "warn", icon: "⚠️", label: label + " — mostly clear, with notes",
+    return { state: "warn", icon: "⚠️", label: label + ", mostly clear, with notes",
       detail: bits.join(" · ") + " in the county snapshot.",
       notes: goRoadNotes(r) };
   }
   if (b.status === "clear") {
     const snapNote = (r.fetched_at && !isNaN(new Date(r.fetched_at))) ? " (" + ago(new Date(r.fetched_at)) + ")" : "";
-    return { state: "ok", icon: "✅", label: label + " — clear run",
+    return { state: "ok", icon: "✅", label: label + ", clear run",
       detail: "Bridge clear and no incidents on the latest snapshot" + snapNote + "." };
   }
-  return { state: "na", icon: "❔", label: label + " — status unknown",
+  return { state: "na", icon: "❔", label: label + ", status unknown",
     detail: "The snapshot doesn't carry a bridge status this time. Check TripCheck before you drive." };
 }
 
@@ -7918,7 +7918,7 @@ function goCheckVernoniaScappoose(src) {
   const label = "Vernonia to Scappoose";
   const alt = "If it is closed, the fastest paved way around is usually Banks, US-26, Cornelius Pass, then US-30 (about 49 miles, about an hour). Via Apiary Road and Rainier is longer (about 59 miles). Conditions can change that.";
   const r = src.roads;
-  if (!r) return { state: "na", icon: "❔", label: label + " — couldn't check",
+  if (!r) return { state: "na", icon: "❔", label: label + ", couldn't check",
     detail: "The road snapshot didn't load, so snow or a closure on the Scappoose-Vernonia Highway can't be ruled out. Check TripCheck before you go. " + alt };
   const a = TOWNS.find(t => t.name === "Vernonia"), b = TOWNS.find(t => t.name === "Scappoose");
   const hits = (r.incidents || []).filter(i => {
@@ -7927,13 +7927,13 @@ function goCheckVernoniaScappoose(src) {
   });
   const stamp = (r.fetched_at && !isNaN(new Date(r.fetched_at)))
     ? "ODOT TripCheck snapshot " + fmtTime(new Date(r.fetched_at)) + " (" + ago(new Date(r.fetched_at)) + "). " : "";
-  if (!hits.length) return { state: "na", info: true, icon: "❔", label: label + " — no TripCheck report",
+  if (!hits.length) return { state: "na", info: true, icon: "❔", label: label + ", no TripCheck report",
     detail: stamp + "No snow, ice, closure, or chain report for the Scappoose-Vernonia Highway in the snapshot. It is a county road and TripCheck may not report it, so no report does not mean clear. Direct is about 26 miles, about 36 minutes. " + alt };
   const winter = hits.filter(i => /snow|ice|icy|chain|traction|closed|closure/.test(((i.title || "") + " " + (i.desc || "") + " " + (i.impact || "")).toLowerCase()));
   const first = (winter[0] || hits[0]);
   const closed = /closed|closure/.test(((first.title || "") + " " + (first.impact || "")).toLowerCase());
   return { state: closed ? "bad" : "warn", block: closed ? "route" : undefined, icon: closed ? "⛔" : "⚠️",
-    label: label + (winter.length ? " — winter report posted" : " — report posted"),
+    label: label + (winter.length ? ", winter report posted" : ", report posted"),
     detail: stamp + (first.title || "ODOT incident") + (first.place ? " · " + first.place : "")
       + (first.impact ? " · " + first.impact : "") + ". " + alt,
     notes: hits.map(i => ({ title: i.title || "ODOT incident",
@@ -7941,18 +7941,18 @@ function goCheckVernoniaScappoose(src) {
 }
 
 function goCheckForecast(src, dep) {
-  if (!src.fc) return { state: "na", icon: "❔", label: "Forecast for that hour — couldn't check",
+  if (!src.fc) return { state: "na", icon: "❔", label: "Forecast for that hour, couldn't check",
     detail: "The forecast didn't load. Glance at the Forecast card before you go." };
   const p = src.fc.find(x => new Date(x.startTime).getTime() <= dep.getTime()
     && new Date(x.endTime).getTime() > dep.getTime());
-  if (!p) return { state: "na", icon: "❔", label: "Forecast for that hour — not published yet",
+  if (!p) return { state: "na", icon: "❔", label: "Forecast for that hour, not published yet",
     detail: "The Weather Service hasn't published a period covering that departure yet." };
   const sf = p.shortForecast || "";
   const rain = (p.probabilityOfPrecipitation && p.probabilityOfPrecipitation.value != null)
     ? " · rain " + p.probabilityOfPrecipitation.value + "%" : "";
   const detail = p.name + ": " + sf + " · " + p.temperature + "°" + (p.temperatureUnit || "F") + rain + ".";
   if (/(snow|ice|icy|frost|freez|hail|sleet)/i.test(sf))
-    return { state: "warn", icon: "⚠️", label: "The forecast itself mentions winter trouble", detail: detail + " Leave extra margin — bridges and shaded stretches freeze first." };
+    return { state: "warn", icon: "⚠️", label: "The forecast itself mentions winter trouble", detail: detail + " Leave extra margin, bridges and shaded stretches freeze first." };
   if (/(thunderstorm|heavy rain|downpour)/i.test(sf))
     return { state: "warn", icon: "⚠️", label: "Rough weather in the forecast for that hour", detail: detail };
   return { state: "ok", icon: "✅", label: "Forecast for when you leave", detail: detail };
@@ -7960,28 +7960,28 @@ function goCheckForecast(src, dep) {
 function goCheckLight(dep, town, windowHrs) {
   const pp = goPtParts(dep);
   const day = almDay({ y: pp.y, m: pp.mo - 1, d: pp.d }, town);
-  if (!day || !day.rise || !day.set) return { state: "na", icon: "❔", label: "Daylight — couldn't compute",
+  if (!day || !day.rise || !day.set) return { state: "na", icon: "❔", label: "Daylight, couldn't compute",
     detail: "The on-page sun math didn't produce times for that day." };
   const back = dep.getTime() + windowHrs * 3600e3;
   if (dep.getTime() < day.rise.getTime())
     return { state: "warn", icon: "🌑", label: "Dark at that hour",
-      detail: "Sunrise isn't until " + almClock(day.rise) + " — lights on, and expect the trip to feel later than the clock says." };
+      detail: "Sunrise isn't until " + almClock(day.rise) + ", lights on, and expect the trip to feel later than the clock says." };
   if (back <= day.set.getTime())
     return { state: "ok", icon: "☀️", label: "Daylight for the trip",
-      detail: "Sunset is " + almClock(day.set) + " — out and back in the light." };
+      detail: "Sunset is " + almClock(day.set) + ", out and back in the light." };
   return { state: "warn", icon: "🌆", label: "Dark before you're back",
-    detail: "Sunset is " + almClock(day.set) + " — plan the return in the dark." };
+    detail: "Sunset is " + almClock(day.set) + ", plan the return in the dark." };
 }
 function goCheckBoat(src, dep) {
   const town = goTown();
   const drive = FP_DRIVE[town.name] != null ? FP_DRIVE[town.name] : 32;
   const side = FERRY_SIDES.find(s => s.key === "or");
-  if (!src.ferry) return { state: "na", icon: "❔", label: "Ferry — couldn't check for alerts",
+  if (!src.ferry) return { state: "na", icon: "❔", label: "Ferry, couldn't check for alerts",
     detail: "The ferry snapshot didn't load, so the closure check couldn't run. Glance at the county ferry page before you count on a boat." };
   if (src.ferry.status === "ok" && src.ferry.alert)
     return { state: "bad", block: "ferry", icon: "⛔", label: "A ferry closure alert is posted",
-      detail: String(src.ferry.alert).slice(0, 200) + " — see the ferry card for the county's wording." };
-  if (src.ferry.status !== "ok") return { state: "na", icon: "❔", label: "Ferry — alert check incomplete",
+      detail: String(src.ferry.alert).slice(0, 200) + ", see the ferry card for the county's wording." };
+  if (src.ferry.status !== "ok") return { state: "na", icon: "❔", label: "Ferry, alert check incomplete",
     detail: "The latest snapshot's ferry check didn't complete. The timetable math below still holds; confirm the alert line on the ferry card." };
   const pp = goPtParts(dep);
   const leaveMin = pp.h * 60 + pp.m;
@@ -7991,15 +7991,15 @@ function goCheckBoat(src, dep) {
     if (h * 60 + side.minute >= arrival) { boat = { h: h, min: side.minute, isLast: h === side.lastHour }; break; }
   }
   if (!boat) return { state: "bad", block: "noboat", icon: "⛔", label: "No boat that day after you could reach the dock",
-    detail: "From " + town.name + " (" + drive + " min drive + 10 at the dock), the last Westport sailing — "
-      + fmtClock(side.lastHour, side.minute) + " — is out of reach leaving at that time. First boat next morning is "
+    detail: "From " + town.name + " (" + drive + " min drive + 10 at the dock), the last Westport sailing, "
+      + fmtClock(side.lastHour, side.minute) + ", is out of reach leaving at that time. First boat next morning is "
       + fmtClock(side.firstHour, side.minute) + "; leave by " + fpClock(side.firstHour * 60 + side.minute - drive - 10) + "." };
   const leaveBy = boat.h * 60 + boat.min - drive - 10;
   const slack = leaveBy - leaveMin;
   const boatStr = fmtClock(boat.h, boat.min);
-  const detail = "Leave " + town.name + " by " + fpClock(leaveBy) + " — " + drive
+  const detail = "Leave " + town.name + " by " + fpClock(leaveBy) + ", " + drive
     + " min drive plus 10 min at the dock for parking, fares (cash only), and loading.";
-  if (boat.isLast) return { state: "warn", icon: "⚠️", label: "Your boat is the last boat — " + boatStr + " from Westport",
+  if (boat.isLast) return { state: "warn", icon: "⚠️", label: "Your boat is the last boat, " + boatStr + " from Westport",
     detail: detail + " Miss it and the next sailing is " + fmtClock(side.firstHour, side.minute) + " the next morning." };
   if (slack <= 10) return { state: "warn", icon: "⚠️", label: "Tight for the " + boatStr + " boat",
     detail: detail + " No stops on the way." };
@@ -8009,29 +8009,29 @@ function goCheckTide(dep) {
   const town = goTown();
   const st = town.name === "Clatskanie" ? TIDE_STATIONS[1] : TIDE_STATIONS[0];
   const preds = (typeof tideData !== "undefined" && tideData[st.id]) || null;
-  if (!preds || !preds.length) return { state: "na", icon: "❔", label: "Tide at " + st.label + " — not loaded yet",
+  if (!preds || !preds.length) return { state: "na", icon: "❔", label: "Tide at " + st.label + ", not loaded yet",
     detail: "The NOAA predictions haven't arrived on the page yet. The River Tides card below has them when they land." };
   const start = dep.getTime(), end = start + 3 * 3600e3;
   const low = preds.find(p => p.type === "L" && p.t > start - 30 * 60000 && p.t < end);
   const next = preds.find(p => p.t > start);
-  if (low) return { state: "warn", icon: "⚠️", label: "Low water inside your window — " + st.label,
+  if (low) return { state: "warn", icon: "⚠️", label: "Low water inside your window, " + st.label,
     detail: "Low tide " + num(low.v, 1) + " ft at " + fmtTime(new Date(low.t))
-      + ". Shallow at the ramp and the beach edges around then — time the launch either side of it." };
+      + ". Shallow at the ramp and the beach edges around then, time the launch either side of it." };
   if (next) return { state: "ok", icon: "✅",
-    label: "Tide at " + st.label + " — " + (next.type === "H" ? "coming in" : "going out"),
+    label: "Tide at " + st.label + ", " + (next.type === "H" ? "coming in" : "going out"),
     detail: (next.type === "H" ? "High tide " : "Low tide ") + num(next.v, 1) + " ft at " + fmtTime(new Date(next.t))
-      + " (" + tideAway(next.t - start) + ") — no low water inside your three hours." };
-  return { state: "na", icon: "❔", label: "Tide at " + st.label + " — prediction window ran out",
+      + " (" + tideAway(next.t - start) + "), no low water inside your three hours." };
+  return { state: "na", icon: "❔", label: "Tide at " + st.label + ", prediction window ran out",
     detail: "The prediction window doesn't cover that departure. Check the River Tides card." };
 }
 function goCheckRiver(src) {
   const ts = src.river && src.river.value && (src.river.value.timeSeries || [])[0];
   const vals = ts && ts.values && ts.values[0] && ts.values[0].value;
-  if (!vals || !vals.length) return { state: "na", icon: "❔", label: "River level — couldn't check",
+  if (!vals || !vals.length) return { state: "na", icon: "❔", label: "River level, couldn't check",
     detail: "The USGS gauge didn't answer. The River Levels card shows the last readings it got." };
   const latest = vals[vals.length - 1];
   const v = parseFloat(latest.value);
-  if (isNaN(v)) return { state: "na", icon: "❔", label: "River level — couldn't check",
+  if (isNaN(v)) return { state: "na", icon: "❔", label: "River level, couldn't check",
     detail: "The USGS gauge answered without a usable reading." };
   const target = new Date(latest.dateTime).getTime() - 6 * 3600e3;
   let old = vals[0];
@@ -8039,9 +8039,9 @@ function goCheckRiver(src) {
   const dv = v - parseFloat(old.value);
   const when = fmtTime(new Date(latest.dateTime));
   if (!isNaN(dv) && dv >= 0.5) return { state: "warn", icon: "⚠️", label: "Columbia rising fast at Port Westward",
-    detail: num(v, 2) + " ft at " + when + " — up " + num(dv, 1) + " ft in about six hours. Moving water: extra care at the ramp and the dock." };
+    detail: num(v, 2) + " ft at " + when + ", up " + num(dv, 1) + " ft in about six hours. Moving water: extra care at the ramp and the dock." };
   const trend = isNaN(dv) ? "" : (dv > 0.05 ? " · up a touch" : dv < -0.05 ? " · easing down" : " · holding steady") + " over the last six hours";
-  return { state: "ok", icon: "✅", label: "Columbia at Port Westward — " + num(v, 2) + " ft",
+  return { state: "ok", icon: "✅", label: "Columbia at Port Westward, " + num(v, 2) + " ft",
     detail: "Read at " + when + trend + "." };
 }
 
@@ -8072,7 +8072,7 @@ function goVerdict(rows) {
     };
     return { cls: "go-bad", head: (bad && heads[bad.block]) || "Route not clear" };
   }
-  if (worst === 1) return { cls: "go-warn", head: "Go — but check the notes first" };
+  if (worst === 1) return { cls: "go-warn", head: "Go, but check the notes first" };
   return { cls: "go-ok", head: "Good to go" };
 }
 async function renderGo(force) {
@@ -8090,7 +8090,7 @@ async function renderGo(force) {
   const sub = first ? first.label + "." : "Every check this page can run says go.";
   const vIco = v.cls === "go-bad" ? "icon-block" : v.cls === "go-warn" ? "icon-alert" : "icon-check";
   body.innerHTML = "<div class=\"go-verdict " + v.cls + "\"><div class=\"go-verdict-head\"><img class=\"verdict-ico\" src=\"img/icons/" + vIco + ".png\" alt=\"\" aria-hidden=\"true\">" + v.head + "</div>"
-    + "<div class=\"go-verdict-sub\">" + esc(GO_TRIPS[goTrip] + " " + goRoutePhrase() + " · " + goWhenLabel(dep) + " — " + sub) + "</div></div>"
+    + "<div class=\"go-verdict-sub\">" + esc(GO_TRIPS[goTrip] + " " + goRoutePhrase() + " · " + goWhenLabel(dep) + ", " + sub) + "</div></div>"
     + "<ul class=\"go-rows\">" + rows.map(r =>
         "<li class=\"go-row go-row-" + r.state + "\"><span class=\"go-row-ico\"><img class=\"go-ico\" src=\"img/icons/" + (GO_ICO[r.icon] || "icon-unknown") + ".png\" alt=\"\" aria-hidden=\"true\"></span>"
         + "<span class=\"go-row-main\"><strong>" + esc(r.label) + "</strong>"
@@ -8258,10 +8258,10 @@ function pinMakeCopy(id) {
   copy.classList.remove('reveal');
   copy.classList.add('inview');
   copy.setAttribute('data-pin-copy', id);
-  copy.setAttribute('aria-label', (orig.getAttribute('aria-label') || 'Card') + ' — pinned copy');
+  copy.setAttribute('aria-label', (orig.getAttribute('aria-label') || 'Card') + ', pinned copy');
   const tag = document.createElement('div');
   tag.className = 'pin-copy-tag';
-  tag.textContent = langCur === 'es' ? 'Copia fijada — toca para abrir la tarjeta en vivo' : 'Pinned copy — tap to open the live card';
+  tag.textContent = langCur === 'es' ? 'Copia fijada, toca para abrir la tarjeta en vivo' : 'Pinned copy, tap to open the live card';
   copy.insertBefore(tag, copy.firstChild);
   /* v73: the forecast's 7-day pill strip lives OUTSIDE its card (the
      standalone block above it, since v71), so a plain card clone pins
@@ -8459,7 +8459,7 @@ function buildPrintSheet() {
         heads.forEach(h => { items += '<div>• ' + esc(briefingClean(h.textContent)) + '</div>'; });
         html += '<div class="ps-alert warn">⚠️ WEATHER ALERTS IN EFFECT' + items + '</div>';
       } else if (ab.querySelector('.fallback')) {
-        html += '<div class="ps-alert">⚠️ Weather alerts couldn&rsquo;t load just now — check weather.gov before heading out.</div>';
+        html += '<div class="ps-alert">⚠️ Weather alerts couldn&rsquo;t load just now, check weather.gov before heading out.</div>';
       }
     }
   }
@@ -8477,9 +8477,9 @@ function buildPrintSheet() {
         const temp = briefingClean((per.querySelector('.temp') || {}).textContent);
         const paras = per.querySelectorAll('p');
         const short = paras.length ? briefingClean(paras[0].textContent) : '';
-        if (name || temp) rows += psRow(esc(name), esc(temp + (short ? ' — ' + short : '')));
+        if (name || temp) rows += psRow(esc(name), esc(temp + (short ? ', ' + short : '')));
       }
-      if (rows) blocks += psBlock('🌦️ Forecast — ' + esc(currentTown.name), rows);
+      if (rows) blocks += psBlock('🌦️ Forecast, ' + esc(currentTown.name), rows);
     }
   }
   // The drive — the bridge glance tile
@@ -8487,7 +8487,7 @@ function buildPrintSheet() {
     let rows = '';
     const bv = briefingClean(($('glance-bridge-val') || {}).textContent);
     if (bv && !briefingPending(bv)) rows += psRow('Lewis &amp; Clark Bridge', esc(bv));
-    if (rows) blocks += psBlock('🚗 The drive — US-30 &amp; the bridge', rows);
+    if (rows) blocks += psBlock('🚗 The drive: US-30 &amp; the bridge', rows);
   }
   // The ferry — the next-boat headline (which itself defers to a closure alert)
   {
@@ -8495,7 +8495,7 @@ function buildPrintSheet() {
     if (fn) {
       const head = fn.querySelector('.ferry-next-head');
       if (head && !briefingPending(head.textContent)) {
-        blocks += psBlock('⛴️ Oscar B ferry — Westport ⇄ Puget Island',
+        blocks += psBlock('⛴️ Oscar B ferry: Westport ⇄ Puget Island',
           '<div class="ps-big">' + esc(briefingClean(head.textContent)) + '</div>'
           + '<div class="ps-note">Boats leave Westport at :15 and Puget Island on the hour, 5 AM – 10 PM. Fares and the official word: the county ferry page, linked from the live site.</div>');
       }
@@ -8514,7 +8514,7 @@ function buildPrintSheet() {
         if (nm && ln && !briefingPending(ln) && !/couldn|ran out/.test(ln)) rows += psRow(esc(nm) + ' tide', esc(ln));
       });
     }
-    if (rows) blocks += psBlock('🌊 The river &amp; its tides', rows + '<div class="ps-note">Tides are NOAA predictions — river flow pushes real water off them.</div>');
+    if (rows) blocks += psBlock('🌊 The river &amp; its tides', rows + '<div class="ps-note">Tides are NOAA predictions, river flow pushes real water off them.</div>');
   }
   // Daylight — the almanac's verdict, head + sub
   {
@@ -8531,8 +8531,8 @@ function buildPrintSheet() {
   if (typeof airData !== 'undefined' && airData && airData.cur && airData.cur.aqi != null) {
     const cat = airCat(airData.cur.aqi);
     blocks += psBlock('🌫️ Air &amp; smoke',
-      psRow('Air Quality Index', '<strong>' + airData.cur.aqi + ' — ' + esc(cat.name) + '</strong>')
-      + '<div class="ps-note">Modeled estimate for ' + esc(airData.town || currentTown.name) + ' (Open-Meteo / Copernicus CAMS) — there is no official AQI monitor in the county; AirNow has the official word.</div>');
+      psRow('Air Quality Index', '<strong>' + airData.cur.aqi + ', ' + esc(cat.name) + '</strong>')
+      + '<div class="ps-note">Modeled estimate for ' + esc(airData.town || currentTown.name) + ' (Open-Meteo / Copernicus CAMS), there is no official AQI monitor in the county; AirNow has the official word.</div>');
   }
   if (blocks) html += '<div class="ps-grid">' + blocks + '</div>';
 
@@ -8545,17 +8545,17 @@ function buildPrintSheet() {
       todays.slice(0, 6).forEach(ev => {
         inner += psRow(esc(ev.time || 'All day'), esc(ev.title + (ev.source ? ' (' + ev.source + ')' : '')));
       });
-      if (todays.length > 6) inner += '<div class="ps-note">…and ' + (todays.length - 6) + ' more — the full calendar is on the live page.</div>';
+      if (todays.length > 6) inner += '<div class="ps-note">…and ' + (todays.length - 6) + ' more, the full calendar is on the live page.</div>';
     } else {
       inner = '<div class="ps-note">Nothing on the city/county calendars today.</div>';
     }
     html += psBlock('📅 Today around the county (' + todays.length + (todays.length === 1 ? ' event' : ' events') + ')', inner);
   }
 
-  html += '<div class="ps-foot">Paper doesn&rsquo;t update — this sheet is the county as the live page showed it at '
+  html += '<div class="ps-foot">Paper doesn&rsquo;t update, this sheet is the county as the live page showed it at '
     + esc(fmtTime(now)) + ' PT. The live page updates all day: <strong>columbiacountylive.com</strong><br>'
     + 'Sources: National Weather Service · USGS · NOAA Tides &amp; Currents · ODOT/WSDOT &amp; Wahkiakum County snapshots · city &amp; county calendars · Open-Meteo/CAMS air model. '
-    + 'Columbia County Live is free, no ads, no sign-up — by Nomad Development Group. Post this sheet where neighbors will see it.</div>';
+    + 'Columbia County Live is free, no ads, no sign-up, by Nomad Development Group. Post this sheet where neighbors will see it.</div>';
   return html;
 }
 function renderPrintSheet() {
@@ -8724,22 +8724,22 @@ function renderDark() {
   let lvl, head, sub;
   if (cloudAvg == null) {
     lvl = 'warn'; head = 'Can\u2019t call it yet';
-    sub = 'The cloud forecast couldn\u2019t be checked just now, and clouds decide everything up there — '
+    sub = 'The cloud forecast couldn\u2019t be checked just now, and clouds decide everything up there, '
       + 'so no verdict rather than a guess. What could be checked is itemized below.';
   } else if (cloudAvg <= 25 && (special || moon.illum <= 0.55)) {
     const draws = [];
     if (issVis) draws.push('a space-station pass you can actually see');
     if (kpMax != null && kpMax >= 5) draws.push('a real shot at the northern lights');
     if (meteorHot) draws.push('the ' + meteor.name + ' meteors at their peak');
-    if (!draws.length) draws.push('a properly dark sky — the moon is only ' + moonPct + '% lit');
+    if (!draws.length) draws.push('a properly dark sky, the moon is only ' + moonPct + '% lit');
     lvl = 'ok'; head = 'Worth bundling up';
     sub = 'Clear dark hours over ' + esc(town.name) + ' tonight, with ' + draws.join(' and ') + '.';
   } else if (cloudAvg <= 55) {
     lvl = 'warn'; head = 'A maybe night';
     sub = cloudAvg <= 25
       ? 'Clear skies over ' + esc(town.name) + ', but the ' + esc(moon.name.toLowerCase()) + ' moon (' + moonPct
-        + '% lit) washes out the faint stuff — bright planets, the big constellations, and a station pass if one crosses still show.'
-      : 'About ' + cloudAvg + '% covered over ' + esc(town.name) + ' through the dark hours — the sky comes '
+        + '% lit) washes out the faint stuff, bright planets, the big constellations, and a station pass if one crosses still show.'
+      : 'About ' + cloudAvg + '% covered over ' + esc(town.name) + ' through the dark hours, the sky comes '
         + 'and goes. Worth a look out the window before you commit to a dark spot.';
   } else {
     lvl = 'bad'; head = 'Not tonight';
@@ -8753,10 +8753,10 @@ function renderDark() {
   if (win) {
     rows.push('<li><span class="dark-row-k">🌑 Dark hours</span><span class="dark-row-v">Fully dark from '
       + '<strong>' + almClock(new Date(win.start)) + '</strong> to <strong>' + almClock(new Date(win.end))
-      + '</strong> — ' + almDur(win.end - win.start) + ' of it.</span></li>');
+      + '</strong>, ' + almDur(win.end - win.start) + ' of it.</span></li>');
   }
   if (cloudAvg == null) {
-    rows.push('<li><span class="dark-row-k">☁️ Clouds</span><span class="dark-row-v">Couldn\u2019t check — '
+    rows.push('<li><span class="dark-row-k">☁️ Clouds</span><span class="dark-row-v">Couldn\u2019t check, '
       + 'the cloud model didn\u2019t answer. There\u2019s no honest verdict without it.</span></li>');
   } else {
     rows.push('<li><span class="dark-row-k">☁️ Clouds</span><span class="dark-row-v">Cloud cover tonight: about '
@@ -8764,38 +8764,38 @@ function renderDark() {
       + (cloudPeak >= 90 && cloudAvg <= 55 ? ', with a fully covered stretch in there' : '') + '.</span></li>');
   }
   rows.push('<li><span class="dark-row-k">🌙 The moon</span><span class="dark-row-v">' + esc(moon.name) + ', '
-    + '<strong>' + moonPct + '% lit</strong> — '
+    + '<strong>' + moonPct + '% lit</strong>, '
     + (moon.illum >= 0.75 ? 'bright enough to wash out faint stars and meteors.'
       : moon.illum <= 0.35 ? 'leaves the sky nice and dark for the faint stuff.'
       : 'some moonlight to contend with, but the sky still performs.') + '</span></li>');
   if (issVis) {
     rows.push('<li><span class="dark-row-k">🛰️ The station</span><span class="dark-row-v">A <strong>visible pass</strong> tonight: '
       + esc(fmtTime(new Date(issVis.start))) + ' – ' + esc(fmtTime(new Date(issVis.end))) + ', peaking '
-      + Math.round(issVis.peakEl) + '° up in the ' + passCompass(issVis.peakAz) + ' — look up.</span></li>');
+      + Math.round(issVis.peakEl) + '° up in the ' + passCompass(issVis.peakAz) + ', look up.</span></li>');
   } else if (issKnown) {
     rows.push('<li><span class="dark-row-k">🛰️ The station</span><span class="dark-row-v">No visible station pass '
-      + 'tonight — the Sky card above keeps the next one you can catch.</span></li>');
+      + 'tonight, the Sky card above keeps the next one you can catch.</span></li>');
   } else {
     rows.push('<li><span class="dark-row-k">🛰️ The station</span><span class="dark-row-v">Pass times couldn\u2019t be '
-      + 'worked out just now — the live position is on the Sky card above.</span></li>');
+      + 'worked out just now, the live position is on the Sky card above.</span></li>');
   }
   if (kpMax == null) {
-    rows.push('<li><span class="dark-row-k">🌌 Northern lights</span><span class="dark-row-v">Couldn\u2019t check — '
+    rows.push('<li><span class="dark-row-k">🌌 Northern lights</span><span class="dark-row-v">Couldn\u2019t check, '
       + 'NOAA\u2019s Kp forecast didn\u2019t answer just now.</span></li>');
   } else {
     const band = kpMax >= 7 ? 'a real chance of seeing them, maybe well up in the northern sky'
-      : kpMax >= 5 ? 'possible low on the northern horizon — find a dark spot with a clear view north'
+      : kpMax >= 5 ? 'possible low on the northern horizon, find a dark spot with a clear view north'
       : 'not expected this far south tonight (our latitude usually needs about Kp 5)';
     rows.push('<li><span class="dark-row-k">🌌 Northern lights</span><span class="dark-row-v">Kp up to '
       + '<strong>' + kpMax.toFixed(1) + '</strong> tonight' + (kpScale ? ' (' + esc(kpScale) + ' storm level)' : '')
-      + ' — ' + band + '.</span></li>');
+      + ', ' + band + '.</span></li>');
   }
   if (meteor && (meteorHot || (meteor.diff > 2 && meteor.diff <= 10))) {
     const when = meteor.diff === 0 ? 'tonight' : meteor.diff === 1 ? 'tomorrow night'
-      : meteor.diff === -1 ? 'last night — still strong tonight'
+      : meteor.diff === -1 ? 'last night, still strong tonight'
       : 'on ' + esc(fmtDay(new Date(meteor.peakMs + 12 * 3600e3)));
     rows.push('<li><span class="dark-row-k">☄️ Meteors</span><span class="dark-row-v">The <strong>' + esc(meteor.name)
-      + '</strong> peak ' + when + ' — up to about ' + meteor.zhr + ' an hour at the peak under dark skies'
+      + '</strong> peak ' + when + ', up to about ' + meteor.zhr + ' an hour at the peak under dark skies'
       + (moon.illum >= 0.8 ? '; a bright moon will thin them out' : '') + '.</span></li>');
   }
 
@@ -8857,16 +8857,16 @@ function cclViewOf(el) {
    tab view set. ---------- */
 const HERO_VIEWS = {
   travel: { img: 'img/hero-travel.jpg', name: 'Travel',
-    tag: 'Get around like a local — the bridge, the ferry, Highway 30 and every road home, checked live.',
+    tag: 'Get around like a local, the bridge, the ferry, Highway 30 and every road home, checked live.',
     esName: 'Viajes', esTag: 'Muévete como un local: el puente, el ferry, la autopista 30 y cada camino a casa, verificado en vivo.' },
   outdoors: { img: 'img/hero-outdoors.jpg', name: 'Outdoors',
-    tag: 'Rivers, tides, trails and sky over the county — what\u2019s biting, what\u2019s flowing, and when to go.',
+    tag: 'Rivers, tides, trails and sky over the county, what\u2019s biting, what\u2019s flowing, and when to go.',
     esName: 'Al aire libre', esTag: 'Ríos, mareas, senderos y el cielo del condado: qué pica, qué fluye y cuándo salir.' },
   news: { img: 'img/founding-paint.jpg', name: 'News',
-    tag: 'Good news from around the county \u2014 the stories your neighbors are talking about, from the county\u2019s own newsrooms.',
+    tag: 'Good news from around the county, the stories your neighbors are talking about, from the county\u2019s own newsrooms.',
     esName: 'Noticias', esTag: 'Buenas noticias del condado: las historias de las que hablan tus vecinos, de los medios locales del condado.' },
   more: { img: 'img/hero-events.jpg', name: 'Events & News',
-    tag: 'Markets, bazaars, giveaways and get-togethers — everything going on around the county.',
+    tag: 'Markets, bazaars, giveaways and get-togethers, everything going on around the county.',
     esName: 'Eventos y noticias', esTag: 'Mercados, bazares, regalos y reuniones: todo lo que pasa en el condado.' }
 };
 let heroViewCur = 'today';
@@ -9367,17 +9367,19 @@ const SCHOOL_STATUS = {
 };
 const SCHOOL_TXT = {
   en: {
-    dormant: 'No closure or delay report is posted for today — this board is standing by for the next storm morning. Regular school days need no report.',
+    dormant: 'No closure or delay report is posted for today, this board is standing by for the next storm morning. Regular school days need no report.',
+    winter: 'Schools are on winter break, no classes Dec. 21 to Jan. 1. This board returns when classes do.',
+    winterStamp: 'Winter break, no classes Dec. 21 to Jan. 1',
     reportFor: 'Storm report for ',
     updated: ' · checked against the districts’ own postings',
-    standingBy: 'Standing by — no storm report posted',
+    standingBy: 'Standing by, no storm report posted',
     site: 'Official site →'
   },
   es: {
-    dormant: 'Hoy no hay ningún reporte de cierre o retraso publicado — este tablero está en espera hasta la próxima mañana de tormenta. Los días normales de clases no necesitan reporte.',
+    dormant: 'Hoy no hay ningún reporte de cierre o retraso publicado, este tablero está en espera hasta la próxima mañana de tormenta. Los días normales de clases no necesitan reporte.',
     reportFor: 'Reporte de tormenta para el ',
     updated: ' · verificado contra las publicaciones de los propios distritos',
-    standingBy: 'En espera — sin reporte de tormenta',
+    standingBy: 'En espera, sin reporte de tormenta',
     site: 'Sitio oficial →'
   }
 };
@@ -9388,8 +9390,11 @@ function renderSchools() {
   const L = SCHOOL_TXT[langCur === 'es' ? 'es' : 'en'];
   const districts = schoolsSnapCache.districts || [];
   const anyReport = districts.some(d => d && d.status && d.status !== 'no_report');
+  const winter = districts.some(d => d && /winter break/i.test(d.note || ''));
   let html = '';
-  if (anyReport) {
+  if (winter) {
+    html += '<p class="schools-dormant">' + esc(L.winter) + '</p>';
+  } else if (anyReport) {
     const when = schoolsSnapCache.report_date
       ? fmtDay(new Date(schoolsSnapCache.report_date + 'T12:00:00')) : '';
     html += '<p class="schools-report"><img class="mini-ico" src="img/icons/icon-weather.png" alt="" aria-hidden="true"> <strong>' + esc(L.reportFor + when) + '</strong>'
@@ -9414,7 +9419,8 @@ function renderSchools() {
   body.innerHTML = html;
   const stamp = $('schools-updated');
   if (stamp) {
-    stamp.textContent = anyReport && schoolsSnapCache.updated_at
+    stamp.textContent = winter ? L.winterStamp
+      : anyReport && schoolsSnapCache.updated_at
       ? 'Storm report · updated ' + fmtDayTime(new Date(schoolsSnapCache.updated_at))
       : L.standingBy;
   }
@@ -9802,7 +9808,7 @@ langSet = function (lang) {
     a.href = ev.url || '#events-card'; a.textContent = ev.title || 'Community event';
     if (ev.url) { a.target = '_blank'; a.rel = 'noopener'; }
     body.appendChild(a);
-    body.appendChild(document.createTextNode(' — ' + meta + '. Free community pick while this slot is unsold.'));
+    body.appendChild(document.createTextNode(', ' + meta + '. Free community pick while this slot is unsold.'));
     slot.hidden = false;
   }
   function load(url) {
@@ -9915,8 +9921,8 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
   var QUIET = [
     { en: 'Presented by Oregon Trail Lanes · Founding Sponsor',
       es: 'Presentado por Oregon Trail Lanes · Patrocinador Fundador' },
-    { en: 'These photographs come from the county itself — share yours from the Events & News tab',
-      es: 'Estas fotografías vienen del propio condado — comparte la tuya desde la pestaña Eventos y noticias' },
+    { en: 'These photographs come from the county itself, share yours from the Events & News tab',
+      es: 'Estas fotografías vienen del propio condado, comparte la tuya desde la pestaña Eventos y noticias' },
     null /* a beat of nothing — the quiet line rests every third photo */
   ];
   /* v6: the quiet line is a rotation marched by the PHOTOS, not a
@@ -9926,7 +9932,7 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
      pictures. Future sponsors slot into QUIET and join the march. */
   var quietIdx = 0;
   var FALLBACK_POOL = [
-    { src: 'img/bg/bg-day-1.jpg',  credit: 'Gary Halvorson, Oregon State Archives', location: 'Lewis & Clark Bridge — Rainier' },
+    { src: 'img/bg/bg-day-1.jpg',  credit: 'Gary Halvorson, Oregon State Archives', location: 'Lewis & Clark Bridge: Rainier' },
     { src: 'img/bg/bg-day-6.jpg',  credit: 'Kingofthedead', location: 'The dock at Rainier, on the Columbia' },
     { src: 'img/bg/bg-day-4.jpg',  credit: 'SounderBruce', location: 'The Oscar B ferry, leaving Puget Island' },
     { src: 'img/bg/bg-day-3.jpg',  credit: 'Quintin Soloviev', location: 'River traffic passing under the Lewis & Clark Bridge' },
@@ -9964,7 +9970,7 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
       val: function () { return cleanVal('glance-bridge-val'); },
       sub: function () { return tileSub('glance-bridge-val'); } },
     { id: 'tides', icon: 'img/icons/icon-river.png',
-      label: function () { return tileLabel('glance-river-val', { en: 'Columbia River — Tides', es: 'Río Columbia — Mareas' }); },
+      label: function () { return tileLabel('glance-river-val', { en: 'Columbia River: Tides', es: 'Río Columbia: Mareas' }); },
       val: function () { return cleanVal('glance-river-val'); },
       sub: function () { return tileSub('glance-river-val'); } },
     { id: 'weather', icon: 'img/icons/icon-alert.png',
@@ -10147,15 +10153,15 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
   function saverSponsorTile(spot) {
     var es = langCur === 'es';
     return '<a class="saver-answer saver-sponsor" href="sponsor.html#partners" data-saver-sponsor="' + spot + '"'
-      + ' aria-label="' + (es ? 'Patrocinador del protector de pantalla · Lugar ' + spot + ' de 3 — Disponible'
-                              : 'Screensaver Sponsor · Spot ' + spot + ' of 3 — Open') + '">'
+      + ' aria-label="' + (es ? 'Patrocinador del protector de pantalla · Lugar ' + spot + ' de 3: Disponible'
+                              : 'Screensaver Sponsor · Spot ' + spot + ' of 3: Open') + '">'
       + '<div class="saver-answer-label"><img src="img/icons/icon-sponsor.png" alt="" aria-hidden="true"> '
       + (es ? 'Patrocinador del protector de pantalla · Lugar ' + spot + ' de 3'
             : 'Screensaver Sponsor · Spot ' + spot + ' of 3') + '</div>'
       + '<div class="saver-answer-val">' + (es ? 'Tu negocio aquí' : 'Your business here') + '</div>'
       + '<div class="saver-answer-sub">' + (es
-          ? 'Socio Comunitario — tu nombre y logo pasando entre las respuestas, en televisores, tabletas y salas de espera de todo el condado. $59/mes o $599/año.'
-          : 'Community Partner — your name and logo scrolling between the answers, on TVs, tablets and waiting-room screens all over the county. $59/mo or $599/yr, cancel anytime on monthly.') + '</div>'
+          ? 'Socio Comunitario, tu nombre y logo pasando entre las respuestas, en televisores, tabletas y salas de espera de todo el condado. $59/mes o $599/año.'
+          : 'Community Partner, your name and logo scrolling between the answers, on TVs, tablets and waiting-room screens all over the county. $59/mo or $599/yr, cancel anytime on monthly.') + '</div>'
       + '<span class="saver-sponsor-cta">' + (es ? 'Reclama este lugar &rarr;' : 'Claim this spot &rarr;') + '</span>'
       + '</a>';
   }
@@ -10351,60 +10357,60 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
 
   var EMPTY = {
     childcare: {
-      en: 'No child care listings yet — the first sitter, nanny or family daycare to join is listed free.',
-      es: 'Aún no hay anuncios de cuidado infantil — la primera niñera o guardería familiar que se sume aparece gratis.'
+      en: 'No child care listings yet, the first sitter, nanny or family daycare to join is listed free.',
+      es: 'Aún no hay anuncios de cuidado infantil, la primera niñera o guardería familiar que se sume aparece gratis.'
     },
     cleaning: {
-      en: 'No cleaners listed yet. Make houses shine anywhere in this county? This is your spot — free.',
-      es: 'Aún no hay servicios de limpieza. ¿Dejas las casas brillando en este condado? Este es tu lugar — gratis.'
+      en: 'No cleaners listed yet. Make houses shine anywhere in this county? This is your spot, free.',
+      es: 'Aún no hay servicios de limpieza. ¿Dejas las casas brillando en este condado? Este es tu lugar, gratis.'
     },
     handyman: {
-      en: 'No handymen or repair folks yet — the first listing here is free.',
-      es: 'Aún no hay manitas ni reparadores — el primer anuncio aquí es gratis.'
+      en: 'No handymen or repair folks yet, the first listing here is free.',
+      es: 'Aún no hay manitas ni reparadores, el primer anuncio aquí es gratis.'
     },
     pets: {
-      en: 'No pet sitters or groomers yet. Walk dogs or board cats around here? Claim the first spot — free.',
-      es: 'Aún no hay cuidadores de mascotas. ¿Paseas perros o cuidas gatos por aquí? Reclama el primer lugar — gratis.'
+      en: 'No pet sitters or groomers yet. Walk dogs or board cats around here? Claim the first spot, free.',
+      es: 'Aún no hay cuidadores de mascotas. ¿Paseas perros o cuidas gatos por aquí? Reclama el primer lugar, gratis.'
     },
     yard: {
-      en: 'No yard & garden listings yet — mowing, pruning, brush hauling. First one in is free.',
-      es: 'Aún no hay anuncios de patio y jardín — cortar el césped, podar, retirar ramas. El primero entra gratis.'
+      en: 'No yard & garden listings yet, mowing, pruning, brush hauling. First one in is free.',
+      es: 'Aún no hay anuncios de patio y jardín, cortar el césped, podar, retirar ramas. El primero entra gratis.'
     },
     tutoring: {
-      en: 'No tutors listed yet. Math help, reading help, test prep — the first listing is free.',
-      es: 'Aún no hay tutores. Ayuda con matemáticas, lectura, preparación de exámenes — el primer anuncio es gratis.'
+      en: 'No tutors listed yet. Math help, reading help, test prep, the first listing is free.',
+      es: 'Aún no hay tutores. Ayuda con matemáticas, lectura, preparación de exámenes, el primer anuncio es gratis.'
     },
     moving: {
-      en: 'No movers or haulers yet. Got a truck and a strong back? Be the first — free.',
-      es: 'Aún no hay mudanzas ni fletes. ¿Tienes una camioneta y una espalda fuerte? Sé el primero — gratis.'
+      en: 'No movers or haulers yet. Got a truck and a strong back? Be the first, free.',
+      es: 'Aún no hay mudanzas ni fletes. ¿Tienes una camioneta y una espalda fuerte? Sé el primero, gratis.'
     },
     other: {
-      en: 'Nothing else here yet — listings are free.',
-      es: 'Nada más por aquí todavía — los anuncios son gratis.'
+      en: 'Nothing else here yet, listings are free.',
+      es: 'Nada más por aquí todavía, los anuncios son gratis.'
     },
     freehelp: {
-      en: 'No free-help listings yet — churches with free food nights, free support services, neighbours helping neighbours. Know one? Add it with the form above — it is free, like everything on this shelf.',
-      es: 'Aún no hay anuncios de ayuda gratuita — iglesias con cenas gratuitas, servicios de apoyo sin costo, vecinos ayudando a vecinos. ¿Conoces uno? Agrégalo con el formulario de arriba — es gratis, como todo en este estante.'
+      en: 'No free-help listings yet, churches with free food nights, free support services, neighbours helping neighbours. Know one? Add it with the form above, it is free, like everything on this shelf.',
+      es: 'Aún no hay anuncios de ayuda gratuita, iglesias con cenas gratuitas, servicios de apoyo sin costo, vecinos ayudando a vecinos. ¿Conoces uno? Agrégalo con el formulario de arriba, es gratis, como todo en este estante.'
     },
     dining: {
-      en: 'No places to eat or drink listed yet — the first cafe, kitchen or taproom to join is listed free.',
-      es: 'Aún no hay lugares para comer o beber — el primer café o restaurante que se sume aparece gratis.'
+      en: 'No places to eat or drink listed yet, the first cafe, kitchen or taproom to join is listed free.',
+      es: 'Aún no hay lugares para comer o beber, el primer café o restaurante que se sume aparece gratis.'
     },
     shops: {
-      en: 'No shops listed yet — the first store to join is listed free.',
-      es: 'Aún no hay tiendas — la primera que se sume aparece gratis.'
+      en: 'No shops listed yet, the first store to join is listed free.',
+      es: 'Aún no hay tiendas, la primera que se sume aparece gratis.'
     },
     stay: {
-      en: 'No places to stay listed yet — the first inn, B&B or camp to join is listed free.',
-      es: 'Aún no hay hospedaje — el primero que se sume aparece gratis.'
+      en: 'No places to stay listed yet, the first inn, B&B or camp to join is listed free.',
+      es: 'Aún no hay hospedaje, el primero que se sume aparece gratis.'
     },
     auto: {
-      en: 'No auto services listed yet — parts, repair or fuel, the first listing is free.',
-      es: 'Aún no hay servicios de autos — el primer anuncio es gratis.'
+      en: 'No auto services listed yet, parts, repair or fuel, the first listing is free.',
+      es: 'Aún no hay servicios de autos, el primer anuncio es gratis.'
     },
     pro: {
-      en: 'No professional services listed yet — the first listing is free.',
-      es: 'Aún no hay servicios profesionales — el primer anuncio es gratis.'
+      en: 'No professional services listed yet, the first listing is free.',
+      es: 'Aún no hay servicios profesionales, el primer anuncio es gratis.'
     }
   };
 
@@ -10652,8 +10658,8 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
     { name: 'Longview', es: 'Longview', lat: 46.1386, lon: -122.9544 }
   ];
   var TXT = {
-    en: { checking: 'Working out the drive…', checked: 'Checked', via: 'via', min: 'min', hr: 'hr', fail: "Couldn't load the drive time — try again in a bit" },
-    es: { checking: 'Calculando el viaje…', checked: 'Consultado', via: 'por', min: 'min', hr: 'h', fail: 'No se pudo cargar el tiempo de manejo — inténtalo de nuevo en un rato' }
+    en: { checking: 'Working out the drive…', checked: 'Checked', via: 'via', min: 'min', hr: 'hr', fail: "Couldn't load the drive time, try again in a bit" },
+    es: { checking: 'Calculando el viaje…', checked: 'Consultado', via: 'por', min: 'min', hr: 'h', fail: 'No se pudo cargar el tiempo de manejo, inténtalo de nuevo en un rato' }
   };
   var store = { from: 'St. Helens', to: 'St. Johns', cache: {} };
   try {
@@ -10903,11 +10909,11 @@ async function townFillForecast(town) {
     const fc = await getJSON(forecastUrlCache[town.name]);
     const p = fc && fc.properties && fc.properties.periods && fc.properties.periods[0];
     if (!p) throw new Error('no period');
-    el.textContent = '🌤️ ' + town.name + ' — ' + p.name + ': ' + p.shortForecast
+    el.textContent = '🌤️ ' + town.name + ', ' + p.name + ': ' + p.shortForecast
       + ', ' + p.temperature + '°' + p.temperatureUnit + '.';
   } catch (e) {
     el.textContent = '🌤️ Forecast for ' + town.name
-      + ' is on the Outdoors tab — the weather service did not answer just now.';
+      + ' is on the Outdoors tab, the weather service did not answer just now.';
   }
 }
 async function townFillRiver() {
@@ -10929,10 +10935,10 @@ async function townFillRiver() {
       if (isFinite(v)) parts.push(g.label.replace(' River', '') + ' ' + v.toFixed(2) + ' ft');
     });
     el.textContent = parts.length
-      ? '🌊 Rivers right now: ' + parts.join(' · ') + ' — flood stages on the Outdoors tab.'
-      : '🌊 River gauges did not answer just now — full levels on the Outdoors tab.';
+      ? '🌊 Rivers right now: ' + parts.join(' · ') + ', flood stages on the Outdoors tab.'
+      : '🌊 River gauges did not answer just now, full levels on the Outdoors tab.';
   } catch (e) {
-    el.textContent = '🌊 River gauges did not answer just now — full levels on the Outdoors tab.';
+    el.textContent = '🌊 River gauges did not answer just now, full levels on the Outdoors tab.';
   }
 }
 
@@ -10977,9 +10983,9 @@ async function emLoadStatus() {
     const a = await getJSON(NWS_ALERTS_URL);
     const f = (a && a.features) || [];
     set('em-row-alerts', f.length
-      ? f.length + ' active — ' + ((f[0].properties && f[0].properties.event) || 'weather alert')
+      ? f.length + ' active, ' + ((f[0].properties && f[0].properties.event) || 'weather alert')
       : 'No active weather alerts for the county.');
-  } catch (e) { set('em-row-alerts', 'Weather service did not answer — open the card for the latest.'); }
+  } catch (e) { set('em-row-alerts', 'Weather service did not answer, open the card for the latest.'); }
   try {
     const d = await getJSON('data/roads.json');
     const inc = (d.incidents || []).filter(i => i.lat != null && inBox(i.lat, i.lon));
@@ -10987,7 +10993,7 @@ async function emLoadStatus() {
     set('em-row-roads', inc.length + ' road incidents in the county snapshot'
       + (b.name ? ' · ' + b.name + ': ' + (b.status || 'see card') : '')
       + (d.fetched_at ? ' · snapshot ' + d.fetched_at.slice(0, 16).replace('T', ' ') + 'Z' : '') + '.');
-  } catch (e) { set('em-row-roads', 'Road snapshot did not load — open the card for the latest.'); }
+  } catch (e) { set('em-row-roads', 'Road snapshot did not load, open the card for the latest.'); }
   try {
     const d = await getJSON(USGS_IV_URL);
     const parts = [];
@@ -11003,15 +11009,15 @@ async function emLoadStatus() {
       const v = parseFloat(vals[vals.length - 1].value);
       if (isFinite(v)) parts.push(g.label.replace(' River', '') + ' ' + v.toFixed(2) + ' ft');
     });
-    set('em-row-rivers', parts.length ? parts.join(' · ') + '.' : 'Gauges quiet — open the card for levels.');
-  } catch (e) { set('em-row-rivers', 'Gauges did not answer — open the card for levels.'); }
+    set('em-row-rivers', parts.length ? parts.join(' · ') + '.' : 'Gauges quiet, open the card for levels.');
+  } catch (e) { set('em-row-rivers', 'Gauges did not answer, open the card for levels.'); }
   try {
     const d = await getJSON('data/schools.json');
     const rep = (d.districts || []).filter(x => x.status && x.status !== 'no_report');
     set('em-row-schools', rep.length
       ? rep.map(x => x.name + ': ' + x.status.replace(/_/g, ' ')).join(' · ')
       : 'No closures or delays reported by any district.');
-  } catch (e) { set('em-row-schools', 'School board did not load — open the card for the latest.'); }
+  } catch (e) { set('em-row-schools', 'School board did not load, open the card for the latest.'); }
   if (typeof airData !== 'undefined' && airData && airData.cur && airData.cur.aqi != null) {
     set('em-row-air', 'AQI ' + airData.cur.aqi + ' (' + airCat(airData.cur.aqi).name + ') near '
       + (airData.town || 'the county') + '.');
@@ -11029,7 +11035,7 @@ function emWireCoords() {
   let lastFix = '';
   btn.addEventListener('click', () => {
     if (!navigator.geolocation) {
-      out.textContent = 'Location unavailable — this browser has no GPS access. The map above still shows where you are headed.';
+      out.textContent = 'Location unavailable, this browser has no GPS access. The map above still shows where you are headed.';
       return;
     }
     out.textContent = 'Finding you…';
@@ -11050,7 +11056,7 @@ function emWireCoords() {
         }
       },
       () => {
-        out.textContent = 'Location unavailable — check that location is allowed for this site, or read your position off the map above.';
+        out.textContent = 'Location unavailable, check that location is allowed for this site, or read your position off the map above.';
       },
       { enableHighAccuracy: true, timeout: 12000 });
   });

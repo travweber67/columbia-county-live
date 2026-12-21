@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>Columbia County Live — Roads, Rivers, Weather &amp; Ferry for Columbia County, Oregon</title>
+<title>Columbia County Live: Roads, Rivers, Weather &amp; Ferry for Columbia County, Oregon</title>
 <meta name="description" content="One live map for Columbia County, Oregon: US-30 and Lewis & Clark Bridge status, Columbia & Nehalem river levels, weather alerts, earthquakes, wildfires, aircraft and river traffic overhead and under way, the Oscar B ferry, events, and town forecasts. Free, from official public sources.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Columbia County Live">
-<meta property="og:title" content="Columbia County Live — Roads, Rivers, Weather & Ferry">
+<meta property="og:title" content="Columbia County Live: Roads, Rivers, Weather & Ferry">
 <meta property="og:description" content="Everything happening in Columbia County, Oregon, one live look: bridge status, river levels, weather alerts, the Oscar B ferry countdown, and this week's events. Free, from official public sources.">
 <meta property="og:url" content="https://columbiacountylive.com/">
 <link rel="canonical" href="https://columbiacountylive.com/">
-<link rel="alternate" type="application/rss+xml" title="Columbia County Live — Stories" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Columbia County Live, Stories" href="/feed.xml">
 <meta property="og:image" content="https://columbiacountylive.com/img/hero-vernonia.jpg">
 <meta property="og:image:alt" content="The Lewis and Clark Bridge over the Columbia River with Mount St. Helens behind it">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Columbia County Live — Roads, Rivers, Weather & Ferry">
-<meta name="twitter:description" content="Bridge status, river levels, weather alerts, the Oscar B ferry countdown, and local events for Columbia County, Oregon — one live look.">
+<meta name="twitter:title" content="Columbia County Live: Roads, Rivers, Weather & Ferry">
+<meta name="twitter:description" content="Bridge status, river levels, weather alerts, the Oscar B ferry countdown, and local events for Columbia County, Oregon, one live look.">
 <meta name="twitter:image" content="https://columbiacountylive.com/img/hero-vernonia.jpg">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f3f5">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3036">
@@ -36,7 +36,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="manifest" href="manifest.webmanifest?v=97">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=97">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=251">
+<link rel="stylesheet" href="style.css?v=252">
 <link rel="stylesheet" href="merch.css?v=5">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=97">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=97">
@@ -89,7 +89,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="brand">
         <!-- v5: the logo IS the menu button now — the courthouse mark
              with a hamburger badge; it opens the slide-out drawer. -->
-        <button class="brand-mark menu-btn" id="menu-btn" type="button" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" aria-label="Open the menu — every view and section" title="Menu — every view and section">
+        <button class="brand-mark menu-btn" id="menu-btn" type="button" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" aria-label="Open the menu, every view and section" title="Menu, every view and section">
           <img src="img/icons/icon-logo-courthouse.png" alt="" aria-hidden="true">
           <span class="menu-badge" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
@@ -140,15 +140,15 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="finder-box">
         <span class="finder-icon" aria-hidden="true"><img src="img/icons/icon-search.png" alt=""></span>
         <input id="finder-input" type="search" enterkeyhint="go" autocomplete="off" spellcheck="false"
-          placeholder="Find anything — try &ldquo;ferry&rdquo;, &ldquo;high tide&rdquo;, &ldquo;storytime&rdquo;, a town&hellip;"
+          placeholder="Find anything, try &ldquo;ferry&rdquo;, &ldquo;high tide&rdquo;, &ldquo;storytime&rdquo;, a town&hellip;"
           aria-label="Search this page: sections, towns, and events">
       </div>
       <div id="finder-results" class="finder-results" hidden></div>
     </section>
-    <div class="hero-status" aria-label="Live status — tap a word to jump to the details">
-      <a class="hero-spot" id="spot-bridge" href="#roads-card">Bridge —</a>
-      <a class="hero-spot" id="spot-weather" href="#alerts-card">Weather —</a>
-      <a class="hero-spot" id="spot-highway" href="#roads-card">Highway —</a>
+    <div class="hero-status" aria-label="Live status, tap a word to jump to the details">
+      <a class="hero-spot" id="spot-bridge" href="#roads-card">Bridge,</a>
+      <a class="hero-spot" id="spot-weather" href="#alerts-card">Weather,</a>
+      <a class="hero-spot" id="spot-highway" href="#roads-card">Highway,</a>
     </div>
   </div>
 </header>
@@ -162,11 +162,11 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <div id="alert-banner" class="alert-banner" hidden></div>
 
-<div id="offline-note" class="offline-note" data-i18n="offlinenote" hidden>You&rsquo;re offline — this phone is showing the last readings it collected. Their real ages are on the <a href="#freshness-card">freshness board</a> below; confirm with official sources before you travel.</div>
+<div id="offline-note" class="offline-note" data-i18n="offlinenote" hidden>You&rsquo;re offline, this phone is showing the last readings it collected. Their real ages are on the <a href="#freshness-card">freshness board</a> below; confirm with official sources before you travel.</div>
 
 <main class="views">
 
-<section class="view" id="view-today" data-view="today" aria-label="Today — the county at a glance">
+<section class="view" id="view-today" data-view="today" aria-label="Today, the county at a glance">
 
 <!-- v4: sponsor rails — wide screens only, sticky in the page margins
      (CSS in the v4 layer; the margins grow a little to hold them and
@@ -178,13 +178,13 @@ document.documentElement.setAttribute("data-theme",t);})();
   <aside class="rail-card rail-left">
     <p class="cell-eyebrow">Never miss a change</p>
     <h3>Get told when the county changes</h3>
-    <p>The County Watch checks the National Weather Service, the bridge and the ferry every two minutes while this page is open — and tells you the moment something new posts.</p>
+    <p>The County Watch checks the National Weather Service, the bridge and the ferry every two minutes while this page is open, and tells you the moment something new posts.</p>
     <a class="rail-cta" href="#watch-card">Start the County Watch &rarr;</a>
   </aside>
   <aside class="rail-card rail-right">
     <p class="cell-eyebrow">Community notice</p>
     <h3>Free placement for local nonprofits</h3>
-    <p>This space rotates free notices for Columbia County nonprofits — food banks, libraries, volunteer fire &amp; EMS recruitment. A community service, not an ad.</p>
+    <p>This space rotates free notices for Columbia County nonprofits, food banks, libraries, volunteer fire &amp; EMS recruitment. A community service, not an ad.</p>
     <a class="rail-cta" href="sponsor.html#community">How community notices work &rarr;</a>
   </aside>
 </div>
@@ -196,7 +196,7 @@ document.documentElement.setAttribute("data-theme",t);})();
      the canonical ones: they carry the live-data IDs (data wiring
      unchanged) and app.js clones them into the seamless loop, keeping
      the clones in sync. No pill row. -->
-<section class="glance-strip" id="glance-card" aria-label="Columbia County at a glance — the live answers, scrolling">
+<section class="glance-strip" id="glance-card" aria-label="Columbia County at a glance, the live answers, scrolling">
   <div class="strip-viewport">
     <div class="strip-track" id="strip-track">
       <a class="strip-item glance-tile" href="#roads-card">
@@ -216,7 +216,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <a class="strip-item glance-tile" href="#tidechart-card">
         <img class="gl-ico" src="img/icons/icon-river.png" alt="" aria-hidden="true">
         <span class="strip-main">
-          <span class="strip-top"><span class="glance-label"><span data-i18n="glriver">Columbia River — Tides</span></span><span class="strip-sep" aria-hidden="true">·</span><span class="glance-sub" id="glance-river-sub">Port Westward gauge · USGS</span></span>
+          <span class="strip-top"><span class="glance-label"><span data-i18n="glriver">Columbia River: Tides</span></span><span class="strip-sep" aria-hidden="true">·</span><span class="glance-sub" id="glance-river-sub">Port Westward gauge · USGS</span></span>
           <span class="glance-val" id="glance-river-val">Checking…</span>
         </span>
       </a>
@@ -283,7 +283,7 @@ document.documentElement.setAttribute("data-theme",t);})();
      the Events view. Cards are built by app.js buildEventScroller()
      from the same events data; the pills ticker under the header is
      a different element and stays as it is. -->
-<section class="ev-scroll" id="ev-scroll" aria-label="Events around the county — newest and special events, scrolling">
+<section class="ev-scroll" id="ev-scroll" aria-label="Events around the county, newest and special events, scrolling">
   <div class="ev-scroll-head">
     <img class="card-ico" src="img/icons/icon-events.png" alt="" aria-hidden="true">
     <h2 data-i18n="evscrollh2">Events around the county</h2>
@@ -311,13 +311,13 @@ document.documentElement.setAttribute("data-theme",t);})();
     <span class="support-home-cap" data-i18n="supcap">The Lewis &amp; Clark Bridge, Rainier</span>
     <h2 class="support-home-title" data-i18n="suptitle">Powered by readers like you</h2>
   </div>
-  <p class="support-home-line" data-i18n="supline">Columbia County Live is free for everyone &mdash; the events calendar, river and tide levels, and local news, with no paywall. If it helps you, chip in a few dollars to keep it running.</p>
-  <p class="support-home-hook" data-i18n="suphook">Become a Monthly Supporter from <strong>$1/month</strong> &mdash; renews automatically, cancel anytime.</p>
+  <p class="support-home-line" data-i18n="supline">Columbia County Live is free for everyone, the events calendar, river and tide levels, and local news, with no paywall. If it helps you, chip in a few dollars to keep it running.</p>
+  <p class="support-home-hook" data-i18n="suphook">Become a Monthly Supporter from <strong>$1/month</strong>, renews automatically, cancel anytime.</p>
   <a class="support-home-btn" data-i18n="supbtn" href="support.html">Support Columbia County Live <span aria-hidden="true">&rarr;</span></a>
-  <p class="support-home-fine" data-i18n="supfine">Columbia County Live is run by Nomad Development Group, a for-profit business &mdash; not a charity. Your support helps keep the site free for everyone, and it isn&rsquo;t tax-deductible.</p>
+  <p class="support-home-fine" data-i18n="supfine">Columbia County Live is run by Nomad Development Group, a for-profit business, not a charity. Your support helps keep the site free for everyone, and it isn&rsquo;t tax-deductible.</p>
 </section>
 
-<section class="frontpage" id="frontpage" hidden aria-label="Your pins — live copies of the cards you pinned, below the founding sponsors on Today">
+<section class="frontpage" id="frontpage" hidden aria-label="Your pins, live copies of the cards you pinned, below the founding sponsors on Today">
   <div class="frontpage-head">
     <img class="card-ico" src="img/icons/icon-pin.png" alt="" aria-hidden="true"><h2 data-i18n="pinsh2">Your pins</h2>
     <button class="pin-clear" id="frontpage-clear" type="button" data-i18n="pinsclear">Unpin all</button>
@@ -349,10 +349,10 @@ document.documentElement.setAttribute("data-theme",t);})();
     <h2 data-i18n="homeh2">Your town</h2>
   </div>
   <div id="home-body" class="panel-body"><p class="loading">Loading your town picker…</p></div>
-  <p class="photo-credit" id="home-photo-credit">Beaver Falls, Columbia County — photo by DJ Cane, CC BY-SA 4.0, Wikimedia Commons</p>
+  <p class="photo-credit" id="home-photo-credit">Beaver Falls, Columbia County, photo by DJ Cane, CC BY-SA 4.0, Wikimedia Commons</p>
 </section>
 
-<section class="card go-card photo-behind" id="go-card" aria-label="Heading out? — a go or no-go check for the drive or the ferry">
+<section class="card go-card photo-behind" id="go-card" aria-label="Heading out?, a go or no-go check for the drive or the ferry">
   <!-- REDESIGN ITEM 2: photo background (driving the Lewis & Clark
        Bridge), explanation blurb and sources footnote removed, card
        renamed "Heading out?", modes are just Driving / Catching the
@@ -404,7 +404,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     </label>
   </div>
   <div id="go-body" class="go-body"><p class="loading">Running the checks…</p></div>
-  <p class="photo-credit">Driving the Lewis &amp; Clark Bridge — photo by Prashkan90, CC BY-SA 3.0, Wikimedia Commons</p>
+  <p class="photo-credit">Driving the Lewis &amp; Clark Bridge, photo by Prashkan90, CC BY-SA 3.0, Wikimedia Commons</p>
 </section>
 
 <!-- v55: the founding panel's County Watch house cell lives here in
@@ -413,7 +413,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <article class="founding-cell house in-flow" id="founding-cell-watch">
   <p class="cell-eyebrow">Never miss a change</p>
   <h3>Get told when the county changes</h3>
-  <p>The County Watch checks the National Weather Service, the bridge and the ferry every two minutes while this page is open — and tells you the moment something new posts.</p>
+  <p>The County Watch checks the National Weather Service, the bridge and the ferry every two minutes while this page is open, and tells you the moment something new posts.</p>
   <a class="founding-cta alt" href="#watch-card">Start the County Watch &rarr;</a>
 </article>
 
@@ -424,7 +424,7 @@ document.documentElement.setAttribute("data-theme",t);})();
      #forecast-week-today). The pills now also live inside the merged
      Outdoors weather card — the duplication is intentional per
      Travis's paired directions and is flagged in the build report. -->
-<section class="wx-today-bare" id="today-wx-card" aria-label="Forecast — the week, scrolling pills">
+<section class="wx-today-bare" id="today-wx-card" aria-label="Forecast, the week, scrolling pills">
   <div class="wx-bare-head">
     <img class="card-ico" src="img/icons/icon-weather.png" alt="" aria-hidden="true"><h2 data-i18n="forecasth2">Forecast</h2>
     <span class="updated" id="forecast-updated-today"></span>
@@ -433,10 +433,10 @@ document.documentElement.setAttribute("data-theme",t);})();
   <div id="forecast-week-today" class="forecast-week" aria-label="Seven-day forecast"><p class="loading small">Loading the week…</p></div>
 </section>
 
-<section class="card band-card schools-card" id="schools-card" aria-label="School closures and delays — the Columbia County districts">
+<section class="card band-card schools-card" id="schools-card" aria-label="School closures and delays, the Columbia County districts">
       <div class="card-band" aria-hidden="true"><img src="img/card-schools.jpg" alt="" loading="lazy" decoding="async"></div>
   <div class="card-head">
-    <img class="card-ico" src="img/icons/icon-school.png" alt="" aria-hidden="true"><h2 data-i18n="schoolsh2">Schools — Closures &amp; Delays</h2>
+    <img class="card-ico" src="img/icons/icon-school.png" alt="" aria-hidden="true"><h2 data-i18n="schoolsh2">Schools: Closures &amp; Delays</h2>
     <span class="updated" id="schools-updated"></span>
   </div>
   <!-- REDESIGN ITEM 2d (Travis, 2026-11-20): the long explanation is
@@ -445,24 +445,24 @@ document.documentElement.setAttribute("data-theme",t);})();
        inside the card — district name, status underneath it, and the
        colors talk: no report yet = bright green, late start = yellow,
        closed = bright red. Data wiring unchanged. -->
-  <p class="card-note" data-i18n="schoolsnote1">Storm mornings, the districts decide early and post on their own sites first — this board mirrors their call for every district in the county.</p>
+  <p class="card-note" data-i18n="schoolsnote1">Storm mornings, the districts decide early and post on their own sites first, this board mirrors their call for every district in the county.</p>
   <details class="see-more schools-more">
     <summary data-i18n="seemore">See more</summary>
-    <p class="card-note" data-i18n="schoolsnote">On storm mornings the districts decide early — St. Helens aims to decide by 6:00 AM — and post first on their own sites and apps. This card is a hand-updated storm-day board: in quiet weather it stands by and shows where each district posts; on a storm morning it carries that morning&rsquo;s report for every district, checked against the district&rsquo;s own posting before it goes up here.</p>
-    <p class="card-note small" data-i18n="schoolsnote2">No automated closure feed exists for these districts, so this board is updated by hand on storm mornings — and a district&rsquo;s own site is always the final word for your family.</p>
+    <p class="card-note" data-i18n="schoolsnote">On storm mornings the districts decide early, St. Helens aims to decide by 6:00 AM, and post first on their own sites and apps. This card is a hand-updated storm-day board: in quiet weather it stands by and shows where each district posts; on a storm morning it carries that morning&rsquo;s report for every district, checked against the district&rsquo;s own posting before it goes up here.</p>
+    <p class="card-note small" data-i18n="schoolsnote2">No automated closure feed exists for these districts, so this board is updated by hand on storm mornings, and a district&rsquo;s own site is always the final word for your family.</p>
   </details>
   <div id="schools-body" class="panel-body">
-    <p class="schools-dormant">No closure or delay report is posted for today — this board is standing by for the next storm morning. Regular school days need no report.</p>
+    <p class="schools-dormant">Schools are on winter break, no classes Dec. 21 to Jan. 1. This board returns when classes do.</p>
     <ul class="schools-list">
-      <li class="school-row"><span class="school-main"><span class="school-name">St. Helens School District</span><span class="school-status school-none"><span class="school-dot" aria-hidden="true"></span>No report yet</span></span><a class="school-link" href="https://www.sthelens.k12.or.us/parent-info/school-closure-information" target="_blank" rel="noopener">Closure info →</a></li>
-      <li class="school-row"><span class="school-main"><span class="school-name">Scappoose School District</span><span class="school-status school-none"><span class="school-dot" aria-hidden="true"></span>No report yet</span></span><a class="school-link" href="https://www.scappoosek12.org/" target="_blank" rel="noopener">District site →</a></li>
-      <li class="school-row"><span class="school-main"><span class="school-name">Rainier School District</span><span class="school-status school-none"><span class="school-dot" aria-hidden="true"></span>No report yet</span></span><a class="school-link" href="https://www.rainier.k12.or.us/" target="_blank" rel="noopener">District site →</a></li>
-      <li class="school-row"><span class="school-main"><span class="school-name">Clatskanie School District</span><span class="school-status school-none"><span class="school-dot" aria-hidden="true"></span>No report yet</span></span><a class="school-link" href="https://www.csd.k12.or.us/" target="_blank" rel="noopener">District site →</a></li>
-      <li class="school-row"><span class="school-main"><span class="school-name">Vernonia School District</span><span class="school-status school-none"><span class="school-dot" aria-hidden="true"></span>No report yet</span></span><a class="school-link" href="https://www.vernoniak12.org/" target="_blank" rel="noopener">District site →</a></li>
+      <li class="school-row"><span class="school-main"><span class="school-name">St. Helens School District</span><span class="school-status school-closed"><span class="school-dot" aria-hidden="true"></span>Closed</span></span><a class="school-link" href="https://www.sthelens.k12.or.us/parent-info/school-closure-information" target="_blank" rel="noopener">Closure info →</a><span class="school-note">Winter break, no school Dec. 21 to Jan. 1</span></li>
+      <li class="school-row"><span class="school-main"><span class="school-name">Scappoose School District</span><span class="school-status school-closed"><span class="school-dot" aria-hidden="true"></span>Closed</span></span><a class="school-link" href="https://www.scappoosek12.org/" target="_blank" rel="noopener">District site →</a><span class="school-note">Winter break, no school Dec. 21 to Jan. 1</span></li>
+      <li class="school-row"><span class="school-main"><span class="school-name">Rainier School District</span><span class="school-status school-closed"><span class="school-dot" aria-hidden="true"></span>Closed</span></span><a class="school-link" href="https://www.rainier.k12.or.us/" target="_blank" rel="noopener">District site →</a><span class="school-note">Winter break, no school Dec. 21 to Jan. 1</span></li>
+      <li class="school-row"><span class="school-main"><span class="school-name">Clatskanie School District</span><span class="school-status school-closed"><span class="school-dot" aria-hidden="true"></span>Closed</span></span><a class="school-link" href="https://www.csd.k12.or.us/" target="_blank" rel="noopener">District site →</a><span class="school-note">Winter break, no school Dec. 21 to Jan. 1</span></li>
+      <li class="school-row"><span class="school-main"><span class="school-name">Vernonia School District</span><span class="school-status school-closed"><span class="school-dot" aria-hidden="true"></span>Closed</span></span><a class="school-link" href="https://www.vernoniak12.org/" target="_blank" rel="noopener">District site →</a><span class="school-note">Winter break, no school Dec. 21 to Jan. 1</span></li>
       <li class="school-row"><span class="school-main"><span class="school-name">Northwest Regional ESD (NWRESD)</span><span class="school-sub">Regional programs follow NWRESD&rsquo;s own notices</span><span class="school-status school-none"><span class="school-dot" aria-hidden="true"></span>No report yet</span></span><a class="school-link" href="https://www.nwresd.org/" target="_blank" rel="noopener">NWRESD site →</a></li>
     </ul>
   </div>
-  <p class="photo-credit">A school bus on a snowy road — photo by Coastline09, CC BY-SA 4.0, via Wikimedia Commons</p>
+  <p class="photo-credit">A school bus on a snowy road, photo by Coastline09, CC BY-SA 4.0, via Wikimedia Commons</p>
 </section>
 
 <!-- v55: the founding panel's nonprofit house cell lives here in
@@ -471,7 +471,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <article class="founding-cell house in-flow" id="founding-cell-nonprofit">
   <p class="cell-eyebrow">Community notice</p>
   <h3>Free placement for local nonprofits</h3>
-  <p>This space rotates free notices for Columbia County nonprofits — food banks, libraries, volunteer fire &amp; EMS recruitment. A community service, not an ad.</p>
+  <p>This space rotates free notices for Columbia County nonprofits, food banks, libraries, volunteer fire &amp; EMS recruitment. A community service, not an ad.</p>
   <a class="founding-cta alt" href="sponsor.html#community">How community notices work &rarr;</a>
 </article>
 
@@ -522,7 +522,7 @@ document.documentElement.setAttribute("data-theme",t);})();
      own photo — and each card links OUT to the publisher's story.
      Cards are built by buildNewsScroller() in app.js; the section
      hides itself when the snapshot is missing or empty. -->
-<section class="news-scroll" id="news-scroll" aria-label="Good news around the county — local stories, scrolling" hidden>
+<section class="news-scroll" id="news-scroll" aria-label="Good news around the county, local stories, scrolling" hidden>
   <div class="news-scroll-head">
     <img class="card-ico" src="img/icons/icon-news.png" alt="" aria-hidden="true">
     <h2 data-i18n="newsscrollh2">Good news around the county</h2>
@@ -537,7 +537,7 @@ document.documentElement.setAttribute("data-theme",t);})();
   <button class="nws-seeall" id="news-see-all" type="button">See all the news <span aria-hidden="true">&rarr;</span></button>
 </section>
 
-<section class="card band-card briefing-card" id="briefing-card" aria-label="The county briefing — today's summary, ready to copy and share">
+<section class="card band-card briefing-card" id="briefing-card" aria-label="The county briefing, today's summary, ready to copy and share">
       <div class="card-band" aria-hidden="true"><img src="img/dusk/ticker-panorama.jpg" alt="" loading="lazy" decoding="async"></div>
   <div class="card-head">
     <img class="card-ico" src="img/icons/icon-clipboard.png" alt="" aria-hidden="true"><h2 data-i18n="briefh2">The County Briefing</h2>
@@ -588,7 +588,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 </section>
 
-<section class="view" id="view-travel" data-view="travel" aria-label="Travel — map, roads, bridge and ferry" hidden>
+<section class="view" id="view-travel" data-view="travel" aria-label="Travel, map, roads, bridge and ferry" hidden>
 
 
     <div class="card map-card" id="map-card">
@@ -624,7 +624,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
     <div class="card" id="drive-card">
       <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-compass.png" alt="" aria-hidden="true"><h2 data-i18n="driveh2">Your Commute — how long's the drive?</h2>
+        <img class="card-ico" src="img/icons/icon-compass.png" alt="" aria-hidden="true"><h2 data-i18n="driveh2">Your Commute, how long's the drive?</h2>
       </div>
       <div class="drive-controls">
         <div class="drive-row">
@@ -637,22 +637,22 @@ document.documentElement.setAttribute("data-theme",t);})();
         </div>
       </div>
       <div id="drive-body" class="drive-body"><p class="loading">Working out the drive…</p></div>
-      <p class="card-note small" data-i18n="drivenote">Typical drive — no live traffic. The time comes from the free OSRM routing service, driving the route at posted speeds in normal conditions — a closure, a bridge lift, or a crash on US-30 will change the real trip.</p>
+      <p class="card-note small" data-i18n="drivenote">Typical drive, no live traffic. The time comes from the free OSRM routing service, driving the route at posted speeds in normal conditions, a closure, a bridge lift, or a crash on US-30 will change the real trip.</p>
     </div>
     <!-- v95: County Partner (Slot B) — Travel spot 1 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
-    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="travel" data-spot="1" aria-label="Section sponsor spot — Travel, spot 1 of 4, open">
+    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="travel" data-spot="1" aria-label="Section sponsor spot, Travel, spot 1 of 4, open">
       <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-      <p class="cell-eyebrow" data-i18n="sst1">County Partner &middot; Travel &mdash; Open</p>
+      <p class="cell-eyebrow" data-i18n="sst1">County Partner &middot; Travel: Open</p>
       <h3 data-i18n="fs3h3">Your business here</h3>
-      <p data-i18n="sstb">County Partner &mdash; your name and logo woven between the map, the bridge and the ferry everyone checks before they drive. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+      <p data-i18n="sstb">County Partner, your name and logo woven between the map, the bridge and the ferry everyone checks before they drive. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
     <div class="card" id="ferry-mini-card">
       <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-ferry.png" alt="" aria-hidden="true"><h2 data-i18n="ferryminih2">Oscar B Ferry — At a Glance</h2>
+        <img class="card-ico" src="img/icons/icon-ferry.png" alt="" aria-hidden="true"><h2 data-i18n="ferryminih2">Oscar B Ferry: At a Glance</h2>
       </div>
       <div id="ferry-mini-body" class="ferry-mini"><p class="loading">Working out where the boat is…</p></div>
       <p class="card-note small" data-i18n="ferryminnote">Where the boat is comes from its printed timetable: the crossing takes about 12 minutes and the ferry has no live tracker.</p>
@@ -661,22 +661,22 @@ document.documentElement.setAttribute("data-theme",t);})();
     <div class="card photo-card" id="ferry-card">
       <div class="card-photo photo-ferry"><img src="img/card-ferry.jpg" alt="The Oscar B ferry crossing the Columbia River, leaving Puget Island" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/ferry-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
       <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-ferry.png" alt="" aria-hidden="true"><h2 data-i18n="ferryh2">Oscar B Ferry — Westport, OR ↔ Cathlamet, WA</h2>
+        <img class="card-ico" src="img/icons/icon-ferry.png" alt="" aria-hidden="true"><h2 data-i18n="ferryh2">Oscar B Ferry: Westport, OR ↔ Cathlamet, WA</h2>
         <span class="updated" id="ferry-updated"></span>
       </div>
       <div id="ferry-alert-body" class="panel-body"><p class="loading">Checking the county page for ferry closure alerts…</p></div>
       <div id="ferry-next" class="ferry-next"><p class="loading">Working out the next sailing…</p></div>
       <div class="ferry-plan" id="ferry-plan">
-        <img class="inline-ico" src="img/icons/icon-compass.png" alt="" aria-hidden="true"><h3 class="subhead" data-i18n="ferryplanh3">Catch the boat — when do you need to leave?</h3>
+        <img class="inline-ico" src="img/icons/icon-compass.png" alt="" aria-hidden="true"><h3 class="subhead" data-i18n="ferryplanh3">Catch the boat, when do you need to leave?</h3>
         <div class="fp-dirs" role="group" aria-label="Which way are you crossing">
           <button class="fp-dir-btn active" type="button" data-fp-dir="or" aria-pressed="true" data-i18n="fpdiror">Heading to Washington</button>
           <button class="fp-dir-btn" type="button" data-fp-dir="wa" aria-pressed="false" data-i18n="fpdirwa">Coming back to Oregon</button>
         </div>
         <div class="fp-towns" id="fp-towns" aria-label="Where are you leaving from"></div>
         <div id="fp-body" class="fp-body"><p class="loading">Working out when you'd need to leave…</p></div>
-        <p class="card-note small" data-i18n="fpnote">Drive times are typical for US-30 / OR-47 in normal conditions — your trip will vary, and the boat doesn't wait. The plan adds a 10-minute cushion at the dock for parking, fares (cash only), and loading.</p>
+        <p class="card-note small" data-i18n="fpnote">Drive times are typical for US-30 / OR-47 in normal conditions, your trip will vary, and the boat doesn't wait. The plan adds a 10-minute cushion at the dock for parking, fares (cash only), and loading.</p>
       </div>
-      <p class="card-note" data-i18n="ferrynote">The last ferry on the Lower Columbia, run by Wahkiakum County. It sails on a fixed schedule — there's no live tracker, so the timetable below <em>is</em> the status, every day of the year. The alert line above is read from the county's official ferry page by our fetcher.</p>
+      <p class="card-note" data-i18n="ferrynote">The last ferry on the Lower Columbia, run by Wahkiakum County. It sails on a fixed schedule, there's no live tracker, so the timetable below <em>is</em> the status, every day of the year. The alert line above is read from the county's official ferry page by our fetcher.</p>
       <div class="ferry-grid">
         <div class="ferry-box">
           <h3 data-i18n="ferrybox1h">From Puget Island (WA side)</h3>
@@ -691,8 +691,8 @@ document.documentElement.setAttribute("data-theme",t);})();
           <p data-i18n="ferrybox3p">Car $6 · Motorcycle $4 · Bicycle $3 · Walk-on $2</p>
         </div>
       </div>
-      <p class="card-note small" data-i18n="ferrybridge">Bridge closed? The ferry historically runs extended hours during Lewis &amp; Clark Bridge closures — confirm on the county page before counting on it.</p>
-      <a class="text-link" href="https://www.co.wahkiakum.wa.us/252/Ferry" target="_blank" rel="noopener" data-i18n="ferrylink">Official ferry page — Wahkiakum County →</a>
+      <p class="card-note small" data-i18n="ferrybridge">Bridge closed? The ferry historically runs extended hours during Lewis &amp; Clark Bridge closures, confirm on the county page before counting on it.</p>
+      <a class="text-link" href="https://www.co.wahkiakum.wa.us/252/Ferry" target="_blank" rel="noopener" data-i18n="ferrylink">Official ferry page: Wahkiakum County →</a>
     </div>
 
     <div class="card photo-card" id="roads-card">
@@ -708,20 +708,20 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="card-head">
         <img class="card-ico" src="img/icons/icon-camera.png" alt="" aria-hidden="true"><h2>Road cameras</h2>
       </div>
-      <img class="inline-ico" src="img/icons/icon-camera.png" alt="" aria-hidden="true"><h3 class="subhead" data-i18n="myrouteh3">My Route — your commute cameras, in driving order</h3>
+      <img class="inline-ico" src="img/icons/icon-camera.png" alt="" aria-hidden="true"><h3 class="subhead" data-i18n="myrouteh3">My Route, your commute cameras, in driving order</h3>
       <div id="myroute-body" class="panel-body"><p class="loading">Loading route cameras…</p></div>
       <h3 class="subhead" data-i18n="camerash3">Road cameras</h3>
       <div id="cameras-body" class="panel-body"><p class="loading">Loading camera list…</p></div>
-      <p class="card-note small" data-i18n="roadsnote">Road data is collected by our fetcher from ODOT TripCheck and WSDOT every few minutes and shown with its snapshot time — it never pretends to be fresher than it is. Full official detail: <a href="https://www.tripcheck.com/" target="_blank" rel="noopener">TripCheck</a> · <a href="https://wsdot.com/traffic/" target="_blank" rel="noopener">WSDOT traffic</a>. Commuting to Portland? A US-30 closure usually means Cornelius Pass or the St. Johns Bridge — check before you leave, not after.</p>
+      <p class="card-note small" data-i18n="roadsnote">Road data is collected by our fetcher from ODOT TripCheck and WSDOT every few minutes and shown with its snapshot time, it never pretends to be fresher than it is. Full official detail: <a href="https://www.tripcheck.com/" target="_blank" rel="noopener">TripCheck</a> · <a href="https://wsdot.com/traffic/" target="_blank" rel="noopener">WSDOT traffic</a>. Commuting to Portland? A US-30 closure usually means Cornelius Pass or the St. Johns Bridge, check before you leave, not after.</p>
     </div>
     <!-- v95: County Partner (Slot B) — Travel spot 2 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
-    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="travel" data-spot="2" aria-label="Section sponsor spot — Travel, spot 2 of 4, open">
+    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="travel" data-spot="2" aria-label="Section sponsor spot, Travel, spot 2 of 4, open">
       <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-      <p class="cell-eyebrow" data-i18n="sst2">County Partner &middot; Travel &mdash; Open</p>
+      <p class="cell-eyebrow" data-i18n="sst2">County Partner &middot; Travel: Open</p>
       <h3 data-i18n="fs3h3">Your business here</h3>
-      <p data-i18n="sstb">County Partner &mdash; your name and logo woven between the map, the bridge and the ferry everyone checks before they drive. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+      <p data-i18n="sstb">County Partner, your name and logo woven between the map, the bridge and the ferry everyone checks before they drive. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
@@ -737,7 +737,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <div class="incidents-top" id="incidents-card">
       <div class="card-head incidents-head">
         <div class="incidents-headcol">
-          <h3 data-i18n="incidentsh3">Highway incidents — ODOT TripCheck</h3>
+          <h3 data-i18n="incidentsh3">Highway incidents: ODOT TripCheck</h3>
           <p class="incident-scope" id="incidents-scope" hidden></p>
         </div>
       </div>
@@ -746,9 +746,9 @@ document.documentElement.setAttribute("data-theme",t);})();
 
     <div class="card" id="routeahead-card">
       <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-compass.png" alt="" aria-hidden="true"><h2 data-i18n="routeaheadh2">Route Ahead — the Corridor Forecast</h2>
+        <img class="card-ico" src="img/icons/icon-compass.png" alt="" aria-hidden="true"><h2 data-i18n="routeaheadh2">Route Ahead, the Corridor Forecast</h2>
       </div>
-      <p class="card-note" data-i18n="routeaheadnote">The next stretch of hours on the US-30 corridor, town by town — so ice, fog, or snow on the drive shows up here before it shows up on the windshield. Hourly from the National Weather Service.</p>
+      <p class="card-note" data-i18n="routeaheadnote">The next stretch of hours on the US-30 corridor, town by town, so ice, fog, or snow on the drive shows up here before it shows up on the windshield. Hourly from the National Weather Service.</p>
       <div id="routeahead-body" class="panel-body"><p class="loading">Loading the corridor forecast…</p></div>
     </div>
 
@@ -759,16 +759,16 @@ document.documentElement.setAttribute("data-theme",t);})();
         <span class="updated" id="ships-updated"></span>
       </div>
       <div id="ships-body" class="panel-body"><p class="loading">Loading river traffic…</p></div>
-      <p class="card-note small" data-i18n="shipsnote">Ships sorted by when they'll pass your home town — St. Helens until you pick one under “Your town” on the Today tab. ETAs use each ship's current reported speed, so a ship that slows down arrives later. Live positions from AISStream, refreshed about every five minutes.</p>
+      <p class="card-note small" data-i18n="shipsnote">Ships sorted by when they'll pass your home town, St. Helens until you pick one under “Your town” on the Today tab. ETAs use each ship's current reported speed, so a ship that slows down arrives later. Live positions from AISStream, refreshed about every five minutes.</p>
     </div>
     <!-- v95: County Partner (Slot B) — Travel spot 3 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
-    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="travel" data-spot="3" aria-label="Section sponsor spot — Travel, spot 3 of 4, open">
+    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="travel" data-spot="3" aria-label="Section sponsor spot, Travel, spot 3 of 4, open">
       <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-      <p class="cell-eyebrow" data-i18n="sst3">County Partner &middot; Travel &mdash; Open</p>
+      <p class="cell-eyebrow" data-i18n="sst3">County Partner &middot; Travel: Open</p>
       <h3 data-i18n="fs3h3">Your business here</h3>
-      <p data-i18n="sstb">County Partner &mdash; your name and logo woven between the map, the bridge and the ferry everyone checks before they drive. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+      <p data-i18n="sstb">County Partner, your name and logo woven between the map, the bridge and the ferry everyone checks before they drive. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
@@ -789,27 +789,27 @@ document.documentElement.setAttribute("data-theme",t);})();
     <div class="card photo-card" id="mthood-card">
       <div class="card-photo photo-summit"><img src="img/dusk/band-mthood.jpg" alt="Mt. Hood, seen from Trillium Lake near Government Camp" loading="lazy" decoding="async"></div>
       <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-mountain.png" alt="" aria-hidden="true"><h2 data-i18n="mthoodh2">Mt. Hood — US-26 Cameras</h2>
+        <img class="card-ico" src="img/icons/icon-mountain.png" alt="" aria-hidden="true"><h2 data-i18n="mthoodh2">Mt. Hood: US-26 Cameras</h2>
         <span class="updated" id="mthood-updated"></span>
       </div>
-      <p class="card-note" data-i18n="mthoodnote">Outside the county, kept because the drive starts here: the two US-26 cameras that show what the mountain is doing — Government Camp (MP 54) and Blue Box Pass (MP 64), the high stretch on the way to Bend. Live stills from ODOT TripCheck, refreshed every 10 minutes.</p>
+      <p class="card-note" data-i18n="mthoodnote">Outside the county, kept because the drive starts here: the two US-26 cameras that show what the mountain is doing, Government Camp (MP 54) and Blue Box Pass (MP 64), the high stretch on the way to Bend. Live stills from ODOT TripCheck, refreshed every 10 minutes.</p>
       <div id="mthood-body" class="panel-body"><p class="loading">Loading Mt. Hood cameras…</p></div>
     </div>
     <!-- v95: County Partner (Slot B) — Travel spot 4 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
-    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="travel" data-spot="4" aria-label="Section sponsor spot — Travel, spot 4 of 4, open">
+    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="travel" data-spot="4" aria-label="Section sponsor spot, Travel, spot 4 of 4, open">
       <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-      <p class="cell-eyebrow" data-i18n="sst4">County Partner &middot; Travel &mdash; Open</p>
+      <p class="cell-eyebrow" data-i18n="sst4">County Partner &middot; Travel: Open</p>
       <h3 data-i18n="fs3h3">Your business here</h3>
-      <p data-i18n="sstb">County Partner &mdash; your name and logo woven between the map, the bridge and the ferry everyone checks before they drive. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+      <p data-i18n="sstb">County Partner, your name and logo woven between the map, the bridge and the ferry everyone checks before they drive. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
     
   </section>
 
-<section class="view" id="view-outdoors" data-view="outdoors" aria-label="Outdoors — weather, rivers and sky" hidden>
+<section class="view" id="view-outdoors" data-view="outdoors" aria-label="Outdoors, weather, rivers and sky" hidden>
 
     <!-- REDESIGN ITEM 2: forecast and weather alerts are ONE card now.
          The alerts card is the single outer card; the 7-day forecast
@@ -824,7 +824,7 @@ document.documentElement.setAttribute("data-theme",t);})();
         <span class="updated" id="alerts-updated"></span>
       </div>
       <div id="alerts-body" class="panel-body"><p class="loading">Loading alerts from the National Weather Service…</p></div>
-      <a class="text-link" href="https://www.weather.gov/pqr/" target="_blank" rel="noopener" data-i18n="alertslink">National Weather Service — Portland office →</a>
+      <a class="text-link" href="https://www.weather.gov/pqr/" target="_blank" rel="noopener" data-i18n="alertslink">National Weather Service: Portland office →</a>
     </div>
 
     <!-- REDESIGN ITEM 4o (Travis, 2026-11-20 23:17): the merged
@@ -834,7 +834,7 @@ document.documentElement.setAttribute("data-theme",t);})();
          Today (pills float in BOTH views — the settled rule), and
          (3) the day/night forecast detail in its own card (below).
          All inner ids are unchanged, so the renderers never noticed. -->
-    <section class="wx-today-bare" id="forecast-week-card" aria-label="Forecast — the week, scrolling pills">
+    <section class="wx-today-bare" id="forecast-week-card" aria-label="Forecast, the week, scrolling pills">
       <div class="wx-bare-head">
         <img class="card-ico" src="img/icons/icon-weather.png" alt="" aria-hidden="true"><h2 data-i18n="forecasth2">Forecast</h2>
         <span class="updated" id="forecast-updated"></span>
@@ -847,7 +847,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <div class="card" id="forecast-card">
       <div class="card-head">
         <img class="card-ico" src="img/icons/icon-night.png" alt="" aria-hidden="true">
-        <h3 class="wx-subhead">Forecast — day &amp; night</h3>
+        <h3 class="wx-subhead">Forecast, day &amp; night</h3>
       </div>
       <div id="forecast-body" class="panel-body"><p class="loading">Loading forecast…</p></div>
     </div>
@@ -864,11 +864,11 @@ document.documentElement.setAttribute("data-theme",t);})();
     <!-- v95: County Partner (Slot B) — Outdoors spot 1 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
-    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="outdoors" data-spot="1" aria-label="Section sponsor spot — Outdoors, spot 1 of 4, open">
+    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="outdoors" data-spot="1" aria-label="Section sponsor spot, Outdoors, spot 1 of 4, open">
       <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-      <p class="cell-eyebrow" data-i18n="sso1">County Partner &middot; Outdoors &mdash; Open</p>
+      <p class="cell-eyebrow" data-i18n="sso1">County Partner &middot; Outdoors: Open</p>
       <h3 data-i18n="fs3h3">Your business here</h3>
-      <p data-i18n="ssob">County Partner &mdash; your name and logo woven between the weather, the rivers and the fishing everyone checks before they head out. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+      <p data-i18n="ssob">County Partner, your name and logo woven between the weather, the rivers and the fishing everyone checks before they head out. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
@@ -887,9 +887,9 @@ document.documentElement.setAttribute("data-theme",t);})();
         <img class="card-ico" src="img/icons/icon-river.png" alt="" aria-hidden="true"><h2 data-i18n="tcharth2">Tide Chart</h2>
         <span class="updated" id="tidechart-updated"></span>
       </div>
-      <p class="card-note" data-i18n="tchartnote">The whole curve, not just the turns — NOAA's predicted height hour by hour, today through the next two days, at the county's two river stations. Pick a station and watch the water move.</p>
+      <p class="card-note" data-i18n="tchartnote">The whole curve, not just the turns, NOAA's predicted height hour by hour, today through the next two days, at the county's two river stations. Pick a station and watch the water move.</p>
       <div id="tidechart-body" class="panel-body"><p class="loading">Loading the tide curve…</p></div>
-      <p class="card-note small" data-i18n="tchartnote2">Tide <em>predictions</em> from NOAA Tides &amp; Currents (St. Helens 9439201, Wauna 9439099), in feet above mean lower low water. A <strong>King tide</strong> tag marks a high tide in the top handful of the whole year for that station. Predictions, not measurements — a high river runs higher and later than the curve.</p>
+      <p class="card-note small" data-i18n="tchartnote2">Tide <em>predictions</em> from NOAA Tides &amp; Currents (St. Helens 9439201, Wauna 9439099), in feet above mean lower low water. A <strong>King tide</strong> tag marks a high tide in the top handful of the whole year for that station. Predictions, not measurements, a high river runs higher and later than the curve.</p>
     </div>
 
     <div class="card" id="fishwx-card">
@@ -897,30 +897,30 @@ document.documentElement.setAttribute("data-theme",t);})();
         <img class="card-ico" src="img/icons/icon-fish.png" alt="" aria-hidden="true"><h2 data-i18n="fishwxh2">Fishing Conditions</h2>
         <span class="updated" id="fishwx-updated"></span>
       </div>
-      <p class="card-note" data-i18n="fishwxnote">Before you launch: the wind, the waves and the tide in one place — the numbers that decide a fishing hour, laid out plain. The Columbia is a tidal river the whole way past St. Helens; the ocean reaches up the channel twice a day.</p>
+      <p class="card-note" data-i18n="fishwxnote">Before you launch: the wind, the waves and the tide in one place, the numbers that decide a fishing hour, laid out plain. The Columbia is a tidal river the whole way past St. Helens; the ocean reaches up the channel twice a day.</p>
       <div id="fishwx-body" class="panel-body"><p class="loading">Loading wind, waves and tides…</p></div>
-      <p class="card-note small" data-i18n="fishwxnote2">Wind and wave forecasts from the National Weather Service, with the 10-day wind outlook from Open-Meteo; buoy readings from NOAA's National Data Buoy Center; tides from NOAA Tides &amp; Currents; the river gauge is USGS. A forecast is a plan, not a promise — read the bar report before you cross.</p>
+      <p class="card-note small" data-i18n="fishwxnote2">Wind and wave forecasts from the National Weather Service, with the 10-day wind outlook from Open-Meteo; buoy readings from NOAA's National Data Buoy Center; tides from NOAA Tides &amp; Currents; the river gauge is USGS. A forecast is a plan, not a promise, read the bar report before you cross.</p>
     </div>
     <!-- v95: County Partner (Slot B) — Outdoors spot 2 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
-    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="outdoors" data-spot="2" aria-label="Section sponsor spot — Outdoors, spot 2 of 4, open">
+    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="outdoors" data-spot="2" aria-label="Section sponsor spot, Outdoors, spot 2 of 4, open">
       <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-      <p class="cell-eyebrow" data-i18n="sso2">County Partner &middot; Outdoors &mdash; Open</p>
+      <p class="cell-eyebrow" data-i18n="sso2">County Partner &middot; Outdoors: Open</p>
       <h3 data-i18n="fs3h3">Your business here</h3>
-      <p data-i18n="ssob">County Partner &mdash; your name and logo woven between the weather, the rivers and the fishing everyone checks before they head out. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+      <p data-i18n="ssob">County Partner, your name and logo woven between the weather, the rivers and the fishing everyone checks before they head out. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
     <div class="card band-card" id="fish-card">
       <div class="card-band" aria-hidden="true"><img src="img/dusk/band-river.jpg" alt="" loading="lazy" decoding="async"></div>
       <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-fish.png" alt="" aria-hidden="true"><h2 data-i18n="fishh2">Fish Counts — the Dams</h2>
+        <img class="card-ico" src="img/icons/icon-fish.png" alt="" aria-hidden="true"><h2 data-i18n="fishh2">Fish Counts, the Dams</h2>
         <span class="updated" id="fish-updated"></span>
       </div>
-      <p class="card-note" data-i18n="fishnote">Every salmon bound for the upper Columbia passes Bonneville Dam, where the Army Corps counts them through the fish ladders. The newest posted day usually lags the calendar a day or two — the counts are tallied from video and checked before they post.</p>
+      <p class="card-note" data-i18n="fishnote">Every salmon bound for the upper Columbia passes Bonneville Dam, where the Army Corps counts them through the fish ladders. The newest posted day usually lags the calendar a day or two, the counts are tallied from video and checked before they post.</p>
       <div id="fish-body" class="panel-body"><p class="loading">Loading the dam counts…</p></div>
-      <p class="card-note small" data-i18n="fishnote2">Counts: U.S. Army Corps of Engineers, published by the Fish Passage Center and Columbia Basin Research (DART). A zero is a real answer, not a gap — it means the counters saw none that day.</p>
+      <p class="card-note small" data-i18n="fishnote2">Counts: U.S. Army Corps of Engineers, published by the Fish Passage Center and Columbia Basin Research (DART). A zero is a real answer, not a gap, it means the counters saw none that day.</p>
     </div>
 
     <div class="card band-card" id="tracker-card">
@@ -931,35 +931,35 @@ document.documentElement.setAttribute("data-theme",t);})();
       </div>
       <div id="tracker-body" class="panel-body"><p class="loading">Plotting the runs…</p></div>
       <div class="quad-photo">
-      <h3 class="subhead">The Fishing Call — one square, four ways to fish</h3>
-      <p class="card-note">No forms, no settings — pick a day and read the dot. The stronger the tide push, the further right it lands; the rougher the weather, the higher it climbs. Whichever corner it leans toward is the call.</p>
+      <h3 class="subhead">The Fishing Call, one square, four ways to fish</h3>
+      <p class="card-note">No forms, no settings, pick a day and read the dot. The stronger the tide push, the further right it lands; the rougher the weather, the higher it climbs. Whichever corner it leans toward is the call.</p>
       <div id="dayplan-body" class="panel-body"><p class="loading">Reading the river&rsquo;s current predictions…</p></div>
-      <p class="quad-credit">Photo: sockeye salmon leaping a waterfall — Marvina Munch, U.S. Fish &amp; Wildlife Service (public domain), via Wikimedia Commons.</p>
+      <p class="quad-credit">Photo: sockeye salmon leaping a waterfall, Marvina Munch, U.S. Fish &amp; Wildlife Service (public domain), via Wikimedia Commons.</p>
     </div>
     </div>
 
     <!-- v95: County Partner (Slot B) — Outdoors spot 3 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
-    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="outdoors" data-spot="3" aria-label="Section sponsor spot — Outdoors, spot 3 of 4, open">
+    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="outdoors" data-spot="3" aria-label="Section sponsor spot, Outdoors, spot 3 of 4, open">
       <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-      <p class="cell-eyebrow" data-i18n="sso3">County Partner &middot; Outdoors &mdash; Open</p>
+      <p class="cell-eyebrow" data-i18n="sso3">County Partner &middot; Outdoors: Open</p>
       <h3 data-i18n="fs3h3">Your business here</h3>
-      <p data-i18n="ssob">County Partner &mdash; your name and logo woven between the weather, the rivers and the fishing everyone checks before they head out. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+      <p data-i18n="ssob">County Partner, your name and logo woven between the weather, the rivers and the fishing everyone checks before they head out. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
-    <section class="card almanac-card" id="almanac-card" aria-label="The county almanac — today's daylight and the moon">
+    <section class="card almanac-card" id="almanac-card" aria-label="The county almanac, today's daylight and the moon">
   <div class="card-head">
     <img class="card-ico" src="img/icons/icon-sunrise.png" alt="" aria-hidden="true"><h2 data-i18n="almanach2">The County Almanac</h2>
     <span class="updated" id="almanac-updated"></span>
   </div>
   <div id="almanac-body" class="panel-body"><p class="loading">Working out today's light…</p></div>
-  <p class="card-note small" data-i18n="almanacnote">Sunrise, sunset, twilight and the moon are computed on this page from the sun's and moon's positions — there is no feed behind them, nothing to go stale, and like every printed almanac they're good to a few minutes. Times are for the town named in the panel; set a home town above and the almanac follows it.</p>
+  <p class="card-note small" data-i18n="almanacnote">Sunrise, sunset, twilight and the moon are computed on this page from the sun's and moon's positions, there is no feed behind them, nothing to go stale, and like every printed almanac they're good to a few minutes. Times are for the town named in the panel; set a home town above and the almanac follows it.</p>
 </section>
 
     <div class="card" id="quakes-card">
       <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-quake.png" alt="" aria-hidden="true"><h2 data-i18n="quakesh2">Earthquakes — last 30 days</h2>
+        <img class="card-ico" src="img/icons/icon-quake.png" alt="" aria-hidden="true"><h2 data-i18n="quakesh2">Earthquakes, last 30 days</h2>
         <span class="updated" id="quakes-updated"></span>
       </div>
       <div id="quakes-body" class="panel-body"><p class="loading">Loading USGS earthquake data…</p></div>
@@ -979,18 +979,18 @@ document.documentElement.setAttribute("data-theme",t);})();
         <img class="card-ico" src="img/icons/icon-air.png" alt="" aria-hidden="true"><h2 data-i18n="airh2">Air &amp; Smoke</h2>
         <span class="updated" id="air-updated"></span>
       </div>
-      <p class="card-note" data-i18n="airnote">The other invisible thing over the county — what&rsquo;s in the air you&rsquo;re breathing. Wood-stove smoke on still winter nights, wildfire smoke in summer. Here&rsquo;s the Air Quality Index for the town on the Forecast card above, and where the model says it goes from here.</p>
+      <p class="card-note" data-i18n="airnote">The other invisible thing over the county, what&rsquo;s in the air you&rsquo;re breathing. Wood-stove smoke on still winter nights, wildfire smoke in summer. Here&rsquo;s the Air Quality Index for the town on the Forecast card above, and where the model says it goes from here.</p>
       <div id="air-body" class="panel-body"><p class="loading">Checking the air…</p></div>
-      <p class="card-note small" data-i18n="airnote2">A modeled estimate from Open-Meteo&rsquo;s atmosphere model (Copernicus CAMS) — there is no official AQI monitor in the county, so read it as a good guide, not a gauge on a pole. Official readings and alerts: <a href="https://www.airnow.gov/" target="_blank" rel="noopener">AirNow</a>.</p>
+      <p class="card-note small" data-i18n="airnote2">A modeled estimate from Open-Meteo&rsquo;s atmosphere model (Copernicus CAMS), there is no official AQI monitor in the county, so read it as a good guide, not a gauge on a pole. Official readings and alerts: <a href="https://www.airnow.gov/" target="_blank" rel="noopener">AirNow</a>.</p>
     </div>
     <!-- v95: County Partner (Slot B) — Outdoors spot 4 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
-    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="outdoors" data-spot="4" aria-label="Section sponsor spot — Outdoors, spot 4 of 4, open">
+    <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="outdoors" data-spot="4" aria-label="Section sponsor spot, Outdoors, spot 4 of 4, open">
       <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-      <p class="cell-eyebrow" data-i18n="sso4">County Partner &middot; Outdoors &mdash; Open</p>
+      <p class="cell-eyebrow" data-i18n="sso4">County Partner &middot; Outdoors: Open</p>
       <h3 data-i18n="fs3h3">Your business here</h3>
-      <p data-i18n="ssob">County Partner &mdash; your name and logo woven between the weather, the rivers and the fishing everyone checks before they head out. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+      <p data-i18n="ssob">County Partner, your name and logo woven between the weather, the rivers and the fishing everyone checks before they head out. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
@@ -1007,20 +1007,20 @@ document.documentElement.setAttribute("data-theme",t);})();
   <aside class="rail-card rail-left">
     <p class="cell-eyebrow">From the site</p>
     <h3>This weekend in Columbia County</h3>
-    <p>Markets, games, bazaars and boats — everything on the county&rsquo;s calendars for the next few days, in one list.</p>
+    <p>Markets, games, bazaars and boats, everything on the county&rsquo;s calendars for the next few days, in one list.</p>
     <a class="rail-cta" href="#events-card">See what&rsquo;s on &rarr;</a>
   </aside>
   <aside class="rail-card rail-right">
     <p class="cell-eyebrow">Never miss a change</p>
     <h3>Get told when the county changes</h3>
-    <p>The County Watch checks the National Weather Service, the bridge and the ferry every two minutes while this page is open — and tells you the moment something new posts.</p>
+    <p>The County Watch checks the National Weather Service, the bridge and the ferry every two minutes while this page is open, and tells you the moment something new posts.</p>
     <a class="rail-cta" href="#watch-card">Start the County Watch &rarr;</a>
   </aside>
 </div>
 
-<a class="add-event-card" id="add-event-card" href="https://forms.gle/dWzcBcnf79Qq5XQQA" target="_blank" rel="noopener" aria-label="Add an event — it's free">
+<a class="add-event-card" id="add-event-card" href="https://forms.gle/dWzcBcnf79Qq5XQQA" target="_blank" rel="noopener" aria-label="Add an event, it's free">
     <img class="card-ico" src="img/icons/icon-calendar.png" alt="" aria-hidden="true">
-    <span class="aec-main"><strong data-i18n="addeventh">Add an event — it&rsquo;s free</strong><span class="aec-sub" data-i18n="addeventsub">Run a local business or group? Put it on the county calendar.</span></span>
+    <span class="aec-main"><strong data-i18n="addeventh">Add an event, it&rsquo;s free</strong><span class="aec-sub" data-i18n="addeventsub">Run a local business or group? Put it on the county calendar.</span></span>
     <span class="aec-arrow" aria-hidden="true">&rarr;</span>
   </a>
 
@@ -1030,11 +1030,11 @@ document.documentElement.setAttribute("data-theme",t);})();
      addstrip — a ribbon on one side, the pitch in the middle, the
      claim button on the other side. Inventory of record:
      SECTION_SPONSORS in app.js (more, spot 1). -->
-<article class="sponsor-strip section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot — Events and News, spot 1 of 4, open">
+<article class="sponsor-strip section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot, Events and News, spot 1 of 4, open">
   <span class="ss-ribbon">Open spot</span>
   <div class="ss-main">
     <h3 data-i18n="fs3h3">Your business here</h3>
-    <p data-i18n="ssmb">County Partner — your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+    <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
   </div>
   <a class="founding-cta ss-btn" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
@@ -1058,7 +1058,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <h2 data-i18n="tabnewsh2">Local News</h2>
     <span class="updated" id="tab-news-updated"></span>
   </div>
-  <p class="card-note">The county&rsquo;s stories, from our own newsroom and the county&rsquo;s papers &mdash; newest first. Tap a top story to read it right here.</p>
+  <p class="card-note">The county&rsquo;s stories, from our own newsroom and the county&rsquo;s papers, newest first. Tap a top story to read it right here.</p>
 
   <div id="tab-news-feature"></div>
 
@@ -1096,10 +1096,10 @@ document.documentElement.setAttribute("data-theme",t);})();
 <div class="card photo-card" id="events-card">
       <div class="card-photo photo-courthouse"><img src="img/card-courthouse.jpg" alt="The historic Columbia County Courthouse in St. Helens, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/events-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
       <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-events.png" alt="" aria-hidden="true"><h2 data-i18n="eventsh2">Events — Next Two Weeks</h2>
+        <img class="card-ico" src="img/icons/icon-events.png" alt="" aria-hidden="true"><h2 data-i18n="eventsh2">Events: Next Two Weeks</h2>
         <span class="updated" id="events-updated"></span>
       </div>
-      <p class="card-note evcal-note" data-i18n="evcalnote">Going? Tap <strong>＋ Add</strong> on any event and it lands in your own calendar — time converted, official page attached — so your phone reminds you the day it happens.</p>
+      <p class="card-note evcal-note" data-i18n="evcalnote">Going? Tap <strong>＋ Add</strong> on any event and it lands in your own calendar, time converted, official page attached, so your phone reminds you the day it happens.</p>
       <div class="featured-event" id="featured-event-slot" hidden>
         <p class="cell-eyebrow"><img class="gl-ico" src="img/icons/icon-event-pin.png" alt="" aria-hidden="true"> Featured Event</p>
         <p class="featured-event-body" id="featured-event-body"></p>
@@ -1117,7 +1117,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="card-head">
         <img class="card-ico" src="img/icons/icon-events.png" alt="" aria-hidden="true"><h2 data-i18n="heritageh2">Heritage &amp; History</h2>
       </div>
-      <p class="card-note" data-i18n="heritagenote">The places that carry the county&rsquo;s story — museums, historic buildings, pioneer cemeteries and landmarks, gathered for the Columbia County Cultural Coalition&rsquo;s cultural count.</p>
+      <p class="card-note" data-i18n="heritagenote">The places that carry the county&rsquo;s story, museums, historic buildings, pioneer cemeteries and landmarks, gathered for the Columbia County Cultural Coalition&rsquo;s cultural count.</p>
       <div id="heritage-body" class="panel-body"><p class="loading">Loading the county&rsquo;s heritage list&hellip;</p></div>
       <p class="card-note small" data-i18n="heritagenote2">Every entry was checked against the source linked with it.</p>
     </div>
@@ -1166,13 +1166,13 @@ document.documentElement.setAttribute("data-theme",t);})();
       <img class="feat-ico" src="img/icons/icon-sponsor.png" alt="" aria-hidden="true">
       <p class="cell-eyebrow">Community Partner</p>
       <h3>Your business here</h3>
-      <p>Community Partner — be seen supporting the county. $59/mo or $599/yr.</p>
+      <p>Community Partner, be seen supporting the county. $59/mo or $599/yr.</p>
       <a class="founding-cta" href="sponsor.html#partners">Claim this spot &rarr;</a>
     </article>
     <article class="featured-card house">
       <p class="cell-eyebrow">From the site</p>
       <h3>This weekend in Columbia County</h3>
-      <p>Markets, games, bazaars and boats — everything on the county&rsquo;s calendars for the next few days, in one list.</p>
+      <p>Markets, games, bazaars and boats, everything on the county&rsquo;s calendars for the next few days, in one list.</p>
       <a class="founding-cta alt" href="#events-card">See what&rsquo;s on &rarr;</a>
     </article>
   </div>
@@ -1192,18 +1192,18 @@ document.documentElement.setAttribute("data-theme",t);})();
      business plan §6 — but the UI stays price-free during the
      founding launch). Requests ride the same
      sponsor request form (review, then publish — no checkout). -->
-<section class="card services-card photo-card" id="services-card" aria-label="Local services directory — small and one-person local services">
+<section class="card services-card photo-card" id="services-card" aria-label="Local services directory, small and one-person local services">
   <div class="card-photo photo-pier"><img src="img/card-pier.jpg" alt="A boardwalk pier on the lower Columbia River at twilight" loading="lazy" decoding="async"></div>
-  <p class="photo-credit">The Astoria-Megler Bridge from Cannery Pier — photo by Oregon Department of Transportation, CC BY 2.0, Wikimedia Commons</p>
+  <p class="photo-credit">The Astoria-Megler Bridge from Cannery Pier, photo by Oregon Department of Transportation, CC BY 2.0, Wikimedia Commons</p>
   <div class="card-head">
-    <img class="card-ico" src="img/icons/icon-search.png" alt="" aria-hidden="true"><h2 data-i18n="dirh2">Local services — the little guys</h2>
+    <img class="card-ico" src="img/icons/icon-search.png" alt="" aria-hidden="true"><h2 data-i18n="dirh2">Local services, the little guys</h2>
   </div>
-  <p class="card-note" data-i18n="dirintro">Babysitters, cleaners, handymen, pet sitters, tutors — the one-person businesses this county runs on, in one plain list. The storefronts sit up top as sponsors and featured businesses; this shelf is for the smallest operators. Tap a category to narrow it down.</p>
+  <p class="card-note" data-i18n="dirintro">Babysitters, cleaners, handymen, pet sitters, tutors, the one-person businesses this county runs on, in one plain list. The storefronts sit up top as sponsors and featured businesses; this shelf is for the smallest operators. Tap a category to narrow it down.</p>
   <div class="dir-addcard dir-addcard-top">
     <span class="dir-addcard-ribbon" data-i18n="diraddrib">Free to list</span>
     <h3 data-i18n="diraddh">Run a local business?</h3>
     <p data-i18n="diraddp">Business listings are free through January 31, 2027. It takes one short form, and every listing is read by a person before it appears, nothing posts automatically. After that, a directory listing is included with Community Partner, $59/mo or $599/yr.</p>
-    <a class="share-btn primary svc-form-link" id="service-add-link" href="https://forms.gle/D4poEqfu1ogoMr4r6" target="_blank" rel="noopener" data-i18n="diraddcta">Add your business — free</a>
+    <a class="share-btn primary svc-form-link" id="service-add-link" href="https://forms.gle/D4poEqfu1ogoMr4r6" target="_blank" rel="noopener" data-i18n="diraddcta">Add your business, free</a>
   </div>
   <div id="dir-map" class="dir-map" aria-label="Map of the listed local businesses"></div>
   <p class="card-note small dir-map-hint" data-i18n="dirmaphint">Tap a pin to find the business in the list below.</p>
@@ -1230,7 +1230,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item dir-founding" data-dircat="fun" data-lat="45.85067" data-lng="-122.83077">
       <!-- Photo: Oregon Trail Lanes' own website (oregontraillanes.com) — league night at the lanes, May 2023. Added v45. -->
       <img class="dir-photo" src="img/dir-oregon-trail-lanes.jpg" alt="League night inside Oregon Trail Lanes in St. Helens" loading="lazy" decoding="async">
-      <img class="founding-ribbon dir-ribbon" src="img/founding-ribbon.png?v=97" alt="Founding Sponsor" title="Founding Sponsor — Oregon Trail Lanes">
+      <img class="founding-ribbon dir-ribbon" src="img/founding-ribbon.png?v=97" alt="Founding Sponsor" title="Founding Sponsor: Oregon Trail Lanes">
       <div class="dir-item-main">
         <h3>Oregon Trail Lanes <span class="dir-badge">Founding Sponsor &middot; 2026</span></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfun">Bowling &amp; family fun</span></p>
@@ -1244,11 +1244,11 @@ document.documentElement.setAttribute("data-theme",t);})();
     </article>
     <article class="dir-item dir-founding" data-dircat="handyman">
       <img class="dir-photo" src="img/dir-kneeland-brothers.jpg" alt="A new roof by Kneeland Brothers on a Columbia County home" loading="lazy" decoding="async">
-      <img class="founding-ribbon dir-ribbon" src="img/founding-ribbon.png?v=97" alt="Founding Sponsor" title="Founding Sponsor — Kneeland Brothers LLC">
+      <img class="founding-ribbon dir-ribbon" src="img/founding-ribbon.png?v=97" alt="Founding Sponsor" title="Founding Sponsor: Kneeland Brothers LLC">
       <div class="dir-item-main">
         <h3>Kneeland Brothers LLC <span class="dir-badge">Founding Sponsor &middot; 2026</span></h3>
         <p class="dir-meta">Scappoose &middot; <span data-i18n="dirhandyman">Handyman &amp; home repair</span></p>
-        <p class="dir-desc">Roof replacement and repair from a family crew born and raised in Columbia County — free estimates, financing, and a warranty on every new roof.</p>
+        <p class="dir-desc">Roof replacement and repair from a family crew born and raised in Columbia County, free estimates, financing, and a warranty on every new roof.</p>
         <button class="otl-more dir-otl-more" type="button" data-pv-open aria-haspopup="dialog" aria-controls="pv-sheet" aria-expanded="false">See hours &amp; what&rsquo;s on &rarr;</button>
       </div>
       <div class="dir-contact">
@@ -1258,11 +1258,11 @@ document.documentElement.setAttribute("data-theme",t);})();
     </article>
     <article class="dir-item dir-founding" data-dircat="handyman" data-lat="45.86043" data-lng="-122.85104">
       <img class="dir-photo" src="img/dir-cm-renovations.jpg" alt="A new cedar deck by C&amp;M Renovations on a Columbia County home" loading="lazy" decoding="async">
-      <img class="founding-ribbon dir-ribbon" src="img/founding-ribbon.png?v=100" alt="Founding Sponsor" title="Founding Sponsor — C&amp;M Renovations">
+      <img class="founding-ribbon dir-ribbon" src="img/founding-ribbon.png?v=100" alt="Founding Sponsor" title="Founding Sponsor: C&amp;M Renovations">
       <div class="dir-item-main">
         <h3>C&amp;M Renovations <span class="dir-badge">Founding Sponsor &middot; 2026</span></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirremodel">Home repair &amp; remodeling</span></p>
-        <p class="dir-desc">Fencing, decking and remodeling from a licensed, bonded and insured St. Helens crew — Oregon CCB #241111.</p>
+        <p class="dir-desc">Fencing, decking and remodeling from a licensed, bonded and insured St. Helens crew: Oregon CCB #241111.</p>
         <button class="otl-more dir-otl-more" type="button" data-cm-open aria-haspopup="dialog" aria-controls="cm-sheet" aria-expanded="false">See hours &amp; what&rsquo;s on &rarr;</button>
       </div>
       <div class="dir-contact">
@@ -1330,7 +1330,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="other">
       <!-- Group-watch add v195 (2026-12-04): Brooke Dauenhauer, from her own post in the 4C's group Dec 3, 2026 (private in-home caregiving, accepting new clients). No phone or street address was published in the post, so contact runs through the Facebook post; no map pin (no verified coordinates). -->
       <div class="dir-item-main">
-        <h3>Brooke Dauenhauer &mdash; In-Home Caregiving</h3>
+        <h3>Brooke Dauenhauer: In-Home Caregiving</h3>
         <p class="dir-meta">Scappoose &middot; <span data-i18n="dirother">Other local services</span></p>
         <p class="dir-desc">Private in-home caregiving in Scappoose and surrounding areas. Personalized care that helps clients feel comfortable, safe, respected and supported at home, from a caregiver with experience and great references. Accepting new clients.</p>
       </div>
@@ -1341,9 +1341,9 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp" data-lat="45.86735" data-lng="-122.80309">
       <!-- First free-help listing (Travis confirmed the church 2026-11-09). Schedule verified the same day from Community Meals of Columbia County's own Facebook posts (Nov 2 + Nov 9, 2026): free dinner every Tuesday, doors 5 PM, served 5:30 PM, "no paperwork, no questions". Phone is the church office number from firstlutheransh.org. Added v50. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://firstlutheransh.org" target="_blank" rel="noopener">Community Meals — First Lutheran Church</a></h3>
+        <h3><a class="dir-web" href="https://firstlutheransh.org" target="_blank" rel="noopener">Community Meals: First Lutheran Church</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
-        <p class="dir-desc" data-i18n="dirflcdesc">Free community dinner every Tuesday at First Lutheran Church — doors open at 5, dinner served at 5:30. Everyone is welcome: just show up, no paperwork, no questions. Run by Community Meals of Columbia County.</p>
+        <p class="dir-desc" data-i18n="dirflcdesc">Free community dinner every Tuesday at First Lutheran Church, doors open at 5, dinner served at 5:30. Everyone is welcome: just show up, no paperwork, no questions. Run by Community Meals of Columbia County.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15033970090">&#128222; (503) 397-0090</a>
@@ -1459,7 +1459,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp" data-lat="45.85978" data-lng="-122.81542">
       <!-- Free help build-out v63 (2026-11-12): Community Action Team housing programs, from CAT's own housing page (cat-team.org/cat/housing): eviction prevention, deposit/rental assistance, homeless services; office hours as published. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team — Housing Help</a></h3>
+        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team: Housing Help</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <p class="dir-desc" data-i18n="dirfh10desc">Help with eviction prevention, rental assistance, deposits and homeless services. Programs are limited and depend on funding. Open Monday to Friday, 8:30 AM to 5 PM (closed 12:30 to 1:30 for lunch).</p>
       </div>
@@ -1471,7 +1471,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp" data-lat="45.85978" data-lng="-122.81542">
       <!-- Free help build-out v63 (2026-11-12): Community Action Team crisis utility assistance (LIHEAP), from CAT's own published 25-26 Crisis LIHEAP form: past-due electric / NW Natural accounts after a medical or unexpected event in the last 90 days; ext. 2023 as published on the form. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team — Utility Assistance</a></h3>
+        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team: Utility Assistance</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <p class="dir-desc" data-i18n="dirfh11desc">Help paying past-due electric and NW Natural gas bills when a shut-off is looming after a medical problem or unexpected event in the last 90 days. Ask for the crisis utility assistance form.</p>
       </div>
@@ -1483,7 +1483,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp" data-lat="45.85978" data-lng="-122.81542">
       <!-- Free help build-out v63 (2026-11-12): Community Action Team diaper distribution, from CAT's own published newsletter: up to 200 diapers per child per month while supplies last. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team — Free Diapers</a></h3>
+        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team: Free Diapers</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <p class="dir-desc" data-i18n="dirfh12desc">Free diapers for families in need, up to 200 diapers per child each month while supplies last.</p>
       </div>
@@ -1495,7 +1495,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp" data-lat="45.85985" data-lng="-122.8135">
       <!-- Free help build-out v63 (2026-11-12): WIC through Columbia Health Services, from the org's own WIC page (columbia-health.org/wic): address and phone as published. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://columbia-health.org" target="_blank" rel="noopener">WIC — Women, Infants and Children</a></h3>
+        <h3><a class="dir-web" href="https://columbia-health.org" target="_blank" rel="noopener">WIC: Women, Infants and Children</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <p class="dir-desc" data-i18n="dirfh13desc">Free healthy food, nutrition education and breastfeeding support for pregnant and postpartum women, infants and children under 5 who qualify. Run by Columbia Health Services.</p>
       </div>
@@ -1507,7 +1507,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp">
       <!-- Free help build-out v63 (2026-11-12): Head Start (Community Action Team / NW Oregon Head Start), St. Helens center — free early learning birth-5, towns served and the program phone (503) 556-3736 from nworheadstart.org/st-helens. The center's street address is NOT published on the program's own page, so no address or pin is shown. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://www.nworheadstart.org" target="_blank" rel="noopener">Head Start — Community Action Team</a></h3>
+        <h3><a class="dir-web" href="https://www.nworheadstart.org" target="_blank" rel="noopener">Head Start: Community Action Team</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <p class="dir-desc" data-i18n="dirfh14desc">Free early learning and development for children from birth to age 5 in low-income families. The St. Helens center serves St. Helens, Scappoose, Warren, Columbia City and Deer Island.</p>
       </div>
@@ -1542,7 +1542,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp">
       <!-- Free help build-out v63 (2026-11-12): Oregon Law Center, St. Helens satellite office — free legal help, phone from Oregon Law Help's official referral listing (oregonlawhelp.org). No street address is published for the satellite office, so none is shown. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://oregonlawcenter.org" target="_blank" rel="noopener">Oregon Law Center — Free Legal Help</a></h3>
+        <h3><a class="dir-web" href="https://oregonlawcenter.org" target="_blank" rel="noopener">Oregon Law Center: Free Legal Help</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <p class="dir-desc" data-i18n="dirfh17desc">Free legal help for people struggling to make ends meet: housing, jobs, medical care and safety from domestic violence. The St. Helens satellite office serves all of Columbia County.</p>
       </div>
@@ -1553,7 +1553,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp">
       <!-- Free help build-out v63 (2026-11-12): Alcoholics Anonymous District 18 (Columbia County) — "no dues or fees for A.A. membership" and the district hotline from Oregon Area 58's official hotline page (aa-oregon.org/hotlines). Phone-first entry: meetings move, the hotline is the access point. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://aa-oregon.org" target="_blank" rel="noopener">Alcoholics Anonymous — District 18</a></h3>
+        <h3><a class="dir-web" href="https://aa-oregon.org" target="_blank" rel="noopener">Alcoholics Anonymous: District 18</a></h3>
         <p class="dir-meta">Columbia County &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <p class="dir-desc" data-i18n="dirfh18desc">Free recovery support with meetings across Columbia County. There are no dues or fees for AA membership. Call the hotline for meeting times and places.</p>
       </div>
@@ -1593,7 +1593,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>The Black Iron Grill</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirdining">Eat & drink</span></p>
-        <p class="dir-desc">Home of Black Bear Coffee and the Bear Creek Pub — known for the Vernonia Mudslide cinnamon roll and the Topnotch Burger.</p>
+        <p class="dir-desc">Home of Black Bear Coffee and the Bear Creek Pub, known for the Vernonia Mudslide cinnamon roll and the Topnotch Burger.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034290214">&#128222; (503) 429-0214</a>
@@ -1616,7 +1616,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Blue House Cafe</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirdining">Eat & drink</span></p>
-        <p class="dir-desc">Family-run Mediterranean cafe in a bright former bank building, with indoor bike parking — gyros, dolmas and homemade baklava.</p>
+        <p class="dir-desc">Family-run Mediterranean cafe in a bright former bank building, with indoor bike parking, gyros, dolmas and homemade baklava.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034294350">&#128222; (503) 429-4350</a>
@@ -1640,7 +1640,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Mariolino's</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirdining">Eat & drink</span></p>
-        <p class="dir-desc">Serving Vernonia since 1970 — pizza, homemade milkshakes, breakfast burritos and calzones.</p>
+        <p class="dir-desc">Serving Vernonia since 1970, pizza, homemade milkshakes, breakfast burritos and calzones.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034295018">&#128222; (503) 429-5018</a>
@@ -1651,7 +1651,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Four Stags Pizzeria</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirdining">Eat & drink</span></p>
-        <p class="dir-desc">Family pizzeria with arcade games and a self-serve salad bar — known for the Big Game Hunter pizza.</p>
+        <p class="dir-desc">Family pizzeria with arcade games and a self-serve salad bar, known for the Big Game Hunter pizza.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034103322">&#128222; (503) 410-3322</a>
@@ -1663,7 +1663,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Cedar Side Inn</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirdining">Eat & drink</span></p>
-        <p class="dir-desc">Small-town tavern (the Inn is a name, not lodging) with a full kitchen — pizza, burgers and tacos, plus live music nights.</p>
+        <p class="dir-desc">Small-town tavern (the Inn is a name, not lodging) with a full kitchen, pizza, burgers and tacos, plus live music nights.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034295841">&#128222; (503) 429-5841</a>
@@ -1687,7 +1687,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Open Wide Deli</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirdining">Eat & drink</span></p>
-        <p class="dir-desc">Scratch-made sandwiches on grilled ciabatta and brioche — the Speziato Grinder and the Kilauea grilled chicken are the signatures. Also runs as a food cart.</p>
+        <p class="dir-desc">Scratch-made sandwiches on grilled ciabatta and brioche, the Speziato Grinder and the Kilauea grilled chicken are the signatures. Also runs as a food cart.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="https://open-wide-deli.square.site/" target="_blank" rel="noopener">&#127760; open-wide-deli.square.site</a>
@@ -1709,7 +1709,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Crummy Coffee</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirdining">Eat & drink</span></p>
-        <p class="dir-desc">Drive-thru coffee stand open weekday mornings from 4–5 AM — infused Red Bull drinks and brioche breakfast sandwiches.</p>
+        <p class="dir-desc">Drive-thru coffee stand open weekday mornings from 4–5 AM, infused Red Bull drinks and brioche breakfast sandwiches.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="https://www.facebook.com/102725878796608/" target="_blank" rel="noopener">&#128172; Message on Facebook</a>
@@ -1720,7 +1720,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Holy Smoker BBQ</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirdining">Eat & drink</span></p>
-        <p class="dir-desc">Family-owned BBQ food truck and caterer — fans post craving the smoked Reuben.</p>
+        <p class="dir-desc">Family-owned BBQ food truck and caterer, fans post craving the smoked Reuben.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+19714004989">&#128222; (971) 400-4989</a>
@@ -1732,7 +1732,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>R&amp;S Market</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Vernonia&rsquo;s only full grocery store, locally owned by Randy &amp; Sharon Parrow — the old Sentry Market, renamed R&amp;S in 2014. Open 8 AM to 9 PM daily.</p>
+        <p class="dir-desc">Vernonia&rsquo;s only full grocery store, locally owned by Randy &amp; Sharon Parrow, the old Sentry Market, renamed R&amp;S in 2014. Open 8 AM to 9 PM daily.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034293811">&#128222; (503) 429-3811</a>
@@ -1744,7 +1744,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Bridge Street Mini Mart (Chevron)</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Chevron convenience store at the east end of Bridge Street — the town&rsquo;s gas-and-convenience stop, open 5 AM to 10 PM (11 PM Saturdays).</p>
+        <p class="dir-desc">Chevron convenience store at the east end of Bridge Street, the town&rsquo;s gas-and-convenience stop, open 5 AM to 10 PM (11 PM Saturdays).</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034294661">&#128222; (503) 429-4661</a>
@@ -1756,7 +1756,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Vernonia Hardware &amp; Supply LLC</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Do It Best hardware store, 25 years in 2025 — also the state liquor store, with paint mixing, key cutting and propane refills.</p>
+        <p class="dir-desc">Do It Best hardware store, 25 years in 2025, also the state liquor store, with paint mixing, key cutting and propane refills.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034295651">&#128222; (503) 429-5651</a>
@@ -1768,7 +1768,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Vernonia True Value Hardware</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Family owned and operated for over 40 years — hardware and home goods on Bridge Street.</p>
+        <p class="dir-desc">Family owned and operated for over 40 years, hardware and home goods on Bridge Street.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034296364">&#128222; (503) 429-6364</a>
@@ -1780,7 +1780,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Bargains on Bridge Street</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Nonprofit thrift store supporting the Vernonia Senior Center and its Meals on Wheels program — clothing, antiques and home goods.</p>
+        <p class="dir-desc">Nonprofit thrift store supporting the Vernonia Senior Center and its Meals on Wheels program, clothing, antiques and home goods.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034293912">&#128222; (503) 429-3912</a>
@@ -1792,7 +1792,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Penney Lane Antiques</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Jam-packed antique store — owners Joe &amp; Nina source stock on cross-country trailer trips each year. Open Thursday to Sunday.</p>
+        <p class="dir-desc">Jam-packed antique store, owners Joe &amp; Nina source stock on cross-country trailer trips each year. Open Thursday to Sunday.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15032503557">&#128222; (503) 250-3557</a>
@@ -1803,7 +1803,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Fox Hollow Antiques</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Primitive and vintage Americana antiques — new stock posted on Instagram.</p>
+        <p class="dir-desc">Primitive and vintage Americana antiques, new stock posted on Instagram.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="https://www.instagram.com/fox_hollow_antiques" target="_blank" rel="noopener">&#128172; Instagram: @fox_hollow_antiques</a>
@@ -1814,7 +1814,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>The Rusty Nail</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Antique store in a historic building built in 1892 — furniture and home decor, with a sister year-round Christmas store, the Rusty Nail Annex.</p>
+        <p class="dir-desc">Antique store in a historic building built in 1892, furniture and home decor, with a sister year-round Christmas store, the Rusty Nail Annex.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15035284957">&#128222; (503) 528-4957</a>
@@ -1836,7 +1836,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Grey Dawn Gallery &amp; Artisan Coffee</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Fine-art gallery — photography, bronze, jewelry and custom framing — open since 1991, and now roasting coffee on site as Artisan Coffee.</p>
+        <p class="dir-desc">Fine-art gallery, photography, bronze, jewelry and custom framing, open since 1991, and now roasting coffee on site as Artisan Coffee.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034292787">&#128222; (503) 429-2787</a>
@@ -1849,7 +1849,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Wulf Arms</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Gun store and gunsmithing — hunting, vintage and tactical firearms and ammo. The big rooster mural on the building is a downtown landmark.</p>
+        <p class="dir-desc">Gun store and gunsmithing, hunting, vintage and tactical firearms and ammo. The big rooster mural on the building is a downtown landmark.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+19713064788">&#128222; (971) 306-4788</a>
@@ -1861,7 +1861,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Gretchen&rsquo;s Saddlery</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Custom saddles and leather goods by maker Gretchen Johnston — crafting, repairs and free estimates.</p>
+        <p class="dir-desc">Custom saddles and leather goods by maker Gretchen Johnston, crafting, repairs and free estimates.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15039281722">&#128222; (503) 928-1722</a>
@@ -1872,7 +1872,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Simply Foxxy Boutique</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirshops">Shops & grocery</span></p>
-        <p class="dir-desc">Women&rsquo;s boutique in the Brunsman Building — affordable clothing and home goods, and a stop on the downtown Chocolate Walk.</p>
+        <p class="dir-desc">Women&rsquo;s boutique in the Brunsman Building, affordable clothing and home goods, and a stop on the downtown Chocolate Walk.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15037891558">&#128222; (503) 789-1558</a>
@@ -1884,7 +1884,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Happy Tails Pet Store &amp; Grooming</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirpets">Pet care</span></p>
-        <p class="dir-desc">Family-run pet store and grooming salon, plus a mobile grooming van that comes to you — food, treats, toys, supplies and grooming by appointment.</p>
+        <p class="dir-desc">Family-run pet store and grooming salon, plus a mobile grooming van that comes to you, food, treats, toys, supplies and grooming by appointment.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15413258305">&#128222; (541) 325-8305</a>
@@ -1919,7 +1919,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Wild Clover Massage</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirbeauty">Health & beauty</span></p>
-        <p class="dir-desc">Massage therapy by appointment — open Monday, Wednesday, Friday and Saturday, 10 to 5.</p>
+        <p class="dir-desc">Massage therapy by appointment, open Monday, Wednesday, Friday and Saturday, 10 to 5.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="https://wildclovermassage.wixsite.com/wildclovermassage" target="_blank" rel="noopener">&#127760; wildclovermassage.wixsite.com</a>
@@ -1938,9 +1938,9 @@ document.documentElement.setAttribute("data-theme",t);})();
     </article>
     <article class="dir-item" data-dircat="beauty">
       <div class="dir-item-main">
-        <h3>Adventist Health Medical Office — Vernonia</h3>
+        <h3>Adventist Health Medical Office: Vernonia</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirbeauty">Health & beauty</span></p>
-        <p class="dir-desc">The town&rsquo;s health center — primary care Tuesday to Friday, urgent care Monday to Friday, with lab and X-ray on site.</p>
+        <p class="dir-desc">The town&rsquo;s health center, primary care Tuesday to Friday, urgent care Monday to Friday, with lab and X-ray on site.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034291953">&#128222; (503) 429-1953</a>
@@ -1952,7 +1952,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Vernonia Dental by Advantage Dental+</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirbeauty">Health & beauty</span></p>
-        <p class="dir-desc">Vernonia&rsquo;s dentist — general dentistry Monday to Thursday with Dr. Scheuerman and team.</p>
+        <p class="dir-desc">Vernonia&rsquo;s dentist, general dentistry Monday to Thursday with Dr. Scheuerman and team.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034290880">&#128222; (503) 429-0880</a>
@@ -1964,7 +1964,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Vernonia Rental LLC (U-Haul Dealer)</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirmoving">Moving & hauling</span></p>
-        <p class="dir-desc">Vernonia&rsquo;s U-Haul dealer — moving trucks, cargo vans and pickups. Closed Thursdays and Sundays.</p>
+        <p class="dir-desc">Vernonia&rsquo;s U-Haul dealer, moving trucks, cargo vans and pickups. Closed Thursdays and Sundays.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034292129">&#128222; (503) 429-2129</a>
@@ -1974,7 +1974,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     </article>
     <article class="dir-item" data-dircat="auto">
       <div class="dir-item-main">
-        <h3>NAPA Auto Parts — Vernonia Auto Parts</h3>
+        <h3>NAPA Auto Parts: Vernonia Auto Parts</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirauto">Auto & fuel</span></p>
         <p class="dir-desc">Auto parts store that also stocks heavy-duty, marine and farm parts, and hydraulic hoses.</p>
       </div>
@@ -2022,7 +2022,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Communication Station</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirpro">Services & professionals</span></p>
-        <p class="dir-desc">Office-support shop run by Camp Cedar Ridge — UPS and Amazon package drop-off, copy and print work, office supplies and gifts.</p>
+        <p class="dir-desc">Office-support shop run by Camp Cedar Ridge, UPS and Amazon package drop-off, copy and print work, office supplies and gifts.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034292801">&#128222; (503) 429-2801</a>
@@ -2031,7 +2031,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     </article>
     <article class="dir-item" data-dircat="pro">
       <div class="dir-item-main">
-        <h3>John L. Scott Real Estate — Vernonia</h3>
+        <h3>John L. Scott Real Estate: Vernonia</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirpro">Services & professionals</span></p>
         <p class="dir-desc">Vernonia&rsquo;s storefront real estate office on Bridge Street.</p>
       </div>
@@ -2043,9 +2043,9 @@ document.documentElement.setAttribute("data-theme",t);})();
     </article>
     <article class="dir-item" data-dircat="pro">
       <div class="dir-item-main">
-        <h3>Wauna Credit Union — Vernonia Branch</h3>
+        <h3>Wauna Credit Union: Vernonia Branch</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirpro">Services & professionals</span></p>
-        <p class="dir-desc">Full-service credit union branch on Bridge Street — the building doubled as the Forks Police Station in Twilight tour itineraries.</p>
+        <p class="dir-desc">Full-service credit union branch on Bridge Street, the building doubled as the Forks Police Station in Twilight tour itineraries.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+18007733236">&#128222; (800) 773-3236</a>
@@ -2058,7 +2058,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>West Oregon Electric Cooperative</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirpro">Services & professionals</span></p>
-        <p class="dir-desc">Member-owned electric co-op serving Vernonia since 1945 — the town&rsquo;s power utility.</p>
+        <p class="dir-desc">Member-owned electric co-op serving Vernonia since 1945, the town&rsquo;s power utility.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034293021">&#128222; (503) 429-3021</a>
@@ -2082,7 +2082,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Mike Pihl Logging Co.</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirtrades">Trades & timber</span></p>
-        <p class="dir-desc">Logging contractor specialising in private timber — free estimates, buys and sells timber, and sells firewood from the lot.</p>
+        <p class="dir-desc">Logging contractor specialising in private timber, free estimates, buys and sells timber, and sells firewood from the lot.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="https://www.facebook.com/MikePihlLogging" target="_blank" rel="noopener">&#128172; Message on Facebook</a>
@@ -2093,7 +2093,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Carpenter&rsquo;s Guest House</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirstay">Places to stay</span></p>
-        <p class="dir-desc">Historic 1924 bed &amp; breakfast — six bedrooms, run by Mac &amp; Julie McCallum. A base for Banks-Vernonia Trail riding and stargazing.</p>
+        <p class="dir-desc">Historic 1924 bed &amp; breakfast, six bedrooms, run by Mac &amp; Julie McCallum. A base for Banks-Vernonia Trail riding and stargazing.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15419618601">&#128222; (541) 961-8601</a>
@@ -2105,7 +2105,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Camp Cedar Ridge</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirstay">Places to stay</span></p>
-        <p class="dir-desc">Nonprofit retreat camp on 32 acres, sleeping 200 — also runs the Vernonia Village afterschool program, Loggin&rsquo; Laundry and Communication Station.</p>
+        <p class="dir-desc">Nonprofit retreat camp on 32 acres, sleeping 200, also runs the Vernonia Village afterschool program, Loggin&rsquo; Laundry and Communication Station.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034292801">&#128222; (503) 429-2801</a>
@@ -2117,7 +2117,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Vernonia Golf Club</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dirrec">Outdoors & recreation</span></p>
-        <p class="dir-desc">Nine-hole, par-35 public course built in 1928 and restored under new ownership since 2023 — home of the glow-golf night tournament at Friendship Jamboree.</p>
+        <p class="dir-desc">Nine-hole, par-35 public course built in 1928 and restored under new ownership since 2023, home of the glow-golf night tournament at Friendship Jamboree.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034296811">&#128222; (503) 429-6811</a>
@@ -2140,7 +2140,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div class="dir-item-main">
         <h3>Vernonia Public Library</h3>
         <p class="dir-meta">Vernonia &middot; <span data-i18n="dircomm">Community & nonprofit</span></p>
-        <p class="dir-desc">Public library with Friday preschool storytime, a writers group and craft workshops — also the town&rsquo;s ballot drop site at elections.</p>
+        <p class="dir-desc">Public library with Friday preschool storytime, a writers group and craft workshops, also the town&rsquo;s ballot drop site at elections.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15034291818">&#128222; (503) 429-1818</a>
@@ -2151,7 +2151,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item dir-invite" data-dircat="invite">
       <div class="dir-item-main">
         <h3 data-i18n="dirinviteh">Your service here</h3>
-        <p class="dir-desc" data-i18n="dirinvitep">Clean houses, watch kids, walk dogs, fix what&rsquo;s broken? Be one of the first names in the directory — listings are free.</p>
+        <p class="dir-desc" data-i18n="dirinvitep">Clean houses, watch kids, walk dogs, fix what&rsquo;s broken? Be one of the first names in the directory, listings are free.</p>
       </div>
       <div class="dir-contact">
         <a class="dir-call svc-form-link" href="https://forms.gle/D4poEqfu1ogoMr4r6" target="_blank" rel="noopener" data-i18n="dirlistcta">List your service &rarr;</a>
@@ -2159,12 +2159,12 @@ document.documentElement.setAttribute("data-theme",t);})();
     </article>
   </div>
   <p class="dir-empty" id="dir-empty" hidden></p>
-  <p class="card-note small dir-honest" data-i18n="dirhonest"><strong>Listings are advertisements, not endorsements.</strong> We haven&rsquo;t vetted these services — for in-home services especially, check references before you book.</p>
+  <p class="card-note small dir-honest" data-i18n="dirhonest"><strong>Listings are advertisements, not endorsements.</strong> We haven&rsquo;t vetted these services, for in-home services especially, check references before you book.</p>
   <div class="dir-addcard dir-addcard-bottom">
     <span class="dir-addcard-ribbon" data-i18n="diraddrib">Free to list</span>
     <h3 data-i18n="diraddh">Run a local business?</h3>
     <p data-i18n="diraddp">Business listings are free through January 31, 2027. It takes one short form, and every listing is read by a person before it appears, nothing posts automatically. After that, a directory listing is included with Community Partner, $59/mo or $599/yr.</p>
-    <a class="share-btn primary svc-form-link" href="https://forms.gle/D4poEqfu1ogoMr4r6" target="_blank" rel="noopener" data-i18n="diraddcta">Add your business — free</a>
+    <a class="share-btn primary svc-form-link" href="https://forms.gle/D4poEqfu1ogoMr4r6" target="_blank" rel="noopener" data-i18n="diraddcta">Add your business, free</a>
   </div>
 </section>
 
@@ -2176,13 +2176,13 @@ document.documentElement.setAttribute("data-theme",t);})();
      services directory and above every utility card that follows.
      The stage photo is the Cape Meares Lighthouse, Tillamook County
      Live's own branding image, shared across both Nomad sites. -->
-<section class="card sister-card" id="sister-card" aria-label="Tillamook County Live — our sister site on the Oregon coast">
+<section class="card sister-card" id="sister-card" aria-label="Tillamook County Live, our sister site on the Oregon coast">
   <div class="sister-stage" aria-hidden="true">
     <img class="sister-poster" src="img/tillamook-lighthouse.jpg" alt="" decoding="async">
   </div>
   <a class="sister-promo" href="https://tillamookcountylive.com">
     <span class="sister-body">
-      <span class="sister-eyebrow" data-i18n="sisEyebrow">From Nomad Development Group — our sister site</span>
+      <span class="sister-eyebrow" data-i18n="sisEyebrow">From Nomad Development Group, our sister site</span>
       <span class="sister-title" data-i18n="sisTitle">Tillamook County Live</span>
       <span class="sister-copy" data-i18n="sisCopy">Heading to the coast? Tillamook County's own live page: bar conditions, tides, road cams, events and beach-town news, from Rockaway Beach to Pacific City.</span>
       <span class="sister-cta" data-i18n="sisCta">Visit Tillamook County Live &rarr;</span>
@@ -2193,11 +2193,11 @@ document.documentElement.setAttribute("data-theme",t);})();
 <!-- v95: County Partner (Slot B) — Events &amp; News spot 2 of 4, open.
      Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
      invite article for a taken cell, founding-panel style. -->
-<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="2" aria-label="Section sponsor spot — Events &amp; News, spot 2 of 4, open">
+<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="2" aria-label="Section sponsor spot, Events &amp; News, spot 2 of 4, open">
   <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-  <p class="cell-eyebrow" data-i18n="ssm2">County Partner &middot; Events &amp; News &mdash; Open</p>
+  <p class="cell-eyebrow" data-i18n="ssm2">County Partner &middot; Events &amp; News, Open</p>
   <h3 data-i18n="fs3h3">Your business here</h3>
-  <p data-i18n="ssmb">County Partner &mdash; your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+  <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
   <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
 
@@ -2211,36 +2211,36 @@ document.documentElement.setAttribute("data-theme",t);})();
   <button class="fresh-toggle" type="button" aria-expanded="false" aria-label="Show the source list"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label fresh-toggle-label">See more</span></button>
 </section>
 
-<section class="card band-card watch-card" id="watch-card" aria-label="The county watch — get told when a warning posts, the bridge closes, or the ferry puts out an alert">
+<section class="card band-card watch-card" id="watch-card" aria-label="The county watch, get told when a warning posts, the bridge closes, or the ferry puts out an alert">
       <div class="card-band" aria-hidden="true"><img src="img/dusk/ships-night.jpg" alt="" loading="lazy" decoding="async"></div>
   <div class="card-head">
     <img class="card-ico" src="img/icons/icon-bell.png" alt="" aria-hidden="true"><h2 data-i18n="watchh2">The County Watch</h2>
     <span class="updated" id="watch-state">Not watching</span>
   </div>
-  <p class="card-note" data-i18n="watchnote">Everything else on this page waits for you to come and look. The watch doesn't. Leave this page open — in a tab, installed on your home screen, or up on the wall — and it checks the National Weather Service, the bridge, and the ferry every two minutes. If a new warning posts, the bridge closes, or the ferry puts out an alert while you're not looking, it tells you: a notification on this device where the browser offers them, a line in the log below, and — if you tick the box — it says new warnings out loud.</p>
+  <p class="card-note" data-i18n="watchnote">Everything else on this page waits for you to come and look. The watch doesn't. Leave this page open, in a tab, installed on your home screen, or up on the wall, and it checks the National Weather Service, the bridge, and the ferry every two minutes. If a new warning posts, the bridge closes, or the ferry puts out an alert while you're not looking, it tells you: a notification on this device where the browser offers them, a line in the log below, and, if you tick the box, it says new warnings out loud.</p>
   <div id="watch-status" class="watch-status"><p class="loading">Setting up the watch…</p></div>
   <div class="watch-actions">
     <button class="share-btn primary" id="watch-btn" type="button" ><img class="btn-ico" src="img/icons/icon-bell.png" alt="" aria-hidden="true"><span data-i18n="watchbtn">Start watching</span></button>
     <label class="watch-voice"><input type="checkbox" id="watch-voice"> Also say new warnings out loud</label>
   </div>
   <ul class="watch-log" id="watch-log"></ul>
-  <p class="card-note small" data-i18n="watchlimits">Honest limits: the watch only runs while this page is open on this device — closing the tab stops it, and a phone may pause a background tab. It's a convenience, never a replacement for the National Weather Service, NOAA Weather Radio, or Columbia County emergency alerts.</p>
+  <p class="card-note small" data-i18n="watchlimits">Honest limits: the watch only runs while this page is open on this device, closing the tab stops it, and a phone may pause a background tab. It's a convenience, never a replacement for the National Weather Service, NOAA Weather Radio, or Columbia County emergency alerts.</p>
 </section>
 <!-- v95: County Partner (Slot B) — Events &amp; News spot 3 of 4, open.
      Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
      invite article for a taken cell, founding-panel style. -->
-<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="3" aria-label="Section sponsor spot — Events &amp; News, spot 3 of 4, open">
+<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="3" aria-label="Section sponsor spot, Events &amp; News, spot 3 of 4, open">
   <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-  <p class="cell-eyebrow" data-i18n="ssm3">County Partner &middot; Events &amp; News &mdash; Open</p>
+  <p class="cell-eyebrow" data-i18n="ssm3">County Partner &middot; Events &amp; News, Open</p>
   <h3 data-i18n="fs3h3">Your business here</h3>
-  <p data-i18n="ssmb">County Partner &mdash; your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+  <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
   <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
 
 <section class="share-bar" id="share-card" aria-label="Keep and share this page">
   <div class="share-copy">
     <h2 data-i18n="shareh2">Keep Columbia County Live handy</h2>
-    <p data-i18n="sharep">Free, no ads, no sign-up. Put it on your home screen like an app, send it to a neighbor who drives US-30 — or prop a tablet on the counter and tap <strong>Wall display</strong>: the county's answers, big and rotating, made for the screen that's already on.</p>
+    <p data-i18n="sharep">Free, no ads, no sign-up. Put it on your home screen like an app, send it to a neighbor who drives US-30, or prop a tablet on the counter and tap <strong>Wall display</strong>: the county's answers, big and rotating, made for the screen that's already on.</p>
   </div>
   <div class="share-actions">
     <button class="share-btn primary" id="share-btn" type="button" ><img class="btn-ico" src="img/icons/icon-share.png" alt="" aria-hidden="true"><span data-i18n="sharebtn">Share this page</span></button>
@@ -2249,8 +2249,8 @@ document.documentElement.setAttribute("data-theme",t);})();
     <button class="share-btn" id="saver-btn" type="button" ><img class="btn-ico" src="img/icons/icon-monitor.png" alt="" aria-hidden="true"><span data-i18n="saverbtn">Screensaver</span></button>
     <button class="share-btn" id="print-btn" type="button"><img class="btn-ico" src="img/icons/icon-printer.png" alt="" aria-hidden="true">Print the county sheet</button>
   </div>
-  <p class="print-note">The county sheet is one printed page with today&rsquo;s answers — made for the fridge door, the library bulletin board, and the shop counter. Posting it where neighbors pass by is this site&rsquo;s favorite kind of advertising.</p>
-  <p class="lang-note" data-i18n="langnote">¿Hablas español? Tap the courthouse logo up top to open the menu, then tap <strong>En español</strong> — this page&rsquo;s headings, buttons and notes switch to Spanish. Live readings, alerts and event listings keep arriving in English from their official sources.</p>
+  <p class="print-note">The county sheet is one printed page with today&rsquo;s answers, made for the fridge door, the library bulletin board, and the shop counter. Posting it where neighbors pass by is this site&rsquo;s favorite kind of advertising.</p>
+  <p class="lang-note" data-i18n="langnote">¿Hablas español? Tap the courthouse logo up top to open the menu, then tap <strong>En español</strong>, this page&rsquo;s headings, buttons and notes switch to Spanish. Live readings, alerts and event listings keep arriving in English from their official sources.</p>
   <p class="install-help" id="install-help" hidden></p>
 </section>
 
@@ -2267,27 +2267,27 @@ document.documentElement.setAttribute("data-theme",t);})();
     <img class="install-ico" src="img/icons/icon-logo-courthouse.png" alt="" aria-hidden="true">
     <div>
       <h2 data-i18n="installh2">Put Columbia County Live on your home screen</h2>
-      <p class="card-note" data-i18n="installp">Installed, it opens full-screen like an app — no address bar, its own icon, the county one tap away. Free, and it still updates itself all day.</p>
+      <p class="card-note" data-i18n="installp">Installed, it opens full-screen like an app, no address bar, its own icon, the county one tap away. Free, and it still updates itself all day.</p>
       <button class="share-btn primary" id="install-card-btn" type="button" ><img class="btn-ico" src="img/icons/icon-phone.png" alt="" aria-hidden="true"><span data-i18n="installcardbtn">Install the app</span></button>
     </div>
   </div>
 </section>
 
-<section class="card saver-card photo-behind" id="saver-card" aria-label="The community screensaver — county photos and your pinned answers, made for TVs, tablets and waiting rooms">
+<section class="card saver-card photo-behind" id="saver-card" aria-label="The community screensaver, county photos and your pinned answers, made for TVs, tablets and waiting rooms">
   <div class="card-bgphoto" aria-hidden="true"><img src="img/bg/bg-dusk-2.jpg" alt="" loading="lazy" decoding="async"></div>
   <div class="card-head">
     <img class="card-ico" src="img/icons/icon-camera.png" alt="" aria-hidden="true"><h2 data-i18n="saverh2">The Community Screensaver</h2>
   </div>
-  <p class="card-note" data-i18n="saverp1">The wall display rotates the county&rsquo;s answers. The screensaver is the quieter room: county photographs, changing slowly, with the clock and just the answers you pin — made to be left running on a kitchen tablet, a shop counter, or the TV in a waiting room. It refreshes itself from the same live sources as this page, never asks for anything, and leaves with one tap.</p>
+  <p class="card-note" data-i18n="saverp1">The wall display rotates the county&rsquo;s answers. The screensaver is the quieter room: county photographs, changing slowly, with the clock and just the answers you pin, made to be left running on a kitchen tablet, a shop counter, or the TV in a waiting room. It refreshes itself from the same live sources as this page, never asks for anything, and leaves with one tap.</p>
   <div class="saver-actions">
     <button class="share-btn primary" id="saver-start-btn" type="button" ><img class="btn-ico" src="img/icons/icon-monitor.png" alt="" aria-hidden="true"><span data-i18n="saverstart">Start the screensaver</span></button>
-    <p class="saver-tip" data-i18n="savertip">Putting it on a TV or an office screen? Open this page with <strong>?display=1</strong> added to the end of the address and the screensaver starts by itself — bookmark that address on the TV&rsquo;s browser and it just comes up.</p>
+    <p class="saver-tip" data-i18n="savertip">Putting it on a TV or an office screen? Open this page with <strong>?display=1</strong> added to the end of the address and the screensaver starts by itself, bookmark that address on the TV&rsquo;s browser and it just comes up.</p>
   </div>
   <h3 class="subhead" data-i18n="saverpinsh">Your answers on the screen</h3>
   <p class="card-note" data-i18n="saverpinsp">Pin the answers you care about with the chips below. The screensaver shows your pins, big enough to read across the room. Pins are kept on this device only, and you can change them any time.</p>
   <div class="saver-pins" id="saver-pins" role="group" aria-label="Choose which answers the screensaver shows"></div>
   <h3 class="subhead" data-i18n="savershareh">Share your county photo</h3>
-  <p class="card-note" data-i18n="saversharep">The photographs in the screensaver come from the county itself — and yours could be one of them. Send a photo you took anywhere in Columbia County and, once it&rsquo;s approved, it joins the pool every screensaver cycles through, with your name on it. Free, always.</p>
+  <p class="card-note" data-i18n="saversharep">The photographs in the screensaver come from the county itself, and yours could be one of them. Send a photo you took anywhere in Columbia County and, once it&rsquo;s approved, it joins the pool every screensaver cycles through, with your name on it. Free, always.</p>
   <!-- v57: two honest routes, no fake form. Email the photo (the
        mailto carries the name / where / permission lines), or the
        quick Google Form — 3 questions, no sign-in since the upload
@@ -2301,37 +2301,37 @@ document.documentElement.setAttribute("data-theme",t);})();
       <a class="share-btn" href="https://forms.gle/e1GU1qnuBKCM9KBk9" target="_blank" rel="noopener" data-i18n="saverformbtn">Use the quick photo form &rarr;</a>
     </div>
   </div>
-  <p class="card-note small" data-i18n="saverreview">One honest gate: every photo is looked at by a person before it joins the pool — for the place, the picture, and the permission. Nothing appears automatically, and a photo that isn&rsquo;t yours to share never goes up.</p>
+  <p class="card-note small" data-i18n="saverreview">One honest gate: every photo is looked at by a person before it joins the pool, for the place, the picture, and the permission. Nothing appears automatically, and a photo that isn&rsquo;t yours to share never goes up.</p>
 </section>
 
-<section class="card about-card" id="about-card" aria-label="About Columbia County Live — what it is, why it is free, and supporting it">
+<section class="card about-card" id="about-card" aria-label="About Columbia County Live, what it is, why it is free, and supporting it">
   <div class="card-head">
     <img class="card-ico" src="img/icons/icon-tree.png" alt="" aria-hidden="true"><h2 data-i18n="abouth2">About Columbia County Live</h2>
   </div>
-  <p class="card-note" data-i18n="aboutp1">Columbia County Live is one live look at Columbia County, Oregon — US-30 and the Lewis &amp; Clark Bridge, the Columbia and Nehalem rivers, weather alerts, the Oscar B ferry, and what&rsquo;s on around the county — assembled from official public sources and refreshed all day. It is built and run by <strong>Nomad Development Group</strong>, a small local studio, on free public data and free hosting, which is how a page like this can exist for a county of 54,000 at all.</p>
-  <p class="card-note" data-i18n="aboutp2"><strong>Why it&rsquo;s free — and what stays free.</strong> The core of this page is public-safety data: weather alerts, river levels, bridge and ferry status, road conditions. That core is free, carries no sponsor, and stays that way — it will never sit behind a paywall. That promise is the reason the page exists. The Community Help section keeps that same promise: the county&rsquo;s free help — food pantries, crisis lines, help with rent and utility bills, support for families and veterans — gathered in one place, free to everyone who needs it.</p>
-  <h3 class="subhead" data-i18n="aboutsupporth">Support this service — founding sponsors</h3>
-  <p class="card-note" data-i18n="aboutp3">The founding sponsorships are now filled. Only three founding spots will ever exist, and the local businesses that hold them are what fund this page — their support is what keeps the safety core above free for everyone. In return, each founding sponsor gets a named spot on this page, a permanent &ldquo;Founding Sponsor &middot; 2026&rdquo; badge, and a place on the Community Partners wall below. <strong>Oregon Trail Lanes</strong> of St. Helens, <strong>Kneeland Brothers LLC</strong> and <strong>C&amp;M Renovations</strong> of St. Helens hold the three spots — thank you. All three founding spots are filled and grandfathered, with their badge, panel place, and newsletter inclusion kept. New businesses join as County Live Partners.</p>
+  <p class="card-note" data-i18n="aboutp1">Columbia County Live is one live look at Columbia County, Oregon, US-30 and the Lewis &amp; Clark Bridge, the Columbia and Nehalem rivers, weather alerts, the Oscar B ferry, and what&rsquo;s on around the county, assembled from official public sources and refreshed all day. It is built and run by <strong>Nomad Development Group</strong>, a small local studio, on free public data and free hosting, which is how a page like this can exist for a county of 54,000 at all.</p>
+  <p class="card-note" data-i18n="aboutp2"><strong>Why it&rsquo;s free, and what stays free.</strong> The core of this page is public-safety data: weather alerts, river levels, bridge and ferry status, road conditions. That core is free, carries no sponsor, and stays that way, it will never sit behind a paywall. That promise is the reason the page exists. The Community Help section keeps that same promise: the county&rsquo;s free help, food pantries, crisis lines, help with rent and utility bills, support for families and veterans, gathered in one place, free to everyone who needs it.</p>
+  <h3 class="subhead" data-i18n="aboutsupporth">Support this service, founding sponsors</h3>
+  <p class="card-note" data-i18n="aboutp3">The founding sponsorships are now filled. Only three founding spots will ever exist, and the local businesses that hold them are what fund this page, their support is what keeps the safety core above free for everyone. In return, each founding sponsor gets a named spot on this page, a permanent &ldquo;Founding Sponsor &middot; 2026&rdquo; badge, and a place on the Community Partners wall below. <strong>Oregon Trail Lanes</strong> of St. Helens, <strong>Kneeland Brothers LLC</strong> and <strong>C&amp;M Renovations</strong> of St. Helens hold the three spots, thank you. All three founding spots are filled and grandfathered, with their badge, panel place, and newsletter inclusion kept. New businesses join as County Live Partners.</p>
   <div class="about-actions">
-    <a class="share-btn primary" id="sponsor-interest-link" data-i18n="aboutbtn" href="mailto:travis@columbiacountylive.com?subject=Columbia%20County%20Live%20—%20ask%20about%20sponsoring">Ask about sponsoring</a>
+    <a class="share-btn primary" id="sponsor-interest-link" data-i18n="aboutbtn" href="mailto:travis@columbiacountylive.com?subject=Columbia%20County%20Live%2C%20ask%20about%20sponsoring">Ask about sponsoring</a>
   </div>
-  <p class="card-note small" data-i18n="aboutnote">That button opens a short interest form — your business or organization name, a contact name, your town, and what you&rsquo;re interested in: a founding sponsor spot, listing a business, or something else. We&rsquo;ll write back. Asking costs nothing and commits you to nothing.</p>
+  <p class="card-note small" data-i18n="aboutnote">That button opens a short interest form, your business or organization name, a contact name, your town, and what you&rsquo;re interested in: a founding sponsor spot, listing a business, or something else. We&rsquo;ll write back. Asking costs nothing and commits you to nothing.</p>
 </section>
 <!-- v95: County Partner (Slot B) — Events &amp; News spot 4 of 4, open.
      Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
      invite article for a taken cell, founding-panel style. -->
-<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="4" aria-label="Section sponsor spot — Events &amp; News, spot 4 of 4, open">
+<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="4" aria-label="Section sponsor spot, Events &amp; News, spot 4 of 4, open">
   <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-  <p class="cell-eyebrow" data-i18n="ssm4">County Partner &middot; Events &amp; News &mdash; Open</p>
+  <p class="cell-eyebrow" data-i18n="ssm4">County Partner &middot; Events &amp; News, Open</p>
   <h3 data-i18n="fs3h3">Your business here</h3>
-  <p data-i18n="ssmb">County Partner &mdash; your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+  <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the directory and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
   <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
 
 <section class="wall-teaser" aria-label="Supporter Wall"><div class="wt-name">Our Supporters</div><p>See the neighbors keeping Columbia County Live free, or add your name to the wall.</p><a href="support.html#supporter-wall">Visit the Supporter Wall &rarr;</a></section>
 <footer class="site-footer">
   <section class="partners-wall card" aria-label="Community partners">
-    <h2>Community Partners — thank you to the local businesses who make this possible</h2>
+    <h2>Community Partners, thank you to the local businesses who make this possible</h2>
     <p class="partners-first"><strong class="partners-name">Oregon Trail Lanes</strong> <img class="founding-ribbon wall-ribbon" src="img/founding-ribbon.png?v=97" alt="Founding Sponsor" title="Founding Sponsor"></p>
     <p class="partners-meta"><span class="dir-badge">Founding Sponsor · 2026</span><span class="partners-town">· St. Helens</span></p>
     <p class="partners-first"><strong class="partners-name">Kneeland Brothers LLC</strong> <img class="founding-ribbon wall-ribbon" src="img/founding-ribbon.png?v=97" alt="Founding Sponsor" title="Founding Sponsor"></p>
@@ -2340,8 +2340,8 @@ document.documentElement.setAttribute("data-theme",t);})();
     <p class="partners-meta"><span class="dir-badge">Founding Sponsor · 2026</span><span class="partners-town">· St. Helens</span></p>
 
   </section>
-  <p class="footer-byline" data-i18n="footerbyline"><strong>Columbia County Live</strong> — by <strong>Nomad Development Group</strong></p>
-  <p class="cascade-footer"><a class="cascade-footer-link" href="https://tillamookcountylive.com"><span data-i18n="sisFooter">Also from Nomad: Tillamook County Live — the coast's own live page: bar conditions, tides, events &rarr;</span></a></p>
+  <p class="footer-byline" data-i18n="footerbyline"><strong>Columbia County Live</strong>, by <strong>Nomad Development Group</strong></p>
+  <p class="cascade-footer"><a class="cascade-footer-link" href="https://tillamookcountylive.com"><span data-i18n="sisFooter">Also from Nomad: Tillamook County Live, the coast's own live page: bar conditions, tides, events &rarr;</span></a></p>
   <div class="alert-card credits-card" id="credits-card">
     <button class="alert-head" type="button" aria-expanded="false">
       <span class="alert-main">
@@ -2354,8 +2354,8 @@ document.documentElement.setAttribute("data-theme",t);})();
       </span>
     </button>
     <div class="alert-more"><div class="alert-more-in"><div class="alert-body">
-  <p class="small" data-i18n="footerdata">Data: National Weather Service · U.S. Geological Survey · NOAA Tides &amp; Currents (river tides) · NOAA nowCOAST (radar) · NIFC WFIGS (wildfires) · adsb.fi contributors (aircraft, ODbL) · wheretheiss.at (ISS position) · CelesTrak / NORAD (ISS orbit, for pass predictions) · Open-Meteo / Copernicus CAMS (air-quality model) · Fish Passage Center &amp; Columbia Basin Research DART (dam fish counts — U.S. Army Corps of Engineers data) · OpenStreetMap contributors. Snapshot data (roads, cameras, bridge, ferry alerts, events, river traffic) is collected from the official operators — ODOT TripCheck, WSDOT, Wahkiakum County, and the city/county calendars — by a small fetcher program and labeled with the time it was collected. Live-tracking layer model inspired by God's Eye View (open source, by Bilawal Sidhu), whose DATA_SOURCES.md pointed us to several of these public feeds.</p>
-  <p class="small">Photo credits (via Wikimedia Commons): “<a href="https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_Bridge,_Rainier,_Mt._St._Helens_-_DPLA_-_9f9bd04615f045db5e1e0877c00ebaee.jpg" target="_blank" rel="noopener">Lewis and Clark Bridge, Rainier, Mt. St. Helens</a>” by Gary Halvorson, Oregon State Archives, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Lewis%26ClarkBridgeSP.jpg" target="_blank" rel="noopener">Lewis &amp; Clark Bridge panorama</a>” by Cacophony, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Car_carrier_vessel_passing_underneath_the_Lewis_and_Clark_Bridge.jpg" target="_blank" rel="noopener">Car carrier vessel passing underneath the Lewis and Clark Bridge</a>” by Quintin Soloviev, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:MV_Oscar_B_on_the_Wahkiakum_County_Ferry,_leaving_Puget_Island.jpg" target="_blank" rel="noopener">MV Oscar B on the Wahkiakum County Ferry, leaving Puget Island</a>” by SounderBruce, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Columbia_County_Courthouse,_St._Helens_-_DPLA_-_19e1a4c866aefeec828b9f4739ac770c.jpg" target="_blank" rel="noopener">Columbia County Courthouse, St. Helens</a>” by Gary Halvorson, Oregon State Archives, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Rainier,_Oregon_dock.jpg" target="_blank" rel="noopener">Rainier, Oregon dock</a>” by Kingofthedead, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos were resized and compressed for the web; no other changes. Dusk photographs (dark mode and design surfaces, via Wikimedia Commons): “<a href="https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge_8_25_2024_837PM.jpg" target="_blank" rel="noopener">Astoria–Megler Bridge at twilight</a>” and “<a href="https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge_8_25_2024_855PM.jpg" target="_blank" rel="noopener">at blue hour</a>” by WhyIsThisSoHard575483838, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge_at_sunset_Fletchall_(38349033364).jpg" target="_blank" rel="noopener">Astoria–Megler Bridge at sunset</a>” and “<a href="https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge_from_Cannery_Pier_Bill_Cohen_(28914193965).jpg" target="_blank" rel="noopener">from Cannery Pier</a>” by Oregon Dept. of Transportation, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Sunset_on_the_Columbia_River_(9347706996).jpg" target="_blank" rel="noopener">Sunset on the Columbia River</a>” by Rennett Stowe, CC BY 2.0 · “<a href="https://commons.wikimedia.org/wiki/File:Panoramic_view_to_mouth_of_Columbia_from_Astoria_Column_at_sunset_01.jpg" target="_blank" rel="noopener">Mouth of the Columbia at sunset</a>” and “<a href="https://commons.wikimedia.org/wiki/File:View_from_Astoria_Column_toward_Lewis_and_Clark_River_at_sunset_01.jpg" target="_blank" rel="noopener">Lewis and Clark River at sunset</a>” by Joe Mabel, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:SUNSET_AT_THE_MOUTH_OF_THE_COLUMBIA_RIVER,_BETWEEN_ASTORIA_OREGON_AND_THE_STATE_OF_WASHINGTON_-_NARA_-_545019.jpg" target="_blank" rel="noopener">Sunset at the mouth of the Columbia River (1973)</a>” by Gene Daniels / NARA, public domain · “<a href="https://commons.wikimedia.org/wiki/File:Mallard_sunset_on_the_Columbia_River_(53213553235).jpg" target="_blank" rel="noopener">Mallard sunset on the Columbia River</a>” by USFWS Pacific, public domain · “<a href="https://commons.wikimedia.org/wiki/File:Sunset_over_bridge,_Astoria,_Oregon.jpg" target="_blank" rel="noopener">Sunset over the bridge, Astoria</a>” by La jefa, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Mount_St._Helens_from_Johnston_Ridge_at_sunset.jpg" target="_blank" rel="noopener">Mount St. Helens at sunset</a>” and “<a href="https://commons.wikimedia.org/wiki/File:Sunset_glow_3992.jpg" target="_blank" rel="noopener">Sunset glow on the Columbia</a>” by Marshalllee84 / Chris Light, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Mt_Hood_National_Forest,_Trillium_Lake-2_(36379628033).jpg" target="_blank" rel="noopener">Mt. Hood from Trillium Lake</a>” by U.S. Forest Service — Pacific Northwest Region, public domain. Dusk views are of the lower Columbia River generally; they are not captioned as specific Columbia County viewpoints. Hero photo: “<a href="https://commons.wikimedia.org/wiki/File:2026-03-08,_Vernonia,_Oregon,_190144.jpg" target="_blank" rel="noopener">Bridge Street, Vernonia</a>” by Steven Pavlov, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+  <p class="small" data-i18n="footerdata">Data: National Weather Service · U.S. Geological Survey · NOAA Tides &amp; Currents (river tides) · NOAA nowCOAST (radar) · NIFC WFIGS (wildfires) · adsb.fi contributors (aircraft, ODbL) · wheretheiss.at (ISS position) · CelesTrak / NORAD (ISS orbit, for pass predictions) · Open-Meteo / Copernicus CAMS (air-quality model) · Fish Passage Center &amp; Columbia Basin Research DART (dam fish counts, U.S. Army Corps of Engineers data) · OpenStreetMap contributors. Snapshot data (roads, cameras, bridge, ferry alerts, events, river traffic) is collected from the official operators, ODOT TripCheck, WSDOT, Wahkiakum County, and the city/county calendars, by a small fetcher program and labeled with the time it was collected. Live-tracking layer model inspired by God's Eye View (open source, by Bilawal Sidhu), whose DATA_SOURCES.md pointed us to several of these public feeds.</p>
+  <p class="small">Photo credits (via Wikimedia Commons): “<a href="https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_Bridge,_Rainier,_Mt._St._Helens_-_DPLA_-_9f9bd04615f045db5e1e0877c00ebaee.jpg" target="_blank" rel="noopener">Lewis and Clark Bridge, Rainier, Mt. St. Helens</a>” by Gary Halvorson, Oregon State Archives, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Lewis%26ClarkBridgeSP.jpg" target="_blank" rel="noopener">Lewis &amp; Clark Bridge panorama</a>” by Cacophony, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Car_carrier_vessel_passing_underneath_the_Lewis_and_Clark_Bridge.jpg" target="_blank" rel="noopener">Car carrier vessel passing underneath the Lewis and Clark Bridge</a>” by Quintin Soloviev, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:MV_Oscar_B_on_the_Wahkiakum_County_Ferry,_leaving_Puget_Island.jpg" target="_blank" rel="noopener">MV Oscar B on the Wahkiakum County Ferry, leaving Puget Island</a>” by SounderBruce, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Columbia_County_Courthouse,_St._Helens_-_DPLA_-_19e1a4c866aefeec828b9f4739ac770c.jpg" target="_blank" rel="noopener">Columbia County Courthouse, St. Helens</a>” by Gary Halvorson, Oregon State Archives, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Rainier,_Oregon_dock.jpg" target="_blank" rel="noopener">Rainier, Oregon dock</a>” by Kingofthedead, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos were resized and compressed for the web; no other changes. Dusk photographs (dark mode and design surfaces, via Wikimedia Commons): “<a href="https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge_8_25_2024_837PM.jpg" target="_blank" rel="noopener">Astoria–Megler Bridge at twilight</a>” and “<a href="https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge_8_25_2024_855PM.jpg" target="_blank" rel="noopener">at blue hour</a>” by WhyIsThisSoHard575483838, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge_at_sunset_Fletchall_(38349033364).jpg" target="_blank" rel="noopener">Astoria–Megler Bridge at sunset</a>” and “<a href="https://commons.wikimedia.org/wiki/File:Astoria-Megler_Bridge_from_Cannery_Pier_Bill_Cohen_(28914193965).jpg" target="_blank" rel="noopener">from Cannery Pier</a>” by Oregon Dept. of Transportation, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Sunset_on_the_Columbia_River_(9347706996).jpg" target="_blank" rel="noopener">Sunset on the Columbia River</a>” by Rennett Stowe, CC BY 2.0 · “<a href="https://commons.wikimedia.org/wiki/File:Panoramic_view_to_mouth_of_Columbia_from_Astoria_Column_at_sunset_01.jpg" target="_blank" rel="noopener">Mouth of the Columbia at sunset</a>” and “<a href="https://commons.wikimedia.org/wiki/File:View_from_Astoria_Column_toward_Lewis_and_Clark_River_at_sunset_01.jpg" target="_blank" rel="noopener">Lewis and Clark River at sunset</a>” by Joe Mabel, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:SUNSET_AT_THE_MOUTH_OF_THE_COLUMBIA_RIVER,_BETWEEN_ASTORIA_OREGON_AND_THE_STATE_OF_WASHINGTON_-_NARA_-_545019.jpg" target="_blank" rel="noopener">Sunset at the mouth of the Columbia River (1973)</a>” by Gene Daniels / NARA, public domain · “<a href="https://commons.wikimedia.org/wiki/File:Mallard_sunset_on_the_Columbia_River_(53213553235).jpg" target="_blank" rel="noopener">Mallard sunset on the Columbia River</a>” by USFWS Pacific, public domain · “<a href="https://commons.wikimedia.org/wiki/File:Sunset_over_bridge,_Astoria,_Oregon.jpg" target="_blank" rel="noopener">Sunset over the bridge, Astoria</a>” by La jefa, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Mount_St._Helens_from_Johnston_Ridge_at_sunset.jpg" target="_blank" rel="noopener">Mount St. Helens at sunset</a>” and “<a href="https://commons.wikimedia.org/wiki/File:Sunset_glow_3992.jpg" target="_blank" rel="noopener">Sunset glow on the Columbia</a>” by Marshalllee84 / Chris Light, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · “<a href="https://commons.wikimedia.org/wiki/File:Mt_Hood_National_Forest,_Trillium_Lake-2_(36379628033).jpg" target="_blank" rel="noopener">Mt. Hood from Trillium Lake</a>” by U.S. Forest Service: Pacific Northwest Region, public domain. Dusk views are of the lower Columbia River generally; they are not captioned as specific Columbia County viewpoints. Hero photo: “<a href="https://commons.wikimedia.org/wiki/File:2026-03-08,_Vernonia,_Oregon,_190144.jpg" target="_blank" rel="noopener">Bridge Street, Vernonia</a>” by Steven Pavlov, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
     </div></div></div>
   </div>
   <p class="small footer-disc" data-i18n="footerdisc">This page assembles public data for convenience. Before traveling in severe weather or high water, confirm conditions with the official sources linked above.</p>
@@ -2369,16 +2369,16 @@ document.documentElement.setAttribute("data-theme",t);})();
      in the masthead opens it. Every view and the sections inside each
      view are jump links: a tap switches the view, scrolls to the
      section, and closes the drawer. Frosted glass in both themes. -->
-<section class="view" id="view-emergency" data-view="emergency" aria-label="Emergency — the county emergency board" hidden>
+<section class="view" id="view-emergency" data-view="emergency" aria-label="Emergency, the county emergency board" hidden>
 
-<section class="card" id="em-map-card" aria-label="Emergency map — road closures and incidents">
+<section class="card" id="em-map-card" aria-label="Emergency map, road closures and incidents">
   <div class="card-head">
-    <img class="card-ico" src="img/icons/icon-siren.png" alt="" aria-hidden="true"><h2>Emergency map — closures &amp; incidents</h2>
+    <img class="card-ico" src="img/icons/icon-siren.png" alt="" aria-hidden="true"><h2>Emergency map, closures &amp; incidents</h2>
     <span class="updated" id="em-map-updated"></span>
   </div>
   <div class="panel-body">
     <div id="em-map" class="em-map" role="application" aria-label="Map of current road incidents and closures in Columbia County"></div>
-    <p class="card-note small">Orange dots: road incidents and closures from the same ODOT TripCheck / WSDOT snapshot as the Roads card. <strong>Evacuation routes:</strong> the Sheriff sets them for each incident — there is no standing route map for this county. If you are told to leave, follow the route in the official notice and the county's <a href="https://www.columbiacountyor.gov/during-a-disaster" target="_blank" rel="noopener">During a Disaster</a> page.</p>
+    <p class="card-note small">Orange dots: road incidents and closures from the same ODOT TripCheck / WSDOT snapshot as the Roads card. <strong>Evacuation routes:</strong> the Sheriff sets them for each incident, there is no standing route map for this county. If you are told to leave, follow the route in the official notice and the county's <a href="https://www.columbiacountyor.gov/during-a-disaster" target="_blank" rel="noopener">During a Disaster</a> page.</p>
   </div>
 </section>
 
@@ -2394,9 +2394,9 @@ document.documentElement.setAttribute("data-theme",t);})();
       <a class="em-row" href="#rivers-card"><b>Rivers &amp; flood</b><span id="em-row-rivers">Reading the river gauges…</span><i aria-hidden="true">→</i></a>
       <a class="em-row" href="#schools-card"><b>School closures</b><span id="em-row-schools">Checking the school board…</span><i aria-hidden="true">→</i></a>
       <a class="em-row" href="#air-card"><b>Air quality</b><span id="em-row-air">Checking the air…</span><i aria-hidden="true">→</i></a>
-      <div class="em-row em-row-static"><b>Power outages</b><span>Columbia County Live doesn't get a live outage feed for our area yet (we've asked CRPUD). Check your utility's outage map, or the county page below. Never touch a downed line — call 911.</span></div>
+      <div class="em-row em-row-static"><b>Power outages</b><span>Columbia County Live doesn't get a live outage feed for our area yet (we've asked CRPUD). Check your utility's outage map, or the county page below. Never touch a downed line, call 911.</span></div>
     </div>
-    <p class="card-note small">Tap any row for the full card. Readings are as fresh as their sources — the same data the rest of this site runs on, gathered in one place.</p>
+    <p class="card-note small">Tap any row for the full card. Readings are as fresh as their sources, the same data the rest of this site runs on, gathered in one place.</p>
   </div>
 </section>
 
@@ -2406,10 +2406,10 @@ document.documentElement.setAttribute("data-theme",t);})();
   </div>
   <div class="panel-body">
     <p class="em-big"><strong>In an emergency, call 911.</strong></p>
-    <p><strong>Columbia County Emergency Management</strong> — 230 Strand St, St. Helens · <a href="tel:+19712033617">971-203-3617</a></p>
-    <p><a href="https://www.columbiacountyor.gov/during-a-disaster" target="_blank" rel="noopener">County: During a Disaster — steps, evacuation levels, sandbag locations</a></p>
-    <p><a href="https://www.columbiacountyor.gov/make-a-plan" target="_blank" rel="noopener">County: Make a Plan — family emergency plans and escape routes</a></p>
-    <p><a href="https://www.tripcheck.com/" target="_blank" rel="noopener">ODOT TripCheck — official road conditions statewide</a></p>
+    <p><strong>Columbia County Emergency Management</strong>: 230 Strand St, St. Helens · <a href="tel:+19712033617">971-203-3617</a></p>
+    <p><a href="https://www.columbiacountyor.gov/during-a-disaster" target="_blank" rel="noopener">County: During a Disaster, steps, evacuation levels, sandbag locations</a></p>
+    <p><a href="https://www.columbiacountyor.gov/make-a-plan" target="_blank" rel="noopener">County: Make a Plan, family emergency plans and escape routes</a></p>
+    <p><a href="https://www.tripcheck.com/" target="_blank" rel="noopener">ODOT TripCheck, official road conditions statewide</a></p>
   </div>
 </section>
 
@@ -2434,33 +2434,33 @@ document.documentElement.setAttribute("data-theme",t);})();
      from the organization's own website (Travis's preview review,
      2026-11-12); SAFE of Columbia County stays name + phone only
      (no address, no pin, no photo). -->
-<section class="view" id="view-help" data-view="help" aria-label="Community Help — free food, crisis lines and community support" hidden>
+<section class="view" id="view-help" data-view="help" aria-label="Community Help, free food, crisis lines and community support" hidden>
 
 <section class="card" id="help-intro-card" aria-label="About this section">
   <div class="card-head">
     <img class="card-ico" src="img/icons/icon-help.png" alt="" aria-hidden="true"><h2 data-i18n="helph2">Community Help</h2>
   </div>
   <div class="panel-body">
-    <p class="card-note" data-i18n="helpintro">Free food, crisis lines, help with rent, power bills and diapers, support for families, veterans and recovery — the help this county already offers, gathered in one place. Everything here is free, with one honest exception: the health center charges on a sliding scale, and its listing says so. Tap any phone number to call. Every listing was checked against the service&rsquo;s own website.</p>
+    <p class="card-note" data-i18n="helpintro">Free food, crisis lines, help with rent, power bills and diapers, support for families, veterans and recovery, the help this county already offers, gathered in one place. Everything here is free, with one honest exception: the health center charges on a sliding scale, and its listing says so. Tap any phone number to call. Every listing was checked against the service&rsquo;s own website.</p>
     <p class="em-big"><strong data-i18n="help911">In an emergency, call 911.</strong></p>
     <p class="help-quick">
-      <a class="share-btn" href="tel:+15033976161"><span data-i18n="helpsafe">SAFE crisis line — (503) 397-6161 · 24/7</span></a>
-      <a class="share-btn" href="tel:+15037824499"><span data-i18n="helpmh">Mental health crisis — (503) 782-4499 · 24/7</span></a>
+      <a class="share-btn" href="tel:+15033976161"><span data-i18n="helpsafe">SAFE crisis line, (503) 397-6161 · 24/7</span></a>
+      <a class="share-btn" href="tel:+15037824499"><span data-i18n="helpmh">Mental health crisis, (503) 782-4499 · 24/7</span></a>
     </p>
   </div>
 </section>
 
-<section class="card" id="help-food-card" aria-label="Food — free pantries & meals">
+<section class="card" id="help-food-card" aria-label="Food, free pantries & meals">
   <div class="card-head">
-    <img class="card-ico" src="img/icons/icon-food.png" alt="" aria-hidden="true"><h2 data-i18n="helpfoodh">Food — free pantries &amp; meals</h2>
+    <img class="card-ico" src="img/icons/icon-food.png" alt="" aria-hidden="true"><h2 data-i18n="helpfoodh">Food, free pantries &amp; meals</h2>
   </div>
   <div class="dir-list">
     <article class="dir-item" data-dircat="freehelp" data-lat="45.86735" data-lng="-122.80309">
       <!-- First free-help listing (Travis confirmed the church 2026-11-09). Schedule verified the same day from Community Meals of Columbia County's own Facebook posts (Nov 2 + Nov 9, 2026): free dinner every Tuesday, doors 5 PM, served 5:30 PM, "no paperwork, no questions". Phone is the church office number from firstlutheransh.org. Added v50. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://firstlutheransh.org" target="_blank" rel="noopener">Community Meals — First Lutheran Church</a></h3>
+        <h3><a class="dir-web" href="https://firstlutheransh.org" target="_blank" rel="noopener">Community Meals: First Lutheran Church</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
-        <div class="dir-more"><div class="dir-more-in"><p class="dir-desc" data-i18n="dirflcdesc">Free community dinner every Tuesday at First Lutheran Church — doors open at 5, dinner served at 5:30. Everyone is welcome: just show up, no paperwork, no questions. Run by Community Meals of Columbia County.</p></div></div><button class="dir-toggle" type="button" aria-expanded="false"><span class="alert-toggle"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label dir-toggle-label">See more</span></span></button>
+        <div class="dir-more"><div class="dir-more-in"><p class="dir-desc" data-i18n="dirflcdesc">Free community dinner every Tuesday at First Lutheran Church, doors open at 5, dinner served at 5:30. Everyone is welcome: just show up, no paperwork, no questions. Run by Community Meals of Columbia County.</p></div></div><button class="dir-toggle" type="button" aria-expanded="false"><span class="alert-toggle"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label dir-toggle-label">See more</span></span></button>
       </div>
       <div class="dir-contact">
         <a class="dir-call" href="tel:+15033970090">&#128222; (503) 397-0090</a>
@@ -2591,7 +2591,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <article class="dir-item" data-dircat="freehelp">
       <!-- Group-watch add v195 (2026-12-04): Columbia River Baptist Church little food pantry, St. Helens. Need flagged by Barbara Miller in the 4C's group Dec 3, 2026: she found just two cans on the shelves. Church address and phone from the church's own site (columbiariverbc.com). -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="http://columbiariverbc.com/contact-us/" target="_blank" rel="noopener">Columbia River Baptist Church &mdash; Little Food Pantry</a></h3>
+        <h3><a class="dir-web" href="http://columbiariverbc.com/contact-us/" target="_blank" rel="noopener">Columbia River Baptist Church: Little Food Pantry</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <div class="dir-more"><div class="dir-more-in"><p class="dir-desc" data-i18n="dirfh27desc">The little food pantry at Columbia River Baptist Church is nearly empty: a neighbor who stopped by to drop off food found just two cans on the shelves. Donations of non-perishable food are needed and welcome. The church is on the corner of Columbia Blvd and N Vernonia Rd in St. Helens.</p></div></div><button class="dir-toggle" type="button" aria-expanded="false"><span class="alert-toggle"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label dir-toggle-label">See more</span></span></button>
       </div>
@@ -2652,7 +2652,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp" data-lat="45.85978" data-lng="-122.81542">
       <!-- Free help build-out v63 (2026-11-12): Community Action Team housing programs, from CAT's own housing page (cat-team.org/cat/housing): eviction prevention, deposit/rental assistance, homeless services; office hours as published. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team — Housing Help</a></h3>
+        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team: Housing Help</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <div class="dir-more"><div class="dir-more-in"><p class="dir-desc" data-i18n="dirfh10desc">Help with eviction prevention, rental assistance, deposits and homeless services. Programs are limited and depend on funding. Open Monday to Friday, 8:30 AM to 5 PM (closed 12:30 to 1:30 for lunch).</p></div></div><button class="dir-toggle" type="button" aria-expanded="false"><span class="alert-toggle"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label dir-toggle-label">See more</span></span></button>
       </div>
@@ -2664,7 +2664,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp" data-lat="45.85978" data-lng="-122.81542">
       <!-- Free help build-out v63 (2026-11-12): Community Action Team crisis utility assistance (LIHEAP), from CAT's own published 25-26 Crisis LIHEAP form: past-due electric / NW Natural accounts after a medical or unexpected event in the last 90 days; ext. 2023 as published on the form. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team — Utility Assistance</a></h3>
+        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team: Utility Assistance</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <div class="dir-more"><div class="dir-more-in"><p class="dir-desc" data-i18n="dirfh11desc">Help paying past-due electric and NW Natural gas bills when a shut-off is looming after a medical problem or unexpected event in the last 90 days. Ask for the crisis utility assistance form.</p></div></div><button class="dir-toggle" type="button" aria-expanded="false"><span class="alert-toggle"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label dir-toggle-label">See more</span></span></button>
       </div>
@@ -2676,7 +2676,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp" data-lat="45.85978" data-lng="-122.81542">
       <!-- Free help build-out v63 (2026-11-12): Community Action Team diaper distribution, from CAT's own published newsletter: up to 200 diapers per child per month while supplies last. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team — Free Diapers</a></h3>
+        <h3><a class="dir-web" href="https://cat-team.org" target="_blank" rel="noopener">Community Action Team: Free Diapers</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <p class="dir-desc" data-i18n="dirfh12desc">Free diapers for families in need, up to 200 diapers per child each month while supplies last.</p>
       </div>
@@ -2688,9 +2688,9 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp">
       <!-- EBT app card (2026-11-14): ebtEDGE is the official Oregon EBT app (FIS); Oregon DHS points cardholders to it and to cardholder.ebtedge.com only. Store links go to the current "ebtEDGE NEW!" listings; the balance line 1-888-997-4447 is the number printed for Oregon EBT cardholders. We never host the app file. -->
       <div class="dir-item-main">
-        <h3 data-i18n="ebth3">Oregon EBT Card — the ebtEDGE App</h3>
+        <h3 data-i18n="ebth3">Oregon EBT Card, the ebtEDGE App</h3>
         <p class="dir-meta">Oregon &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
-        <p class="dir-desc" data-i18n="ebtdesc">The official app for Oregon Trail EBT cards: check your food and cash balances, see deposits and change your PIN. Oregon DHS points to ebtEDGE only — other EBT apps are not official, so don&rsquo;t trust them with your card.</p>
+        <p class="dir-desc" data-i18n="ebtdesc">The official app for Oregon Trail EBT cards: check your food and cash balances, see deposits and change your PIN. Oregon DHS points to ebtEDGE only, other EBT apps are not official, so don&rsquo;t trust them with your card.</p>
         <div class="ebt-btns">
           <a class="share-btn" href="https://play.google.com/store/apps/details?id=com.fis.ebt.nch" target="_blank" rel="noopener" data-i18n="ebtplay">Get it on Google Play</a>
           <a class="share-btn" href="https://apps.apple.com/us/app/ebtedge-new/id6751549725" target="_blank" rel="noopener" data-i18n="ebtapple">Download on the App Store</a>
@@ -2725,7 +2725,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp" data-lat="45.85985" data-lng="-122.8135">
       <!-- Free help build-out v63 (2026-11-12): WIC through Columbia Health Services, from the org's own WIC page (columbia-health.org/wic): address and phone as published. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://columbia-health.org" target="_blank" rel="noopener">WIC — Women, Infants and Children</a></h3>
+        <h3><a class="dir-web" href="https://columbia-health.org" target="_blank" rel="noopener">WIC: Women, Infants and Children</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <div class="dir-more"><div class="dir-more-in"><p class="dir-desc" data-i18n="dirfh13desc">Free healthy food, nutrition education and breastfeeding support for pregnant and postpartum women, infants and children under 5 who qualify. Run by Columbia Health Services.</p></div></div><button class="dir-toggle" type="button" aria-expanded="false"><span class="alert-toggle"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label dir-toggle-label">See more</span></span></button>
       </div>
@@ -2739,7 +2739,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <!-- Photo: Community Action Team's own website (cat-team.org) — Head Start staff group photo (photo: Zaliah Zalkind). Added in the Community Help preview, 2026-11-12. -->
       <img class="dir-photo" src="img/dir-head-start.jpg" alt="Community Action Team Head Start staff" loading="lazy" decoding="async">
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://www.nworheadstart.org" target="_blank" rel="noopener">Head Start — Community Action Team</a></h3>
+        <h3><a class="dir-web" href="https://www.nworheadstart.org" target="_blank" rel="noopener">Head Start: Community Action Team</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <div class="dir-more"><div class="dir-more-in"><p class="dir-desc" data-i18n="dirfh14desc">Free early learning and development for children from birth to age 5 in low-income families. The St. Helens center serves St. Helens, Scappoose, Warren, Columbia City and Deer Island.</p></div></div><button class="dir-toggle" type="button" aria-expanded="false"><span class="alert-toggle"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label dir-toggle-label">See more</span></span></button>
       </div>
@@ -2799,7 +2799,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp">
       <!-- Free help build-out v63 (2026-11-12): Oregon Law Center, St. Helens satellite office — free legal help, phone from Oregon Law Help's official referral listing (oregonlawhelp.org). No street address is published for the satellite office, so none is shown. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://oregonlawcenter.org" target="_blank" rel="noopener">Oregon Law Center — Free Legal Help</a></h3>
+        <h3><a class="dir-web" href="https://oregonlawcenter.org" target="_blank" rel="noopener">Oregon Law Center: Free Legal Help</a></h3>
         <p class="dir-meta">St. Helens &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <div class="dir-more"><div class="dir-more-in"><p class="dir-desc" data-i18n="dirfh17desc">Free legal help for people struggling to make ends meet: housing, jobs, medical care and safety from domestic violence. The St. Helens satellite office serves all of Columbia County.</p></div></div><button class="dir-toggle" type="button" aria-expanded="false"><span class="alert-toggle"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label dir-toggle-label">See more</span></span></button>
       </div>
@@ -2810,7 +2810,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <article class="dir-item" data-dircat="freehelp">
       <!-- Free help build-out v63 (2026-11-12): Alcoholics Anonymous District 18 (Columbia County) — "no dues or fees for A.A. membership" and the district hotline from Oregon Area 58's official hotline page (aa-oregon.org/hotlines). Phone-first entry: meetings move, the hotline is the access point. -->
       <div class="dir-item-main">
-        <h3><a class="dir-web" href="https://aa-oregon.org" target="_blank" rel="noopener">Alcoholics Anonymous — District 18</a></h3>
+        <h3><a class="dir-web" href="https://aa-oregon.org" target="_blank" rel="noopener">Alcoholics Anonymous: District 18</a></h3>
         <p class="dir-meta">Columbia County &middot; <span data-i18n="dirfreehelp">Free help / community support</span></p>
         <p class="dir-desc" data-i18n="dirfh18desc">Free recovery support with meetings across Columbia County. There are no dues or fees for AA membership. Call the hotline for meeting times and places.</p>
       </div>
@@ -2836,7 +2836,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 </section>
 
 <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
-<aside class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-label="Menu — every view and section on this page">
+<aside class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-label="Menu, every view and section on this page">
   <div class="drawer-head">
     <span class="drawer-brand"><img src="img/icons/icon-logo-courthouse.png" alt="" aria-hidden="true"><span>Columbia County <span class="live-word">Live</span></span></span>
     <button class="drawer-close" id="drawer-close" type="button" aria-label="Close the menu">✕</button>
@@ -2846,14 +2846,14 @@ document.documentElement.setAttribute("data-theme",t);})();
       <button class="drawer-view" type="button" data-drawer-view="today"><img src="img/icons/icon-today.png" alt="" aria-hidden="true"><span data-i18n="tabtoday">Today</span></button>
       <a class="drawer-link" href="#go-card" data-i18n="dwgo">Heading out?</a>
       <a class="drawer-link" href="#today-wx-card" data-i18n="forecasth2">Forecast</a>
-      <a class="drawer-link" href="#schools-card" data-i18n="dwschools">Schools — closures &amp; delays</a>
+      <a class="drawer-link" href="#schools-card" data-i18n="dwschools">Schools, closures &amp; delays</a>
       <a class="drawer-link" href="#briefing-card" data-i18n="dwbriefing">The County Briefing</a>
       <a class="drawer-link" href="#news-card" data-i18n="dwnews">Local news</a>
     </div>
     <div class="drawer-group">
       <button class="drawer-view" type="button" data-drawer-view="travel"><img src="img/icons/icon-travel.png" alt="" aria-hidden="true"><span data-i18n="tabtravel">Travel</span></button>
       <a class="drawer-link" href="#map-card" data-i18n="dwmap">The live map</a>
-      <a class="drawer-link" href="#drive-card" data-i18n="dwdrive">Your commute — drive times</a>
+      <a class="drawer-link" href="#drive-card" data-i18n="dwdrive">Your commute, drive times</a>
       <a class="drawer-link" href="#roads-card" data-i18n="dwroads">Roads &amp; the bridge</a>
       <a class="drawer-link" href="#routeahead-card" data-i18n="dwrouteahead">Route ahead</a>
       <a class="drawer-link" href="#ferry-card" data-i18n="dwferry">Oscar B ferry</a>
@@ -2895,7 +2895,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     </div>
     <div class="drawer-group drawer-em-group">
       <button class="drawer-view drawer-emergency" type="button" data-drawer-view="emergency"><span aria-hidden="true"><img class="btn-ico" src="img/icons/icon-siren.png" alt=""></span><span data-i18n="emview">Emergency</span></button>
-      <a class="drawer-link" href="#em-map-card">Emergency map — closures &amp; incidents</a>
+      <a class="drawer-link" href="#em-map-card">Emergency map, closures &amp; incidents</a>
       <a class="drawer-link" href="#em-status-card">County status board</a>
       <a class="drawer-link" href="#em-contacts-card">Emergency contacts &amp; links</a>
       <a class="drawer-link" href="#em-coords-card">Get my coordinates</a>
@@ -2913,8 +2913,8 @@ document.documentElement.setAttribute("data-theme",t);})();
          the screensaver start, so the old "Start the screensaver"
          drawer row is retired; the saver card keeps its own buttons. -->
     <div class="drawer-util-btns" role="group" aria-label="Get the app, display mode, and light or dark mode">
-      <button class="drawer-util-btn" id="drawer-getapp-btn" type="button" aria-haspopup="dialog" aria-controls="getapp-sheet" aria-expanded="false" aria-label="Get the app — put Columbia County Live on your home screen"><span class="getapp-ico" aria-hidden="true"><img class="btn-ico" src="img/icons/icon-phone.png" alt=""></span><span data-i18n="getappbtn">Get the app</span></button>
-      <button class="drawer-util-btn" id="drawer-display-btn" type="button" aria-label="Open display mode — the community screensaver"><svg class="theme-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M12 16.5v3M8.8 21h6.4"/></svg><span data-i18n="displaybtn">Display</span></button>
+      <button class="drawer-util-btn" id="drawer-getapp-btn" type="button" aria-haspopup="dialog" aria-controls="getapp-sheet" aria-expanded="false" aria-label="Get the app, put Columbia County Live on your home screen"><span class="getapp-ico" aria-hidden="true"><img class="btn-ico" src="img/icons/icon-phone.png" alt=""></span><span data-i18n="getappbtn">Get the app</span></button>
+      <button class="drawer-util-btn" id="drawer-display-btn" type="button" aria-label="Open display mode, the community screensaver"><svg class="theme-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M12 16.5v3M8.8 21h6.4"/></svg><span data-i18n="displaybtn">Display</span></button>
       <button class="drawer-util-btn" id="drawer-theme-btn" type="button" aria-pressed="false" aria-label="Switch to dark mode"><img class="theme-ico" src="img/icons/icon-theme.png" alt="" aria-hidden="true"><span id="drawer-theme-label">Dark</span></button>
     </div>
     <a class="drawer-action" href="sponsor.html"><img class="drawer-action-img" src="img/icons/icon-sponsor.png" alt="" aria-hidden="true"><span data-i18n="dwbecome">Become a sponsor</span></a>
@@ -2922,7 +2922,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <span class="drawer-action-ico" aria-hidden="true"><img class="btn-ico" src="img/icons/icon-camera.png" alt=""></span>
       <span class="drawer-photo-text">
         <span class="drawer-photo-title" data-i18n="dwphototitle">Share your county photo</span>
-        <span class="drawer-photo-line" data-i18n="dwphotoline">Got a shot of the county you love? Send it in — the good ones join the community screensaver, with your name signed on them like a painting.</span>
+        <span class="drawer-photo-line" data-i18n="dwphotoline">Got a shot of the county you love? Send it in, the good ones join the community screensaver, with your name signed on them like a painting.</span>
       </span>
     </a>
     <button class="drawer-action lang-pill" id="lang-btn" type="button">En español</button>
@@ -2944,19 +2944,19 @@ document.documentElement.setAttribute("data-theme",t);})();
     <button class="drawer-close" id="getapp-close" type="button" aria-label="Close the install steps">✕</button>
   </div>
   <div class="getapp-body">
-    <button class="share-btn primary getapp-install" id="getapp-install" type="button" hidden ><img class="btn-ico" src="img/icons/icon-phone.png" alt="" aria-hidden="true"><span data-i18n="getappinstall">Install now — one tap</span></button>
+    <button class="share-btn primary getapp-install" id="getapp-install" type="button" hidden ><img class="btn-ico" src="img/icons/icon-phone.png" alt="" aria-hidden="true"><span data-i18n="getappinstall">Install now, one tap</span></button>
     <div class="getapp-step0" id="getapp-step0-fb" hidden>
-      <p data-i18n="gastep0fb"><strong>First — you're inside Facebook's browser, and it can't add home-screen apps.</strong> Tap the three dots at the top corner and choose <strong>Open in external browser</strong> or <strong>Open in Chrome</strong>. Then follow the steps below.</p>
+      <p data-i18n="gastep0fb"><strong>First, you're inside Facebook's browser, and it can't add home-screen apps.</strong> Tap the three dots at the top corner and choose <strong>Open in external browser</strong> or <strong>Open in Chrome</strong>. Then follow the steps below.</p>
     </div>
     <div class="getapp-step0" id="getapp-step0-ios" hidden>
-      <p data-i18n="gastep0ios"><strong>First — open this page in Safari.</strong> You're inside another app's browser, and adding it from here looks like it worked, but the icon never appears — that's an Apple rule, not you doing it wrong. Tap the share icon and choose <strong>Open in Safari</strong>, then follow the steps below.</p>
+      <p data-i18n="gastep0ios"><strong>First, open this page in Safari.</strong> You're inside another app's browser, and adding it from here looks like it worked, but the icon never appears, that's an Apple rule, not you doing it wrong. Tap the share icon and choose <strong>Open in Safari</strong>, then follow the steps below.</p>
     </div>
     <section class="getapp-plat" id="getapp-ios" hidden aria-label="Install steps for iPhone and iPad">
       <h3 data-i18n="gaiosh">On iPhone &amp; iPad (in Safari)</h3>
       <ol>
-        <li data-i18n="gaios1">Tap the <strong>Share</strong> button — the square with an arrow pointing up, at the bottom of the screen.</li>
+        <li data-i18n="gaios1">Tap the <strong>Share</strong> button, the square with an arrow pointing up, at the bottom of the screen.</li>
         <li data-i18n="gaios2">Scroll the list that pops up and tap <strong>Add to Home Screen</strong>.</li>
-        <li data-i18n="gaios3">Tap <strong>Add</strong> in the top corner. Done — the county is now one tap away.</li>
+        <li data-i18n="gaios3">Tap <strong>Add</strong> in the top corner. Done, the county is now one tap away.</li>
       </ol>
     </section>
     <section class="getapp-plat" id="getapp-android" hidden aria-label="Install steps for Android">
@@ -2972,13 +2972,13 @@ document.documentElement.setAttribute("data-theme",t);})();
     </section>
     <section class="getapp-plat" id="getapp-desktop" hidden aria-label="Install steps for a computer">
       <h3 data-i18n="gadeskh">On a computer</h3>
-      <p data-i18n="gadesk1">In Chrome or Edge, click the install icon at the right end of the address bar — or just bookmark this page (Ctrl/Cmd + D). It updates itself all day.</p>
+      <p data-i18n="gadesk1">In Chrome or Edge, click the install icon at the right end of the address bar, or just bookmark this page (Ctrl/Cmd + D). It updates itself all day.</p>
     </section>
     <details class="getapp-other" id="getapp-other" hidden>
       <summary data-i18n="gaother">Different phone or browser? See the other instructions</summary>
       <div class="getapp-other-body" id="getapp-other-body"></div>
     </details>
-    <p class="getapp-nosee" data-i18n="ganosee"><strong>Don't see the icon?</strong> Check your last home screen page — new icons often land there. On iPhone, you can also swipe left to the App Library and search “Columbia”.</p>
+    <p class="getapp-nosee" data-i18n="ganosee"><strong>Don't see the icon?</strong> Check your last home screen page, new icons often land there. On iPhone, you can also swipe left to the App Library and search “Columbia”.</p>
   </div>
 </aside>
 
@@ -3001,7 +3001,7 @@ document.documentElement.setAttribute("data-theme",t);})();
         <div class="otl-logo-box" style="margin-bottom:16px"><img src="img/preview-otl-logo.png" alt="Oregon Trail Lanes logo" width="104" height="104" loading="eager" fetchpriority="high" decoding="async"></div>
         <h3>Oregon Trail Lanes <span class="dir-badge">Founding Sponsor · 2026</span></h3>
         <p class="otl-tag">Keep it Rolling!</p>
-        <p class="otl-blurb">Your Lanes. Your People. Your Place. A warm, welcoming twelve-lane bowling center where league bowlers, families, and friends come together for fun, connection, and lasting memories — with a pro shop, snack bar, and lounge with Oregon Lottery.</p>
+        <p class="otl-blurb">Your Lanes. Your People. Your Place. A warm, welcoming twelve-lane bowling center where league bowlers, families, and friends come together for fun, connection, and lasting memories, with a pro shop, snack bar, and lounge with Oregon Lottery.</p>
         <div class="otl-grid">
           <div>
             <h4>Hours</h4>
@@ -3010,14 +3010,14 @@ document.documentElement.setAttribute("data-theme",t);})();
               <tr><td>Friday – Saturday</td><td>9 AM – 11 PM</td></tr>
               <tr><td>Sunday</td><td>9 AM – 9 PM</td></tr>
             </table>
-            <p class="small" style="margin-top:8px">Closed Thanksgiving and Christmas. Hours can change with snowy weather — call ahead on storm days.</p>
+            <p class="small" style="margin-top:8px">Closed Thanksgiving and Christmas. Hours can change with snowy weather, call ahead on storm days.</p>
           </div>
           <div>
             <h4>What’s on</h4>
             <ul class="otl-list">
-              <li>Open play every day — $6.00 a game, $4.75 shoe rental</li>
+              <li>Open play every day: $6.00 a game, $4.75 shoe rental</li>
               <li>Bowling leagues for every level, beginners welcome</li>
-              <li>Birthday parties — $75 per lane per hour, shoes and party time included, we do the clean up</li>
+              <li>Birthday parties: $75 per lane per hour, shoes and party time included, we do the clean up</li>
               <li>Business events and family reunions</li>
               <li>Cosmic bowling and special events</li>
               <li>Kids Bowl Free program</li>
@@ -3049,7 +3049,7 @@ document.documentElement.setAttribute("data-theme",t);})();
         <h3>Kneeland Brothers LLC <span class="dir-badge">Founding Sponsor · 2026</span></h3>
         <p class="otl-tag">Superior workmanship. Integrity. Guaranteed.</p>
         <p class="otl-tag">Malarkey Certified Contractor</p>
-        <p class="otl-blurb">Family owned and operated roofing from folks born and raised in Columbia County. Roof replacement, repair, and maintenance with a warranty on every new roof, free estimates, and financing — from a BBB Accredited, CertainTeed ShingleMaster crew.</p>
+        <p class="otl-blurb">Family owned and operated roofing from folks born and raised in Columbia County. Roof replacement, repair, and maintenance with a warranty on every new roof, free estimates, and financing, from a BBB Accredited, CertainTeed ShingleMaster crew.</p>
         <div class="otl-grid">
           <div>
             <h4>Hours</h4>
@@ -3067,8 +3067,8 @@ document.documentElement.setAttribute("data-theme",t);})();
               <li>Roof maintenance and upgrades</li>
               <li>Warranty on every new roof installed</li>
               <li>Free estimates</li>
-              <li>Financing — buy now, pay over time</li>
-              <li>Malarkey Certified Contractor — 90% of our roofs are Malarkey</li>
+              <li>Financing, buy now, pay over time</li>
+              <li>Malarkey Certified Contractor: 90% of our roofs are Malarkey</li>
             </ul>
           </div>
         </div>
@@ -3095,7 +3095,7 @@ document.documentElement.setAttribute("data-theme",t);})();
         <div class="otl-logo-box" style="margin-bottom:16px"><img src="img/preview-cm-renovations-logo.png" alt="C&amp;M Renovations logo" width="104" height="104" loading="eager" fetchpriority="high" decoding="async"></div>
         <h3>C&amp;M Renovations <span class="dir-badge">Founding Sponsor · 2026</span></h3>
         <p class="otl-tag">Fencing, decking &amp; remodeling</p>
-        <p class="otl-blurb">Fencing, decking and remodeling from a St. Helens crew — licensed, bonded and insured, Oregon CCB #241111.</p>
+        <p class="otl-blurb">Fencing, decking and remodeling from a St. Helens crew, licensed, bonded and insured, Oregon CCB #241111.</p>
         <div class="otl-grid">
           <div>
             <h4>Hours</h4>
@@ -3110,7 +3110,7 @@ document.documentElement.setAttribute("data-theme",t);})();
               <li>Fencing</li>
               <li>Decking</li>
               <li>Remodeling</li>
-              <li>Licensed, bonded &amp; insured — Oregon CCB #241111</li>
+              <li>Licensed, bonded &amp; insured: Oregon CCB #241111</li>
             </ul>
           </div>
         </div>
@@ -3124,7 +3124,7 @@ document.documentElement.setAttribute("data-theme",t);})();
   </div>
 </aside>
 
-<div class="wall-overlay" id="wall-overlay" hidden role="dialog" aria-modal="true" aria-label="County wall display — the county's answers, big and rotating">
+<div class="wall-overlay" id="wall-overlay" hidden role="dialog" aria-modal="true" aria-label="County wall display, the county's answers, big and rotating">
   <button class="wall-exit" id="wall-exit" type="button" aria-label="Exit wall display">✕</button>
   <div class="wall-scene" id="wall-scene"></div>
   <div class="wall-foot">
@@ -3142,7 +3142,7 @@ document.documentElement.setAttribute("data-theme",t);})();
      answers fresh behind it, and it never opens a dialog, a prompt or
      a permission request. Any tap, click or keypress leaves. Open it
      from the Screensaver buttons, or bookmark ?display=1 on a TV. -->
-<div class="saver-overlay" id="saver-overlay" hidden role="dialog" aria-modal="true" aria-label="Community screensaver — county photos with the live answers you pinned">
+<div class="saver-overlay" id="saver-overlay" hidden role="dialog" aria-modal="true" aria-label="Community screensaver, county photos with the live answers you pinned">
   <div class="saver-photo saver-photo-a is-on" id="saver-photo-a" aria-hidden="true"></div>
   <div class="saver-photo saver-photo-b" id="saver-photo-b" aria-hidden="true"></div>
   <div class="saver-scrim" aria-hidden="true"></div>
@@ -3166,13 +3166,13 @@ document.documentElement.setAttribute("data-theme",t);})();
   <button class="saver-exit" id="saver-exit" type="button" aria-label="Exit screensaver">✕</button>
 </div>
 
-<section id="print-sheet" aria-label="The county sheet — a one-page printable summary of today's county answers">
+<section id="print-sheet" aria-label="The county sheet, a one-page printable summary of today's county answers">
   <div id="print-body"></div>
 </section>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=251"></script>
+<script src="app.js?v=252"></script>
 <script src="merch.js?v=5" defer></script>
 <script data-goatcounter="https://columbiacountylive.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
