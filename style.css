@@ -4428,6 +4428,12 @@ html[data-theme="dark"] .tabbar{background:transparent !important}
 @media (max-width:899px){
   .tabbar{position:fixed !important;left:0;right:0;bottom:0 !important;top:auto !important}
 }
+/* Watchdog Dec 21: phone bottom nav gets a solid ground (desktop stays
+   transparent) so card headlines cannot show through the bar at the fold. */
+@media (max-width:899px){
+  .tabbar{background:rgba(247,242,226,.97) !important;border-top:1px solid var(--border) !important}
+  html[data-theme="dark"] .tabbar{background:rgba(16,27,20,.97) !important}
+}
 
 /* ---- 3f. TAB PILLS = MARBLED ORANGE (Travis 22:09): the active pill
    wears the white-and-orange paint mix, not the solid ombre. Dark

@@ -3583,7 +3583,31 @@ function todayStrPT() {
   return new Intl.DateTimeFormat('en-CA',
     { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
 }
+async function loadGlanceNextEvent() {
+  // Next event tile — from the events snapshot, FB events merged in
+  try {
+    const snap = await getSnapshot('events.json');
+    const fbSnap = await getFbEventsSnap();
+    const today = todayStrPT();
+    const evs = mergeFbInto(snap.events || [], fbSnap).filter(ev => ev.date >= today).slice().sort((a, b) =>
+      a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
+                        : (a.date < b.date ? -1 : 1));
+    const el = $('glance-events-val');
+    if (evs.length) {
+      const ev = evs[0];
+      glanceNextEvKey = evcalKeyOf(ev);
+      const when = ev.date === today ? 'Today ' + (ev.time || '')
+        : fmtDay(new Date(ev.date + 'T12:00:00')) + ' ' + (ev.time || '');
+      el.textContent = ev.title;
+      el.title = ev.title;
+      el.closest('.glance-tile').querySelector('.glance-sub').textContent = when + (ev.source ? ' · ' + ev.source : '');
+    } else {
+      el.textContent = 'None scheduled';
+    }
+  } catch (e) { const el2 = $('glance-events-val'); if (el2 && /Checking/.test(el2.textContent)) el2.textContent = 'See events below'; }
+}
 async function loadGlance() {
+  loadGlanceNextEvent();
   // Bridge tile — from the roads snapshot
   try {
     const roads = await getSnapshot('roads.json');
@@ -3620,27 +3644,6 @@ async function loadGlance() {
       const arrow = delta > 0.05 ? ' ▲ rising' : delta < -0.05 ? ' ▼ falling' : ' → steady';
       glanceGauge = { h: h, arrow: arrow, glyph: delta > 0.05 ? '▲' : delta < -0.05 ? '▼' : '→' };
       updateGlanceRiver();
-    }
-  } catch (e) { /* keep placeholder */ }
-  // Next event tile — from the events snapshot, FB events merged in
-  try {
-    const snap = await getSnapshot('events.json');
-    const fbSnap = await getFbEventsSnap();
-    const today = todayStrPT();
-    const evs = mergeFbInto(snap.events || [], fbSnap).filter(ev => ev.date >= today).slice().sort((a, b) =>
-      a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
-                        : (a.date < b.date ? -1 : 1));
-    const el = $('glance-events-val');
-    if (evs.length) {
-      const ev = evs[0];
-      glanceNextEvKey = evcalKeyOf(ev);
-      const when = ev.date === today ? 'Today ' + (ev.time || '')
-        : fmtDay(new Date(ev.date + 'T12:00:00')) + ' ' + (ev.time || '');
-      el.textContent = ev.title;
-      el.title = ev.title;
-      el.closest('.glance-tile').querySelector('.glance-sub').textContent = when + (ev.source ? ' · ' + ev.source : '');
-    } else {
-      el.textContent = 'None scheduled';
     }
   } catch (e) { /* keep placeholder */ }
 }
