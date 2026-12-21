@@ -11808,7 +11808,7 @@ function buildNewsScroller() {
        normalized title, drop ended notices and stale November items
        from the homepage scroller. */
     var seenT = {}, merged = [];
-    (((data && data.stories) || []).concat((extra && extra.stories) || [])).forEach(function (st) {
+    (((extra && extra.stories) || []).concat((data && data.stories) || [])).forEach(function (st) {
       var k = (st.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
       if (!k || seenT[k]) return;
       seenT[k] = 1;
