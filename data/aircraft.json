@@ -1,37 +1,57 @@
 {
- "fetched_at": "2026-12-21T21:23:39Z",
+ "fetched_at": "2026-12-21T21:28:39Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "a66ca5",
+   "callsign": "ASA453",
+   "type": "B738",
+   "alt_ft": 17875,
+   "gs_kn": 394.0,
+   "track": 153.3,
+   "lat": 46.317801,
+   "lon": -123.46669
+  },
+  {
+   "hex": "780f3d",
+   "callsign": "CES586",
+   "type": "B77W",
+   "alt_ft": 30000,
+   "gs_kn": 436.1,
+   "track": 358.55,
+   "lat": 45.832626,
+   "lon": -123.404333
+  },
+  {
    "hex": "a5520f",
    "callsign": "N442AD",
    "type": "DA42",
-   "alt_ft": 4000,
-   "gs_kn": 116.4,
-   "track": 355.56,
-   "lat": 45.596558,
-   "lon": -123.013246
+   "alt_ft": 3550,
+   "gs_kn": 128.6,
+   "track": 13.5,
+   "lat": 45.771423,
+   "lon": -123.008557
   },
   {
-   "hex": "ada6ed",
-   "callsign": "AAL2655",
-   "type": "A321",
-   "alt_ft": 6550,
-   "gs_kn": 267.2,
-   "track": 190.13,
-   "lat": 45.60341,
-   "lon": -122.807098
+   "hex": "a06bb6",
+   "callsign": "N126TS",
+   "type": "PC12",
+   "alt_ft": 12050,
+   "gs_kn": 190.0,
+   "track": 359.7,
+   "lat": 45.713692,
+   "lon": -122.893204
   },
   {
-   "hex": "a44cda",
-   "callsign": "DAL9897",
-   "type": "B738",
-   "alt_ft": 25950,
-   "gs_kn": 356.2,
-   "track": 352.26,
-   "lat": 46.169392,
-   "lon": -122.691879
+   "hex": "a26f6f",
+   "callsign": "SKW3779",
+   "type": "E75L",
+   "alt_ft": 28225,
+   "gs_kn": 359.2,
+   "track": 350.22,
+   "lat": 46.004288,
+   "lon": -122.654918
   },
   {
    "hex": "ad404e",
@@ -41,7 +61,7 @@
    "gs_kn": 0.0,
    "track": null,
    "lat": 45.582089,
-   "lon": -122.613464
+   "lon": -122.613447
   },
   {
    "hex": "acc274",
@@ -52,6 +72,26 @@
    "track": 0.0,
    "lat": 45.580994,
    "lon": -122.612312
+  },
+  {
+   "hex": "aa7c1c",
+   "callsign": "CFS7698",
+   "type": "C208",
+   "alt_ft": "ground",
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.580471,
+   "lon": -122.612263
+  },
+  {
+   "hex": "a69761",
+   "callsign": "SCX3002",
+   "type": "B738",
+   "alt_ft": "ground",
+   "gs_kn": 15.5,
+   "track": null,
+   "lat": 45.584696,
+   "lon": -122.611387
   }
  ]
 }
