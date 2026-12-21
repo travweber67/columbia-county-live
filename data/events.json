@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T01:36:13Z",
+ "fetched_at": "2026-12-21T02:06:13Z",
  "sources": [
   {
    "name": "City of St. Helens calendar (CivicPlus)",
@@ -13,8 +13,8 @@
   },
   {
    "name": "Columbia County calendar (EvoGov)",
-   "status": "ok",
-   "note": "5 upcoming events extracted from the rendered December 2026 county calendar (headless Chromium); each event's time comes from its own event page."
+   "status": "blocked_needs_browser",
+   "note": "The county calendar is an EvoGov cloud widget that renders only in a real browser \u2014 the raw page has no event data and no public JSON endpoint was found. This branch renders it with headless Chromium when one is available (it is, on Travis's computer); this machine has none, so the county source waits for the omarchy run. The rest of the snapshot is unaffected."
   },
   {
    "name": "Scappoose Public Library events (Plone)",
@@ -67,20 +67,6 @@
   },
   {
    "date": "2026-12-23",
-   "time": "10:00 AM",
-   "title": "Board of Commissioners Meeting",
-   "source": "Columbia County",
-   "url": "https://www.columbiacountyor.gov/events/102889/"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "1:00 PM",
-   "title": "CANCELED-Board of County Commissioners Work Session",
-   "source": "Columbia County",
-   "url": "https://www.columbiacountyor.gov/events/102897/"
-  },
-  {
-   "date": "2026-12-23",
    "time": "2:00 PM",
    "title": "LEGO Open Play",
    "source": "Scappoose Public Library",
@@ -113,13 +99,6 @@
    "title": "Closed for Christmas",
    "source": "Scappoose Public Library",
    "url": "https://www.scappooselibrary.org/news-events/closed-for-christmas-6"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "",
-   "title": "Non-Essential County Offices Closed-Furlough",
-   "source": "Columbia County",
-   "url": "https://www.columbiacountyor.gov/events/100444/"
   },
   {
    "date": "2026-12-25",
@@ -162,20 +141,6 @@
    "title": "Teen & Tween Drop-In",
    "source": "Scappoose Public Library",
    "url": "https://www.scappooselibrary.org/news-events/teen-tween-drop-in/2026-12-29"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "10:00 AM",
-   "title": "Board of Commissioners Meeting",
-   "source": "Columbia County",
-   "url": "https://www.columbiacountyor.gov/events/102890/"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "1:00 PM",
-   "title": "Board of County Commissioners Work Session",
-   "source": "Columbia County",
-   "url": "https://www.columbiacountyor.gov/events/102898/"
   },
   {
    "date": "2026-12-30",
