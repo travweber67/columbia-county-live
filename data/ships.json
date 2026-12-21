@@ -1,48 +1,135 @@
 {
- "fetched_at": "2026-12-21T12:48:08Z",
+ "fetched_at": "2026-12-21T12:53:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 13 vessels with positions inside the county box.",
  "ships": [
   {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19999,
+   "lon": -123.38552,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-21 12:53:41.490120099 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 50.2,
+   "heading": 511,
+   "nav_status": 15
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.6433,
+   "lon": -122.75279,
+   "type_code": 50,
+   "destination": "--",
+   "updated": "2026-12-21 12:53:24.958369181 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.61831,
+   "lon": -122.78922,
+   "type_code": 52,
+   "destination": "US^0R88>0UJB",
+   "updated": "2026-12-21 12:53:25.574893901 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.09024,
+   "lon": -122.93165,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-21 12:53:28.131425293 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.6687,
+   "lon": -122.7674,
+   "type_code": 52,
+   "destination": "US^02SX>02A3",
+   "updated": "2026-12-21 12:53:28.387581212 +0000 UTC"
+  },
+  {
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.08987,
+   "lon": -122.92898,
+   "type_code": 31,
+   "destination": "PDX/VAN OPS",
+   "updated": "2026-12-21 12:53:31.341951171 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.0893,
+   "lon": -122.92866,
+   "sog_kn": 0,
+   "cog": 264.6,
+   "heading": 197,
+   "nav_status": 0,
+   "updated": "2026-12-21 12:53:31.617290183 +0000 UTC"
+  },
+  {
    "mmsi": 367425910,
+   "name": "SEA HORSE",
    "lat": 45.66423,
-   "lon": -122.76534,
+   "lon": -122.76535,
+   "type_code": 33,
+   "updated": "2026-12-21 12:53:40.579972797 +0000 UTC",
    "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-21 12:48:21.332612879 +0000 UTC"
+   "nav_status": 3
   },
   {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09217,
-   "lon": -122.92081,
-   "sog_kn": 0,
-   "cog": 57.7,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-21 12:48:25.638223008 +0000 UTC"
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 45.58754,
+   "lon": -122.77075,
+   "type_code": 52,
+   "destination": "CSR OPS",
+   "updated": "2026-12-21 12:53:35.596330125 +0000 UTC"
   },
   {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 45.66094,
-   "lon": -122.7602,
+   "mmsi": 368251260,
+   "name": "MISS GINGER",
+   "lat": 45.6122,
+   "lon": -122.64621,
+   "type_code": 33,
+   "destination": "VANCOUVER WA",
+   "updated": "2026-12-21 12:53:36.073077317 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.6479,
+   "lon": -122.74103,
+   "type_code": 52,
+   "destination": "RIVERGATE",
+   "updated": "2026-12-21 12:53:40.588314482 +0000 UTC"
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 45.63038,
+   "lon": -122.69563,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-21 12:53:43.219787759 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58133,
+   "lon": -122.76061,
    "type_code": 57,
-   "destination": "US^10M8>0T67",
-   "updated": "2026-12-21 12:48:40.599683194 +0000 UTC"
-  },
-  {
-   "mmsi": 367047120,
-   "name": "REBEL",
-   "lat": 45.60006,
-   "lon": -122.7797,
-   "sog_kn": 6.7,
-   "cog": 150.4,
-   "heading": 151,
-   "nav_status": 12,
-   "updated": "2026-12-21 12:48:42.876156794 +0000 UTC"
+   "destination": "PORTLAND",
+   "updated": "2026-12-21 12:53:48.941573216 +0000 UTC"
   }
  ]
 }
