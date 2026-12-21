@@ -1,35 +1,57 @@
 {
- "fetched_at": "2026-12-21T08:02:47Z",
+ "fetched_at": "2026-12-21T08:06:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 548818000,
-   "name": "BULLION TRADER",
-   "lat": 45.60109,
-   "lon": -122.77449,
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09243,
+   "lon": -122.92095,
+   "type_code": 33,
+   "updated": "2026-12-21 08:07:15.348484037 +0000 UTC"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.58772,
+   "lon": -122.77102,
    "sog_kn": 0,
-   "cog": 359.8,
-   "heading": 277,
+   "cog": 267.8,
+   "heading": 511,
    "nav_status": 5,
-   "updated": "2026-12-21 08:02:56.980066083 +0000 UTC"
+   "updated": "2026-12-21 08:07:28.066231419 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38689,
+   "lat": 46.20113,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-21 08:03:04.719826584 +0000 UTC"
+   "updated": "2026-12-21 08:07:36.346274772 +0000 UTC"
   },
   {
-   "mmsi": 338815000,
-   "name": "TRAVIS E WATKINS",
-   "lat": 45.6457,
-   "lon": -122.73488,
-   "type_code": 79,
-   "updated": "2026-12-21 08:03:13.88658628 +0000 UTC"
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.09026,
+   "lon": -122.9316,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-21 08:07:38.792177905 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64329,
+   "lon": -122.75283,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-21 08:07:40.719143686 +0000 UTC"
   }
  ]
 }
