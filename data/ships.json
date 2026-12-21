@@ -1,71 +1,113 @@
 {
- "fetched_at": "2026-12-21T02:22:22Z",
+ "fetched_at": "2026-12-21T02:27:22Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 368442720,
+   "name": "RUSTLER",
+   "lat": 45.60838,
+   "lon": -122.68619,
+   "type_code": 52,
+   "destination": "AXIOS MARINE OPS",
+   "updated": "2026-12-21 02:27:28.525909456 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15705,
+   "lon": -123.40233,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 138,
+   "nav_status": 0,
+   "updated": "2026-12-21 02:27:32.962965909 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.76669,
+   "lon": -122.76575,
+   "type_code": 57,
+   "destination": "PASCO",
+   "updated": "2026-12-21 02:27:42.360455228 +0000 UTC",
+   "sog_kn": 7.1,
+   "cog": 160.6,
+   "heading": 167,
+   "nav_status": 12
+  },
+  {
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58423,
+   "lon": -122.76615,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-21 02:27:49.61904165 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 285.1,
+   "heading": 146,
+   "nav_status": 5
+  },
+  {
+   "mmsi": 352003804,
+   "name": "SEA GOAT",
+   "lat": 46.10605,
+   "lon": -122.95589,
+   "sog_kn": 0,
+   "cog": 138.5,
+   "heading": 122,
+   "nav_status": 5,
+   "updated": "2026-12-21 02:27:35.708609967 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08976,
+   "lon": -122.92899,
+   "type_code": 31,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-21 02:27:42.446577039 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.3869,
+   "lat": 46.20111,
+   "lon": -123.38693,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-21 02:23:04.786755085 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 337.4,
-   "heading": 511,
-   "nav_status": 0
+   "updated": "2026-12-21 02:27:54.530121157 +0000 UTC"
   },
   {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 45.58753,
-   "lon": -122.77075,
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 46.08986,
+   "lon": -122.92897,
    "sog_kn": 0,
-   "cog": 340.7,
-   "heading": 137,
+   "cog": 8.1,
+   "heading": 97,
    "nav_status": 5,
-   "updated": "2026-12-21 02:22:45.279692888 +0000 UTC"
+   "updated": "2026-12-21 02:27:56.716100596 +0000 UTC"
   },
   {
-   "mmsi": 577332000,
-   "name": "GLOBAL DISCOVERY",
-   "lat": 46.10892,
-   "lon": -122.96151,
-   "type_code": 70,
-   "destination": "USLOG",
-   "updated": "2026-12-21 02:22:47.109860415 +0000 UTC"
-  },
-  {
-   "mmsi": 367324020,
-   "name": "MAVERICK",
-   "lat": 46.19969,
-   "lon": -123.38516,
+   "mmsi": 367516730,
+   "name": "CRISTY T",
+   "lat": 45.61209,
+   "lon": -122.64533,
    "sog_kn": 0,
-   "cog": 143.8,
-   "heading": 323,
+   "cog": 225.4,
+   "heading": 301,
    "nav_status": 5,
-   "updated": "2026-12-21 02:22:51.97896611 +0000 UTC"
+   "updated": "2026-12-21 02:27:57.720604245 +0000 UTC"
   },
   {
-   "mmsi": 367047080,
-   "name": "THE CHIEF",
-   "lat": 45.98986,
-   "lon": -122.84124,
-   "sog_kn": 0,
-   "cog": 260.4,
-   "heading": 330,
-   "nav_status": 12,
-   "updated": "2026-12-21 02:23:03.914853175 +0000 UTC"
-  },
-  {
-   "mmsi": 548818000,
-   "name": "BULLION TRADER",
-   "lat": 45.60108,
-   "lon": -122.7745,
-   "type_code": 0,
-   "destination": "US PDX",
-   "updated": "2026-12-21 02:23:04.865195083 +0000 UTC"
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09234,
+   "lon": -122.92052,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-21 02:27:58.314726678 +0000 UTC"
   }
  ]
 }
