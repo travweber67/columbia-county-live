@@ -1,40 +1,62 @@
 {
- "fetched_at": "2026-12-21T10:17:57Z",
+ "fetched_at": "2026-12-21T10:22:57Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 366934290,
-   "name": "SANDRA FOSS",
-   "lat": 45.58748,
-   "lon": -122.7703,
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38688,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-21 10:23:35.814092046 +0000 UTC",
    "sog_kn": 0,
-   "cog": 179.2,
-   "heading": 139,
-   "nav_status": 5,
-   "updated": "2026-12-21 10:18:19.995512203 +0000 UTC"
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0
   },
   {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.19999,
-   "lon": -123.38541,
-   "sog_kn": 0,
-   "cog": 200.6,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-21 10:18:24.387603746 +0000 UTC"
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.09063,
+   "lon": -122.93206,
+   "type_code": 52,
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-21 10:23:12.985296303 +0000 UTC"
   },
   {
-   "mmsi": 367466760,
-   "name": "MARINA",
-   "lat": 46.19942,
-   "lon": -123.38507,
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.08969,
+   "lon": -122.92901,
    "sog_kn": 0,
-   "cog": 218,
-   "heading": 511,
+   "cog": 295.1,
+   "heading": 101,
    "nav_status": 5,
-   "updated": "2026-12-21 10:18:33.228470776 +0000 UTC"
+   "updated": "2026-12-21 10:23:20.833653987 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09235,
+   "lon": -122.92102,
+   "sog_kn": 0.1,
+   "cog": 303,
+   "heading": 118,
+   "nav_status": 0,
+   "updated": "2026-12-21 10:23:30.562840217 +0000 UTC"
+  },
+  {
+   "mmsi": 477297300,
+   "name": "JOSCO PINGZHOU",
+   "lat": 46.17286,
+   "lon": -123.10646,
+   "sog_kn": 0,
+   "cog": 221,
+   "heading": 114,
+   "nav_status": 1,
+   "updated": "2026-12-21 10:23:32.811975352 +0000 UTC"
   }
  ]
 }
