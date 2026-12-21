@@ -6002,3 +6002,7 @@ html[data-theme="dark"] .school-status.school-winter{color:#7cc4f5;background:tr
 .nws-badge-exclusive{background:linear-gradient(135deg,#ffd9a8,#ffb066);color:#42250a;border:1px solid #e85d04;font-size:.7rem;padding:4px 12px}
 .nwsx-obadge{display:inline-block;border-radius:999px;padding:2px 9px;margin:0 0 5px;font-size:.6rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#dff2e2;color:#1d5c2e;border:1px solid #9fd3ab}
 .nwsx-gmedia .nwsx-obadge{position:absolute;top:8px;left:8px;z-index:3}
+/* Dec 21 verifier: flyer images show full headline, no mid-word truncation */
+.evs-img{object-position:top center}
+.evs-sum{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.evs-loc{white-space:normal}
