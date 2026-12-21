@@ -5977,3 +5977,13 @@ html[data-theme="dark"] body.rd-home .news-row-more{color:#ffa04d}
 .wall-teaser .wt-name{font-family:Georgia,serif;font-style:italic;font-size:1.9rem;color:#7c2d12}
 .wall-teaser p{color:#5b3a1e;line-height:1.55;margin:.5rem auto;max-width:520px}
 .wall-teaser a{color:#c2410c;font-weight:700}
+
+/* Dec 21 school card layout fix: rows wrap cleanly at every width,
+   winter break reads calm (not alarm red), district link is clear. */
+.school-row{flex-wrap:wrap}
+.school-main{min-width:170px}
+.school-note{flex-basis:100%}
+.school-status.school-winter{color:#1d6fb8}
+.school-status.school-winter .school-dot{background:#2f8fd6;box-shadow:0 0 0 3px rgba(47,143,214,.18)}
+html[data-theme="dark"] .school-status.school-winter{color:#7cc4f5;background:transparent}
+.school-link{font-weight:700;color:var(--accent-2);text-decoration:underline;text-underline-offset:3px}
