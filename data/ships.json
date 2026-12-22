@@ -1,69 +1,139 @@
 {
- "fetched_at": "2026-12-22T01:36:31Z",
+ "fetched_at": "2026-12-22T01:38:55Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 368070380,
-   "name": "TOKITAE",
-   "lat": 45.60751,
-   "lon": -122.67765,
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20109,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 01:39:11.786798099 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0
+  },
+  {
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 45.98392,
+   "lon": -122.83532,
+   "sog_kn": 0,
+   "cog": 54.5,
+   "heading": 154,
+   "nav_status": 5,
+   "updated": "2026-12-22 01:39:03.084909655 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.09078,
+   "lon": -122.93214,
+   "sog_kn": 0,
+   "cog": 319.5,
+   "heading": 105,
+   "nav_status": 5,
+   "updated": "2026-12-22 01:39:05.166080964 +0000 UTC"
+  },
+  {
+   "mmsi": 367604190,
+   "name": "RENE",
+   "lat": 45.7932,
+   "lon": -122.84311,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-22 01:37:16.079856993 +0000 UTC"
+   "updated": "2026-12-22 01:39:05.22197051 +0000 UTC"
   },
   {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 45.58078,
-   "lon": -122.76009,
-   "sog_kn": 0,
-   "cog": 189.9,
-   "heading": 121,
-   "nav_status": 5,
-   "updated": "2026-12-22 01:37:16.486729247 +0000 UTC"
-  },
-  {
-   "mmsi": 241211000,
-   "name": "FIGALIA PRUDENCE",
-   "lat": 46.02722,
-   "lon": -122.86941,
-   "sog_kn": 0,
-   "cog": 318.4,
-   "heading": 139,
-   "nav_status": 5,
-   "updated": "2026-12-22 01:37:17.782547118 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38692,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-22 01:37:32.441667138 +0000 UTC"
-  },
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15338,
-   "lon": -123.37716,
-   "sog_kn": 0.1,
-   "cog": 197.7,
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09253,
+   "lon": -122.92057,
+   "sog_kn": 0.2,
+   "cog": 3.5,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-22 01:37:27.436803978 +0000 UTC"
+   "updated": "2026-12-22 01:39:17.770695596 +0000 UTC"
   },
   {
-   "mmsi": 538009278,
-   "name": "AKTI",
-   "lat": 45.64274,
-   "lon": -122.77201,
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.79232,
+   "lon": -122.84442,
+   "sog_kn": 0,
+   "cog": 20.2,
+   "heading": 52,
+   "nav_status": 12,
+   "updated": "2026-12-22 01:39:19.927357776 +0000 UTC"
+  },
+  {
+   "mmsi": 367708480,
+   "name": "IRENE T",
+   "lat": 46.08924,
+   "lon": -122.92863,
+   "sog_kn": 0,
+   "cog": 259.5,
+   "heading": 196,
+   "nav_status": 0,
+   "updated": "2026-12-22 01:39:20.970807839 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61291,
+   "sog_kn": 0,
+   "cog": 120.8,
+   "heading": 120,
+   "nav_status": 15,
+   "updated": "2026-12-22 01:39:22.88470614 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.09022,
+   "lon": -122.93168,
+   "sog_kn": 0.1,
+   "cog": 202.9,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 01:39:23.305320694 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64539,
+   "lon": -122.73505,
    "type_code": 70,
-   "destination": "USAST",
-   "updated": "2026-12-22 01:37:38.290341512 +0000 UTC"
+   "destination": "PER ORDERS",
+   "updated": "2026-12-22 01:39:28.17843538 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.6687,
+   "lon": -122.7676,
+   "sog_kn": 0.1,
+   "cog": 190.8,
+   "heading": 159,
+   "nav_status": 1,
+   "updated": "2026-12-22 01:39:28.003278296 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64332,
+   "lon": -122.75281,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 01:39:29.706698527 +0000 UTC"
   }
  ]
 }
