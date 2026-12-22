@@ -11957,22 +11957,33 @@ setTimeout(function () {
 })();
 
 /* Newsletter signup card (Travis, Dec 21 2026): Today after merch,
-   bottom of every other view. Simple button to Beehiiv subscribe. */
+   bottom of every other view. Columbia routes to the live Beehiiv
+   signup. Tillamook has no separate sending edition yet (Beehiiv Free
+   holds one list and the Dec 21 issue was Columbia-only), so its card
+   is an honest waitlist and never routes Tillamook readers onto the
+   Columbia list. Promotion rule: always state free perks, reader
+   merch discount codes, and more perks coming, without claiming a
+   code is active before it is created, tested, and announced. */
 (function () {
-  var county = /tillamook/i.test(document.title) ? 'Tillamook' : 'Columbia';
+  var tillamook = /tillamook/i.test(document.title);
   function card() {
     var el = document.createElement('article');
     el.className = 'card newsletter-card';
-    el.setAttribute('aria-label', county + ' County Live Weekly newsletter signup');
-    el.innerHTML = '<div class="card-head"><h2>' + county + ' County Live Weekly, free in your email</h2></div>'
-      + '<p class="card-note">One email a week: the Editor\u2019s Pick story, what you need to know, more local picks, and your full week of events in one calendar. Free, no paywall, unsubscribe anytime.</p>'
-      + '<p><a class="share-btn primary" data-goatcounter-click="newsletter-signup" href="https://countyliveweekly.beehiiv.com/subscribe" target="_blank" rel="noopener">Sign up free \u2192</a></p>';
+    if (tillamook) {
+      el.setAttribute('aria-label', 'Tillamook County Live Weekly waitlist');
+      el.innerHTML = '<div class="card-head"><h2>Tillamook County Live Weekly is coming, free</h2></div>'
+        + '<p class="card-note">The separate Tillamook edition is in prep and not sending yet, so we are not putting Tillamook readers on the Columbia County list. Join the free waitlist and we will email you when the Tillamook edition launches: one email a week with the Editor\u2019s Pick story, what you need to know, more local picks, and your full week of events. Free reader perks will include merch discount codes in the newsletter, with more perks coming. No paywall, unsubscribe anytime.</p>'
+        + '<p><a class="share-btn primary" data-goatcounter-click="newsletter-waitlist-tillamook" href="mailto:nomadov3rland@gmail.com?subject=Tillamook%20County%20Live%20Weekly%20waitlist&body=Please%20add%20me%20to%20the%20free%20Tillamook%20County%20Live%20Weekly%20waitlist.%0A%0AName%3A%0ATown%3A">Join the free waitlist \u2192</a></p>';
+    } else {
+      el.setAttribute('aria-label', 'Columbia County Live Weekly newsletter signup');
+      el.innerHTML = '<div class="card-head"><h2>Columbia County Live Weekly, free in your email</h2></div>'
+        + '<p class="card-note">One email a week: the Editor\u2019s Pick story, what you need to know, more local picks, and your full week of events in one calendar. Free perks for readers include merch discount codes in the newsletter, with more perks coming. Free, no paywall, unsubscribe anytime.</p>'
+        + '<p><a class="share-btn primary" data-goatcounter-click="newsletter-signup" href="https://countyliveweekly.beehiiv.com/subscribe" target="_blank" rel="noopener">Sign up free \u2192</a></p>';
+    }
     return el;
   }
   document.querySelectorAll('section.view').forEach(function (view) {
     if (view.id === 'view-today') {
-      /* Newsletter sits beside the founding sponsors when their
-         desktop grid has open space (Travis, Dec 21 2026). */
       var grids = view.querySelectorAll('.founding-cells');
       for (var i = 0; i < grids.length; i++) {
         if (grids[i].children.length < 4) {
