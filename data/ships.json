@@ -1,45 +1,71 @@
 {
- "fetched_at": "2026-12-22T01:28:55Z",
+ "fetched_at": "2026-12-22T01:33:55Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.63261,
+   "lon": -122.70671,
+   "sog_kn": 0.1,
+   "cog": 350.4,
+   "heading": 126,
+   "nav_status": 1,
+   "updated": "2026-12-22 01:33:59.962378728 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20114,
-   "lon": -123.38689,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-22 01:29:25.064744084 +0000 UTC"
+   "updated": "2026-12-22 01:34:14.337878729 +0000 UTC"
   },
   {
-   "mmsi": 367513220,
-   "name": "VANCOUVER",
-   "lat": 46.09052,
-   "lon": -122.93185,
+   "mmsi": 367604190,
+   "name": "RENE",
+   "lat": 45.79342,
+   "lon": -122.84327,
+   "sog_kn": 1.2,
+   "cog": 178.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 01:34:05.576907901 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.09066,
+   "lon": -122.93207,
    "type_code": 52,
-   "destination": "COL RIVER",
-   "updated": "2026-12-22 01:29:18.112233211 +0000 UTC"
+   "destination": "COL RIVER OPS",
+   "updated": "2026-12-22 01:34:12.958505743 +0000 UTC"
   },
   {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 45.58755,
-   "lon": -122.77074,
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 45.99016,
+   "lon": -122.84135,
    "type_code": 52,
-   "destination": "CSR OPS",
-   "updated": "2026-12-22 01:29:21.342606179 +0000 UTC"
+   "destination": "US^02AK>0T67",
+   "updated": "2026-12-22 01:34:27.199546185 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 320.2,
+   "heading": 156,
+   "nav_status": 0
   },
   {
-   "mmsi": 367047080,
-   "name": "THE CHIEF",
-   "lat": 46.04201,
-   "lon": -122.87893,
-   "sog_kn": 10.5,
-   "cog": 352.2,
-   "heading": 351,
-   "nav_status": 12,
-   "updated": "2026-12-22 01:29:23.506630093 +0000 UTC"
+   "mmsi": 367324020,
+   "name": "MAVERICK",
+   "lat": 46.19972,
+   "lon": -123.38515,
+   "sog_kn": 0,
+   "cog": 38.5,
+   "heading": 324,
+   "nav_status": 5,
+   "updated": "2026-12-22 01:34:23.511917087 +0000 UTC"
   }
  ]
 }
