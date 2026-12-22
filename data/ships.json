@@ -1,95 +1,80 @@
 {
- "fetched_at": "2026-12-22T13:50:00Z",
+ "fetched_at": "2026-12-22T13:55:00Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367531220,
-   "name": "WATCHMAN",
-   "lat": 46.2,
-   "lon": -123.38539,
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 13:55:19.203486892 +0000 UTC"
+  },
+  {
+   "mmsi": 441307000,
+   "name": "BOYANG TAURUS",
+   "lat": 46.05845,
+   "lon": -122.88299,
+   "sog_kn": 8.7,
+   "cog": 167,
+   "heading": 165,
+   "nav_status": 0,
+   "updated": "2026-12-22 13:55:11.695709225 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.17719,
+   "lon": -123.35742,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "nav_status": 8,
-   "updated": "2026-12-22 13:50:15.051475205 +0000 UTC"
+   "cog": 285.4,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-22 13:55:17.321833819 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.7713,
+   "lon": -122.76849,
+   "sog_kn": 10.6,
+   "cog": 339,
+   "heading": 339,
+   "nav_status": 12,
+   "updated": "2026-12-22 13:55:19.601572681 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 45.58078,
+   "lon": -122.76006,
+   "sog_kn": 0,
+   "cog": 185,
+   "heading": 122,
+   "nav_status": 5,
+   "updated": "2026-12-22 13:55:19.720632417 +0000 UTC"
   },
   {
    "mmsi": 368121540,
    "name": "RANDY S",
-   "lat": 45.99092,
-   "lon": -122.84118,
+   "lat": 45.99078,
+   "lon": -122.84148,
    "sog_kn": 0,
-   "cog": 330.8,
-   "heading": 153,
+   "cog": 316.4,
+   "heading": 151,
    "nav_status": 0,
-   "updated": "2026-12-22 13:50:22.516959006 +0000 UTC"
+   "updated": "2026-12-22 13:55:22.231552633 +0000 UTC"
   },
   {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61109,
-   "lon": -122.61289,
-   "sog_kn": 0,
-   "cog": 120.8,
-   "heading": 120,
-   "nav_status": 15,
-   "updated": "2026-12-22 13:50:22.551940632 +0000 UTC"
-  },
-  {
-   "mmsi": 563077500,
-   "name": "AOM SVEVA",
-   "lat": 45.63919,
-   "lon": -122.77779,
+   "mmsi": 249871000,
+   "name": "HEMUS",
+   "lat": 46.066,
+   "lon": -122.88883,
    "type_code": 70,
-   "destination": "US PDX",
-   "updated": "2026-12-22 13:50:39.617174204 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 222.1,
-   "heading": 229,
-   "nav_status": 5
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20112,
-   "lon": -123.38688,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-22 13:50:29.347984238 +0000 UTC"
-  },
-  {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 45.6303,
-   "lon": -122.69535,
-   "sog_kn": 0,
-   "cog": 135.2,
-   "heading": 127,
-   "nav_status": 5,
-   "updated": "2026-12-22 13:50:34.482930537 +0000 UTC"
-  },
-  {
-   "mmsi": 367608420,
-   "name": "PETER J BRIX",
-   "lat": 45.58757,
-   "lon": -122.77039,
-   "sog_kn": 0,
-   "cog": 197.3,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-22 13:50:35.53016638 +0000 UTC"
-  },
-  {
-   "mmsi": 367653630,
-   "name": "OSCAR B",
-   "lat": 46.15341,
-   "lon": -123.37712,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-22 13:50:37.643145392 +0000 UTC"
+   "destination": "USKAM",
+   "updated": "2026-12-22 13:55:25.738369999 +0000 UTC"
   }
  ]
 }
