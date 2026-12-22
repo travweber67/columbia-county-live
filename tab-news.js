@@ -158,7 +158,10 @@
     if (isNaN(d.getTime())) return 999;
     return (Date.now() - d.getTime()) / 86400000;
   }
-  function effRank(s) { return storyAgeDays(s) <= 2 ? (s.rank || 50) : 99; }
+  /* Exclusive placement (Travis, Dec 22 2026): the flagged exclusive
+     fronts Today and tops Local News until the next exclusive replaces
+     it; freshness decay applies to regular stories only. */
+  function effRank(s) { return (isExclusive(s) || storyAgeDays(s) <= 2) ? (s.rank || 50) : 99; }
   function freshSort(a, b) {
     var r = effRank(a) - effRank(b);
     if (r) return r;
@@ -171,7 +174,7 @@
        own-source original with full text, then to nothing. */
     for (var i = 0; i < list.length; i++) {
       if (list[i].featured) {
-        if (storyAgeDays(list[i]) <= 2) return list[i];
+        if (isExclusive(list[i]) || storyAgeDays(list[i]) <= 2) return list[i];
         var fresh = list.filter(function (s) { return storyAgeDays(s) <= 2; }).sort(freshSort);
         if (fresh.length) return fresh[0];
         return list[i];

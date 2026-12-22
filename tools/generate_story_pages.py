@@ -138,6 +138,20 @@ def assign_slugs(stories):
 def esc(s):
     return html.escape(str(s if s is not None else ''), quote=True)
 
+URL_RE = re.compile(r'https?://[^\s<]+')
+
+
+def linkify(text):
+    """Escape text, then anchor bare URLs (trailing punctuation stays text)."""
+    def repl(m):
+        url, trail = m.group(0), ''
+        while url and url[-1] in '.,;:!?':
+            trail, url = url[-1] + trail, url[:-1]
+        while url.endswith(')') and url.count('(') < url.count(')'):
+            trail, url = ')' + trail, url[:-1]
+        return '<a href="%s">%s</a>%s' % (url, url, trail)
+    return URL_RE.sub(repl, esc(text))
+
 
 HR_LINE = re.compile(r'^\s*(?:-{3,}|\*{3,}|_{3,})\s*$')
 
@@ -606,7 +620,7 @@ def render_story(s, stories, cfg, today):
         parts.append(vid)
     docs = s.get('docs') or []
     for p in paras:
-        parts.append(chapter_html(p) or ('<p>%s</p>' % esc(p)))
+        parts.append(chapter_html(p) or ('<p>%s</p>' % linkify(p)))
         for d in docs:
             if (d.get('after') or '') and d['after'] in p:
                 parts.append(docfig_html(d, base))
