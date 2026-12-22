@@ -3389,7 +3389,7 @@ function renderEvents() {
   const body = $('events-body');
   if (!eventsCache) return;
   const snap = eventsCache;
-  const evs = (snap.events || []).slice().sort((a, b) =>
+  const evs = (snap.events || []).filter(ev => ev.date >= todayStrPT()).sort((a, b) =>
     a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
                       : (a.date < b.date ? -1 : 1));
   const inFilter = evs.filter(ev => eventMatchesFilter(ev, currentEventFilter));
@@ -3422,7 +3422,7 @@ function renderEvents() {
        and hide the rest entirely, bazaar included. The day markers
        likewise read the full set, so a day with events always shows
        its dot. The default coming-up list keeps the cap as designed. */
-    let list = shown;
+    let list = shown.filter(ev => !evEnded(ev, today));
     if (cevDay) list = kindShown.filter(ev => ev.date === cevDay);
     const collapsed = !cevDay && !cevOpen && list.length > CEV_FIRST;
     const visible = collapsed ? list.slice(0, CEV_FIRST) : list;
@@ -3597,7 +3597,7 @@ function todayStrPT() {
    get promoted as the next event. Asterisks from source titles are
    stripped for display. */
 function glanceIsNotice(ev) {
-  return /\b(closed|closing early|cancell?ed|no\b[^()]*\bmeeting|furlough|offices closed)\b/i.test(ev.title || "");
+  return evsIsNonEvent(ev);
 }
 function nowMinutesPT(){var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());var h=+p.find(x=>x.type==="hour").value%24,m=+p.find(x=>x.type==="minute").value;return h*60+m;}
 function evEnded(ev,today){if(ev.date<today)return true;if(ev.date>today)return false;var t=parseTimeToMinutes(ev.time);return t>0&&t<nowMinutesPT();}
@@ -3608,7 +3608,8 @@ async function loadGlanceNextEvent() {
     const snap = await getSnapshot('events.json');
     const fbSnap = await getFbEventsSnap();
     const today = todayStrPT();
-    const evs = mergeFbInto(snap.events || [], fbSnap).filter(ev => !evEnded(ev,today) && !glanceIsNotice(ev)).slice().sort((a, b) =>
+    const cSnap = await getCommunityEventsSnap();
+    const evs = mergeCommunityInto(mergeFbInto(snap.events || [], fbSnap), cSnap).filter(ev => !evEnded(ev,today) && !glanceIsNotice(ev)).slice().sort((a, b) =>
       a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
                         : (a.date < b.date ? -1 : 1));
     const el = $('glance-events-val');
@@ -4154,7 +4155,7 @@ function buildBriefing() {
   // Today's events — from the same snapshot the events card renders
   if (eventsCache && (eventsCache.events || []).length) {
     const today = todayStrPT();
-    const todays = eventsCache.events.filter(ev => ev.date === today)
+    const todays = eventsCache.events.filter(ev => ev.date === today && !evsIsNonEvent(ev) && !evEnded(ev, today))
       .slice().sort((a, b) => parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time));
     if (todays.length) {
       lines.push('📅 Today around the county (' + todays.length + (todays.length === 1 ? ' event' : ' events') + '):');
@@ -5055,7 +5056,7 @@ function buildSpokenBriefing() {
   // Today's events — counted, soonest few named
   if (eventsCache && (eventsCache.events || []).length) {
     const today = todayStrPT();
-    const todays = eventsCache.events.filter(ev => ev.date === today)
+    const todays = eventsCache.events.filter(ev => ev.date === today && !evsIsNonEvent(ev) && !evEnded(ev, today))
       .slice().sort((a, b) => parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time));
     if (todays.length) {
       let line = 'Today around the county, ' + todays.length + (todays.length === 1 ? ' event' : ' events') + ': '
@@ -8548,7 +8549,7 @@ function buildPrintSheet() {
 
   // Today's events — the same snapshot the events card renders
   if (eventsCache && (eventsCache.events || []).length) {
-    const todays = eventsCache.events.filter(ev => ev.date === todayStrPT())
+    const todays = eventsCache.events.filter(ev => ev.date === todayStrPT() && !evsIsNonEvent(ev) && !evEnded(ev, ev.date))
       .slice().sort((a, b) => parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time));
     let inner = '';
     if (todays.length) {
@@ -11337,7 +11338,7 @@ function evsSeriesKeyOf(ev) {
      names the library — stands in. (v199 keyed on the raw location
      string and split every library series in two: feed records with
      no location vs community records with the full address.) */
-  if (/^community meals/i.test(ev.title || '')) return 'community meals free dinner|first lutheran fellowship hall';
+  // Different menus must keep their own dates and descriptions.
   var venue = normalizeEventTitle((ev.location || '').split(',')[0]);
   if (!venue) venue = normalizeEventTitle(ev.source || '');
   return normalizeEventTitle(ev.title) + '|' + venue;
@@ -11394,7 +11395,6 @@ function evsRangeWhen(dates, times) {
 var EVS_APPROVED_IMGS = {
   "2027-01-03|first meeting of the new year": ["img/events/ev-owen-rodeo-meeting.jpg", "File photo: rodeo grounds ticket booth and arena fence, not the Vernonia meeting place. Photo: SounderBruce via Wikimedia Commons, CC BY-SA 4.0"],
   "2026-12-22|community meals free dinner: baked ham dinner": ["img/events/ev-community-meals-ham.jpg", "File photo: baked ham. Photo: Renee Comet / National Cancer Institute, public domain, via Wikimedia Commons"],
-  "2026-12-29|community meals free dinner: menu to be determined": ["img/events/ev-community-meals-ham.jpg", "File photo: baked ham from the Dec. 22 dinner; Dec. 29 menu to be determined. Photo: Renee Comet / National Cancer Institute, public domain, via Wikimedia Commons"],
   "2027-01-05|january 2027 meeting": ["img/events/ev-womens-power-hour-jan.jpg", "Photo: Rawpixel Ltd via Wikimedia Commons, CC BY 2.0"],
   "2027-01-05|social security workshop | warren country inn": ["img/events/ev-social-security-workshop.jpg", "Photo: Free Images via Wikimedia Commons, CC BY 2.0"],
   "2027-01-06|medicare 101 workshop | warren country inn": ["img/events/ev-medicare-101.jpg", "Photo: https://www.medicare.gov via Wikimedia Commons, Public domain"],
@@ -11437,6 +11437,22 @@ var EVS_INFO = [
 function evsEnrich(ev) {
   if (!ev || ev._enriched) return ev;
   ev._enriched = 1;
+  // The organizer supplied these venues in the event description.
+  const details = {
+    'https://www.facebook.com/events/2260612778167399/': ['Warren Country Inn, 56575 Columbia River Hwy, Warren, OR'],
+    'https://www.facebook.com/events/1659058385920187/': ['Warren Country Inn, 56575 Columbia River Hwy, Warren, OR'],
+    'https://www.facebook.com/events/2110535929839489/': ['Columbia County Fairgrounds', 'Doors open at 4 PM and dinner starts at 5 PM. Live and silent auctions and a dessert dash support 2027 Fair & Rodeo Queen Kayla Hunt. Tickets are $30 for adults, $25 for visiting royalty and children ages 6–12, and free for children 5 and younger.'],
+    'https://www.facebook.com/events/4662818860648327/': [null, 'The Agrarian Society meets on the second Friday of the month to discuss local food, land and practical skills. The topic changes monthly. Food and drinks are available for a donation.'],
+    'https://www.facebook.com/events/1886850286072953/': [null, 'Owen Rodeo Entertainment staff and volunteers will discuss the 2027 schedule and insurance policies.'],
+  }[ev.url];
+  if (details) {
+    if (!ev.location && details[0]) ev.location = details[0];
+    if (details[1]) ev.note = details[1];
+  }
+  if (ev.note) ev.note = ev.note.replace(/Coordiantor/g, 'Coordinator');
+  if (ev.location) ev.location = ev.location.replace(/, United States, Oregon (\d{5})$/, ' $1').replace(/\s+,/g, ',').replace(/,(?=\S)/g, ', ');
+  if (ev.img === 'img/icons/icon-events.png') ev.img = '';
+  if (ev.img === 'img/events/ev-laundry-day.jpg') ev.img_origin = 'subject-photo';
   var approved = EVS_APPROVED_IMGS[(ev.date || '') + '|' + (ev.title || '').toLowerCase()];
   if (approved) { ev.img = approved[0]; ev.img_credit = approved[1]; ev.img_origin = 'subject-photo'; }
   for (var i = 0; i < EVS_INFO.length; i++) {
@@ -11447,6 +11463,10 @@ function evsEnrich(ev) {
       if (!ev.img && info.img) { ev.img = info.img; ev.img_origin = 'subject-photo'; }
       break;
     }
+  }
+  if (ev.img === 'img/events/ev-produce.jpg') {
+    ev.img_origin = 'Scappoose Public Library flyer';
+    ev.img_credit = 'Flyer courtesy of Scappoose Public Library, used with permission.';
   }
   return ev;
 }
@@ -11466,7 +11486,10 @@ function buildEventScroller() {
   if (!track || typeof eventsCache === 'undefined' || !eventsCache) return;
   var today = todayStrPT();
   evsEnrichAll();
-  var evs = (eventsCache.events || []).filter(function (ev) { return !evEnded(ev,today) && !evsIsNonEvent(ev); });
+  var evs = (eventsCache.events || []).filter(function (ev) {
+    return !evEnded(ev,today) && !evsIsNonEvent(ev) && ev.note && ev.location &&
+      !(ev.date === '2026-12-29' && /^community meals free dinner: menu to be determined/i.test(ev.title));
+  });
   var seen = {}, picked = [];
   evs.forEach(function (ev) {
     var k = evcalKeyOf(ev);
@@ -11509,6 +11532,9 @@ function buildEventScroller() {
     var when = it.dates.length === 1
       ? fmtDay(new Date(ev.date + 'T12:00:00')) + (ev.time ? ' \u00b7 ' + ev.time : '')
       : evsRangeWhen(it.dates, it.members.map(function (m) { return m.time; }));
+    if (it.dates.length > 1 && /^Laundry With Love/i.test(ev.title)) {
+      when = 'Second Friday monthly · ' + fmtDay(new Date(ev.date + 'T12:00:00')) + ', ' + ev.time;
+    }
     var evImg = evsImgFor(ev, evsUsed);
     return '<a class="evs-card" href="#events-card" data-evkey="' + esc(evcalKeyOf(ev)) + '">'
       + '<img class="evs-img' + (evImg.includes('icon-events') ? ' evs-img-icon' : '') + '" src="' + esc(evImg) + '" alt="" loading="lazy" decoding="async">'
@@ -11974,7 +12000,7 @@ setTimeout(function () {
   apply();
 })();
 
-/* Newsletter signup card (Travis, Dec 21 2026): Today after merch,
+/* Newsletter signup card: separate from the Today sponsor panels,
    bottom of every other view. Columbia routes to the live Beehiiv
    signup. Tillamook has no separate sending edition yet (Beehiiv Free
    holds one list and the Dec 21 issue was Columbia-only), so its card
@@ -12003,10 +12029,9 @@ setTimeout(function () {
   }
   document.querySelectorAll('section.view').forEach(function (view) {
     if (view.id === 'view-today') {
-      /* Standalone card below the founding grid, never card-on-card. */
-      var grids = view.querySelectorAll('.founding-cells');
-      var lastGrid = grids[grids.length - 1];
-      if (lastGrid && lastGrid.parentNode) { lastGrid.parentNode.insertBefore(card(), lastGrid.nextSibling); return; }
+      // A sibling of the entire panel, including when mobile moves individual sponsors.
+      var panel = view.querySelector('#founding-panel');
+      if (panel) { panel.after(card()); return; }
       var merch = view.querySelector('#merch-card-today');
       if (merch && merch.parentNode) { merch.parentNode.insertBefore(card(), merch.nextSibling); return; }
     }

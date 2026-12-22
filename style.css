@@ -6133,3 +6133,13 @@ html[data-theme="dark"] .rail-card{
 .hero-inner{padding-top:26px;padding-bottom:34px}
 .newsletter-logo{object-fit:contain;height:180px;padding:10px;box-sizing:border-box}
 @media (max-width:640px){.hero-inner{padding-top:20px;padding-bottom:28px}}
+
+/* Keep the opt-in separate from paid positions and make the full flyers readable. */
+#view-today > .newsletter-card{margin:24px 0}
+@media (min-width:900px){
+  html[data-theme="light"] .tabbar .tab-btn:not(.active){color:#473b2f;text-shadow:none}
+  html[data-theme="light"] .tabbar .tab-btn:not(.active):hover{background:#fff3df}
+}
+:is(.evs-img,.cev-photo):is([src$="/ev-produce.jpg"],[src$="/ev-kids-music.jpg"],[src$="/ev-lego.jpg"],[src$="/ev-storytime.jpg"]){
+  object-fit:contain;object-position:center;background:#fff
+}
