@@ -1,38 +1,45 @@
 {
- "fetched_at": "2026-12-22T11:29:47Z",
+ "fetched_at": "2026-12-22T11:34:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 249871000,
-   "name": "HEMUS",
-   "lat": 46.06612,
-   "lon": -122.88864,
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.64342,
+   "lon": -122.7524,
+   "type_code": 52,
+   "destination": "US^01WG>02MR",
+   "updated": "2026-12-22 11:34:53.35835297 +0000 UTC"
+  },
+  {
+   "mmsi": 314692000,
+   "name": "CENTURION JUKTAS",
+   "lat": 46.10182,
+   "lon": -122.94528,
    "sog_kn": 0,
-   "cog": 23.6,
-   "heading": 164,
-   "nav_status": 1,
-   "updated": "2026-12-22 11:29:54.489664157 +0000 UTC"
+   "cog": 296.8,
+   "heading": 116,
+   "nav_status": 5,
+   "updated": "2026-12-22 11:35:01.535238398 +0000 UTC"
+  },
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58131,
+   "lon": -122.76063,
+   "type_code": 57,
+   "destination": "PORTLAND",
+   "updated": "2026-12-22 11:35:01.870243885 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38689,
+   "lat": 46.20113,
+   "lon": -123.38688,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-22 11:30:15.100278775 +0000 UTC"
-  },
-  {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 45.98397,
-   "lon": -122.83534,
-   "sog_kn": 0,
-   "cog": 332.4,
-   "heading": 154,
-   "nav_status": 5,
-   "updated": "2026-12-22 11:30:05.342274423 +0000 UTC"
+   "updated": "2026-12-22 11:35:10.593359735 +0000 UTC"
   }
  ]
 }
