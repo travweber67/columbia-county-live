@@ -6087,8 +6087,11 @@ html[data-theme="dark"] .since-card .since-dismiss{
    like the rest of the site (Travis, Dec 21 2026). */
 .dir-list{gap:12px}
 .dir-item{border:1px solid rgba(255,255,255,.65);border-radius:16px;padding:16px;
-  background:linear-gradient(rgba(255,253,248,.55),rgba(255,253,248,.55)),url("img/founding-paint.jpg") center/cover no-repeat,#fff8f0;
+  background:linear-gradient(rgba(255,253,248,.28),rgba(255,253,248,.28)),url("img/founding-paint.jpg") center/cover no-repeat,#fff8f0;
   box-shadow:0 8px 22px rgba(30,40,20,.12)}
 .dir-item:first-child{border-top:1px solid rgba(255,255,255,.65)}
 html[data-theme="dark"] .dir-item{border-color:rgba(196,226,196,.2);
   background:linear-gradient(rgba(13,23,16,.55),rgba(13,23,16,.55)),url("img/founding-paint-green.jpg") center/cover no-repeat,#16241a}
+
+@media (min-width:900px){#founding-seats-grid{grid-template-columns:repeat(2,1fr)}}
+.newsletter-cell .share-btn{display:inline-block;margin-top:8px}

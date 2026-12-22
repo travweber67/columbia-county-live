@@ -11971,6 +11971,15 @@ setTimeout(function () {
   }
   document.querySelectorAll('section.view').forEach(function (view) {
     if (view.id === 'view-today') {
+      /* Newsletter sits beside the founding sponsors when their
+         desktop grid has open space (Travis, Dec 21 2026). */
+      var grids = view.querySelectorAll('.founding-cells');
+      for (var i = 0; i < grids.length; i++) {
+        if (grids[i].children.length < 4) {
+          var c = card(); c.className = 'founding-cell newsletter-cell';
+          grids[i].appendChild(c); return;
+        }
+      }
       var merch = view.querySelector('#merch-card-today');
       if (merch && merch.parentNode) { merch.parentNode.insertBefore(card(), merch.nextSibling); return; }
     }
