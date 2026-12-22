@@ -11813,6 +11813,13 @@ function newsOwnFirst(list) {
 /* Freshness decay (Dec 21 night): hand rank leads 2 days, then newer
    stories pass it — stale exclusives must not bury today's originals. */
 function newsEffRank(s) {
+  /* Rank 90+ is the ended/expired marker (e.g. rank 96 on a Monday
+     event story): it must sink below decayed stories, never ride
+     freshness back near the top after its date passes (Dec 22 2026
+     Spice Kits defect). Exclusive keeps its hand rank until replaced,
+     matching tab-news.js. */
+  if (s && s.rank >= 90) return 120;
+  if (s && s.exclusive === true && newsIsOwnStory(s)) return s.rank || 50;
   var d = new Date(((s && (s.published_at || s.date)) || '') + (s && s.published_at ? '' : 'T12:00:00'));
   var age = isNaN(d.getTime()) ? 999 : (Date.now() - d.getTime()) / 86400000;
   return age <= 2 ? (s.rank || 50) : 99;

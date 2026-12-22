@@ -6166,3 +6166,18 @@ html[data-theme="dark"] .rail-card{
 :is(.evs-img,.cev-photo)[src$="/file-music.jpg"]{object-position:50% 77%}
 :is(.evs-img,.cev-photo)[src$="/ev-medicare-101.jpg"]{object-position:center;object-fit:contain}
 .nws-file-caption{display:block;font-size:.74rem;line-height:1.35;color:inherit}
+
+/* Dec 22 2026 leftover-defect fix: phone bottom nav pills share the
+   bar equally (min-width:0 stops long labels widening one pill and
+   squeezing the rest), labels stay one line, and the bar ground is
+   solid so card captions never show through at the fold. */
+@media (max-width:899px){
+  .tabbar{gap:6px;padding-left:8px;padding-right:8px;background:rgba(247,242,226,.98) !important}
+  html[data-theme="dark"] .tabbar{background:rgba(16,27,20,.98) !important}
+  .tabbar .tab-btn{flex:1 1 0;min-width:0}
+  .tabbar .tab-btn>span[data-i18n]{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+}
+@media (max-width:480px){
+  .tabbar .tab-btn{font-size:10px !important;letter-spacing:-.02em;padding-left:1px;padding-right:1px}
+}

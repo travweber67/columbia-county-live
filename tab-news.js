@@ -161,7 +161,7 @@
   /* Exclusive placement (Travis, Dec 22 2026): the flagged exclusive
      fronts Today and tops Local News until the next exclusive replaces
      it; freshness decay applies to regular stories only. */
-  function effRank(s) { return (isExclusive(s) || storyAgeDays(s) <= 2) ? (s.rank || 50) : 99; }
+  function effRank(s) { if (s && s.rank >= 90) return 120; return (isExclusive(s) || storyAgeDays(s) <= 2) ? (s.rank || 50) : 99; }
   function freshSort(a, b) {
     var r = effRank(a) - effRank(b);
     if (r) return r;
