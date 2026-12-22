@@ -3592,6 +3592,8 @@ function todayStrPT() {
 function glanceIsNotice(ev) {
   return /\b(closed|closing early|cancell?ed|no\b[^()]*\bmeeting|furlough|offices closed)\b/i.test(ev.title || "");
 }
+function nowMinutesPT(){var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());var h=+p.find(x=>x.type==="hour").value%24,m=+p.find(x=>x.type==="minute").value;return h*60+m;}
+function evEnded(ev,today){if(ev.date<today)return true;if(ev.date>today)return false;var t=parseTimeToMinutes(ev.time);return t>0&&t<nowMinutesPT();}
 function glanceEventTitle(ev) { return String(ev.title || "").replace(/\*+/g, "").trim(); }
 async function loadGlanceNextEvent() {
   // Next event tile — from the events snapshot, FB events merged in
@@ -3599,7 +3601,7 @@ async function loadGlanceNextEvent() {
     const snap = await getSnapshot('events.json');
     const fbSnap = await getFbEventsSnap();
     const today = todayStrPT();
-    const evs = mergeFbInto(snap.events || [], fbSnap).filter(ev => ev.date >= today && !glanceIsNotice(ev)).slice().sort((a, b) =>
+    const evs = mergeFbInto(snap.events || [], fbSnap).filter(ev => !evEnded(ev,today) && !glanceIsNotice(ev)).slice().sort((a, b) =>
       a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
                         : (a.date < b.date ? -1 : 1));
     const el = $('glance-events-val');
@@ -4506,7 +4508,7 @@ function homeGlancePass() {
   if (!homeTown || !eventsCache || !eventsCache.events) return;
   const today = todayStrPT();
   const mine = eventsCache.events
-    .filter(ev => ev.date >= today && !glanceIsNotice(ev) && (ev.source || '').indexOf(homeTown.name) !== -1)
+    .filter(ev => !evEnded(ev,today) && !glanceIsNotice(ev) && (ev.source || '').indexOf(homeTown.name) !== -1)
     .sort((a, b) => a.date === b.date
       ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
       : (a.date < b.date ? -1 : 1));
@@ -11406,7 +11408,7 @@ function buildEventScroller() {
   if (!track || typeof eventsCache === 'undefined' || !eventsCache) return;
   var today = todayStrPT();
   evsEnrichAll();
-  var evs = (eventsCache.events || []).filter(function (ev) { return ev.date >= today && !evsIsNonEvent(ev); });
+  var evs = (eventsCache.events || []).filter(function (ev) { return !evEnded(ev,today) && !evsIsNonEvent(ev); });
   var seen = {}, picked = [];
   evs.forEach(function (ev) {
     var k = evcalKeyOf(ev);
@@ -11436,8 +11438,6 @@ function buildEventScroller() {
              special: members.some(evsIsSpecial) };
   });
   items.sort(function (a, b) {
-    var sa = a.special ? 0 : 1, sb = b.special ? 0 : 1;
-    if (sa !== sb) return sa - sb;
     if (a.dates[0] !== b.dates[0]) return a.dates[0] < b.dates[0] ? -1 : 1;
     return parseTimeToMinutes(a.rep.time) - parseTimeToMinutes(b.rep.time);
   });
