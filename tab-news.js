@@ -148,11 +148,35 @@
     if (isNaN(d.getTime())) return '';
     return d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
   }
+
+  /* Freshness decay (Dec 21 night): a hand-set rank/featured flag
+     leads for 2 days, then yields to newer stories. Without this the
+     Dec 18/16 exclusives fronted the site while Dec 21 originals sat
+     below them. */
+  function storyAgeDays(s) {
+    var d = new Date(((s && (s.published_at || s.date)) || '') + (s && s.published_at ? '' : 'T12:00:00'));
+    if (isNaN(d.getTime())) return 999;
+    return (Date.now() - d.getTime()) / 86400000;
+  }
+  function effRank(s) { return storyAgeDays(s) <= 2 ? (s.rank || 50) : 99; }
+  function freshSort(a, b) {
+    var r = effRank(a) - effRank(b);
+    if (r) return r;
+    var da = a.published_at || a.date || '', db = b.published_at || b.date || '';
+    return da < db ? 1 : (da > db ? -1 : 0);
+  }
   function pickFeatured(list) {
     /* THE featured story is the one flagged featured:true in the data
        (set by hand for the lead exclusive); fall back to the strongest
        own-source original with full text, then to nothing. */
-    for (var i = 0; i < list.length; i++) { if (list[i].featured) return list[i]; }
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].featured) {
+        if (storyAgeDays(list[i]) <= 2) return list[i];
+        var fresh = list.filter(function (s) { return storyAgeDays(s) <= 2; }).sort(freshSort);
+        if (fresh.length) return fresh[0];
+        return list[i];
+      }
+    }
     for (var j = 0; j < list.length; j++) {
       var s = list[j];
       if (isOwn(s) && (s.summary || '').length > 600) return s;
@@ -259,7 +283,7 @@
   var stories = [];
   function render() {
     var upd = document.getElementById('tab-news-updated');
-    if (upd && stories.length) upd.textContent = 'Updated ' + whenLabel(stories[0].date);
+    if (upd && stories.length) upd.textContent = 'Updated ' + whenLabel(stories.map(function(s){return s.date||'';}).sort().pop());
     var featured = pickFeatured(stories);
     /* Travis Dec 21: ALL stories in the news scroller, ranked by
        importance (rank 1 = biggest, first three descending), same
@@ -465,7 +489,7 @@
       if (da !== db) return da < db ? 1 : -1;
       return (b.summary || '').length - (a.summary || '').length;
     });
-    stories = dedupeClusters(merged); stories.sort(function(a,b){return (a.rank||99)-(b.rank||99);});
+    stories = dedupeClusters(merged); stories.sort(freshSort);
     if (!stories.length) {
       track.innerHTML = '<p class="loading">No stories right now.</p>';
       grid.innerHTML = '';
