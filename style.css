@@ -6113,11 +6113,23 @@ html[data-theme="dark"] .rail-card{
 .newsletter-card .card-head{margin-top:16px}
 .newsletter-card p:last-child{margin-bottom:18px}
 
-/* New county logo in header + pullout, transparent, larger;
-   taller top card; redundant county text removed (Travis, Dec 21 2026). */
-.brand-mark{background:transparent!important;border:none!important;box-shadow:none!important;padding:0!important}
-.brand-mark img.brand-logo{width:118px!important;height:auto!important;border-radius:0!important;height:auto;display:block;filter:drop-shadow(0 3px 10px rgba(0,0,0,.45))}
-.drawer-brand img.drawer-logo{width:150px!important;height:auto!important;border-radius:0!important}
+/* Keep the menu badge beside the artwork, including on narrow phones. */
+.brand-mark.menu-btn{
+  display:flex;align-items:flex-end;gap:8px;padding:0;border:0;
+  background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;
+}
+.brand-mark.menu-btn img.brand-logo{
+  display:block;width:clamp(88px,26vw,108px);height:auto;border-radius:0;
+  filter:drop-shadow(0 1px 2px rgba(0,0,0,.85)) drop-shadow(0 3px 9px rgba(0,0,0,.55));
+}
+.brand-mark.menu-btn .menu-badge{position:static;width:30px;height:30px;gap:3px;border-radius:9px}
+.brand-mark.menu-btn .menu-badge span{width:15px}
+.brand-mark.menu-btn:hover .menu-badge{background:#ffca75}
+.brand-mark.menu-btn:focus-visible{outline:3px solid #fff;outline-offset:4px;box-shadow:0 0 0 8px #142128}
+#drawer .drawer-head{background:#172729;color:#fff7e9}
+.drawer-brand img.drawer-logo{display:block;width:clamp(78px,22vw,96px);height:auto;border-radius:0}
+#drawer-close{width:44px;height:44px;border-color:rgba(255,255,255,.5)}
+#drawer-close:hover,#drawer-close:focus-visible{border-color:var(--warm-fill);outline-color:var(--warm-fill)}
 .hero-inner{padding-top:26px;padding-bottom:34px}
 .newsletter-logo{object-fit:contain;height:180px;padding:10px;box-sizing:border-box}
-@media (max-width:640px){.brand-mark img.brand-logo{width:96px!important}.hero-inner{padding-top:20px;padding-bottom:28px}}
+@media (max-width:640px){.hero-inner{padding-top:20px;padding-bottom:28px}}

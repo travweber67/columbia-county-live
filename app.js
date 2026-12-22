@@ -9145,12 +9145,14 @@ function initDrawer() {
   const drawer = $('drawer'), backdrop = $('drawer-backdrop'),
         openBtn = $('menu-btn'), closeBtn = $('drawer-close');
   if (!drawer || !openBtn) return;
-  let lastFocus = null;
+  let hideTimer;
   function openDrawer() {
-    lastFocus = document.activeElement;
+    clearTimeout(hideTimer);
     drawer.hidden = false;
+    drawer.inert = false;
     if (backdrop) backdrop.hidden = false;
     requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (drawer.inert) return;
       drawer.classList.add('open');
       if (backdrop) backdrop.classList.add('open');
     }));
@@ -9159,14 +9161,29 @@ function initDrawer() {
     if (closeBtn) closeBtn.focus();
   }
   function closeDrawer() {
-    if (drawer.hidden) return;
+    if (drawer.hidden || drawer.inert) return;
+    drawer.inert = true;
     drawer.classList.remove('open');
     if (backdrop) backdrop.classList.remove('open');
     document.body.classList.remove('drawer-on');
     openBtn.setAttribute('aria-expanded', 'false');
-    setTimeout(() => { drawer.hidden = true; if (backdrop) backdrop.hidden = true; }, 320);
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
+    hideTimer = setTimeout(() => {
+      drawer.hidden = true;
+      if (backdrop) backdrop.hidden = true;
+    }, 320);
+    openBtn.focus({ preventScroll: true });
   }
+  // Keep keyboard navigation inside the modal while it is open.
+  drawer.addEventListener('keydown', ev => {
+    if (ev.key !== 'Tab') return;
+    const items = Array.from(drawer.querySelectorAll('button:enabled, a[href]'))
+      .filter(el => el.tabIndex >= 0 && el.getClientRects().length);
+    const first = items[0], last = items[items.length - 1];
+    if (ev.shiftKey ? document.activeElement === first : document.activeElement === last) {
+      ev.preventDefault();
+      (ev.shiftKey ? last : first).focus();
+    }
+  });
   openBtn.addEventListener('click', openDrawer);
   if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
   if (backdrop) backdrop.addEventListener('click', closeDrawer);

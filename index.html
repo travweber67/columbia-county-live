@@ -36,7 +36,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="manifest" href="manifest.webmanifest?v=98">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=98">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=286">
+<link rel="stylesheet" href="style.css?v=287">
 <link rel="stylesheet" href="merch.css?v=5">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=98">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=98">
@@ -87,10 +87,9 @@ document.documentElement.setAttribute("data-theme",t);})();
   <div class="hero-inner">
     <div class="hero-top">
       <div class="brand">
-        <!-- v5: the logo IS the menu button now — the courthouse mark
-             with a hamburger badge; it opens the slide-out drawer. -->
-        <button class="brand-mark menu-btn" id="menu-btn" type="button" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" aria-label="Open the menu, every view and section" title="Menu, every view and section">
-          <img class="brand-logo" src="img/logo-ccl-transparent.png" alt="" aria-hidden="true">
+        <!-- The logo and menu badge share one button. -->
+        <button class="brand-mark menu-btn" id="menu-btn" type="button" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" aria-label="Open Columbia County Live menu" title="Menu, every view and section">
+          <img class="brand-logo" src="img/ccl-white-menu.png" width="340" height="367" alt="" aria-hidden="true">
           <span class="menu-badge" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
       </div>
@@ -2857,7 +2856,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
 <aside class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-label="Menu, every view and section on this page">
   <div class="drawer-head">
-    <span class="drawer-brand"><img class="drawer-logo" src="img/logo-ccl-transparent.png" alt="" aria-hidden="true"></span>
+    <span class="drawer-brand"><img class="drawer-logo" src="img/ccl-white-menu.png" width="340" height="367" alt="" aria-hidden="true"></span>
     <button class="drawer-close" id="drawer-close" type="button" aria-label="Close the menu">✕</button>
   </div>
   <nav class="drawer-nav" aria-label="Views and sections">
@@ -3191,7 +3190,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=286"></script>
+<script src="app.js?v=287"></script>
 <script src="merch.js?v=5" defer></script>
 <script data-goatcounter="https://columbiacountylive.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
