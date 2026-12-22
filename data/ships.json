@@ -1,35 +1,91 @@
 {
- "fetched_at": "2026-12-22T03:59:07Z",
+ "fetched_at": "2026-12-22T04:04:08Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 338925394,
-   "name": "USAV CARNEY ISLAND",
-   "lat": 45.6141,
-   "lon": -122.62665,
-   "type_code": 35,
-   "updated": "2026-12-22 03:59:26.245503721 +0000 UTC"
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64789,
+   "lon": -122.74101,
+   "sog_kn": 0,
+   "cog": 112.3,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-22 04:04:50.26874144 +0000 UTC",
+   "type_code": 52,
+   "destination": "RIVERGATE"
+  },
+  {
+   "mmsi": 367608420,
+   "name": "PETER J BRIX",
+   "lat": 45.65525,
+   "lon": -122.75621,
+   "type_code": 52,
+   "destination": "US^0R88>0UJB",
+   "updated": "2026-12-22 04:04:32.646341117 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09243,
+   "lon": -122.9204,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-22 04:04:35.161662116 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.09236,
+   "lon": -122.92044,
+   "sog_kn": 0.3,
+   "cog": 149.7,
+   "heading": 105,
+   "nav_status": 0,
+   "updated": "2026-12-22 04:04:41.234191158 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38692,
+   "lat": 46.20115,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-22 03:59:39.535756978 +0000 UTC"
+   "updated": "2026-12-22 04:04:45.350956135 +0000 UTC"
   },
   {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 45.66475,
-   "lon": -122.76549,
-   "sog_kn": 0.1,
-   "cog": 360,
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.78675,
+   "lon": -122.77568,
+   "sog_kn": 8.6,
+   "cog": 333.9,
+   "heading": 334,
+   "nav_status": 1,
+   "updated": "2026-12-22 04:04:42.687327409 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.64352,
+   "lon": -122.75245,
+   "sog_kn": 0,
+   "cog": 242.8,
    "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-22 04:04:43.964261313 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.0926,
+   "lon": -122.92085,
+   "sog_kn": 0.7,
+   "cog": 202.4,
+   "heading": 286,
    "nav_status": 3,
-   "updated": "2026-12-22 03:59:41.275153517 +0000 UTC"
+   "updated": "2026-12-22 04:04:45.270257592 +0000 UTC"
   }
  ]
 }
