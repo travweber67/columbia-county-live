@@ -1166,13 +1166,13 @@ function renderRoads(roads, camerasSnap) {
   });
   bh += '</div>';
   bEl.innerHTML = bh;
-  setSpot('spot-bridge', b.status === 'clear' ? 'Bridge clear' : 'Bridge not clear', b.status !== 'clear');
+  setSpot('spot-bridge', b.status === 'clear' ? 'Lewis & Clark Bridge clear' : 'Lewis & Clark Bridge not clear', b.status !== 'clear');
   /* Highway spot: any live ODOT incident on the US-30 corridor whose
      own title reports real impacts (the feed also carries "No traffic
      impacts" notices — those are not incidents) = not clear. */
   const hwBad = (roads.incidents || []).some(i => /^US30/.test(i.route || '')
     && !/no traffic impacts/i.test(i.title || ''));
-  setSpot('spot-highway', hwBad ? 'Highway not clear' : 'Highway clear', hwBad);
+  setSpot('spot-highway', hwBad ? 'Highway 30 not clear' : 'Highway 30 clear', hwBad);
   // ODOT incidents — scoped by the fetcher to the ones ODOT locates in
   // the county area (build batch 2026-11-04, research ADD 2 / R1: the
   // verdict and this list used to carry the whole statewide feed count).
@@ -11951,4 +11951,26 @@ setTimeout(function () {
   if (mq.addEventListener) { mq.addEventListener("change", apply); }
   else if (mq.addListener) { mq.addListener(apply); }
   apply();
+})();
+
+/* Newsletter signup card (Travis, Dec 21 2026): Today after merch,
+   bottom of every other view. Simple button to Beehiiv subscribe. */
+(function () {
+  var county = /tillamook/i.test(document.title) ? 'Tillamook' : 'Columbia';
+  function card() {
+    var el = document.createElement('article');
+    el.className = 'card newsletter-card';
+    el.setAttribute('aria-label', county + ' County Live Weekly newsletter signup');
+    el.innerHTML = '<div class="card-head"><h2>' + county + ' County Live Weekly, free in your email</h2></div>'
+      + '<p class="card-note">One email a week: the Editor\u2019s Pick story, what you need to know, more local picks, and your full week of events in one calendar. Free, no paywall, unsubscribe anytime.</p>'
+      + '<p><a class="share-btn primary" data-goatcounter-click="newsletter-signup" href="https://countyliveweekly.beehiiv.com/subscribe" target="_blank" rel="noopener">Sign up free \u2192</a></p>';
+    return el;
+  }
+  document.querySelectorAll('section.view').forEach(function (view) {
+    if (view.id === 'view-today') {
+      var merch = view.querySelector('#merch-card-today');
+      if (merch && merch.parentNode) { merch.parentNode.insertBefore(card(), merch.nextSibling); return; }
+    }
+    view.appendChild(card());
+  });
 })();
