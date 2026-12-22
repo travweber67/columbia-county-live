@@ -3071,13 +3071,19 @@ function getFbEventsSnap() {
 function normalizeEventTitle(t) {
   return (t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
 }
+function evIsListingNotEvent(ev) {
+  /* Rental/vacancy listings scraped as Facebook events are not events
+     (Travis, Dec 21 2026: the Myrtle Street "For Rent" vacancy). */
+  return /^for rent\b/i.test((ev && ev.title) || '') ||
+    /\bvacancy (coming )?open\b/i.test(((ev && ev.title) || '') + ' ' + ((ev && ev.note) || ''));
+}
 function mergeFbInto(events, fbSnap) {
-  const base = events || [];
+  const base = (events || []).filter(ev => !evIsListingNotEvent(ev));
   if (!fbSnap || !Array.isArray(fbSnap.events)) return base.slice();
   const seen = new Set(base.map(ev => ev.date + '|' + normalizeEventTitle(ev.title)));
   const out = base.slice();
   fbSnap.events.forEach(ev => {
-    if (!ev || !ev.date || !ev.title) return;
+    if (!ev || !ev.date || !ev.title || evIsListingNotEvent(ev)) return;
     const key = ev.date + '|' + normalizeEventTitle(ev.title);
     if (seen.has(key)) return; // the calendar version wins
     seen.add(key);
@@ -11309,6 +11315,7 @@ function evsSeriesKeyOf(ev) {
      names the library — stands in. (v199 keyed on the raw location
      string and split every library series in two: feed records with
      no location vs community records with the full address.) */
+  if (/^community meals/i.test(ev.title || '')) return 'community meals free dinner|first lutheran fellowship hall';
   var venue = normalizeEventTitle((ev.location || '').split(',')[0]);
   if (!venue) venue = normalizeEventTitle(ev.source || '');
   return normalizeEventTitle(ev.title) + '|' + venue;
@@ -11363,7 +11370,9 @@ function evsRangeWhen(dates, times) {
    so a licensed subject photo can never wander onto another event.
    Organizer originals without permission remain held off-site. */
 var EVS_APPROVED_IMGS = {
-  "2027-01-03|first meeting of the new year": ["img/events/ev-owen-rodeo-meeting.jpg", "Photo: Chris Woodrich via Wikimedia Commons, CC BY-SA 4.0"],
+  "2027-01-03|first meeting of the new year": ["img/events/ev-owen-rodeo-meeting.jpg", "File photo: rodeo grounds ticket booth and arena fence, not the Vernonia meeting place. Photo: SounderBruce via Wikimedia Commons, CC BY-SA 4.0"],
+  "2026-12-22|community meals free dinner: baked ham dinner": ["img/events/ev-community-meals-ham.jpg", "File photo: baked ham. Photo: Renee Comet / National Cancer Institute, public domain, via Wikimedia Commons"],
+  "2026-12-29|community meals free dinner: menu to be determined": ["img/events/ev-community-meals-ham.jpg", "File photo: baked ham from the Dec. 22 dinner; Dec. 29 menu to be determined. Photo: Renee Comet / National Cancer Institute, public domain, via Wikimedia Commons"],
   "2027-01-05|january 2027 meeting": ["img/events/ev-womens-power-hour-jan.jpg", "Photo: Rawpixel Ltd via Wikimedia Commons, CC BY 2.0"],
   "2027-01-05|social security workshop | warren country inn": ["img/events/ev-social-security-workshop.jpg", "Photo: Free Images via Wikimedia Commons, CC BY 2.0"],
   "2027-01-06|medicare 101 workshop | warren country inn": ["img/events/ev-medicare-101.jpg", "Photo: https://www.medicare.gov via Wikimedia Commons, Public domain"],
@@ -11398,6 +11407,7 @@ var EVS_INFO = [
   [/closed for christmas|closed new year/i, {note:'Scappoose Public Library is closed for the holiday.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
   [/christmas eve - closed|christmas day - closed|new year'?s day - closed/i, {note:'St. Helens city offices are closed for the holiday: City Hall, public library, police lobby, recreation and city shops.', location:'City of St. Helens'}],
   [/city offices closed/i, {note:'City offices are closed for the holiday.', location:'City of Scappoose'}],
+  [/service notice.*special office hours/i, {note:'Columbia County holiday hours: non-essential county offices are closed Dec. 24 for the mandated furlough and Dec. 25 for Christmas. Public Works is open Dec. 24, 7:30 to 11:30 AM; the Columbia Transfer Station is open Dec. 24, 8:00 AM to 1:00 PM; both are closed Dec. 25.', location:'Columbia County', img:'img/card-courthouse.jpg'}],
   [/non-essential county offices closed/i, {note:'Non-essential Columbia County offices are closed for the furlough day.', location:'Columbia County'}],
   [/closing early new year/i, {note:'Scappoose Public Library closes early for New Year\u2019s Eve.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
   [/open noon-5pm/i, {note:'St. Helens Public Library is open noon to 5 PM today.', location:'St. Helens Public Library'}]
@@ -11426,7 +11436,7 @@ function evsEnrichAll() {
    information, not events: they stay in the calendar and never ride
    the scroller or the next-event pill (Travis, Dec 21 2026). */
 function evsIsNonEvent(ev) {
-  return /closed|closure|cancel|no city council meeting|no meeting|furlough|closing early|open noon/i
+  return /closed|closure|cancel|no city council meeting|no meeting|furlough|closing early|open noon|service notice|special office hours/i
     .test(ev.title || '');
 }
 function buildEventScroller() {
