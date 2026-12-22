@@ -1,6 +1,49 @@
 {
- "fetched_at": "2026-12-22T15:30:09Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-22T15:35:09Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19997,
+   "lon": -123.38552,
+   "sog_kn": 0,
+   "cog": 15.8,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-22 15:35:41.884254336 +0000 UTC"
+  },
+  {
+   "mmsi": 367513150,
+   "name": "COLUMBIA",
+   "lat": 46.02116,
+   "lon": -122.86766,
+   "sog_kn": 0.2,
+   "cog": 123.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 15:35:46.430201133 +0000 UTC"
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 45.6302,
+   "lon": -122.6954,
+   "type_code": 70,
+   "destination": "US VAN",
+   "updated": "2026-12-22 15:35:47.353340695 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15344,
+   "lon": -123.37714,
+   "sog_kn": 0,
+   "cog": 183.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 15:35:47.686395059 +0000 UTC"
+  }
+ ]
 }
