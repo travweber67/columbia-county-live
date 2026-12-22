@@ -1,6 +1,81 @@
 {
- "fetched_at": "2026-12-22T14:40:05Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-22T14:45:05Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09408,
+   "lon": -122.94274,
+   "sog_kn": 0,
+   "cog": 288.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 14:45:41.991920495 +0000 UTC",
+   "type_code": 69
+  },
+  {
+   "mmsi": 367531220,
+   "name": "WATCHMAN",
+   "lat": 46.20003,
+   "lon": -123.38544,
+   "type_code": 99,
+   "destination": "NAKNEK",
+   "updated": "2026-12-22 14:45:31.488317553 +0000 UTC"
+  },
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.6435,
+   "lon": -122.72518,
+   "type_code": 57,
+   "destination": "XX XXX>US^0ZBC",
+   "updated": "2026-12-22 14:45:36.976460698 +0000 UTC"
+  },
+  {
+   "mmsi": 303890000,
+   "name": "NELSON V. BRITTIN",
+   "lat": 45.59403,
+   "lon": -122.77218,
+   "sog_kn": 0,
+   "cog": 131,
+   "heading": 149,
+   "nav_status": 5,
+   "updated": "2026-12-22 14:45:38.765789803 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 46.02721,
+   "lon": -122.86998,
+   "sog_kn": 0,
+   "cog": 255,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 14:45:45.250553672 +0000 UTC",
+   "type_code": 31,
+   "destination": "PORTLAND,OR"
+  },
+  {
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.64332,
+   "lon": -122.7512,
+   "type_code": 52,
+   "destination": "PORTLAND,OR",
+   "updated": "2026-12-22 14:45:41.583438457 +0000 UTC"
+  },
+  {
+   "mmsi": 374407000,
+   "name": "CEPHEUS OCEAN",
+   "lat": 46.09924,
+   "lon": -122.93966,
+   "sog_kn": 0,
+   "cog": 195.6,
+   "heading": 111,
+   "nav_status": 5,
+   "updated": "2026-12-22 14:45:50.115542675 +0000 UTC"
+  }
+ ]
 }
