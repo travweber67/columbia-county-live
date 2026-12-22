@@ -11229,7 +11229,8 @@ var EVS_CATS = [
   [/can and bottle|bottle drive/, ['ev-free-coats.jpg']],
   [/glow party/, ['ev-christmas-bingo.jpg']],
   [/pajama/, ['ev-teddy-tea.jpg']],
-  [/whoville|christmas show/, ['ev-choir-kids.jpg']]
+  [/whoville|christmas show/, ['ev-choir-kids.jpg']],
+  [/laundry/, ['ev-laundry-day.jpg']]
 ];
 var EVS_SEASONAL = ['img/events/ev-wreath-workshop.jpg']; /* wreath only: presents/cookies/tea as generic holiday art mislead (Travis Dec 18) */
 var EVS_GENERIC = ['img/town-default.jpg', 'img/photo-river-bridge.jpg', 'img/town-rainier.jpg',
@@ -11446,8 +11447,9 @@ function buildEventScroller() {
     var when = it.dates.length === 1
       ? fmtDay(new Date(ev.date + 'T12:00:00')) + (ev.time ? ' \u00b7 ' + ev.time : '')
       : evsRangeWhen(it.dates, it.members.map(function (m) { return m.time; }));
+    var evImg = evsImgFor(ev, evsUsed);
     return '<a class="evs-card" href="#events-card" data-evkey="' + esc(evcalKeyOf(ev)) + '">'
-      + '<img class="evs-img" src="' + esc(evsImgFor(ev, evsUsed)) + '" alt="" loading="lazy" decoding="async">'
+      + '<img class="evs-img' + (evImg.includes('icon-events') ? ' evs-img-icon' : '') + '" src="' + esc(evImg) + '" alt="" loading="lazy" decoding="async">'
       + '<span class="evs-body"><span class="evs-when">' + when
       + (it.special ? ' <span class="evs-tag">Special</span>' : '') + '</span>'
       + '<span class="evs-title">' + esc(ev.title || '') + '</span>'
