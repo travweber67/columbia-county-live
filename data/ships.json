@@ -1,47 +1,75 @@
 {
- "fetched_at": "2026-12-22T06:06:35Z",
+ "fetched_at": "2026-12-22T06:09:19Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 352001183,
+   "name": "PAN MAJESTY",
+   "lat": 45.63259,
+   "lon": -122.7067,
+   "type_code": 70,
+   "destination": "USVAN",
+   "updated": "2026-12-22 06:09:35.119423047 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.2011,
-   "lon": -123.38693,
+   "lat": 46.20114,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-22 06:08:05.954599381 +0000 UTC"
+   "updated": "2026-12-22 06:09:53.554479434 +0000 UTC"
   },
   {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08924,
-   "lon": -122.92866,
-   "sog_kn": 0,
-   "cog": 264.7,
-   "heading": 196,
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.6435,
+   "lon": -122.72516,
+   "sog_kn": 0.1,
+   "cog": 114,
+   "heading": 27,
+   "nav_status": 12,
+   "updated": "2026-12-22 06:09:47.52933413 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09239,
+   "lon": -122.92041,
+   "sog_kn": 0.3,
+   "cog": 162,
+   "heading": 118,
    "nav_status": 0,
-   "updated": "2026-12-22 06:07:52.653404746 +0000 UTC"
+   "updated": "2026-12-22 06:09:47.655074826 +0000 UTC"
   },
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.64345,
-   "lon": -122.75277,
-   "type_code": 52,
-   "destination": "US^0UU4>02MR",
-   "updated": "2026-12-22 06:08:00.148131882 +0000 UTC"
+   "mmsi": 338925394,
+   "name": "USAV CARNEY ISLAND",
+   "lat": 45.6141,
+   "lon": -122.62665,
+   "type_code": 35,
+   "updated": "2026-12-22 06:09:49.28122229 +0000 UTC"
   },
   {
-   "mmsi": 368470580,
-   "name": "ASSIST",
-   "lat": 45.64332,
-   "lon": -122.75278,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.98019,
+   "lon": -122.83883,
+   "sog_kn": 8.3,
+   "cog": 148.9,
+   "heading": 148,
    "nav_status": 0,
-   "updated": "2026-12-22 06:08:19.947034598 +0000 UTC"
+   "updated": "2026-12-22 06:09:50.961221839 +0000 UTC"
+  },
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40234,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-22 06:09:53.635339565 +0000 UTC"
   }
  ]
 }
