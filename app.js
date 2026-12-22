@@ -11233,6 +11233,7 @@ var EVS_CATS = [
   [/rodeo queen|coronation/, ['ev-rodeo-hat.jpg']], /* Travis approved bunch1 Dec21 */
   [/be ?2 ?weeks|preparedness/, ['ev-prepared-kit.jpg']], /* Travis approved bunch1 Dec21 */
   [/capital options/, ['ev-calculator.jpg']], /* Travis approved bunch1 Dec21 */
+  [/krispy/, ['ev-krispy-actual.jpg']], /* actual Krispy Kreme GroupRaise photo, obvious-brand no-ask Travis Dec21 */
   [/laundry/, ['ev-laundry-day.jpg']]
 ];
 var EVS_SEASONAL = ['img/events/ev-wreath-workshop.jpg']; /* wreath only: presents/cookies/tea as generic holiday art mislead (Travis Dec 18) */
