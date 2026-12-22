@@ -1,29 +1,57 @@
 {
- "fetched_at": "2026-12-22T03:14:04Z",
+ "fetched_at": "2026-12-22T03:19:04Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367727410,
-   "name": "AMY B",
-   "lat": 45.82654,
-   "lon": -122.7911,
-   "sog_kn": 4.8,
-   "cog": 176.3,
-   "heading": 186,
-   "nav_status": 12,
-   "updated": "2026-12-22 03:14:15.30247188 +0000 UTC"
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 03:19:10.595032087 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.0924,
+   "lon": -122.92054,
+   "sog_kn": 0.6,
+   "cog": 175.7,
+   "heading": 123,
+   "nav_status": 0,
+   "updated": "2026-12-22 03:19:14.83875918 +0000 UTC"
   },
   {
    "mmsi": 367047080,
    "name": "THE CHIEF",
-   "lat": 46.03858,
-   "lon": -122.88027,
-   "sog_kn": 7.4,
-   "cog": 163.8,
-   "heading": 160,
+   "lat": 46.02876,
+   "lon": -122.87501,
+   "sog_kn": 7.5,
+   "cog": 150.6,
+   "heading": 142,
    "nav_status": 12,
-   "updated": "2026-12-22 03:14:15.689627528 +0000 UTC"
+   "updated": "2026-12-22 03:19:23.646159351 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61108,
+   "lon": -122.61292,
+   "type_code": 0,
+   "updated": "2026-12-22 03:19:29.744387119 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64786,
+   "lon": -122.74098,
+   "sog_kn": 0,
+   "cog": 112.5,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-22 03:19:30.102509378 +0000 UTC"
   }
  ]
 }
