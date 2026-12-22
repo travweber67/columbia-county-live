@@ -1,58 +1,53 @@
 {
- "fetched_at": "2026-12-22T23:25:48Z",
+ "fetched_at": "2026-12-22T23:30:49Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
-  {
-   "mmsi": 538009278,
-   "name": "AKTI",
-   "lat": 45.6428,
-   "lon": -122.77201,
-   "type_code": 70,
-   "destination": "USAST",
-   "updated": "2026-12-22 23:26:00.753832864 +0000 UTC"
-  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38691,
+   "lat": 46.20113,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 23:31:15.174637405 +0000 UTC",
    "sog_kn": 0,
    "cog": 337.4,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-22 23:26:20.488239428 +0000 UTC",
-   "type_code": 52,
-   "destination": "SEATTLE WA"
+   "nav_status": 0
   },
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.99842,
-   "lon": -122.85099,
-   "type_code": 52,
-   "destination": "US^0UU4>02MR",
-   "updated": "2026-12-22 23:26:03.34267011 +0000 UTC"
-  },
-  {
-   "mmsi": 338616000,
-   "name": "DUBLIN SEA",
-   "lat": 45.71434,
-   "lon": -122.76779,
-   "sog_kn": 9.3,
-   "cog": 193.4,
-   "heading": 192,
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.72396,
+   "lon": -122.76345,
+   "sog_kn": 8.6,
+   "cog": 4.4,
+   "heading": 4,
    "nav_status": 12,
-   "updated": "2026-12-22 23:26:05.363087797 +0000 UTC"
+   "updated": "2026-12-22 23:31:17.316709642 +0000 UTC"
   },
   {
-   "mmsi": 352001188,
-   "name": "NORD SANTOS",
-   "lat": 45.71053,
-   "lon": -122.76456,
-   "type_code": 70,
-   "destination": "USPDX",
-   "updated": "2026-12-22 23:26:11.816383987 +0000 UTC"
+   "mmsi": 367764250,
+   "name": "PJ BRIX",
+   "lat": 45.82964,
+   "lon": -122.79401,
+   "sog_kn": 8.9,
+   "cog": 200.3,
+   "heading": 196,
+   "nav_status": 0,
+   "updated": "2026-12-22 23:31:30.978590381 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.64343,
+   "lon": -122.75285,
+   "sog_kn": 0,
+   "cog": 221.5,
+   "heading": 228,
+   "nav_status": 5,
+   "updated": "2026-12-22 23:31:31.734981821 +0000 UTC"
   }
  ]
 }
