@@ -3058,7 +3058,9 @@ html[data-theme="dark"] .route-pill{
 .incidents-head{margin-bottom:0;align-items:flex-start}
 .incidents-head h3{
   margin:0;font-size:1.05rem;line-height:1.25;
-  color:#fff;text-shadow:0 1px 10px rgba(12,26,16,.55);
+  color:#22301f;background:rgba(255,253,246,.92);
+  padding:6px 12px;border-radius:999px;display:inline-block;
+  box-shadow:0 2px 10px rgba(12,26,16,.18);
 }
 .incidents-list{display:block}
 .incidents-list .loading,.incidents-list .status-note{

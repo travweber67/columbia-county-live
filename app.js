@@ -3265,7 +3265,7 @@ function cevCard(ev, today) {
     + '<span class="cev-daynum">' + p.d + '</span><span class="cev-dow">' + CEV_DOW3[dow] + '</span></div>';
   h += '<div class="cev-main' + (ev.img ? ' cev-hasmedia' : '') + '">';
   h += '<div class="cev-text">';
-  h += '<h3 class="cev-title">' + esc(ev.title) + '</h3>';
+  h += '<h3 class="cev-title">' + esc(String(ev.title||'').replace(/\*+/g,'').trim()) + '</h3>';
   h += '<p class="cev-when">' + esc(cevLongDate(ev.date)) + (ev.time ? ' · ' + esc(ev.time) : '')
     + (ev.date === today ? ' <span class="event-today-badge">Today</span>' : '') + '</p>';
   if (ev.location) h += '<p class="cev-place">' + esc(ev.location) + '</p>';
@@ -8867,9 +8867,9 @@ function cclViewOf(el) {
    no card treatment of their own — the card keeps whatever the last
    tab view set. ---------- */
 const HERO_VIEWS = {
-  travel: { img: 'img/hero-travel.jpg', name: 'Travel',
+  travel: { img: 'img/hero-travel.jpg', name: 'Travel & Directory',
     tag: 'Get around like a local, the bridge, the ferry, Highway 30 and every road home, checked live.',
-    esName: 'Viajes', esTag: 'Muévete como un local: el puente, el ferry, la autopista 30 y cada camino a casa, verificado en vivo.' },
+    esName: 'Viajes y directorio', esTag: 'Muévete como un local: el puente, el ferry, la autopista 30 y cada camino a casa, verificado en vivo.' },
   outdoors: { img: 'img/hero-outdoors.jpg', name: 'Outdoors',
     tag: 'Rivers, tides, trails and sky over the county, what\u2019s biting, what\u2019s flowing, and when to go.',
     esName: 'Al aire libre', esTag: 'Ríos, mareas, senderos y el cielo del condado: qué pica, qué fluye y cuándo salir.' },
@@ -10911,7 +10911,8 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
         setTimeout(function () {
           build();
           if (map) { try { map.invalidateSize(); } catch (e) {} }
-          if (!wasBuilt && map) {
+          if (map) { /* refit every switch: desktop two-col layout can
+               resize the container after first build, leaving world zoom */
             /* First build happens mid-slide, when Leaflet can measure
                a hidden/animating container and the fitBounds lands at
                world zoom (Travis, 2026-11-21: the services map opened
