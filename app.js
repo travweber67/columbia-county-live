@@ -11890,3 +11890,28 @@ setTimeout(function () {
   if (su0) new MutationObserver(sync).observe(su0, { childList: true, subtree: true, characterData: true });
   sync();
 })();
+
+/* ---------- ccl-v269 sponsor spacing on phones (Travis 2026-12-21) ----------
+   Audit mirror of the TCL fix: Today clustered founding seat 3 +
+   nonprofit house cell + merch card together, with Support right
+   after events near founding seat 1. On phones Support moves after
+   Your Town and merch moves after the news scroller, so sponsor/
+   support cards sit evenly through the page, none adjacent.
+   Desktop order restored unchanged. */
+(function () {
+  var support = document.getElementById("support-card");
+  var merch = document.getElementById("merch-card-today");
+  var go = document.getElementById("go-card");
+  var briefing = document.getElementById("briefing-card");
+  var frontpage = document.getElementById("frontpage");
+  var news = document.getElementById("news-scroll");
+  if (!support || !merch || !go || !briefing || !frontpage || !news || !window.matchMedia) return;
+  var mq = window.matchMedia("(max-width: 899px)");
+  function before(node, anchor) { anchor.parentNode.insertBefore(node, anchor); }
+  function weave() { before(support, go); before(merch, briefing); }
+  function restore() { before(support, frontpage); before(merch, news); }
+  function apply() { if (mq.matches) { weave(); } else { restore(); } }
+  if (mq.addEventListener) { mq.addEventListener("change", apply); }
+  else if (mq.addListener) { mq.addListener(apply); }
+  apply();
+})();

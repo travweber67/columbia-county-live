@@ -6009,3 +6009,15 @@ html[data-theme="dark"] .school-status.school-winter{color:#7cc4f5;background:tr
 
 .evs-img-icon{object-fit:contain!important;padding:42px;box-sizing:border-box;background:var(--surface-muted,#eef1f4)}
 .cev-photo[src*="icon-events"]{object-fit:contain;padding:28px;box-sizing:border-box;background:var(--surface-muted,#eef1f4)}
+
+/* Dec 21 2026 (Travis): mobile scrollers swipe-only. No arrows on
+   phones, no arrow gutters squeezing the rail, edge fade cut from
+   26px to 8px so the card reads clearly. Desktop arrows unchanged. */
+@media (max-width:899px){
+  .sc-rail{margin:0 !important}
+  .sc-arrow.sc-edge{display:none !important}
+  .ev-scroll-viewport,.news-scroll-viewport{
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 8px,#000 calc(100% - 8px),transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 8px,#000 calc(100% - 8px),transparent);
+  }
+}
