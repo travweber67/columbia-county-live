@@ -1,66 +1,91 @@
 {
- "fetched_at": "2026-12-22T10:14:42Z",
+ "fetched_at": "2026-12-22T10:19:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19957,
+   "lon": -123.38497,
+   "sog_kn": 0,
+   "cog": 172,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-22 10:19:52.148089177 +0000 UTC"
+  },
+  {
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.6111,
+   "lon": -122.61289,
+   "sog_kn": 0,
+   "cog": 301.3,
+   "heading": 121,
+   "nav_status": 15,
+   "updated": "2026-12-22 10:19:53.119125256 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 46.09047,
+   "lon": -122.9319,
+   "sog_kn": 0,
+   "cog": 154.9,
+   "heading": 290,
+   "nav_status": 5,
+   "updated": "2026-12-22 10:19:59.687587788 +0000 UTC"
+  },
   {
    "mmsi": 368331640,
    "name": "SCHWEIGER",
-   "lat": 45.58422,
-   "lon": -122.76613,
-   "type_code": 52,
-   "destination": "US^00D5>0UHN",
-   "updated": "2026-12-22 10:14:46.157673182 +0000 UTC"
-  },
-  {
-   "mmsi": 368070380,
-   "name": "TOKITAE",
-   "lat": 45.60764,
-   "lon": -122.67756,
-   "type_code": 50,
-   "updated": "2026-12-22 10:14:48.814903583 +0000 UTC"
-  },
-  {
-   "mmsi": 548818000,
-   "name": "BULLION TRADER",
-   "lat": 45.60105,
-   "lon": -122.77395,
-   "sog_kn": 0.1,
-   "cog": 96.2,
-   "heading": 276,
+   "lat": 45.5842,
+   "lon": -122.76618,
+   "sog_kn": 0,
+   "cog": 42,
+   "heading": 146,
    "nav_status": 5,
-   "updated": "2026-12-22 10:14:56.891123345 +0000 UTC"
+   "updated": "2026-12-22 10:20:02.515473841 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.63772,
+   "lon": -122.71091,
+   "type_code": 52,
+   "destination": "US^0UU4>02MR",
+   "updated": "2026-12-22 10:20:03.968461053 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20115,
+   "lat": 46.20111,
    "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-22 10:15:03.620446667 +0000 UTC"
+   "updated": "2026-12-22 10:20:14.711150438 +0000 UTC"
   },
   {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 46.2144,
-   "lon": -123.42548,
-   "sog_kn": 9,
-   "cog": 5.3,
-   "heading": 3,
-   "nav_status": 0,
-   "updated": "2026-12-22 10:15:02.701333026 +0000 UTC"
-  },
-  {
-   "mmsi": 367727410,
-   "name": "AMY B",
-   "lat": 45.64349,
-   "lon": -122.72518,
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64332,
+   "lon": -122.75279,
    "sog_kn": 0,
-   "cog": 121.1,
-   "heading": 28,
-   "nav_status": 12,
-   "updated": "2026-12-22 10:15:10.828928949 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 10:20:10.517001209 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64538,
+   "lon": -122.73506,
+   "sog_kn": 0,
+   "cog": 301.3,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-22 10:20:14.949210729 +0000 UTC"
   }
  ]
 }
