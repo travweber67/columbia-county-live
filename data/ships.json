@@ -1,60 +1,36 @@
 {
- "fetched_at": "2026-12-22T03:44:06Z",
+ "fetched_at": "2026-12-22T03:49:06Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 45.66473,
-   "lon": -122.76546,
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.09109,
+   "lon": -122.93182,
+   "type_code": 52,
+   "destination": "COLUMBIA RIVER OPS",
+   "updated": "2026-12-22 03:49:11.766068632 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.6479,
+   "lon": -122.74096,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-22 03:44:12.822371718 +0000 UTC"
-  },
-  {
-   "mmsi": 367727410,
-   "name": "AMY B",
-   "lat": 45.80567,
-   "lon": -122.79169,
-   "sog_kn": 4.7,
-   "cog": 167.5,
-   "heading": 163,
-   "nav_status": 12,
-   "updated": "2026-12-22 03:44:16.111435591 +0000 UTC"
-  },
-  {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 45.58727,
-   "lon": -122.77008,
-   "sog_kn": 0,
-   "cog": 300.5,
-   "heading": 138,
-   "nav_status": 0,
-   "updated": "2026-12-22 03:44:27.95651292 +0000 UTC"
-  },
-  {
-   "mmsi": 352003804,
-   "name": "SEA GOAT",
-   "lat": 46.10633,
-   "lon": -122.95654,
-   "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-12-22 03:44:29.746687036 +0000 UTC"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.08974,
-   "lon": -122.92892,
-   "sog_kn": 0,
-   "cog": 332.3,
-   "heading": 511,
+   "cog": 112.6,
+   "heading": 112,
    "nav_status": 5,
-   "updated": "2026-12-22 03:44:32.823314622 +0000 UTC"
+   "updated": "2026-12-22 03:49:31.416720645 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20113,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 03:49:33.7131564 +0000 UTC"
   }
  ]
 }
