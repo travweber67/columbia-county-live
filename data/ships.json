@@ -1,58 +1,36 @@
 {
- "fetched_at": "2026-12-22T05:06:35Z",
+ "fetched_at": "2026-12-22T05:14:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.62183,
+   "lon": -122.78825,
+   "type_code": 57,
+   "destination": "PASCO",
+   "updated": "2026-12-22 05:14:19.849006788 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.69157,
+   "lon": -122.77023,
+   "sog_kn": 7.3,
+   "cog": 181.2,
+   "heading": 185,
+   "nav_status": 1,
+   "updated": "2026-12-22 05:14:31.694905942 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20114,
-   "lon": -123.38693,
+   "lat": 46.20113,
+   "lon": -123.38691,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-22 05:08:24.983376952 +0000 UTC"
-  },
-  {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61108,
-   "lon": -122.61291,
-   "sog_kn": 0,
-   "cog": 210.7,
-   "heading": 120,
-   "nav_status": 15,
-   "updated": "2026-12-22 05:08:22.55041375 +0000 UTC"
-  },
-  {
-   "mmsi": 368312940,
-   "name": "REBEKAH",
-   "lat": 45.58733,
-   "lon": -122.77046,
-   "sog_kn": 0,
-   "cog": 326,
-   "heading": 138,
-   "nav_status": 5,
-   "updated": "2026-12-22 05:08:28.552736361 +0000 UTC"
-  },
-  {
-   "mmsi": 352003804,
-   "name": "SEA GOAT",
-   "lat": 46.10635,
-   "lon": -122.95657,
-   "type_code": 70,
-   "destination": "US LOG",
-   "updated": "2026-12-22 05:08:30.567308955 +0000 UTC"
-  },
-  {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 45.63023,
-   "lon": -122.69539,
-   "sog_kn": 0,
-   "cog": 135.2,
-   "heading": 126,
-   "nav_status": 5,
-   "updated": "2026-12-22 05:08:36.364961116 +0000 UTC"
+   "updated": "2026-12-22 05:14:46.542109461 +0000 UTC"
   }
  ]
 }
