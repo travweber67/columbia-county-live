@@ -7209,7 +7209,7 @@ const LANG_ES = {
   dwhelpmoney: 'Ayuda con dinero y vivienda',
   dwhelpfamily: 'Familia y salud',
   dwhelpvets: 'Veteranos, legal y recuperación',
-  tabtravel: 'Viajes',
+  tabtravel: 'Viajes y directorio',
   taboutdoors: 'Aire libre',
   tabmore: 'Eventos y noticias',
   tabnewsh2: 'Noticias locales',
