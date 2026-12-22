@@ -11182,7 +11182,7 @@ var EVS_BY_TITLE = [
   [/free community shop/, 'ev-keep-it-local-gifts-photo.jpg'],
   [/soccer shoot/, 'ev-parents-night-out-photo.jpg'],
   [/hoop shoot/, 'ev-parents-night-out-photo.jpg'],
-  [/scappoose christmas tree lighting|whoville/, 'ev-wreath-workshop.jpg'],
+  [/scappoose christmas tree lighting/, 'ev-wreath-workshop.jpg'],
   [/annual christmas lighting/, 'ev-wreath-workshop.jpg'],
   [/free family photos with santa/, 'ev-santa-pictures.jpg'],
   [/santa pictures/, 'ev-santa-pictures.jpg'],
