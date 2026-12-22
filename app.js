@@ -11970,14 +11970,15 @@ setTimeout(function () {
   function card() {
     var el = document.createElement('article');
     el.className = 'card newsletter-card';
+    var logoImg = '<img class="newsletter-logo" src="img/logo-ccl.webp" alt="" loading="lazy" decoding="async">';
     if (tillamook) {
       el.setAttribute('aria-label', 'Tillamook County Live Weekly waitlist');
-      el.innerHTML = '<div class="card-head"><h2>Tillamook County Live Weekly is coming, free</h2></div>'
+      el.innerHTML = logoImg + '<div class="card-head"><h2>Tillamook County Live Weekly is coming, free</h2></div>'
         + '<p class="card-note">The separate Tillamook edition is in prep and not sending yet, so we are not putting Tillamook readers on the Columbia County list. Join the free waitlist and we will email you when the Tillamook edition launches: one email a week with the Editor\u2019s Pick story, what you need to know, more local picks, and your full week of events. Free reader perks will include merch discount codes in the newsletter, with more perks coming. No paywall, unsubscribe anytime.</p>'
         + '<p><a class="share-btn primary" data-goatcounter-click="newsletter-waitlist-tillamook" href="mailto:nomadov3rland@gmail.com?subject=Tillamook%20County%20Live%20Weekly%20waitlist&body=Please%20add%20me%20to%20the%20free%20Tillamook%20County%20Live%20Weekly%20waitlist.%0A%0AName%3A%0ATown%3A">Join the free waitlist \u2192</a></p>';
     } else {
       el.setAttribute('aria-label', 'Columbia County Live Weekly newsletter signup');
-      el.innerHTML = '<div class="card-head"><h2>Columbia County Live Weekly, free in your email</h2></div>'
+      el.innerHTML = logoImg + '<div class="card-head"><h2>Columbia County Live Weekly, free in your email</h2></div>'
         + '<p class="card-note">One email a week: the Editor\u2019s Pick story, what you need to know, more local picks, and your full week of events in one calendar. Free perks for readers include merch discount codes in the newsletter, with more perks coming. Free, no paywall, unsubscribe anytime.</p>'
         + '<p><a class="share-btn primary" data-goatcounter-click="newsletter-signup" href="https://countyliveweekly.beehiiv.com/subscribe" target="_blank" rel="noopener">Sign up free \u2192</a></p>';
     }
@@ -11985,13 +11986,10 @@ setTimeout(function () {
   }
   document.querySelectorAll('section.view').forEach(function (view) {
     if (view.id === 'view-today') {
+      /* Standalone card below the founding grid, never card-on-card. */
       var grids = view.querySelectorAll('.founding-cells');
-      for (var i = 0; i < grids.length; i++) {
-        if (grids[i].children.length < 4) {
-          var c = card(); c.className = 'founding-cell newsletter-cell';
-          grids[i].appendChild(c); return;
-        }
-      }
+      var lastGrid = grids[grids.length - 1];
+      if (lastGrid && lastGrid.parentNode) { lastGrid.parentNode.insertBefore(card(), lastGrid.nextSibling); return; }
       var merch = view.querySelector('#merch-card-today');
       if (merch && merch.parentNode) { merch.parentNode.insertBefore(card(), merch.nextSibling); return; }
     }
