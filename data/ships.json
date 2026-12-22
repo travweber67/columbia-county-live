@@ -1,6 +1,64 @@
 {
- "fetched_at": "2026-12-22T16:50:15Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-22T16:55:16Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.3869,
+   "sog_kn": 0,
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:55:57.34442062 +0000 UTC",
+   "type_code": 52,
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 45.99961,
+   "lon": -122.8519,
+   "sog_kn": 0.3,
+   "cog": 316.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:55:35.320433457 +0000 UTC"
+  },
+  {
+   "mmsi": 371185000,
+   "name": "PLUTO LEADER",
+   "lat": 46.11836,
+   "lon": -122.98509,
+   "sog_kn": 9.6,
+   "cog": 134.8,
+   "heading": 135,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:55:47.160294101 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.6657,
+   "lon": -122.76815,
+   "sog_kn": 23.1,
+   "cog": 156.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:55:54.547385511 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 45.99721,
+   "lon": -122.85103,
+   "sog_kn": 0.3,
+   "cog": 131.1,
+   "heading": 68,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:55:55.481843991 +0000 UTC"
+  }
+ ]
 }
