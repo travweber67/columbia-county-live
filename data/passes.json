@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-22T21:45:40Z",
+ "fetched_at": "2026-12-22T21:50:41Z",
  "status": "ok",
- "note": "Live from the ODOT TripCheck API (free key).",
+ "note": "Live from the ODOT TripCheck API (free key). Pass incidents returned HTTP 404.",
  "areas": [
   {
    "id": "govcamp",
@@ -78,73 +78,7 @@
      "image_url": "http://www.TripCheck.com/roadcams/cams/US26 at Ski Bowl West EB_pid4117.jpg"
     }
    ],
-   "incidents": [
-    {
-     "title": "An unconfirmed report of a crash has been received. Use caution.",
-     "desc": "",
-     "impact": "Unconfirmed",
-     "place": "US26, Intersection with Timberline Highway",
-     "route": "US26",
-     "milepost": 54.0,
-     "lat": 45.30208,
-     "lon": -121.74588,
-     "start": "2026-12-22T13:11:47.387-08:00",
-     "updated": "2026-12-22T13:13:23-08:00",
-     "source": "ODOT TripCheck"
-    },
-    {
-     "title": "Snow flurries no longer white out conditions",
-     "desc": "",
-     "impact": "No to Minimum Delay",
-     "place": "ORE35, 4 miles East of Intersection with Warm Springs Highway US26",
-     "route": "OR35",
-     "milepost": 62.0,
-     "lat": 45.30531,
-     "lon": -121.66712,
-     "start": "2026-12-20T17:48:32.78-08:00",
-     "updated": "2026-12-21T01:11:48-08:00",
-     "source": "ODOT TripCheck"
-    },
-    {
-     "title": "Snow Flurries no longer white out conditions. Use caution",
-     "desc": "",
-     "impact": "No to Minimum Delay",
-     "place": "US26, 7 miles East of Welches",
-     "route": "US26",
-     "milepost": 48.0,
-     "lat": 45.30773,
-     "lon": -121.85078,
-     "start": "2026-12-20T15:54:17.267-08:00",
-     "updated": "2026-12-21T01:14:40-08:00",
-     "source": "ODOT TripCheck"
-    },
-    {
-     "title": "White out conditions on OR35. Use caution",
-     "desc": "",
-     "impact": "No to Minimum Delay",
-     "place": "ORE35, Clackamas - Hood River County Line",
-     "route": "OR35",
-     "milepost": 60.0,
-     "lat": 45.28391,
-     "lon": -121.67884,
-     "start": "2026-12-19T03:15:45.977-08:00",
-     "updated": "2026-12-20T22:58:02-08:00",
-     "source": "ODOT TripCheck"
-    },
-    {
-     "title": "Snow flurries no longer white out conditions. Use caution",
-     "desc": "",
-     "impact": "No to Minimum Delay",
-     "place": "ORE173, Timberline Lodge",
-     "route": "OR173",
-     "milepost": 0.12,
-     "lat": 45.33053,
-     "lon": -121.70919,
-     "start": "2026-12-19T13:23:27.64-08:00",
-     "updated": "2026-12-21T01:15:07-08:00",
-     "source": "ODOT TripCheck"
-    }
-   ]
+   "incidents": []
   },
   {
    "id": "santiam",
