@@ -1,62 +1,6 @@
 {
- "fetched_at": "2026-12-22T14:06:43Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
- "ships": [
-  {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.58422,
-   "lon": -122.76615,
-   "sog_kn": 0,
-   "cog": 179.6,
-   "heading": 144,
-   "nav_status": 5,
-   "updated": "2026-12-22 14:07:55.987175731 +0000 UTC"
-  },
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 46.02791,
-   "lon": -122.87084,
-   "type_code": 52,
-   "destination": "COLUMBIA RIVER OPS",
-   "updated": "2026-12-22 14:07:59.312022265 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38693,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-22 14:08:11.173779291 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 337.4,
-   "heading": 511,
-   "nav_status": 0
-  },
-  {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 46.09027,
-   "lon": -122.93165,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-22 14:08:04.344762356 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09246,
-   "lon": -122.92045,
-   "sog_kn": 0,
-   "cog": 244.9,
-   "heading": 144,
-   "nav_status": 0,
-   "updated": "2026-12-22 14:08:17.318440155 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-22T14:10:02Z",
+ "status": "error",
+ "note": "AISStream error: The read operation timed out",
+ "ships": []
 }
