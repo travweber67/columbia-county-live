@@ -1,6 +1,89 @@
 {
- "fetched_at": "2026-12-22T17:30:19Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-22T17:35:19Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20115,
+   "lon": -123.38692,
+   "sog_kn": 0,
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 17:35:34.264572925 +0000 UTC"
+  },
+  {
+   "mmsi": 368440320,
+   "name": "HEATHER S",
+   "lat": 46.04869,
+   "lon": -122.87922,
+   "sog_kn": 10.2,
+   "cog": 352.6,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 17:35:36.477802472 +0000 UTC"
+  },
+  {
+   "mmsi": 441307000,
+   "name": "BOYANG TAURUS",
+   "lat": 46.0272,
+   "lon": -122.86944,
+   "type_code": 70,
+   "destination": "KALAMA,WASHINGTON",
+   "updated": "2026-12-22 17:35:38.103384908 +0000 UTC"
+  },
+  {
+   "mmsi": 368202070,
+   "name": "TERILYN",
+   "lat": 45.65268,
+   "lon": -122.75533,
+   "type_code": 52,
+   "destination": "US^02SX>02A3",
+   "updated": "2026-12-22 17:35:38.298324966 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.20003,
+   "lon": -123.38556,
+   "sog_kn": 0.1,
+   "cog": 13.5,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-22 17:35:41.306987733 +0000 UTC"
+  },
+  {
+   "mmsi": 368041480,
+   "name": "SAMANTHA S",
+   "lat": 46.05296,
+   "lon": -122.88025,
+   "sog_kn": 9.8,
+   "cog": 348.7,
+   "heading": 348,
+   "nav_status": 0,
+   "updated": "2026-12-22 17:35:43.969776325 +0000 UTC"
+  },
+  {
+   "mmsi": 368121540,
+   "name": "RANDY S",
+   "lat": 46.09048,
+   "lon": -122.93188,
+   "type_code": 52,
+   "destination": "US^02AK>0T67",
+   "updated": "2026-12-22 17:35:44.425433962 +0000 UTC"
+  },
+  {
+   "mmsi": 367604190,
+   "name": "RENE",
+   "lat": 45.80239,
+   "lon": -122.80781,
+   "sog_kn": 5.5,
+   "cog": 100.2,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 17:35:44.958444452 +0000 UTC"
+  }
+ ]
 }
