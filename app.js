@@ -521,7 +521,8 @@ async function loadAlerts() {
       setSpot('spot-weather', 'Weather clear', false);
     } else {
       const anyWarning = feats.some(f => /warning/i.test((f.properties || {}).event || ''));
-      setSpot('spot-weather', anyWarning ? 'Weather warning' : 'Weather bad', true);
+      const topEv = (feats.find(f => /warning/i.test((f.properties || {}).event || '')) || feats[0]).properties.event;
+      setSpot('spot-weather', topEv || (anyWarning ? 'Weather warning' : 'Weather advisory'), true);
       body.innerHTML = feats.map(f => {
         const p = f.properties || {};
         const sev = /warning/i.test(p.event || '') ? ' severe' : '';
@@ -537,7 +538,7 @@ async function loadAlerts() {
   } catch (e) {
     body.innerHTML = '<p class="fallback">⚠️ Couldn\'t load alerts just now. Check the '
       + '<a href="https://www.weather.gov/pqr/" target="_blank" rel="noopener">National Weather Service</a> directly, and treat any severe weather as in effect until you confirm otherwise.</p>';
-    setSpot('spot-weather', 'Weather bad', true);
+    setSpot('spot-weather', 'Weather alerts unavailable', true);
   }
 }
 

@@ -6095,3 +6095,14 @@ html[data-theme="dark"] .dir-item{border-color:rgba(196,226,196,.2);
 
 @media (min-width:900px){#founding-seats-grid{grid-template-columns:repeat(2,1fr)}}
 .newsletter-cell .share-btn{display:inline-block;margin-top:8px}
+
+/* Cohesive marbled orange/white card background everywhere
+   (Travis, Dec 21 2026): community notice, county watch, sponsor,
+   keep-handy, directory and newsletter cards all wear it, with a
+   white wash strong enough for text contrast. */
+.card,.merch-card,.otl-card,.founding-head,.dir-addcard,.featured-card,.rail-card{
+  background:linear-gradient(rgba(255,253,248,.48),rgba(255,253,248,.48)),url("img/founding-paint.jpg") center/cover no-repeat,#fff8f0}
+html[data-theme="dark"] .card,html[data-theme="dark"] .merch-card,html[data-theme="dark"] .otl-card,
+html[data-theme="dark"] .founding-head,html[data-theme="dark"] .dir-addcard,html[data-theme="dark"] .featured-card,
+html[data-theme="dark"] .rail-card{
+  background:linear-gradient(rgba(13,23,16,.52),rgba(13,23,16,.52)),url("img/founding-paint-green.jpg") center/cover no-repeat,#16241a}
