@@ -1,100 +1,76 @@
 {
- "fetched_at": "2026-12-22T21:10:38Z",
+ "fetched_at": "2026-12-22T21:15:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.09385,
-   "lon": -122.94295,
-   "sog_kn": 0.3,
-   "cog": 204.7,
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20111,
+   "lon": -123.38692,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 21:16:08.949046325 +0000 UTC"
+  },
+  {
+   "mmsi": 367425950,
+   "name": "SEA HAWK",
+   "lat": 45.64973,
+   "lon": -122.74721,
+   "sog_kn": 0,
+   "cog": 302.8,
    "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-22 21:10:55.613568851 +0000 UTC"
+   "nav_status": 3,
+   "updated": "2026-12-22 21:15:54.16116676 +0000 UTC"
   },
   {
    "mmsi": 367315830,
    "name": "MARY B",
-   "lat": 46.09764,
-   "lon": -122.92635,
-   "sog_kn": 5.5,
-   "cog": 254.5,
+   "lat": 46.09747,
+   "lon": -122.93382,
+   "sog_kn": 1,
+   "cog": 8.2,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-22 21:10:56.702346029 +0000 UTC"
+   "updated": "2026-12-22 21:15:56.83957543 +0000 UTC"
   },
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38689,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-22 21:11:21.37839131 +0000 UTC"
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.6129,
+   "type_code": 0,
+   "updated": "2026-12-22 21:16:03.125971143 +0000 UTC"
   },
   {
-   "mmsi": 368280980,
-   "name": "CHRISSY",
-   "lat": 45.80273,
-   "lon": -122.82607,
-   "type_code": 52,
-   "destination": "US^0UX0>?? ???",
-   "updated": "2026-12-22 21:11:01.565269154 +0000 UTC"
+   "mmsi": 367702780,
+   "name": "SARAH",
+   "lat": 45.6188,
+   "lon": -122.78941,
+   "sog_kn": 7.1,
+   "cog": 353.9,
+   "heading": 354,
+   "nav_status": 0,
+   "updated": "2026-12-22 21:16:07.567145173 +0000 UTC"
   },
   {
-   "mmsi": 367425910,
-   "name": "SEA HORSE",
-   "lat": 45.66616,
-   "lon": -122.76589,
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.64331,
+   "lon": -122.7528,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "nav_status": 3,
-   "updated": "2026-12-22 21:11:02.262291485 +0000 UTC"
-  },
-  {
-   "mmsi": 368286340,
-   "name": "SHAVER",
-   "lat": 45.62919,
-   "lon": -122.69406,
-   "sog_kn": 0,
-   "cog": 132,
-   "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-22 21:11:15.562671478 +0000 UTC"
+   "updated": "2026-12-22 21:16:10.592879057 +0000 UTC"
   },
   {
-   "mmsi": 241211000,
-   "name": "FIGALIA PRUDENCE",
-   "lat": 45.99865,
-   "lon": -122.85155,
-   "type_code": 70,
-   "destination": "USA KALAMA",
-   "updated": "2026-12-22 21:11:16.664125645 +0000 UTC"
-  },
-  {
-   "mmsi": 371185000,
-   "name": "PLUTO LEADER",
-   "lat": 45.6406,
-   "lon": -122.71762,
-   "sog_kn": 0,
-   "cog": 281.2,
-   "heading": 296,
-   "nav_status": 5,
-   "updated": "2026-12-22 21:11:17.665428926 +0000 UTC"
-  },
-  {
-   "mmsi": 367047120,
-   "name": "REBEL",
-   "lat": 45.65375,
-   "lon": -122.7585,
-   "sog_kn": 6.8,
-   "cog": 91.4,
-   "heading": 99,
-   "nav_status": 0,
-   "updated": "2026-12-22 21:11:22.562370633 +0000 UTC"
+   "mmsi": 367496010,
+   "name": "DELIVERANCE",
+   "lat": 46.09257,
+   "lon": -122.92078,
+   "type_code": 69,
+   "updated": "2026-12-22 21:16:21.404088164 +0000 UTC"
   }
  ]
 }
