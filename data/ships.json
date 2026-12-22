@@ -1,75 +1,90 @@
 {
- "fetched_at": "2026-12-22T12:06:42Z",
+ "fetched_at": "2026-12-22T12:09:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367047270,
-   "name": "LIBERTY",
-   "lat": 45.64787,
-   "lon": -122.74102,
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15706,
+   "lon": -123.40233,
+   "type_code": 99,
+   "destination": "",
+   "updated": "2026-12-22 12:09:55.966097219 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 12:10:01.131945294 +0000 UTC"
+  },
+  {
+   "mmsi": 538802824,
+   "lat": 46.10344,
+   "lon": -122.94276,
    "sog_kn": 0,
-   "cog": 112.6,
-   "heading": 112,
+   "cog": 312.1,
+   "heading": 118,
    "nav_status": 5,
-   "updated": "2026-12-22 12:07:28.849016487 +0000 UTC"
-  },
-  {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.2,
-   "lon": -123.38551,
-   "type_code": 30,
-   "destination": "FISHMN TMNL",
-   "updated": "2026-12-22 12:07:41.443112637 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 324.8,
-   "heading": 511,
-   "nav_status": 15
-  },
-  {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 45.58732,
-   "lon": -122.77011,
-   "sog_kn": 0,
-   "cog": 196.9,
-   "heading": 139,
-   "nav_status": 0,
-   "updated": "2026-12-22 12:07:37.348124515 +0000 UTC"
+   "updated": "2026-12-22 12:10:01.548207248 +0000 UTC"
   },
   {
    "mmsi": 367476050,
    "name": "CLACKAMAS",
-   "lat": 46.09253,
-   "lon": -122.92057,
-   "sog_kn": 0.1,
-   "cog": 350.4,
-   "heading": 147,
-   "nav_status": 0,
-   "updated": "2026-12-22 12:07:47.196493047 +0000 UTC"
+   "lat": 46.09248,
+   "lon": -122.92055,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-22 12:10:04.162607971 +0000 UTC"
   },
   {
-   "mmsi": 367513140,
-   "name": "CLEARWATER",
-   "lat": 45.64344,
-   "lon": -122.75241,
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.61291,
+   "type_code": 0,
+   "updated": "2026-12-22 12:10:04.574633652 +0000 UTC"
+  },
+  {
+   "mmsi": 367727410,
+   "name": "AMY B",
+   "lat": 45.6435,
+   "lon": -122.72518,
    "sog_kn": 0,
-   "cog": 311,
-   "heading": 138,
-   "nav_status": 5,
-   "updated": "2026-12-22 12:07:47.965576931 +0000 UTC"
+   "cog": 268.8,
+   "heading": 30,
+   "nav_status": 12,
+   "updated": "2026-12-22 12:10:05.5229085 +0000 UTC"
   },
   {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09253,
-   "lon": -122.92067,
-   "sog_kn": 0.1,
-   "cog": 33,
-   "heading": 146,
-   "nav_status": 0,
-   "updated": "2026-12-22 12:07:53.259766393 +0000 UTC"
+   "mmsi": 548818000,
+   "name": "BULLION TRADER",
+   "lat": 45.60103,
+   "lon": -122.7738,
+   "type_code": 0,
+   "destination": "US PDX",
+   "updated": "2026-12-22 12:10:07.463261384 +0000 UTC"
+  },
+  {
+   "mmsi": 241211000,
+   "name": "FIGALIA PRUDENCE",
+   "lat": 46.02724,
+   "lon": -122.86941,
+   "type_code": 70,
+   "destination": "USA KALAMA",
+   "updated": "2026-12-22 12:10:15.157565854 +0000 UTC"
+  },
+  {
+   "mmsi": 367466760,
+   "name": "MARINA",
+   "lat": 46.19953,
+   "lon": -123.385,
+   "type_code": 30,
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-22 12:10:17.807849221 +0000 UTC"
   }
  ]
 }
