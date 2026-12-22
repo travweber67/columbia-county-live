@@ -1,60 +1,66 @@
 {
- "fetched_at": "2026-12-22T22:05:42Z",
+ "fetched_at": "2026-12-22T22:06:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.83087,
+   "lon": -122.79058,
+   "sog_kn": 7.6,
+   "cog": 192.4,
+   "heading": 191,
+   "nav_status": 0,
+   "updated": "2026-12-22 22:07:54.471201987 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.63179,
+   "lon": -122.70389,
+   "sog_kn": 2.3,
+   "cog": 121.7,
+   "heading": 103,
+   "nav_status": 0,
+   "updated": "2026-12-22 22:07:54.577070808 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20116,
+   "lat": 46.20115,
    "lon": -123.38692,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-22 22:06:06.333395058 +0000 UTC"
+   "updated": "2026-12-22 22:08:06.891792295 +0000 UTC"
   },
   {
-   "mmsi": 368126190,
-   "name": "GERONIMO",
-   "lat": 46.02843,
-   "lon": -122.87404,
-   "sog_kn": 9.6,
-   "cog": 142.4,
-   "heading": 142,
-   "nav_status": 11,
-   "updated": "2026-12-22 22:05:54.946911495 +0000 UTC"
+   "mmsi": 368331640,
+   "name": "SCHWEIGER",
+   "lat": 45.58418,
+   "lon": -122.76612,
+   "type_code": 52,
+   "destination": "US^00D5>0UHN",
+   "updated": "2026-12-22 22:08:06.029962127 +0000 UTC"
   },
   {
-   "mmsi": 368440320,
-   "name": "HEATHER S",
-   "lat": 45.99025,
-   "lon": -122.84116,
+   "mmsi": 368257130,
+   "name": "TRIUMPH VII",
+   "lat": 45.98515,
+   "lon": -122.83575,
+   "type_code": 50,
+   "updated": "2026-12-22 22:08:11.783005468 +0000 UTC"
+  },
+  {
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64539,
+   "lon": -122.73503,
    "sog_kn": 0,
-   "cog": 9.6,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-22 22:06:05.920791985 +0000 UTC"
-  },
-  {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15706,
-   "lon": -123.40234,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 133,
-   "nav_status": 0,
-   "updated": "2026-12-22 22:06:11.35159001 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09243,
-   "lon": -122.92045,
-   "sog_kn": 0.2,
-   "cog": 306.1,
-   "heading": 105,
-   "nav_status": 0,
-   "updated": "2026-12-22 22:06:17.696338844 +0000 UTC"
+   "cog": 301.3,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-22 22:08:13.553669652 +0000 UTC"
   }
  ]
 }
