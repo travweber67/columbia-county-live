@@ -1,5 +1,5 @@
 /* Columbia County Live — service worker (X20 Round 4: "It works out there")
-// v93 = Kneeland Brothers LLC takes Founding Sponsor Spot 2 (Matt Kneeland said yes Nov 16): Spot 2 panel cell with logo, FS medallion and Malarkey Certified Contractor line, tap-to-open full card (pv-sheet), Local Services directory listing right after Oregon Trail Lanes (no map pin, no verified coordinates), Community Partners wall entry; counts read 2 filled / 1 open; CSS gains the ribbon placement block (directory ribbons over the photo top-left, never crowding a phone number); SW ccl-v273, cache-bust ?v=93
+// v93 = Kneeland Brothers LLC takes Founding Sponsor Spot 2 (Matt Kneeland said yes Nov 16): Spot 2 panel cell with logo, FS medallion and Malarkey Certified Contractor line, tap-to-open full card (pv-sheet), Local Services directory listing right after Oregon Trail Lanes (no map pin, no verified coordinates), Community Partners wall entry; counts read 2 filled / 1 open; CSS gains the ribbon placement block (directory ribbons over the photo top-left, never crowding a phone number); SW ccl-v272, cache-bust ?v=93
  *
  * Makes the page an offline-capable, instant-return app for a river corridor
  * with real dead zones. Strategy by request kind — live data is NEVER cached:

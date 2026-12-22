@@ -11359,6 +11359,30 @@ function evsRangeWhen(dates, times) {
    subject photo here (survives fetcher rewrites of data/*.json).
    Descriptions researched from official source pages Dec 21 2026;
    never invent details the source does not state. */
+/* Travis-approved event pictures Dec 21 2026: exact date+title only,
+   so a licensed subject photo can never wander onto another event.
+   Organizer originals without permission remain held off-site. */
+var EVS_APPROVED_IMGS = {
+  "2027-01-03|first meeting of the new year": ["img/events/ev-owen-rodeo-meeting.jpg", "Photo: Chris Woodrich via Wikimedia Commons, CC BY-SA 4.0"],
+  "2027-01-05|january 2027 meeting": ["img/events/ev-womens-power-hour-jan.jpg", "Photo: Rawpixel Ltd via Wikimedia Commons, CC BY 2.0"],
+  "2027-01-05|social security workshop | warren country inn": ["img/events/ev-social-security-workshop.jpg", "Photo: Free Images via Wikimedia Commons, CC BY 2.0"],
+  "2027-01-06|medicare 101 workshop | warren country inn": ["img/events/ev-medicare-101.jpg", "Photo: https://www.medicare.gov via Wikimedia Commons, Public domain"],
+  "2027-01-07|january 2027 meeting:  columbia county emergency management coordinator, jessica kozyar": ["img/events/ev-emergency-management-meeting.jpg", "Photo: FederalElection via Wikimedia Commons, CC BY-SA 4.0"],
+  "2027-01-08|the agrarian society": ["img/events/ev-agrarian-society.jpg", "Photo: Syced via Wikimedia Commons, CC0"],
+  "2027-01-14|scappoose boosters: spring chinook derby planning meeting": ["img/events/ev-chinook-derby-planning.jpg", "Photo: USFWS - Pacific Region via Wikimedia Commons, CC0"],
+  "2027-01-16|rules meeting": ["img/events/ev-river-city-rules-meeting.jpg", "Photo: Carey Akin via Wikimedia Commons, CC BY-SA 2.0"],
+  "2027-02-02|february 2027 meeting": ["img/events/ev-womens-power-hour-feb.jpg", "Photo: freddthompson via Wikimedia Commons, CC BY-SA 2.0"],
+  "2027-01-04|rainier youth and middle school wrestling starts": ["img/events/ev-rainier-wrestling.jpg", "Photo: David Morris / Pexels License (free to use)"],
+  "2026-12-31|new year’s eve pajama party!": ["img/events/ev-pajama-party.jpg", "Photo: SHVETS production / Pexels License (free to use)"],
+  "2026-12-31|all ages new years eve glow party": ["img/events/ev-glow-party.jpg", "Photo: Meruyert Gonullu / Pexels License (free to use)"],
+  "2027-01-09|line dancing & karaoke at alston": ["img/events/ev-line-dancing-boots.jpg", "Photo: Autumn Dunne / Pexels License (free to use)"],
+  "2027-01-15|live music by cloudshine": ["img/events/ev-cloudshine-file-photo.jpg", "Photo: RDNE Stock project / Pexels License (free to use)"],
+  "2027-01-16|fellowship lunch": ["img/events/ev-fellowship-lunch.jpg", "Photo: fauxels / Pexels License (free to use)"],
+  "2027-01-20|paint and sip at alston january 20th": ["img/events/ev-paint-sip-alston.jpg", "Photo: Pavel Danilyuk / Pexels License (free to use)"],
+  "2027-01-23|can and bottle drive": ["img/events/ev-can-bottle-drive.jpg", "Photo: Darren Patterson / Pexels License (free to use)"],
+  "2027-01-24|soup for the group!": ["img/events/ev-soup-for-group.jpg", "Photo: kaboompics / Pexels License (free to use)"],
+  "2027-01-31|paint and sip at goble": ["img/events/ev-paint-sip-goble-gnome.jpg", "Photo: Susanne Jutzeler, suju-foto / Pexels License (free to use)"]
+};
 var EVS_INFO = [
   [/true crime book club/i, {note:'Discuss The Man From The Train by Bill James, the book and the crime. In person, ages 18+, first floor by the periodicals.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-book-club.jpg'}],
   [/fiber friends/i, {note:'Crafting group: bring a current project and work while chatting with other crafters. Second floor.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-fiber-real.jpg'}],
@@ -11381,6 +11405,8 @@ var EVS_INFO = [
 function evsEnrich(ev) {
   if (!ev || ev._enriched) return ev;
   ev._enriched = 1;
+  var approved = EVS_APPROVED_IMGS[(ev.date || '') + '|' + (ev.title || '').toLowerCase()];
+  if (approved) { ev.img = approved[0]; ev.img_credit = approved[1]; ev.img_origin = 'subject-photo'; }
   for (var i = 0; i < EVS_INFO.length; i++) {
     if (EVS_INFO[i][0].test(ev.title || '')) {
       var info = EVS_INFO[i][1];
