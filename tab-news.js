@@ -187,13 +187,13 @@
     var sp = splitStory(s);
     var dek = s.dek || sp.deck;
     if (dek.length > 320) dek = dek.slice(0, dek.lastIndexOf(' ', 320)) + '\u2026';
-    return '<article class="card nwsx-feature nwsx-exclusive' + (onHome ? ' nwsx-feature-home' : '') + '">'
+    return '<article class="card nwsx-feature' + (isExclusive(s) ? ' nwsx-exclusive' : '') + (onHome ? ' nwsx-feature-home' : '') + '">'
       + (s.img ? '<div class="nwsx-feature-media"><img src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
-        + badgeHTML()
+        + anyBadgeHTML(s)
         + '</div>'
         + (s.img_credit ? '<p class="news-photo-credit nwsx-feature-credit">' + esc(s.img_credit) + '</p>' : '') : '')
       + '<div class="nwsx-feature-body">'
-      + (!s.img ? badgeHTML() : '')
+      + (!s.img ? anyBadgeHTML(s) : '')
       + '<h3 class="nwsx-feature-title">' + esc(s.title) + '</h3>'
       + (dek ? '<p class="nwsx-feature-dek">' + esc(dek) + '</p>' : '')
       + '<p class="nwsx-feature-meta">' + esc(s.byline || (s.source ? 'By ' + s.source : '')) + (s.date ? ' &middot; ' + esc(longDate(s.date)) : '') + '</p>'

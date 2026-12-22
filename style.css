@@ -6152,11 +6152,7 @@ html[data-theme="dark"] .rail-card{
 .strip-viewport::-webkit-scrollbar{display:none}
 .strip-track{animation:none;padding:2px 14px 6px}
 .strip-item.glance-tile{scroll-snap-align:start}
-/* Phone scroller arrows: visible tap targets, not desktop-only. */
-@media (max-width:899px){
-  .sc-arrow.sc-edge{display:flex;align-items:center;justify-content:center;
-    width:34px;height:34px;border-radius:50%;font-size:1.35rem;
-    background:rgba(255,253,248,.94);border:1px solid rgba(122,60,0,.35);
-    box-shadow:0 4px 12px rgba(23,26,30,.25)}
-  .sc-edge-prev{left:6px}.sc-edge-next{right:6px}
-}
+
+/* Dec 21 night round 2: ticker inset so first tile is not flush/clipped. */
+.strip-viewport{padding-left:14px;scroll-padding-left:14px;box-sizing:border-box}
+.strip-track{padding-left:0}
