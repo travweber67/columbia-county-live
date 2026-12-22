@@ -6158,3 +6158,11 @@ html[data-theme="dark"] .rail-card{
 .strip-track{padding-left:0}
 
 .strip-viewport{padding-left:14px !important}
+
+.cev-photo-credit a{color:inherit;text-decoration:underline}
+.evs-credit{display:block;font-size:.72rem;line-height:1.35;color:inherit}
+:is(.evs-img,.cev-photo):is([src*="/file-"],[src$="/ev-laundry-day.jpg"],[src$="/ev-social-security-workshop.jpg"]){object-position:center}
+:is(.evs-img,.cev-photo)[src$="/file-barbie.jpg"]{object-position:50% 12%}
+:is(.evs-img,.cev-photo)[src$="/file-music.jpg"]{object-position:50% 77%}
+:is(.evs-img,.cev-photo)[src$="/ev-medicare-101.jpg"]{object-position:center;object-fit:contain}
+.nws-file-caption{display:block;font-size:.74rem;line-height:1.35;color:inherit}

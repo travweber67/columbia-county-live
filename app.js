@@ -3270,15 +3270,15 @@ function cevCard(ev, today) {
     + '<span class="cev-daynum">' + p.d + '</span><span class="cev-dow">' + CEV_DOW3[dow] + '</span></div>';
   h += '<div class="cev-main' + (ev.img ? ' cev-hasmedia' : '') + '">';
   h += '<div class="cev-text">';
-  h += '<h3 class="cev-title">' + esc(String(ev.title||'').replace(/\*+/g,'').trim()) + '</h3>';
+  h += '<h3 class="cev-title">' + esc(String(ev.displayTitle || ev.title||'').replace(/\*+/g,'').trim()) + '</h3>';
   h += '<p class="cev-when">' + esc(cevLongDate(ev.date)) + (ev.time ? ' · ' + esc(ev.time) : '')
     + (ev.date === today ? ' <span class="event-today-badge">Today</span>' : '') + '</p>';
   if (ev.location) h += '<p class="cev-place">' + esc(ev.location) + '</p>';
   if (ev.note && ev.community) h += '<p class="cev-note">' + esc(ev.note) + '</p>';
   h += '</div>';
   if (ev.img) {
-    h += '<figure class="cev-media"><img class="cev-photo" src="' + esc(ev.img) + '" alt="' + esc(ev.title) + '" loading="lazy" decoding="async">';
-    if (ev.img_credit) h += '<figcaption class="cev-photo-credit">' + esc(ev.img_credit) + '</figcaption>';
+    h += '<figure class="cev-media"><img class="cev-photo" src="' + esc(ev.img) + '" alt="' + esc(ev.img_caption || ev.title) + '" loading="lazy" decoding="async">';
+    if (ev.img_credit) h += '<figcaption class="cev-photo-credit">' + eventPhotoCredit(ev) + '</figcaption>';
     h += '</figure>';
   }
   h += '<div class="cev-actions">';
@@ -11189,150 +11189,54 @@ function evsIsSpecial(ev) {
   return /free|giveaway|giving tree|bazaar|boutique|market|tree lighting|breakfast with santa|photos with santa/i
     .test((ev.title || '') + ' ' + (ev.note || ''));
 }
-/* EVENT IMAGES (Travis, 2026-11-21 — "a lot of the same picture for
-   different events; generate one if you don't have or can't find a
-   good one"): every scroller card gets its OWN picture. The old code
-   rotated six town photos across all ten cards, so four cards wore
-   town-st-helens and four wore town-vernonia. Now each event walks a
-   candidate chain and buildEventScroller hands out the
-   least-recently-used candidate (never the previous card's picture
-   when avoidable), so repeats stay spaced across the full set:
-     1. the event's own img from its data (community-events flyer
-        photos — the only per-event photos the data carries),
-     2. EVS_BY_TITLE — a dedicated image for known recurring/special
-        events, matched on the title,
-     3. EVS_CATS — category image sets matched on title + note,
-     4. EVS_SEASONAL for holiday-flavoured titles,
-     5. EVS_GENERIC — real local town photos.
-   REAL PHOTOS ONLY (Travis, 2026-12-18): no AI cartoons in news or
-   events. Pool art is licensed/organizer real photography; if no
-   real photo fits, fall through to the real town photos. This assignment
-   lives in code on purpose: the fetchers only rewrite data/*.json,
-   so it survives every events refresh. */
-var EVS_DIR = 'img/events/';
-var EVS_BY_TITLE = [
-  [/columbia arts guild holiday bazaar/, 'ev-keep-it-local-gifts-photo.jpg'],
-  [/holiday church bazaar/, 'ev-safe-sober-bazaar.jpg'],
-  [/lions'? bazaar with santa/, 'ev-safe-sober-bazaar.jpg'],
-  [/lions bazaar/, 'ev-safe-sober-bazaar.jpg'],
-  [/band bazaar/, 'ev-safe-sober-bazaar.jpg'],
-  [/winter street market/, 'ev-keep-it-local-gifts-photo.jpg'],
-  [/really free market/, 'ev-free-market.jpg'],
-  [/free community shop/, 'ev-keep-it-local-gifts-photo.jpg'],
-  [/soccer shoot/, 'ev-parents-night-out-photo.jpg'],
-  [/hoop shoot/, 'ev-parents-night-out-photo.jpg'],
-  [/scappoose christmas tree lighting/, 'ev-wreath-workshop.jpg'],
-  [/annual christmas lighting/, 'ev-wreath-workshop.jpg'],
-  [/free family photos with santa/, 'ev-santa-pictures.jpg'],
-  [/santa pictures/, 'ev-santa-pictures.jpg'],
-  [/wonderland bazaar/, 'ev-keep-it-local-gifts-photo.jpg'],
-  [/christmas in the country bazaar/, 'ev-keep-it-local-gifts-photo.jpg'],
-  [/thanksgiving meal giveaway/, 'ev-produce.jpg'],
-  [/turkey trot/, 'ev-parents-night-out-photo.jpg'],
-  [/jazz/, 'ev-jazz-combo.jpg'],
-  [/kid free|parents night off/, 'ev-kids-craft-night.jpg'],
-  [/makers market/, 'ev-makers-leather.jpg'],
-  [/teddy bear tea|tea party/, 'ev-teddy-tea.jpg']
+/* Match only the reviewed occurrences. Never rotate a different event's art into a card. */
+const eventCorrections = [
+  ["Teen & Tween Drop-In", ["2026-12-22", "2026-12-29"], {"img": "img/events/file-popcorn.jpg", "img_origin": "subject-photo", "img_caption": "Popcorn, a snack example", "img_credit": "File photo · Alex Munsell · CC0", "img_source": "https://commons.wikimedia.org/wiki/File:Bowl_of_Popcorn_(Unsplash).jpg", "img_license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en", "note": "Students in grades 4–12 can drop in for a snack and a different activity each week."}],
+  ["Community Meals free dinner: baked ham dinner", ["2026-12-22"], {"displayTitle": "Community Meals • Baked ham dinner"}],
+  ["Fiber Friends", ["2026-12-22", "2026-12-29"], {"img": "img/events/file-yarn.jpg", "img_origin": "subject-photo", "img_caption": "Colorful yarn", "img_credit": "File photo · Lusi Lindwurm · CC BY-SA 4.0", "img_source": "https://commons.wikimedia.org/wiki/File:Rainbow_yarn_for_knitting,_display_in_front_of_a_needlework_shop_in_Graz,_Austria,_GW23-100.jpg", "img_license": "https://creativecommons.org/licenses/by-sa/4.0", "note": "Bring a craft project to work on with other crafters on the second floor. The group meets Tuesdays from 6 to 8 PM."}],
+  ["Faith in Translation", ["2026-12-22"], {"img": "img/events/file-bible.jpg", "img_origin": "subject-photo", "img_caption": "Open Bible", "img_credit": "File photo · John-Mark Kuznietsov · CC0", "img_source": "https://commons.wikimedia.org/wiki/File:John-Mark_Kuznietsov_2016-12-13_(Unsplash).jpg", "img_license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en", "note": "Pastors Lydia and Scott explore one word from Sunday’s Scripture, its Greek roots and how it translates into English and Russian. Tuesdays from 7 to 7:20 PM.", "location": "Rainier United Methodist Church, 101 E C St, Rainier, OR"}],
+  ["Board of Commissioners Meeting", ["2026-12-23", "2026-12-30"], {"img": "img/events/file-gavel.jpg", "img_origin": "subject-photo", "img_caption": "Meeting gavel", "img_credit": "File photo · Joe Gratz · CC0", "img_source": "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg", "img_license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"}],
+  ["Pokémon TCG Open Play", ["2026-12-23", "2026-12-30", "2027-01-06"], {"img": "img/events/file-pokemon.jpg", "img_origin": "subject-photo", "img_caption": "Pokémon trading cards", "img_credit": "File photo · Fernando Martello · CC BY-SA 4.0", "img_source": "https://commons.wikimedia.org/wiki/File:Pokemon_cards_and_sets.jpg", "img_license": "https://creativecommons.org/licenses/by-sa/4.0"}],
+  ["Lego Thrill- Free Build December", ["2026-12-27"], {"img": "img/events/ev-lego-bricks.jpg", "img_origin": "subject-photo", "displayTitle": "LEGO Thrill • December free build", "img_credit": "File photo · Alan Chia via Wikimedia Commons", "note": "Drop in for a free build with LEGO bricks. All ages and abilities are welcome. Children 13 and younger must come with an adult. Hosted by Jamie Stockdale and sponsored by Advocate Access NW and Beyond the Forest.", "location": "230 S 1st St, St. Helens, OR 97051"}],
+  ["Board of County Commissioners Work Session", ["2026-12-30"], {"img": "img/events/file-podium.jpg", "img_origin": "subject-photo", "img_caption": "Podium microphone", "img_credit": "File photo · A S M Jobaer · CC BY-SA 4.0", "img_source": "https://commons.wikimedia.org/wiki/File:Gooseneck_microphone_on_podium_with_stage_bokeh_lights_01.jpg", "img_license": "https://creativecommons.org/licenses/by-sa/4.0"}],
+  ["Ukulele Jam", ["2026-12-31"], {"img": "img/events/file-ukulele.jpg", "img_origin": "subject-photo", "img_caption": "Ukulele strings and sound hole", "img_credit": "File photo · Melissa Ursula Dawn Goldsmith · CC BY-SA 4.0", "img_source": "https://commons.wikimedia.org/wiki/File:Pineapple_Ukulele_with_Feather_and_Seashells.jpg", "img_license": "https://creativecommons.org/licenses/by-sa/4.0"}],
+  ["New Year’s Eve Pajama Party!", ["2026-12-31"], {"img": "img/events/file-music.jpg", "img_origin": "subject-photo", "img_caption": "Microphone for live music", "img_credit": "File photo · Shixart1985 · CC BY 2.0", "img_source": "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg", "img_license": "https://creativecommons.org/licenses/by/2.0", "note": "Wear family-friendly pajamas for dinner and live music by CloudShine from 5 to 8 PM. Reservations are welcome. Beer and cider are also available in nonalcoholic options."}],
+  ["All Ages New Years Eve Glow Party", ["2026-12-31"], {"displayTitle": "All-ages New Year’s Eve glow party", "note": "Wear neon for a DJ, dancing, games, a photo booth and a wish wall. The party starts at 6 PM, with a countdown at 9 PM for midnight in New York. Doors close at 10 PM.", "location": "The Lodge Carts, 51875 SW Old Portland Road, Scappoose, OR"}],
+  ["Barbie Club", ["2027-01-02"], {"img": "img/events/file-barbie.jpg", "img_origin": "subject-photo", "img_caption": "Barbie doll", "img_credit": "File photo · Geni · CC BY-SA 4.0", "img_source": "https://commons.wikimedia.org/wiki/File:Talk_With_Me!_Barbie_doll.JPG", "img_license": "https://creativecommons.org/licenses/by-sa/4.0", "note": "Barbie Club meets in the library meeting room on the first Saturday of the month from 10:30 AM to noon."}],
+  ["First meeting of the new year", ["2027-01-03"], {"img": "img/events/file-lasso.jpg", "img_origin": "subject-photo", "img_caption": "Lasso knot", "img_credit": "File photo · Markus Bärlocher · Public domain", "img_source": "https://commons.wikimedia.org/wiki/File:Lassoknoten_Lasso.jpg", "img_license": "", "displayTitle": "Owen Rodeo staff and volunteer meeting"}],
+  ["Rainier youth and middle school wrestling starts", ["2027-01-04"], {"img": "img/events/file-wrestling.jpg", "img_origin": "subject-photo", "img_caption": "Wrestling shoes", "img_credit": "File photo · User Rdikeman on en.wikipedia · CC BY-SA 3.0", "img_source": "https://commons.wikimedia.org/wiki/File:Asics_wrestling_shoes.jpg", "img_license": "https://creativecommons.org/licenses/by-sa/3.0/"}],
+  ["January 2027 Meeting", ["2027-01-05"], {"img": "img/events/file-networking.jpg", "img_origin": "subject-photo", "img_caption": "Handshake", "img_credit": "File photo · amtec_photos · CC BY-SA 2.0", "img_source": "https://commons.wikimedia.org/wiki/File:Handshake_-_Men_-_37969911295.jpg", "img_license": "https://creativecommons.org/licenses/by-sa/2.0", "displayTitle": "Women’s networking • January meeting", "note": "Meet other women in business through a networking exercise and exchange resources. Retirees and newcomers to Columbia County are welcome.", "location": "230 S 1st St, St. Helens, OR"}],
+  ["Social Security Workshop | Warren Country Inn", ["2027-01-05"], {"note": "Schultz Retirement Solutions explains how Social Security benefits are calculated, how filing age affects payments and how benefits fit into retirement income. Bring questions. A light meal is provided."}],
+  ["Medicare 101 Workshop | Warren Country Inn", ["2027-01-06"], {"note": "Schultz Retirement Solutions covers Medicare Parts A through D, eligibility, timing and common terms. Bring questions for the presenter. A light meal is provided."}],
+  ["January 2027 Meeting:  Columbia County Emergency Management Coordinator, Jessica Kozyar", ["2027-01-07"], {"displayTitle": "Clatskanie Chamber lunch with Jessica Kozyar", "note": "Columbia County Emergency Management Coordinator Jessica Kozyar speaks at the Clatskanie Chamber of Commerce meeting. Order lunch at noon.", "location": "Colvins, Clatskanie, OR"}],
+  ["Little Sprouts Winter Classes at Creekside Junior Academy", ["2027-01-12"], {"note": "Little Sprouts offers Play & Music on Tuesdays and Play & Create on Wednesdays, Jan. 12 through March 17, for ages 15 months to 3½ years. Activities include music, open gym, art and sensory play. Each class series costs $100. Enroll in both and one is free. Register at creeksidejunioracademy.com."}],
+  ["Youth STEAM Wednesdays", ["2027-01-13"], {"img": "img/events/file-steam.jpg", "img_origin": "subject-photo", "img_caption": "Colored pencils", "img_credit": "File photo · Artsy Crafty · CC0", "img_source": "https://commons.wikimedia.org/wiki/File:Colored_pencils_lined_up_on_pink_surface.jpg", "img_license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"}],
+  ["Scappoose Boosters: Spring Chinook Derby Planning Meeting", ["2027-01-14"], {"note": "Help the Scappoose Boosters plan the Spring Chinook Derby. Everyone is welcome at the school library at 6 PM.", "location": "Scappoose High School Library, SE High School Way, Scappoose, OR"}],
+  ["Live Music by Cloudshine", ["2027-01-15"], {"img": "img/events/file-cloudshine.jpg", "img_origin": "subject-photo", "img_caption": "Vocal microphone", "img_credit": "File photo · Angie from Sawara, Chiba-ken, Japan · CC BY 2.0", "img_source": "https://commons.wikimedia.org/wiki/File:Microphone_closeup.jpg", "img_license": "https://creativecommons.org/licenses/by/2.0", "note": "Luanna Gratzer performs live as CloudShine. Dinner and drinks are available. Ages 21 and older.", "location": "Alston Pub and Grub, 25196 Alston Rd, Rainier, OR"}],
+  ["Rules Meeting", ["2027-01-16"], {"img": "img/events/file-racing.jpg", "img_origin": "subject-photo", "img_caption": "Tire tread", "img_credit": "File photo · Lee Coursey from Decatur, GA · CC BY 2.0", "img_source": "https://commons.wikimedia.org/wiki/File:Texture_-_tire_tread_(30784753).jpg", "img_license": "https://creativecommons.org/licenses/by/2.0", "displayTitle": "River City Speedway racing rules meeting", "note": "River City Speedway invites drivers, car owners and fans to discuss rules for 4 Cylinder Tuners, Pure Stock, Street Stock and Sportsman. The meeting runs from 10 AM to 4 PM.", "location": "105 Port Ave, St. Helens, OR 97051"}],
+  ["Fellowship Lunch", ["2027-01-16"], {"img": "img/events/file-salad.jpg", "img_origin": "subject-photo", "img_caption": "Vegetarian salad, a serving example", "img_credit": "File photo · zone41 (Flickr) · CC BY 2.0", "img_source": "https://commons.wikimedia.org/wiki/File:Greek_Salad_Choriatiki.jpg", "img_license": "https://creativecommons.org/licenses/by/2.0", "note": "The church serves vegetarian and plant-based dishes on the third Sabbath of each month. Everyone is welcome. Guests do not need to bring food.", "location": "Krenzler Hall & Gym, 54289 Columbia River Hwy, Scappoose, OR"}],
+  ["2027 Columbia County Fair & Rodeo Queen Coronation", ["2027-01-16"], {"img": "img/events/ev-rodeo-hat.jpg", "img_origin": "subject-photo"}],
+  ["Be2Weeks Ready (Free Community Series)", ["2027-01-21"], {"img": "img/events/ev-prepared-kit.jpg", "img_origin": "subject-photo", "note": "Learn how to make an emergency plan and supply your household for two weeks after a disaster. Local experts cover a different topic at each of three free sessions. Register for one, two or all three."}],
+  ["CHS Jazz Combo at The Hub", ["2027-01-22"], {"img": "img/events/file-brass.jpg", "img_origin": "subject-photo", "img_caption": "Brass instruments", "img_credit": "File photo · Garry Knight from London, England · CC BY-SA 2.0", "img_source": "https://commons.wikimedia.org/wiki/File:Where_There%27s_Brass_(photo_by_Garry_Knight).jpg", "img_license": "https://creativecommons.org/licenses/by-sa/2.0", "note": "The Clatskanie High School Jazz Band opens the evening, followed by a jam for all ages and skill levels. Bring an instrument to join in. Admission is free from 6 to 7:30 PM. Dinner and drinks are available for purchase.", "location": "Clatskanie Food Hub, 80 Steele St, Clatskanie, OR"}],
+  ["Capital Options for Businesses (Rainier)", ["2027-01-26"], {"img": "img/events/ev-calculator.jpg", "img_origin": "subject-photo", "note": "Noah Brockman of the Oregon SBDC Capital Access Team explains business loans, credit lines and investors. The Rainier session runs from noon to 1 PM. Admission and food are free.", "location": "Rainier City Hall, 106 W B St, Rainier, OR", "url": "https://www.eventbrite.com/e/capital-options-for-businesses-rainier-tickets-2003302431500", "source": "Columbia Business Alliance"}],
+  ["February 2027 Meeting", ["2027-02-02"], {"img": "img/events/file-notebook.jpg", "img_origin": "subject-photo", "img_caption": "Coffee and a notebook", "img_credit": "File photo · Freddy Castro · CC0", "img_source": "https://commons.wikimedia.org/wiki/File:Coffee,_notebooks_and_pen_(Unsplash).jpg", "img_license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en", "displayTitle": "Women’s networking • February meeting", "note": "A networking exercise helps women in business get to know one another and share resources. Retirees and newcomers to Columbia County are welcome.", "location": "230 S 1st St, St. Helens, OR"}],
+  ["Community Meals free dinner: menu to be determined", ["2026-12-29"], {"img": "img/events/file-dinner.jpg", "img_origin": "subject-photo", "img_caption": "Place setting", "img_credit": "File photo · Stock Catalog · CC BY 2.0", "img_source": "https://commons.wikimedia.org/wiki/File:Empty_table_setting_plate_fork_knife_(42585288225).jpg", "img_license": "https://creativecommons.org/licenses/by/2.0", "displayTitle": "Community Meals • Menu to be announced"}]
 ];
-var EVS_CATS = [
-  [/santa/, ['ev-santa-pictures.jpg']],
-  [/tree lighting|christmas lighting/, ['ev-wreath-workshop.jpg', 'ev-wreath-workshop.jpg']],
-  [/wreath/, ['ev-wreath-workshop.jpg', 'ev-keep-it-local-gifts-photo.jpg', 'ev-keep-it-local-gifts-photo.jpg']],
-  [/story ?time|lapsit|toddler/, ['ev-storytime.jpg', 'ev-kids-music.jpg']],
-  [/lego/, ['ev-lego-bricks.jpg']], /* Travis approved bunch1 Dec21: Alan Chia bricks close-up, Wikimedia */
-  [/music and movement|music & movement/, ['ev-kids-music.jpg', 'ev-storytime.jpg']],
-  [/bazaar|boutique|craft fair|holiday kick off|anniverday|minis on main/, ['ev-safe-sober-bazaar.jpg', 'ev-keep-it-local-gifts-photo.jpg', 'ev-makers-leather.jpg']],
-  [/makers market|leather/, ['ev-makers-leather.jpg']],
-  [/market|shop/, ['ev-keep-it-local-gifts-photo.jpg', 'ev-makers-leather.jpg', 'ev-safe-sober-bazaar.jpg']],
-  [/produce distribution|food bank/, ['ev-produce.jpg']],
-  [/giving tree|toy drive|gift/, ['ev-keep-it-local-gifts-photo.jpg']], // ev-free-market.jpg removed Dec 2 2026: the flier leaked onto a Tap Takeover card (note says 'giveaways'); it stays in EVS_BY_TITLE so real Really Free Market events still get it
-  [/cookie|bake sale|baked/, ['ev-senior-center-sale.jpg', 'ev-safe-sober-bazaar.jpg']],
-  [/tea party|teddy bear tea/, ['ev-teddy-tea.jpg']],
-  [/soccer|hoop|basketball|trot|fun run|shoot/, ['ev-parents-night-out-photo.jpg', 'ev-parents-night-out-photo.jpg', 'ev-parents-night-out-photo.jpg']],
-  [/fiber|knit|crochet/, ['ev-fiber-real.jpg']],
-  [/jazz/, ['ev-jazz-combo.jpg']],
-  [/kid free|parents night|kids night|children.*craft|craft.*kids/, ['ev-kids-craft-night.jpg']],
-  [/bingo|board game/, ['ev-christmas-bingo.jpg']],
-  [/pawdicure|pet|dog|vaccine/, ['ev-rescue-raffle.jpg']],
-  [/teen|tween|drop-in/, ['ev-teen-dropin.jpg']],
-  [/choir|choral|sing-along|singalong/, ['ev-choir-kids.jpg']],
-  [/ukulele/, ['ev-ukulele.jpg']],
-  [/book club/, ['ev-book-club.jpg']],
-  [/barbie/, ['ev-barbie-play.jpg']],
-  [/faith|bible|worship|fellowship lunch/, ['ev-bible-study.jpg']],
-  [/commissioners|work session|city council/, ['../card-courthouse.jpg']],
-  [/wrestling/, ['ev-youth-steam.jpg']],
-  [/paint and sip|paint & sip/, ['ev-kids-craft-night.jpg']],
-  [/line dancing|karaoke|live music/, ['ev-jazz-combo.jpg']],
-  [/soup|supper|community meal/, ['ev-community-meal.jpg']],
-  [/can and bottle|bottle drive/, ['ev-free-coats.jpg']],
-  [/glow party/, ['ev-christmas-bingo.jpg']],
-  [/pajama/, ['ev-teddy-tea.jpg']],
-  [/whoville|christmas show/, ['ev-choir-kids.jpg']],
-  [/rodeo queen|coronation/, ['ev-rodeo-hat.jpg']], /* Travis approved bunch1 Dec21 */
-  [/be ?2 ?weeks|preparedness/, ['ev-prepared-kit.jpg']], /* Travis approved bunch1 Dec21 */
-  [/capital options/, ['ev-calculator.jpg']], /* Travis approved bunch1 Dec21 */
-  [/krispy/, ['ev-krispy-actual.jpg']], /* actual Krispy Kreme GroupRaise photo, obvious-brand no-ask Travis Dec21 */
-  [/laundry/, ['ev-laundry-day.jpg']]
-];
-var EVS_SEASONAL = ['img/events/ev-wreath-workshop.jpg']; /* wreath only: presents/cookies/tea as generic holiday art mislead (Travis Dec 18) */
-var EVS_GENERIC = ['img/town-default.jpg', 'img/photo-river-bridge.jpg', 'img/town-rainier.jpg',
-  'img/town-st-helens.jpg', 'img/town-vernonia.jpg', 'img/town-scappoose.jpg',
-  'img/card-heading-out.jpg', 'img/hero-events.jpg', 'img/town-clatskanie.jpg',
-  'img/town-columbia-city.jpg', 'img/town-warren.jpg', 'img/card-courthouse.jpg'];
-/* REAL-PHOTO FILES (image swap, Dec 2026): these files are real photos of
-   one specific event/organizer, used with permission - never hand them to
-   another event through the generic title/category pools. An event shows
-   its own real photo only via its own img field (pinned in evsImgFor).
-   Grow this list as placeholders retire to real photos. */
-var REAL_EV_IMGS = {
-  'img/events/ev-santa-pictures.jpg': 1, /* Beaver Homes Grange Santa photo, Dec 2 2026 */
-  'img/events/ev-storytime.jpg': 1,      /* Scappoose Public Library Story Time flier, Dec 2 2026 */
-  'img/events/ev-kids-music.jpg': 1,     /* Scappoose Public Library Music and Movement flier, Dec 2 2026 */
-  'img/events/ev-lego.jpg': 1            /* Scappoose Public Library LEGO Open Play flier, Dec 2 2026 */
-};
-function evsCandidatesFor(ev) {
-  var out = [], seen = {};
-  function push(p) { if (p && !seen[p]) { seen[p] = 1; out.push(p); } }
-  var tt = (ev.title || '').toLowerCase();
-  var t = tt + ' ' + (ev.note || '').toLowerCase();
-  if (ev.img) push(ev.img);
-  for (var i = 0; i < EVS_BY_TITLE.length; i++)
-    if (EVS_BY_TITLE[i][0].test(tt)) { var bp = EVS_DIR + EVS_BY_TITLE[i][1]; if (!REAL_EV_IMGS[bp]) push(bp); break; }
-  for (var j = 0; j < EVS_CATS.length; j++)
-    if (EVS_CATS[j][0].test(t)) EVS_CATS[j][1].forEach(function (n) { var cp = EVS_DIR + n; if (!REAL_EV_IMGS[cp]) push(cp); });
-  /* Dec 21 2026 (Travis): NO generic town/seasonal pool. A card with
-     no subject-matched photo gets the plain events icon, never a
-     random county picture wearing the wrong event. */
-  if (!out.length) push('img/icons/icon-events.png');
-  return out;
+function applyEventCorrections(ev) {
+  const entry = eventCorrections.find(([title, dates]) => title === ev.title && dates.includes(ev.date));
+  if (entry) Object.assign(ev, entry[2]);
+  return ev;
 }
-function evsImgFor(ev, state) {
-  /* Least-recently-used assignment (Travis, 2026-11-21: the scroller
-     now carries EVERY upcoming event, so the set outgrows the picture
-     library and repeats are unavoidable — space them as far apart as
-     the pool allows and never repeat the previous card's picture when
-     the event has any other candidate). state = { last:{}, prev:null,
-     n:0 }; last[p] is the hand-out index when p was last used. */
-  /* A real photo pinned to its own event always wins (image swap, Dec 2026):
-     an organizer/licensed photo is of THAT event, never pool art. The LRU
-     spacing below only applies to generated category art. */
-  if (ev.img && ev.img_origin && ev.img_origin !== 'generated') {
-    state.last[ev.img] = state.n++;
-    state.prev = ev.img;
-    return ev.img;
-  }
-  var cands = evsCandidatesFor(ev);
-  var best = null, bestLast = Infinity;
-  for (var i = 0; i < cands.length; i++) {
-    if (cands[i] === state.prev && cands.length > 1) continue;
-    var last = (state.last[cands[i]] === undefined) ? -1 : state.last[cands[i]];
-    if (last < bestLast) { bestLast = last; best = cands[i]; }
-  }
-  if (best === null) best = cands[0];
-  state.last[best] = state.n++;
-  state.prev = best;
-  return best;
+function eventCardReady(ev) {
+  return !!(String(ev.note || '').trim() && String(ev.location || '').trim() &&
+    ev.img && !/\/icons?\/|town-default|icon-events/i.test(ev.img));
+}
+function eventPhotoCredit(ev) {
+  if (!ev.img_source || !/^https:\/\/commons\.wikimedia\.org\//.test(ev.img_source)) return esc(ev.img_credit);
+  const terms = /^https:\/\/creativecommons\.org\//.test(ev.img_license || '')
+    ? ' · <a href="' + esc(ev.img_license) + '" target="_blank" rel="noopener">License</a>' : '';
+  return esc(ev.img_caption) + '. ' + esc(ev.img_credit) + ' · <a target="_blank" rel="noopener" href="' +
+    esc(ev.img_source) + '">Original</a>' + terms;
 }
 function evsSeriesKeyOf(ev) {
   /* SERIES GROUPING (Travis, 2026-12-04): one event that runs on
@@ -11424,16 +11328,16 @@ var EVS_APPROVED_IMGS = {
 };
 var EVS_INFO = [
   [/true crime book club/i, {note:'Discuss The Man From The Train by Bill James, the book and the crime. In person, ages 18+, first floor by the periodicals.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-book-club.jpg'}],
-  [/fiber friends/i, {note:'Crafting group: bring a current project and work while chatting with other crafters. Second floor.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-fiber-real.jpg'}],
+  [/fiber friends/i, {note:'Crafting group: bring a current project and work while chatting with other crafters. Second floor.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
   [/music and movement/i, {note:'Sing, dance, play, learn. For children ages 0-5 with their caregivers.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
-  [/teen & tween drop-in|teen and tween/i, {note:'Drop in, have a snack, and see what the group is doing that week. Grades 4-12.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-teen-dropin.jpg'}],
+  [/teen & tween drop-in|teen and tween/i, {note:'Drop in, have a snack, and see what the group is doing that week. Grades 4-12.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
   [/lego open play/i, {note:'Drop by and build something amazing.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
   [/produce distribution/i, {note:'Free produce with Columbia Pacific Food Bank, 10 AM to noon. Leftovers stay in the library after noon. All welcome.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-produce.jpg'}],
-  [/ukulele jam/i, {note:'Bring your ukulele and play along.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-ukulele.jpg'}],
-  [/barbie club/i, {note:'First Saturdays, 10:30 AM to noon, in the library meeting room.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose', img:'img/events/ev-barbie-play.jpg'}],
-  [/board of commissioners meeting|board of county commissioners work session/i, {note:'Columbia County Board of Commissioners, public meeting. Also available as a web meeting.', location:'John Gumm Building, 251 St. Helens St, Room 203, St. Helens', img:'img/card-courthouse.jpg'}],
+  [/ukulele jam/i, {note:'Bring your ukulele and play along.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
+  [/barbie club/i, {note:'First Saturdays, 10:30 AM to noon, in the library meeting room.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
+  [/board of commissioners meeting|board of county commissioners work session/i, {note:'Columbia County Board of Commissioners, public meeting. Also available as a web meeting.', location:'John Gumm Building, 251 St. Helens St, Room 203, St. Helens'}],
   [/children'?s christmas choir|christmas choir concert/i, {note:'Columbia County children sing a Christmas choir concert.', img:'img/events/ev-choir-kids.jpg'}],
-  [/faith in translation/i, {note:'One Word Before Sunday with Pastors Lydia and Scott, Tuesdays 7:00 to 7:20 PM.', img:'img/events/ev-bible-study.jpg'}],
+  [/faith in translation/i, {note:'One Word Before Sunday with Pastors Lydia and Scott, Tuesdays 7:00 to 7:20 PM.'}],
   [/closed for christmas|closed new year/i, {note:'Scappoose Public Library is closed for the holiday.', location:'Scappoose Public Library, 52469 SE 2nd St, Scappoose'}],
   [/christmas eve - closed|christmas day - closed|new year'?s day - closed/i, {note:'St. Helens city offices are closed for the holiday: City Hall, public library, police lobby, recreation and city shops.', location:'City of St. Helens'}],
   [/city offices closed/i, {note:'City offices are closed for the holiday.', location:'City of Scappoose'}],
@@ -11476,7 +11380,7 @@ function evsEnrich(ev) {
     ev.img_origin = 'Scappoose Public Library flyer';
     ev.img_credit = 'Flyer courtesy of Scappoose Public Library, used with permission.';
   }
-  return ev;
+  return applyEventCorrections(ev);
 }
 function evsEnrichAll() {
   if (typeof eventsCache !== 'undefined' && eventsCache && eventsCache.events)
@@ -11495,8 +11399,7 @@ function buildEventScroller() {
   var today = todayStrPT();
   evsEnrichAll();
   var evs = (eventsCache.events || []).filter(function (ev) {
-    return !evEnded(ev,today) && !evsIsNonEvent(ev) && ev.note && ev.location &&
-      !(ev.date === '2026-12-29' && /^community meals free dinner: menu to be determined/i.test(ev.title));
+    return !evEnded(ev,today) && !evsIsNonEvent(ev) && eventCardReady(ev);
   });
   var seen = {}, picked = [];
   evs.forEach(function (ev) {
@@ -11534,7 +11437,6 @@ function buildEventScroller() {
     track.innerHTML = '<p class="loading">Nothing coming up right now.</p>';
     return;
   }
-  var evsUsed = { last: {}, prev: null, n: 0 };
   var html = items.map(function (it) {
     var ev = it.rep;
     var when = it.dates.length === 1
@@ -11543,14 +11445,15 @@ function buildEventScroller() {
     if (it.dates.length > 1 && /^Laundry With Love/i.test(ev.title)) {
       when = 'Second Friday monthly · ' + fmtDay(new Date(ev.date + 'T12:00:00')) + ', ' + ev.time;
     }
-    var evImg = evsImgFor(ev, evsUsed);
+    var evImg = ev.img;
     return '<a class="evs-card" href="#events-card" data-evkey="' + esc(evcalKeyOf(ev)) + '">'
       + '<img class="evs-img' + (evImg.includes('icon-events') ? ' evs-img-icon' : '') + '" src="' + esc(evImg) + '" alt="" loading="lazy" decoding="async">'
       + '<span class="evs-body"><span class="evs-when">' + when
       + (it.special ? ' <span class="evs-tag">Special</span>' : '') + '</span>'
-      + '<span class="evs-title">' + esc(ev.title || '') + '</span>'
+      + '<span class="evs-title">' + esc(ev.displayTitle || ev.title || '') + '</span>'
       + (ev.note ? '<span class="evs-sum">' + esc(ev.note) + '</span>' : '')
       + (ev.location ? '<span class="evs-loc">' + esc(ev.location) + '</span>' : (ev.source ? '<span class="evs-loc">' + esc(ev.source) + '</span>' : ''))
+      + (ev.img_credit ? '<span class="evs-credit">' + esc((ev.img_caption && /example/.test(ev.img_caption) ? ev.img_caption + ' · ' : '') + ev.img_credit) + '</span>' : '')
       + '</span></a>';
   }).join('');
   /* REDESIGN FIX BATCH (Travis, 2026-11-20): no auto-scroll and no
@@ -11710,13 +11613,25 @@ function newsBadgeHtml(s) {
     ? '<span class="nws-badge nws-badge-exclusive">Columbia County Live Exclusive</span>'
     : '<span class="nws-badge nws-badge-original">Columbia County Live Original Reporting</span>';
 }
+const newsFileCaptions = {
+  "img/news/clatskanie-downtown-tedder.jpg": "Downtown Clatskanie · 2009 file photo",
+  "img/news/angel-tree-file.jpg": "Angel Tree volunteers in Colorado · 2018 file photo",
+  "img/news/vet-clinic-file.jpg": "Veterinary clinic in Germany · 2020 file photo",
+  "img/news/hazmat-file-photo.jpg": "Hazmat equipment · file photo",
+  "img/news/highway-30-dogs.jpg": "Great Pyrenees · breed example"
+};
 function newsCardHtml(s, i) {
+  const caption = newsFileCaptions[s.img];
+  const teaser = s.slug === 'spice-kits-baby-sitters-club-party-clatskanie-library'
+    ? 'The library scheduled Spice Society kit pickup and an all-ages party with crafts, activities and games for Monday, Dec. 21.'
+    : String(s.dek || s.summary || '').split(/\n\s*\n/)[0];
   return '<a class="nws-card" href="#news-card" data-news-idx="' + i + '">'
     + '<img class="nws-img" src="' + esc(s.img || '') + '" alt="" loading="lazy" decoding="async">'
     + '<span class="nws-body">' + newsBadgeHtml(s) + '<span class="nws-when">' + esc(newsWhen(s)) + '</span>'
     + newsLabelHtml(s) + '<span class="nws-title">' + esc(s.title || '') + '</span>'
-    + (s.summary ? '<span class="nws-sum">' + esc(String(s.dek || s.summary).split(/\n\s*\n/)[0].slice(0, 220)) + '</span>' : '')
+    + (s.summary ? '<span class="nws-sum">' + esc(teaser.length > 220 ? teaser.slice(0, 220).replace(/\s+\S*$/, '') + '…' : teaser) + '</span>' : '')
     + (s.source ? '<span class="nws-loc">' + esc(s.source) + '</span>' : '')
+    + (caption ? '<span class="nws-file-caption">' + esc(caption) + '</span>' : '')
     + '</span></a>';
 }
 function renderNewsList() {
@@ -11917,8 +11832,7 @@ function buildNewsScroller() {
     var data = pair[0], extra = pair[1];
     /* Dec 21 2026 (Travis: homepage showed only two stories): merge
        own originals from news-extra like tab-news.js does, dedupe by
-       normalized title, drop ended notices and stale November items
-       from the homepage scroller. */
+       normalized title and retain the complete ranked archive. */
     var seenT = {}, merged = [];
     (((extra && extra.stories) || []).concat((data && data.stories) || [])).forEach(function (st) {
       var k = (st.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
