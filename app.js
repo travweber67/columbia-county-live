@@ -11970,7 +11970,7 @@ setTimeout(function () {
   function card() {
     var el = document.createElement('article');
     el.className = 'card newsletter-card';
-    var logoImg = '<img class="newsletter-logo" src="img/logo-ccl.webp" alt="" loading="lazy" decoding="async">';
+    var logoImg = '<img class="newsletter-logo" src="img/logo-ccl-transparent.png" alt="" loading="lazy" decoding="async">';
     if (tillamook) {
       el.setAttribute('aria-label', 'Tillamook County Live Weekly waitlist');
       el.innerHTML = logoImg + '<div class="card-head"><h2>Tillamook County Live Weekly is coming, free</h2></div>'
