@@ -1,78 +1,60 @@
 {
- "fetched_at": "2026-12-22T00:03:49Z",
+ "fetched_at": "2026-12-22T00:06:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 46.09048,
+   "lon": -122.93235,
+   "sog_kn": 0,
+   "cog": 239.1,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-22 00:07:17.285183175 +0000 UTC"
+  },
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.93343,
+   "lon": -122.80617,
+   "sog_kn": 8,
+   "cog": 359.3,
+   "heading": 346,
+   "nav_status": 12,
+   "updated": "2026-12-22 00:07:24.370364339 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20113,
-   "lon": -123.38693,
+   "lon": -123.3869,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 00:07:25.737425271 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 46.11083,
+   "lon": -122.97525,
+   "sog_kn": 6.3,
+   "cog": 132.2,
+   "heading": 129,
+   "nav_status": 12,
+   "updated": "2026-12-22 00:07:29.753995975 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15342,
+   "lon": -123.37712,
    "sog_kn": 0,
-   "cog": 337.4,
+   "cog": 195.4,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-22 00:04:40.58745711 +0000 UTC",
-   "type_code": 52,
-   "destination": "SEATTLE WA"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09243,
-   "lon": -122.92036,
-   "type_code": 52,
-   "destination": "US^03F8>02T9",
-   "updated": "2026-12-22 00:04:35.752443943 +0000 UTC"
-  },
-  {
-   "mmsi": 367047120,
-   "name": "REBEL",
-   "lat": 45.64755,
-   "lon": -122.73982,
-   "sog_kn": 0,
-   "cog": 300.1,
-   "heading": 111,
-   "nav_status": 12,
-   "updated": "2026-12-22 00:04:42.343205544 +0000 UTC"
-  },
-  {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 45.58755,
-   "lon": -122.77075,
-   "type_code": 52,
-   "destination": "CSR OPS",
-   "updated": "2026-12-22 00:04:43.603721126 +0000 UTC"
-  },
-  {
-   "mmsi": 548818000,
-   "name": "BULLION TRADER",
-   "lat": 45.60108,
-   "lon": -122.77452,
-   "type_code": 0,
-   "destination": "US PDX",
-   "updated": "2026-12-22 00:04:48.378444572 +0000 UTC"
-  },
-  {
-   "mmsi": 338931000,
-   "name": "US GOV VESSEL",
-   "lat": 45.6454,
-   "lon": -122.73503,
-   "type_code": 70,
-   "destination": "PER ORDERS",
-   "updated": "2026-12-22 00:04:53.326321057 +0000 UTC"
-  },
-  {
-   "mmsi": 314692000,
-   "name": "CENTURION JUKTAS",
-   "lat": 46.10178,
-   "lon": -122.94526,
-   "sog_kn": 0,
-   "cog": 296.8,
-   "heading": 116,
-   "nav_status": 5,
-   "updated": "2026-12-22 00:04:56.786960736 +0000 UTC"
+   "updated": "2026-12-22 00:07:36.411260693 +0000 UTC"
   }
  ]
 }
