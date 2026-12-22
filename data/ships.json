@@ -1,6 +1,73 @@
 {
- "fetched_at": "2026-12-22T14:20:03Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-22T14:25:03Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58135,
+   "lon": -122.76063,
+   "sog_kn": 0,
+   "cog": 223.1,
+   "heading": 124,
+   "nav_status": 5,
+   "updated": "2026-12-22 14:25:26.126432565 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.8573,
+   "lon": -122.78523,
+   "sog_kn": 11,
+   "cog": 0.2,
+   "heading": 3,
+   "nav_status": 12,
+   "updated": "2026-12-22 14:25:28.740658613 +0000 UTC"
+  },
+  {
+   "mmsi": 338815000,
+   "name": "TRAVIS E WATKINS",
+   "lat": 45.64569,
+   "lon": -122.73486,
+   "sog_kn": 0.1,
+   "cog": 0,
+   "heading": 112,
+   "nav_status": 5,
+   "updated": "2026-12-22 14:25:29.992407886 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.2,
+   "lon": -123.38551,
+   "sog_kn": 0,
+   "cog": 46.5,
+   "heading": 511,
+   "nav_status": 15,
+   "updated": "2026-12-22 14:25:41.481444381 +0000 UTC"
+  },
+  {
+   "mmsi": 367669550,
+   "name": "ALASKA CHALLENGER",
+   "lat": 46.1772,
+   "lon": -123.35742,
+   "sog_kn": 0,
+   "cog": 271.8,
+   "heading": 135,
+   "nav_status": 15,
+   "updated": "2026-12-22 14:25:46.235657333 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09233,
+   "lon": -122.9203,
+   "sog_kn": 0,
+   "cog": 130.5,
+   "heading": 117,
+   "nav_status": 0,
+   "updated": "2026-12-22 14:25:48.366821146 +0000 UTC"
+  }
+ ]
 }
