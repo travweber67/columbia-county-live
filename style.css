@@ -6034,3 +6034,44 @@ body{padding-bottom:96px}
 /* Empty-bar audit (Travis Dec 21): hidden always hides, empty containers render nothing */
 [hidden]{display:none!important}
 #alert-banner:empty,#home-news-feature:empty,#frontpage-list:empty,#finder-results:empty,.founding-cells:empty,.ev-scroll:empty{display:none!important}
+
+/* Dec 21 2026 (Travis): Since you were away contrast repair.
+   The return-visit card sat on translucent glass over the page photo,
+   which washed the heading, timestamp, and list out. Give this one
+   card a near-opaque surface and full-strength text in both themes. */
+.since-card{
+  background:linear-gradient(180deg,rgba(255,253,246,.97),rgba(251,248,238,.96)) !important;
+  border:1px solid rgba(122,68,22,.45);
+  border-left:5px solid var(--warm-fill);
+  color:#1e2b1f;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 2px 4px rgba(20,32,16,.14),0 18px 38px rgba(20,32,16,.22);
+}
+.since-card h2{color:#1e2b1f}
+.since-card .since-when{color:#7c4416}
+.since-card .since-list li,
+.since-card .since-quiet,
+.since-card .since-welcome,
+.since-card .loading{color:#243126}
+.since-card .since-dismiss{
+  background:#fffdf6;
+  border:1px solid rgba(122,68,22,.55);
+  color:#3d3428;
+  font-weight:800;
+}
+html[data-theme="dark"] .since-card{
+  background:linear-gradient(180deg,rgba(24,38,28,.97),rgba(13,23,16,.96)) !important;
+  border-color:rgba(240,179,94,.5);
+  border-left-color:var(--warm-fill);
+  color:#f2f5e8;
+}
+html[data-theme="dark"] .since-card h2{color:#f7f9ee}
+html[data-theme="dark"] .since-card .since-when{color:#f0b35e}
+html[data-theme="dark"] .since-card .since-list li,
+html[data-theme="dark"] .since-card .since-quiet,
+html[data-theme="dark"] .since-card .since-welcome,
+html[data-theme="dark"] .since-card .loading{color:#eef2e2}
+html[data-theme="dark"] .since-card .since-dismiss{
+  background:rgba(13,23,16,.9);
+  border-color:rgba(240,179,94,.6);
+  color:#f2f5e8;
+}
