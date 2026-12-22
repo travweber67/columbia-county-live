@@ -1,101 +1,68 @@
 {
- "fetched_at": "2026-12-22T10:24:43Z",
+ "fetched_at": "2026-12-22T10:29:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.2011,
-   "lon": -123.38693,
+   "lat": 46.20112,
+   "lon": -123.38689,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 10:30:04.358553131 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.63988,
+   "lon": -122.72094,
+   "type_code": 52,
+   "updated": "2026-12-22 10:29:53.773998522 +0000 UTC"
+  },
+  {
+   "mmsi": 548818000,
+   "name": "BULLION TRADER",
+   "lat": 45.60104,
+   "lon": -122.77383,
    "sog_kn": 0,
-   "cog": 337.4,
+   "cog": 102,
+   "heading": 277,
+   "nav_status": 5,
+   "updated": "2026-12-22 10:29:56.762335156 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15336,
+   "lon": -123.37719,
+   "sog_kn": 0,
+   "cog": 167.2,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-22 10:25:14.920915403 +0000 UTC",
-   "type_code": 52,
-   "destination": "SEATTLE WA"
+   "updated": "2026-12-22 10:29:58.029159603 +0000 UTC"
   },
   {
-   "mmsi": 368470580,
-   "name": "ASSIST",
-   "lat": 45.64329,
-   "lon": -122.75282,
+   "mmsi": 367602150,
+   "name": "LUNA",
+   "lat": 45.61109,
+   "lon": -122.6129,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-22 10:24:49.792741995 +0000 UTC"
-  },
-  {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.0924,
-   "lon": -122.92052,
-   "sog_kn": 0.1,
-   "cog": 4.1,
-   "heading": 107,
-   "nav_status": 0,
-   "updated": "2026-12-22 10:24:50.906580674 +0000 UTC"
-  },
-  {
-   "mmsi": 367708480,
-   "name": "IRENE T",
-   "lat": 46.08924,
-   "lon": -122.92864,
-   "sog_kn": 0,
-   "cog": 291.7,
-   "heading": 197,
-   "nav_status": 0,
-   "updated": "2026-12-22 10:24:51.240923166 +0000 UTC"
-  },
-  {
-   "mmsi": 367503980,
-   "name": "OCEAN FREEDOM",
-   "lat": 45.64227,
-   "lon": -122.75034,
-   "sog_kn": 0,
-   "cog": 298,
-   "heading": 136,
-   "nav_status": 5,
-   "updated": "2026-12-22 10:25:04.834556498 +0000 UTC",
-   "type_code": 70,
-   "destination": "USPDX"
-  },
-  {
-   "mmsi": 367702780,
-   "name": "SARAH",
-   "lat": 45.58727,
-   "lon": -122.7701,
-   "sog_kn": 0,
-   "cog": 309.5,
-   "heading": 140,
-   "nav_status": 0,
-   "updated": "2026-12-22 10:24:57.297030853 +0000 UTC"
-  },
-  {
-   "mmsi": 367047120,
-   "name": "REBEL",
-   "lat": 45.5897,
-   "lon": -122.77286,
-   "sog_kn": 0,
-   "cog": 220.5,
-   "heading": 140,
-   "nav_status": 5,
-   "updated": "2026-12-22 10:25:04.335595976 +0000 UTC",
-   "type_code": 52,
-   "destination": "VANCOUVER"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17718,
-   "lon": -123.35744,
-   "sog_kn": 0,
-   "cog": 237.2,
-   "heading": 137,
+   "cog": 301.1,
+   "heading": 121,
    "nav_status": 15,
-   "updated": "2026-12-22 10:25:17.33331974 +0000 UTC"
+   "updated": "2026-12-22 10:30:03.166897887 +0000 UTC"
+  },
+  {
+   "mmsi": 367047080,
+   "name": "THE CHIEF",
+   "lat": 45.63437,
+   "lon": -122.7062,
+   "sog_kn": 0.6,
+   "cog": 314.7,
+   "heading": 125,
+   "nav_status": 12,
+   "updated": "2026-12-22 10:30:03.459472273 +0000 UTC"
   }
  ]
 }
