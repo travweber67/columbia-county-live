@@ -1,6 +1,91 @@
 {
- "fetched_at": "2026-12-22T16:20:13Z",
- "status": "error",
- "note": "AISStream error: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-22T16:25:14Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
+ "ships": [
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.1588,
+   "lon": -123.40438,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 133,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:25:29.845831051 +0000 UTC"
+  },
+  {
+   "mmsi": 368070380,
+   "name": "TOKITAE",
+   "lat": 45.60759,
+   "lon": -122.67763,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:25:35.552186103 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09301,
+   "lon": -122.92074,
+   "sog_kn": 0.3,
+   "cog": 271.9,
+   "heading": 116,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:25:37.814214221 +0000 UTC"
+  },
+  {
+   "mmsi": 368470580,
+   "name": "ASSIST",
+   "lat": 45.6564,
+   "lon": -122.76202,
+   "sog_kn": 29,
+   "cog": 332.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:25:39.436701182 +0000 UTC"
+  },
+  {
+   "mmsi": 477297300,
+   "name": "JOSCO PINGZHOU",
+   "lat": 46.1735,
+   "lon": -123.10624,
+   "type_code": 70,
+   "destination": "US LONGVIEW",
+   "updated": "2026-12-22 16:25:47.71368864 +0000 UTC"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15349,
+   "lon": -123.37715,
+   "sog_kn": 0,
+   "cog": 8.8,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:25:47.7727582 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.2011,
+   "lon": -123.38687,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 16:25:50.930684808 +0000 UTC"
+  },
+  {
+   "mmsi": 368280980,
+   "name": "CHRISSY",
+   "lat": 45.81776,
+   "lon": -122.82601,
+   "sog_kn": 7.6,
+   "cog": 210.4,
+   "heading": 201,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:25:53.21271046 +0000 UTC"
+  }
+ ]
 }
