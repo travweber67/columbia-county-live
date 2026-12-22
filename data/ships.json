@@ -1,58 +1,60 @@
 {
- "fetched_at": "2026-12-22T04:44:10Z",
+ "fetched_at": "2026-12-22T04:49:11Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
   {
+   "mmsi": 368171270,
+   "name": "DR. RAY",
+   "lat": 45.58133,
+   "lon": -122.76064,
+   "sog_kn": 0,
+   "cog": 223.1,
+   "heading": 123,
+   "nav_status": 5,
+   "updated": "2026-12-22 04:49:25.183641222 +0000 UTC"
+  },
+  {
    "mmsi": 367047240,
    "name": "DEFIANCE",
-   "lat": 45.64841,
-   "lon": -122.76971,
-   "type_code": 57,
-   "destination": "PASCO",
-   "updated": "2026-12-22 04:44:21.185233452 +0000 UTC"
-  },
-  {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.00878,
-   "lon": -122.84894,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-22 04:44:25.524407229 +0000 UTC"
-  },
-  {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.08978,
-   "lon": -122.92897,
-   "sog_kn": 0,
-   "cog": 248.9,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-22 04:44:32.799671476 +0000 UTC"
-  },
-  {
-   "mmsi": 367669550,
-   "name": "ALASKA CHALLENGER",
-   "lat": 46.17719,
-   "lon": -123.35743,
-   "sog_kn": 0,
-   "cog": 195.5,
-   "heading": 135,
-   "nav_status": 15,
-   "updated": "2026-12-22 04:44:35.670024453 +0000 UTC"
+   "lat": 45.63882,
+   "lon": -122.78138,
+   "sog_kn": 7.8,
+   "cog": 221.9,
+   "heading": 221,
+   "nav_status": 12,
+   "updated": "2026-12-22 04:49:30.099239866 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20113,
-   "lon": -123.38691,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-22 04:44:41.741736154 +0000 UTC"
+   "updated": "2026-12-22 04:49:45.019763614 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.64351,
+   "lon": -122.75245,
+   "sog_kn": 0,
+   "cog": 242.8,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-22 04:49:40.106356875 +0000 UTC"
+  },
+  {
+   "mmsi": 366986380,
+   "name": "DREDGE OREGON",
+   "lat": 46.09287,
+   "lon": -122.92072,
+   "sog_kn": 0.1,
+   "cog": 37.1,
+   "heading": 324,
+   "nav_status": 3,
+   "updated": "2026-12-22 04:49:41.598648554 +0000 UTC"
   }
  ]
 }
