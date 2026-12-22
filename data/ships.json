@@ -1,49 +1,73 @@
 {
- "fetched_at": "2026-12-22T16:36:45Z",
+ "fetched_at": "2026-12-22T16:40:15Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367380280,
-   "name": "WESTERN STAR",
-   "lat": 46.15881,
-   "lon": -123.40438,
+   "mmsi": 367047120,
+   "name": "REBEL",
+   "lat": 45.57874,
+   "lon": -122.75155,
+   "sog_kn": 0.5,
+   "cog": 136,
+   "heading": 126,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:40:32.772479962 +0000 UTC"
+  },
+  {
+   "mmsi": 367047270,
+   "name": "LIBERTY",
+   "lat": 45.64788,
+   "lon": -122.74098,
+   "sog_kn": 0,
+   "cog": 111.9,
+   "heading": 111,
+   "nav_status": 5,
+   "updated": "2026-12-22 16:40:51.20842401 +0000 UTC",
+   "type_code": 52,
+   "destination": "RIVERGATE"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.0903,
+   "lon": -122.93166,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 135,
-   "nav_status": 0,
-   "updated": "2026-12-22 16:37:41.417908823 +0000 UTC"
-  },
-  {
-   "mmsi": 477297300,
-   "name": "JOSCO PINGZHOU",
-   "lat": 46.17354,
-   "lon": -123.10623,
-   "type_code": 70,
-   "destination": "US LONGVIEW",
-   "updated": "2026-12-22 16:37:47.393842782 +0000 UTC"
-  },
-  {
-   "mmsi": 367476050,
-   "name": "CLACKAMAS",
-   "lat": 46.09162,
-   "lon": -122.91865,
-   "sog_kn": 0,
-   "cog": 277.4,
-   "heading": 123,
-   "nav_status": 0,
-   "updated": "2026-12-22 16:37:47.56890571 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 45.58755,
-   "lon": -122.77079,
-   "sog_kn": 0,
-   "cog": 304.2,
    "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-22 16:37:50.712377995 +0000 UTC"
+   "nav_status": 0,
+   "updated": "2026-12-22 16:40:35.328076603 +0000 UTC"
+  },
+  {
+   "mmsi": 367604190,
+   "name": "RENE",
+   "lat": 45.79234,
+   "lon": -122.84439,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:40:54.809082468 +0000 UTC"
+  },
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.64345,
+   "lon": -122.75241,
+   "type_code": 52,
+   "destination": "US^01WG>02MR",
+   "updated": "2026-12-22 16:40:55.047032422 +0000 UTC"
+  },
+  {
+   "mmsi": 367503980,
+   "name": "OCEAN FREEDOM",
+   "lat": 45.94541,
+   "lon": -122.80577,
+   "sog_kn": 13.5,
+   "cog": 355.9,
+   "heading": 357,
+   "nav_status": 0,
+   "updated": "2026-12-22 16:40:55.891671434 +0000 UTC"
   }
  ]
 }
