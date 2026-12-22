@@ -11200,7 +11200,7 @@ var EVS_CATS = [
   [/tree lighting|christmas lighting/, ['ev-wreath-workshop.jpg', 'ev-wreath-workshop.jpg']],
   [/wreath/, ['ev-wreath-workshop.jpg', 'ev-keep-it-local-gifts-photo.jpg', 'ev-keep-it-local-gifts-photo.jpg']],
   [/story ?time|lapsit|toddler/, ['ev-storytime.jpg', 'ev-kids-music.jpg']],
-  [/lego/, ['ev-lego.jpg', 'ev-kids-music.jpg', 'ev-storytime.jpg']],
+  [/lego/, ['ev-lego-bricks.jpg']], /* Travis approved bunch1 Dec21: Alan Chia bricks close-up, Wikimedia */
   [/music and movement|music & movement/, ['ev-kids-music.jpg', 'ev-storytime.jpg']],
   [/bazaar|boutique|craft fair|holiday kick off|anniverday|minis on main/, ['ev-safe-sober-bazaar.jpg', 'ev-keep-it-local-gifts-photo.jpg', 'ev-makers-leather.jpg']],
   [/makers market|leather/, ['ev-makers-leather.jpg']],
@@ -11230,6 +11230,9 @@ var EVS_CATS = [
   [/glow party/, ['ev-christmas-bingo.jpg']],
   [/pajama/, ['ev-teddy-tea.jpg']],
   [/whoville|christmas show/, ['ev-choir-kids.jpg']],
+  [/rodeo queen|coronation/, ['ev-rodeo-hat.jpg']], /* Travis approved bunch1 Dec21 */
+  [/be ?2 ?weeks|preparedness/, ['ev-prepared-kit.jpg']], /* Travis approved bunch1 Dec21 */
+  [/capital options/, ['ev-calculator.jpg']], /* Travis approved bunch1 Dec21 */
   [/laundry/, ['ev-laundry-day.jpg']]
 ];
 var EVS_SEASONAL = ['img/events/ev-wreath-workshop.jpg']; /* wreath only: presents/cookies/tea as generic holiday art mislead (Travis Dec 18) */
