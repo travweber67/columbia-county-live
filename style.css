@@ -6026,3 +6026,8 @@ html[data-theme="dark"] .school-status.school-winter{color:#7cc4f5;background:tr
 .glance-val{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.15}
 @media (max-width:640px){.tabbar button,.bottom-nav button,nav.tabs button{font-size:11px!important;line-height:1.1!important;white-space:nowrap!important}}
 body{padding-bottom:96px}
+/* Partners head on its own card (Travis Dec 21): text was off-card on the photo, tiny empty bar under it */
+.founding-head{background:rgba(251,248,238,.92);border:1px solid rgba(233,164,74,.55);border-radius:16px;padding:16px 18px;margin:14px 0 12px;box-shadow:0 8px 22px rgba(30,40,20,.16)}
+.founding-head .founding-eyebrow{color:#7c4416;text-shadow:none;margin:0 0 6px}
+.founding-head .founding-foot{color:#3d3428;text-shadow:none;margin:0;line-height:1.45}
+.founding-cells:empty{display:none}
