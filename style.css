@@ -6031,3 +6031,6 @@ body{padding-bottom:96px}
 .founding-head .founding-eyebrow{color:#7c4416;text-shadow:none;margin:0 0 6px}
 .founding-head .founding-foot{color:#3d3428;text-shadow:none;margin:0;line-height:1.45}
 .founding-cells:empty{display:none}
+/* Empty-bar audit (Travis Dec 21): hidden always hides, empty containers render nothing */
+[hidden]{display:none!important}
+#alert-banner:empty,#home-news-feature:empty,#frontpage-list:empty,#finder-results:empty,.founding-cells:empty,.ev-scroll:empty{display:none!important}
