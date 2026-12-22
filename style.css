@@ -6082,3 +6082,13 @@ html[data-theme="dark"] .since-card .since-dismiss{
 #back-to-top{position:fixed;right:14px;bottom:92px;z-index:1200;padding:8px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:rgba(255,253,246,.96);color:#22301f;font:600 14px system-ui;box-shadow:0 4px 16px rgba(0,0,0,.22);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s;cursor:pointer}
 #back-to-top.show{opacity:1;pointer-events:auto;transform:none}
 @media (min-width:900px){#back-to-top{bottom:24px}}
+
+/* Directory cards wear the marbled orange/white card background
+   like the rest of the site (Travis, Dec 21 2026). */
+.dir-list{gap:12px}
+.dir-item{border:1px solid rgba(255,255,255,.65);border-radius:16px;padding:16px;
+  background:linear-gradient(rgba(255,253,248,.55),rgba(255,253,248,.55)),url("img/founding-paint.jpg") center/cover no-repeat,#fff8f0;
+  box-shadow:0 8px 22px rgba(30,40,20,.12)}
+.dir-item:first-child{border-top:1px solid rgba(255,255,255,.65)}
+html[data-theme="dark"] .dir-item{border-color:rgba(196,226,196,.2);
+  background:linear-gradient(rgba(13,23,16,.55),rgba(13,23,16,.55)),url("img/founding-paint-green.jpg") center/cover no-repeat,#16241a}
