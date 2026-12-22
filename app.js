@@ -10842,7 +10842,8 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
     });
   }
   function build() {
-    if (map || typeof L === 'undefined') return;
+    if (map) return;
+    if (typeof L === 'undefined') { el.style.display = 'none'; var h = document.querySelector('.dir-map-hint'); if (h) h.style.display = 'none'; return; }
     map = L.map('dir-map', { scrollWheelZoom: false }).setView([46.02, -122.98], 10);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution: '&copy; OpenStreetMap contributors', maxZoom: 18
@@ -10883,7 +10884,7 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
     var prevShow = cclShowView;
     cclShowView = function (name) {
       prevShow(name);
-      if (name === 'more') {
+      if (name === 'travel' || name === 'more') {
         var wasBuilt = !!map;
         setTimeout(function () {
           build();
@@ -10907,7 +10908,7 @@ const PHOTO_FORM_URL = 'https://forms.gle/e1GU1qnuBKCM9KBk9'; // LIVE 2026-11-05
       }
     };
   }
-  if (typeof cclViewCur !== 'undefined' && cclViewCur === 'more') {
+  if (typeof cclViewCur !== 'undefined' && (cclViewCur === 'travel' || cclViewCur === 'more')) {
     setTimeout(build, 400);
   }
 })();
