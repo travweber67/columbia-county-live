@@ -1,38 +1,48 @@
 {
- "fetched_at": "2026-12-22T11:44:48Z",
+ "fetched_at": "2026-12-22T11:49:49Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.20114,
+   "lon": -123.38693,
+   "type_code": 52,
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-22 11:50:05.413663114 +0000 UTC"
+  },
   {
    "mmsi": 367602150,
    "name": "LUNA",
    "lat": 45.61108,
-   "lon": -122.6129,
+   "lon": -122.61291,
    "sog_kn": 0,
-   "cog": 120.3,
-   "heading": 120,
+   "cog": 121.5,
+   "heading": 121,
    "nav_status": 15,
-   "updated": "2026-12-22 11:44:52.897657086 +0000 UTC"
+   "updated": "2026-12-22 11:50:15.196703561 +0000 UTC",
+   "type_code": 0
   },
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.20116,
-   "lon": -123.38692,
-   "type_code": 52,
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-22 11:45:12.593866126 +0000 UTC"
-  },
-  {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 45.98399,
-   "lon": -122.83534,
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64541,
+   "lon": -122.73505,
    "sog_kn": 0,
-   "cog": 332.4,
-   "heading": 154,
+   "cog": 301.3,
+   "heading": 112,
    "nav_status": 5,
-   "updated": "2026-12-22 11:45:08.506123328 +0000 UTC"
+   "updated": "2026-12-22 11:50:14.035133776 +0000 UTC"
+  },
+  {
+   "mmsi": 367047240,
+   "name": "DEFIANCE",
+   "lat": 45.64749,
+   "lon": -122.73982,
+   "type_code": 57,
+   "destination": "PASCO",
+   "updated": "2026-12-22 11:50:17.44246369 +0000 UTC"
   }
  ]
 }
