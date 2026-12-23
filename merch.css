@@ -160,3 +160,8 @@
   .merch-slide{transition:none;}
   .merch-progress{display:none;}
 }
+
+/* Newsletter promo line on merch cards (Travis approved Dec 23, 2026) */
+.merch-newsletter-promo{margin:12px auto 0;max-width:480px;font-size:.92rem;line-height:1.4;font-weight:700;color:#2e1503;background:rgba(255,248,236,.82);border:1px solid rgba(96,45,4,.35);border-radius:999px;padding:8px 16px;text-align:center;}
+.merch-newsletter-promo a{color:#1e4228;text-decoration:underline;text-underline-offset:2px;}
+.merch-in-slot .merch-newsletter-promo{font-size:.85rem;border-radius:16px;}
