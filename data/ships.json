@@ -1,60 +1,67 @@
 {
- "fetched_at": "2026-12-23T04:36:12Z",
+ "fetched_at": "2026-12-23T04:36:53Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367767410,
-   "name": "MULE",
-   "lat": 46.02712,
-   "lon": -122.87417,
-   "sog_kn": 19.5,
-   "cog": 136.3,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-23 04:36:21.329125245 +0000 UTC"
+   "mmsi": 314692000,
+   "name": "CENTURION JUKTAS",
+   "lat": 46.1015,
+   "lon": -122.9445,
+   "type_code": 70,
+   "destination": "USLOG",
+   "updated": "2026-12-23 04:41:04.83610928 +0000 UTC"
   },
   {
-   "mmsi": 367513150,
-   "name": "COLUMBIA",
-   "lat": 46.09057,
-   "lon": -122.93226,
+   "mmsi": 338931000,
+   "name": "US GOV VESSEL",
+   "lat": 45.64539,
+   "lon": -122.73504,
+   "type_code": 70,
+   "destination": "PER ORDERS",
+   "updated": "2026-12-23 04:41:10.094846717 +0000 UTC"
+  },
+  {
+   "mmsi": 367645170,
+   "name": "CROWN POINT",
+   "lat": 45.64729,
+   "lon": -122.73985,
+   "type_code": 52,
+   "destination": "VANCOUVER WA.",
+   "updated": "2026-12-23 04:41:21.437503647 +0000 UTC"
+  },
+  {
+   "mmsi": 367061930,
+   "name": "TEBENKOF",
+   "lat": 46.19995,
+   "lon": -123.38547,
+   "type_code": 30,
+   "destination": "FISHMN TMNL",
+   "updated": "2026-12-23 04:41:23.329348161 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58732,
+   "lon": -122.77009,
    "sog_kn": 0,
-   "cog": 231.7,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-23 04:36:28.492265126 +0000 UTC"
-  },
-  {
-   "mmsi": 368041480,
-   "name": "SAMANTHA S",
-   "lat": 46.02912,
-   "lon": -122.87663,
-   "sog_kn": 0.5,
-   "cog": 226,
-   "heading": 134,
+   "cog": 215.2,
+   "heading": 138,
    "nav_status": 0,
-   "updated": "2026-12-23 04:36:44.398173275 +0000 UTC"
+   "updated": "2026-12-23 04:41:29.710300828 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38692,
+   "lat": 46.20114,
+   "lon": -123.38689,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-23 04:36:36.036713368 +0000 UTC"
-  },
-  {
-   "mmsi": 367602150,
-   "name": "LUNA",
-   "lat": 45.61109,
-   "lon": -122.61291,
+   "updated": "2026-12-23 04:41:33.268926671 +0000 UTC",
    "sog_kn": 0,
-   "cog": 209,
-   "heading": 119,
-   "nav_status": 15,
-   "updated": "2026-12-23 04:36:43.339713619 +0000 UTC"
+   "cog": 337.4,
+   "heading": 511,
+   "nav_status": 0
   }
  ]
 }
