@@ -1,36 +1,83 @@
 {
- "fetched_at": "2026-12-23T03:51:08Z",
+ "fetched_at": "2026-12-23T03:56:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 352001188,
+   "name": "NORD SANTOS",
+   "lat": 45.71058,
+   "lon": -122.76475,
+   "type_code": 70,
+   "destination": "USPDX",
+   "updated": "2026-12-23 03:56:11.584802309 +0000 UTC"
+  },
+  {
+   "mmsi": 367047170,
+   "name": "MAVERICK",
+   "lat": 45.64721,
+   "lon": -122.73952,
+   "type_code": 90,
+   "destination": "VANCOUVER,WA,USA",
+   "updated": "2026-12-23 03:56:15.418727463 +0000 UTC"
+  },
+  {
+   "mmsi": 371185000,
+   "name": "PLUTO LEADER",
+   "lat": 45.64059,
+   "lon": -122.71763,
+   "type_code": 70,
+   "destination": "US RCH",
+   "updated": "2026-12-23 03:56:16.564032914 +0000 UTC"
+  },
+  {
+   "mmsi": 367642530,
+   "name": "BO BRUSCO",
+   "lat": 45.58733,
+   "lon": -122.77007,
+   "sog_kn": 0,
+   "cog": 235.9,
+   "heading": 138,
+   "nav_status": 0,
+   "updated": "2026-12-23 03:56:40.354286601 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20111,
-   "lon": -123.38688,
+   "lat": 46.20112,
+   "lon": -123.38692,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-23 03:51:25.196279899 +0000 UTC"
+   "updated": "2026-12-23 03:56:25.204805309 +0000 UTC"
   },
   {
-   "mmsi": 367513150,
-   "name": "COLUMBIA",
-   "lat": 46.09837,
-   "lon": -122.9375,
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.19959,
+   "lon": -123.38517,
    "sog_kn": 0,
-   "cog": 20.7,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-23 03:51:41.452773568 +0000 UTC"
+   "cog": 331.6,
+   "heading": 147,
+   "nav_status": 5,
+   "updated": "2026-12-23 03:56:25.541958013 +0000 UTC"
   },
   {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 45.58081,
-   "lon": -122.76005,
-   "type_code": 31,
-   "destination": "PTSI",
-   "updated": "2026-12-23 03:51:45.685673512 +0000 UTC"
+   "mmsi": 352003804,
+   "name": "SEA GOAT",
+   "lat": 46.10664,
+   "lon": -122.95717,
+   "type_code": 70,
+   "destination": "KR KUV",
+   "updated": "2026-12-23 03:56:30.621177932 +0000 UTC"
+  },
+  {
+   "mmsi": 477297300,
+   "name": "JOSCO PINGZHOU",
+   "lat": 46.17354,
+   "lon": -123.1062,
+   "type_code": 70,
+   "destination": "US LONGVIEW",
+   "updated": "2026-12-23 03:56:35.89420132 +0000 UTC"
   }
  ]
 }
