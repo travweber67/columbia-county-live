@@ -1,73 +1,58 @@
 {
- "fetched_at": "2026-12-23T02:06:55Z",
+ "fetched_at": "2026-12-23T02:11:00Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.16236,
+   "lon": -123.40876,
+   "sog_kn": 0.1,
+   "cog": 215.1,
+   "heading": 137,
+   "nav_status": 0,
+   "updated": "2026-12-23 02:11:14.956251111 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.20113,
-   "lon": -123.38692,
+   "lat": 46.20112,
+   "lon": -123.38689,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-23 02:08:11.687942948 +0000 UTC"
+   "updated": "2026-12-23 02:11:40.564393786 +0000 UTC"
   },
   {
-   "mmsi": 367575580,
-   "name": "DIANE B.",
-   "lat": 45.58149,
-   "lon": -122.75771,
-   "sog_kn": 4,
-   "cog": 122.8,
-   "heading": 122,
-   "nav_status": 5,
-   "updated": "2026-12-23 02:07:47.392303485 +0000 UTC"
-  },
-  {
-   "mmsi": 374407000,
-   "name": "CEPHEUS OCEAN",
-   "lat": 46.03376,
-   "lon": -122.87765,
-   "sog_kn": 1.7,
-   "cog": 159.2,
-   "heading": 160,
-   "nav_status": 0,
-   "updated": "2026-12-23 02:07:54.729460893 +0000 UTC"
-  },
-  {
-   "mmsi": 368083770,
-   "name": "SUPPORT",
-   "lat": 46.09025,
-   "lon": -122.93164,
+   "mmsi": 371185000,
+   "name": "PLUTO LEADER",
+   "lat": 45.6406,
+   "lon": -122.71764,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 209.2,
+   "heading": 296,
+   "nav_status": 5,
+   "updated": "2026-12-23 02:11:17.486163869 +0000 UTC"
+  },
+  {
+   "mmsi": 367513220,
+   "name": "VANCOUVER",
+   "lat": 45.64353,
+   "lon": -122.73923,
+   "sog_kn": 2.7,
+   "cog": 117.4,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-23 02:07:59.706341547 +0000 UTC"
+   "updated": "2026-12-23 02:11:37.543063671 +0000 UTC"
   },
   {
-   "mmsi": 368331640,
-   "name": "SCHWEIGER",
-   "lat": 45.58418,
-   "lon": -122.76615,
-   "type_code": 52,
-   "destination": "US^00D5>0UHN",
-   "updated": "2026-12-23 02:08:02.842444848 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 205,
-   "heading": 145,
-   "nav_status": 5
-  },
-  {
-   "mmsi": 368380350,
-   "name": "TAYA T",
-   "lat": 45.61219,
-   "lon": -122.64521,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "nav_status": 5,
-   "updated": "2026-12-23 02:08:10.193097246 +0000 UTC"
+   "mmsi": 249871000,
+   "name": "HEMUS",
+   "lat": 46.06604,
+   "lon": -122.8891,
+   "type_code": 70,
+   "destination": "USKAM",
+   "updated": "2026-12-23 02:11:37.644358952 +0000 UTC"
   }
  ]
 }
