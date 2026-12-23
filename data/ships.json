@@ -1,59 +1,104 @@
 {
- "fetched_at": "2026-12-23T00:35:53Z",
+ "fetched_at": "2026-12-23T00:36:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions inside the county box.",
  "ships": [
+  {
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 45.64344,
+   "lon": -122.75284,
+   "sog_kn": 0.1,
+   "cog": 315.7,
+   "heading": 229,
+   "nav_status": 5,
+   "updated": "2026-12-23 00:37:31.36949219 +0000 UTC"
+  },
+  {
+   "mmsi": 368286340,
+   "name": "SHAVER",
+   "lat": 45.6435,
+   "lon": -122.75242,
+   "sog_kn": 0,
+   "cog": 201.4,
+   "heading": 511,
+   "nav_status": 5,
+   "updated": "2026-12-23 00:37:36.424263563 +0000 UTC"
+  },
+  {
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09254,
+   "lon": -122.92071,
+   "sog_kn": 0.1,
+   "cog": 318.3,
+   "heading": 118,
+   "nav_status": 0,
+   "updated": "2026-12-23 00:37:37.777035146 +0000 UTC"
+  },
+  {
+   "mmsi": 367309480,
+   "name": "W E IVANOFF",
+   "lat": 46.0925,
+   "lon": -122.92079,
+   "sog_kn": 0.2,
+   "cog": 314.1,
+   "heading": 119,
+   "nav_status": 0,
+   "updated": "2026-12-23 00:37:40.724133335 +0000 UTC"
+  },
+  {
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 45.59519,
+   "lon": -122.77871,
+   "sog_kn": 0,
+   "cog": 240.8,
+   "heading": 148,
+   "nav_status": 12,
+   "updated": "2026-12-23 00:37:45.284843682 +0000 UTC"
+  },
+  {
+   "mmsi": 368083770,
+   "name": "SUPPORT",
+   "lat": 46.09025,
+   "lon": -122.9316,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-23 00:37:56.292965555 +0000 UTC",
+   "type_code": 31,
+   "destination": "HARBOROPPS-"
+  },
+  {
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.15341,
+   "lon": -123.37712,
+   "sog_kn": 0,
+   "cog": 180.1,
+   "heading": 511,
+   "nav_status": 0,
+   "updated": "2026-12-23 00:37:47.437982389 +0000 UTC"
+  },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20114,
    "lon": -123.38692,
-   "sog_kn": 0,
-   "cog": 337.4,
-   "heading": 511,
-   "nav_status": 0,
-   "updated": "2026-12-23 00:36:09.105162396 +0000 UTC",
    "type_code": 52,
-   "destination": "SEATTLE WA"
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-23 00:37:49.94830369 +0000 UTC"
   },
   {
-   "mmsi": 367061930,
-   "name": "TEBENKOF",
-   "lat": 46.19997,
-   "lon": -123.38551,
-   "sog_kn": 0,
-   "cog": 142.8,
-   "heading": 511,
-   "nav_status": 15,
-   "updated": "2026-12-23 00:36:01.139660918 +0000 UTC"
-  },
-  {
-   "mmsi": 367727410,
-   "name": "AMY B",
-   "lat": 45.85048,
-   "lon": -122.79704,
-   "sog_kn": 7,
-   "cog": 195.7,
-   "heading": 199,
-   "nav_status": 12,
-   "updated": "2026-12-23 00:36:05.580379537 +0000 UTC"
-  },
-  {
-   "mmsi": 367363590,
-   "name": "CLARKSTON",
-   "lat": 45.6473,
-   "lon": -122.73952,
-   "type_code": 52,
-   "destination": "VANCOUVER,WA",
-   "updated": "2026-12-23 00:36:13.543412169 +0000 UTC"
-  },
-  {
-   "mmsi": 367425950,
-   "name": "SEA HAWK",
-   "lat": 45.64975,
-   "lon": -122.7472,
-   "type_code": 33,
-   "updated": "2026-12-23 00:36:13.882328623 +0000 UTC"
+   "mmsi": 538009278,
+   "name": "AKTI",
+   "lat": 45.64275,
+   "lon": -122.772,
+   "type_code": 70,
+   "destination": "USAST",
+   "updated": "2026-12-23 00:37:48.945450767 +0000 UTC"
   }
  ]
 }
