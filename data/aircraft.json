@@ -1,47 +1,77 @@
 {
- "fetched_at": "2026-12-23T01:10:56Z",
+ "fetched_at": "2026-12-23T01:15:58Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
-   "hex": "a524c5",
-   "callsign": "SKW3175",
+   "hex": "a33afa",
+   "callsign": "SKW3707",
    "type": "E75L",
-   "alt_ft": 29525,
-   "gs_kn": 503.3,
-   "track": 178.06,
-   "lat": 45.986116,
-   "lon": -123.166008
+   "alt_ft": 29800,
+   "gs_kn": 488.3,
+   "track": 182.0,
+   "lat": 45.868149,
+   "lon": -123.068714
   },
   {
-   "hex": "a831b2",
-   "callsign": "QXE2165",
-   "type": "E75L",
-   "alt_ft": 34000,
-   "gs_kn": 332.2,
-   "track": 357.93,
-   "lat": 46.136856,
-   "lon": -122.858835
+   "hex": "aaaec0",
+   "callsign": "CFS7690",
+   "type": "C208",
+   "alt_ft": 2675,
+   "gs_kn": 159.2,
+   "track": 27.69,
+   "lat": 45.629666,
+   "lon": -122.886337
+  },
+  {
+   "hex": "ace397",
+   "callsign": "N93CW",
+   "type": "G280",
+   "alt_ft": 40000,
+   "gs_kn": 407.8,
+   "track": 353.24,
+   "lat": 45.760058,
+   "lon": -122.837723
+  },
+  {
+   "hex": "ac006d",
+   "callsign": "SWA3243",
+   "type": "B38M",
+   "alt_ft": 32050,
+   "gs_kn": 331.1,
+   "track": 352.19,
+   "lat": 46.227815,
+   "lon": -122.703896
+  },
+  {
+   "hex": "a2b562",
+   "callsign": "ASA1388",
+   "type": "B739",
+   "alt_ft": 32025,
+   "gs_kn": 330.8,
+   "track": 350.25,
+   "lat": 45.901382,
+   "lon": -122.629596
+  },
+  {
+   "hex": "a0c0ea",
+   "callsign": "FDX1353",
+   "type": "B763",
+   "alt_ft": "ground",
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.57968,
+   "lon": -122.610821
   },
   {
    "hex": "ad404e",
    "callsign": "CFS7648",
    "type": "C208",
-   "alt_ft": 2675,
-   "gs_kn": 151.4,
-   "track": 126.95,
-   "lat": 45.672546,
-   "lon": -122.814018
-  },
-  {
-   "hex": "a2d710",
-   "callsign": "SKW4118",
-   "type": "E75L",
-   "alt_ft": 32000,
-   "gs_kn": 342.9,
-   "track": 350.26,
-   "lat": 45.998127,
-   "lon": -122.653427
+   "alt_ft": -300,
+   "gs_kn": 42.5,
+   "track": 119.58,
+   "lat": 45.590744,
+   "lon": -122.610168
   }
  ]
 }
