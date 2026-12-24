@@ -6146,18 +6146,22 @@ html[data-theme="dark"] .rail-card{
   object-fit:contain;object-position:center;background:#fff
 }
 
-/* ===== Dec 21 night defect fixes ===== */
-/* Ticker: static snap-scroller, no tile clipped at the edges. */
-.strip-viewport{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.strip-viewport::-webkit-scrollbar{display:none}
-.strip-track{animation:none;padding:2px 14px 6px}
-.strip-item.glance-tile{scroll-snap-align:start}
-
-/* Dec 21 night round 2: ticker inset so first tile is not flush/clipped. */
-.strip-viewport{padding-left:14px;scroll-padding-left:14px;box-sizing:border-box}
-.strip-track{padding-left:0}
-
-.strip-viewport{padding-left:14px !important}
+/* ===== Dec 21 night defect fixes, superseded Dec 24 ===== */
+/* Dec 24 (Travis approved): orange pill ticker auto-scrolls slowly
+   right-to-left again (80s stripScroll, two identical halves, hover/
+   focus pause above). Track padding must stay 0 or the -50% loop
+   seam shifts. The Dec 21 static snap-scroller now applies only to
+   reduced motion (.reduced from app.js, or the media query). */
+.strip-viewport{overflow:hidden;padding-left:0 !important;scroll-snap-type:none}
+.strip-track{animation:stripScroll 80s linear infinite;padding:0}
+.glance-strip.reduced .strip-viewport{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-left:14px !important;scroll-padding-left:14px;box-sizing:border-box}
+.glance-strip.reduced .strip-viewport::-webkit-scrollbar{display:none}
+.glance-strip.reduced .strip-track{animation:none;padding:2px 14px 6px 0}
+.glance-strip.reduced .strip-item.glance-tile{scroll-snap-align:start}
+@media (prefers-reduced-motion:reduce){
+  .strip-viewport{overflow-x:auto;padding-left:14px !important;scroll-padding-left:14px;box-sizing:border-box}
+  .strip-track{animation:none;padding:2px 14px 6px 0}
+}
 
 .cev-photo-credit a{color:inherit;text-decoration:underline}
 .evs-credit{display:block;font-size:.72rem;line-height:1.35;color:inherit}
