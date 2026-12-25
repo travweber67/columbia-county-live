@@ -557,6 +557,13 @@ def render_story(s, stories, cfg, today):
     paras = paragraphs(s.get('summary'))
     dek = deck_of(s)
     show_dek = bool(dek) and (not paras or dek != paras[0])
+    rich_html = ''
+    rich_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'rich-stories', s['_slug'] + '.html')
+    if os.path.isfile(rich_path):
+        with open(rich_path, encoding='utf-8') as fh:
+            rich_html = fh.read()
+    if rich_html and s.get('dek'):
+        dek = s['dek']; show_dek = True
     byline = byline_of(s, cfg)
     date_long = long_date(s.get('date'))
     fb_share = ('https://www.facebook.com/sharer/sharer.php?u=' +
@@ -589,6 +596,8 @@ def render_story(s, stories, cfg, today):
                  % json_ld(s, cfg, page_url, img_abs))
     parts.append('<style>%s</style>' % PAGE_CSS)
     parts.append('<style>:root{--paint:url("/img/founding-paint.jpg")}</style>')
+    if rich_html:
+        parts.append('<link rel="stylesheet" href="/style.css?v=300">')
     parts.append('</head>\n<body>')
     parts.append(
         '<header class="sitebar"><div class="sitebar-in">'
@@ -600,8 +609,10 @@ def render_story(s, stories, cfg, today):
     has_chapters = any(CHAPTER_RE.match(p.strip()) for p in paras)
     parts.append('<div class="wrap"><article class="story%s">' % (' has-chapters' if has_chapters else ''))
     kicker = '<div class="kicker"><span class="src">%s</span>' % esc(s.get('source') or cfg['site_name'])
-    if own and s.get('exclusive') is not False:
+    if own and s.get('exclusive') is True:
         kicker += '<span class="xbadge">%s Exclusive</span>' % esc(cfg['site_name'])
+    elif own:
+        kicker += '<span class="xbadge">%s Original Reporting</span>' % esc(cfg['site_name'])
     kicker += '</div>'
     parts.append(kicker)
     parts.append('<h1>%s</h1>' % esc(s.get('title')))
@@ -609,7 +620,7 @@ def render_story(s, stories, cfg, today):
         parts.append('<p class="dek">%s</p>' % esc(dek))
     parts.append('<div class="byline"><span class="who">%s</span>%s</div>' % (
         esc(byline), ('<span>·</span><span>%s</span>' % esc(date_long)) if date_long else ''))
-    if img_rel:
+    if img_rel and not rich_html:
         cap = (s.get('img_credit') or '').strip()
         parts.append('<figure class="hero"><img src="%s" alt="%s">%s</figure>' % (
             esc(absolutize(img_rel, base)), esc(s.get('title')),
@@ -619,7 +630,9 @@ def render_story(s, stories, cfg, today):
     if vid:
         parts.append(vid)
     docs = s.get('docs') or []
-    for p in paras:
+    if rich_html:
+        parts.append(rich_html)
+    for p in ([] if rich_html else paras):
         parts.append(chapter_html(p) or ('<p>%s</p>' % linkify(p)))
         for d in docs:
             if (d.get('after') or '') and d['after'] in p:
