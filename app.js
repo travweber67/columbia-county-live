@@ -11630,7 +11630,8 @@ function newsCardHtml(s, i) {
   const teaser = s.slug === 'spice-kits-baby-sitters-club-party-clatskanie-library'
     ? 'The library scheduled Spice Society kit pickup and an all-ages party with crafts, activities and games for Monday, Dec. 21.'
     : String(s.dek || s.summary || '').split(/\n\s*\n/)[0];
-  return '<a class="nws-card" href="#news-card" data-news-idx="' + i + '">'
+  var excl = s.exclusive === true && s.source === 'Columbia County Live';
+  return '<a class="nws-card" href="' + (excl ? '/stories/' + encodeURIComponent(s.slug || '') + '/' : '#news-card') + '" data-news-idx="' + i + '">'
     + '<img class="nws-img" src="' + esc(s.img || '') + '" alt="" loading="lazy" decoding="async">'
     + '<span class="nws-body">' + newsBadgeHtml(s) + '<span class="nws-when">' + esc(newsWhen(s)) + '</span>'
     + newsLabelHtml(s) + '<span class="nws-title">' + esc(s.title || '') + '</span>'
@@ -11666,7 +11667,11 @@ function renderNewsList() {
     list._newsWired = true;
     list.addEventListener('click', function (e) {
       var btn = e.target && e.target.closest ? e.target.closest('[data-news-toggle]') : null;
-      if (btn && list.contains(btn)) toggleNewsRow(btn);
+      if (btn && list.contains(btn)) {
+        var st = newsStoriesCache[parseInt(btn.getAttribute('data-news-toggle'), 10)];
+        if (st && st.exclusive === true && st.source === 'Columbia County Live' && st.slug) { location.href = '/stories/' + encodeURIComponent(st.slug) + '/'; return; }
+        toggleNewsRow(btn);
+      }
     });
   }
 }
@@ -11862,8 +11867,12 @@ function buildNewsScroller() {
     track.innerHTML = stories.map(function (st, i) { return newsCardHtml(st, i); }).join('');
     track.querySelectorAll('.nws-card').forEach(function (card) {
       card.addEventListener('click', function (e) {
-        e.preventDefault();
         var idx = parseInt(card.getAttribute('data-news-idx'), 10);
+        var st = stories[idx];
+        /* Travis Dec 25 2026: Exclusive cards go straight to the full
+           story page with all pictures, never inline summary expand. */
+        if (st && st.exclusive === true && st.source === 'Columbia County Live' && st.slug) { location.href = '/stories/' + encodeURIComponent(st.slug) + '/'; return; }
+        e.preventDefault();
         newsEnter('today');
         openNewsStory(idx);
       });

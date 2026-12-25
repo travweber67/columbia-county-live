@@ -342,6 +342,8 @@
     }).join('');
     grid.querySelectorAll('[data-more]').forEach(function (btn) {
       btn.addEventListener('click', function () {
+        var gs = rest[parseInt(btn.getAttribute('data-more'), 10)];
+        if (gs && isExclusive(gs)) { location.href = storyUrl(gs); return; }
         var card = btn.closest('.nwsx-gcard');
         var restEl = card ? card.querySelector('.nwsx-rest') : null;
         if (!restEl) return;
@@ -395,6 +397,9 @@
 
   function openReader(s) {
     if (!s) return;
+    /* Travis Dec 25 2026: any Exclusive always links straight to the
+       full story page with all pictures, never an inline summary. */
+    if (isExclusive(s)) { location.href = storyUrl(s); return; }
     var box = document.getElementById('tab-news-reader');
     if (!box) return;
     var img = document.getElementById('tab-news-reader-img');
