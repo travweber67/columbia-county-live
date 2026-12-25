@@ -597,7 +597,10 @@ def render_story(s, stories, cfg, today):
     parts.append('<style>%s</style>' % PAGE_CSS)
     parts.append('<style>:root{--paint:url("/img/founding-paint.jpg")}</style>')
     if rich_html:
-        parts.append('<link rel="stylesheet" href="/style.css?v=300">')
+        css_path = rich_path[:-5] + '.css'
+        if os.path.isfile(css_path):
+            with open(css_path, encoding='utf-8') as fh:
+                parts.append('<style>%s</style>' % fh.read())
     parts.append('</head>\n<body>')
     parts.append(
         '<header class="sitebar"><div class="sitebar-in">'
