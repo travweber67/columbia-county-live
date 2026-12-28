@@ -1,57 +1,87 @@
 {
- "fetched_at": "2026-12-28T23:08:50Z",
+ "fetched_at": "2026-12-28T23:13:09Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "a092de",
+   "callsign": "FFL640",
+   "type": "",
+   "alt_ft": 22000,
+   "gs_kn": 350.2,
+   "track": 25.54,
+   "lat": 46.158127,
+   "lon": -123.470123
+  },
+  {
    "hex": "a6fc4d",
    "callsign": "N5494P",
    "type": "C152",
-   "alt_ft": 4250,
-   "gs_kn": 33.6,
-   "track": 210.38,
-   "lat": 45.676311,
-   "lon": -123.145683
+   "alt_ft": 4275,
+   "gs_kn": 56.3,
+   "track": 199.72,
+   "lat": 45.664719,
+   "lon": -123.13577
   },
   {
    "hex": "a1334b",
    "callsign": "N177BD",
    "type": "C152",
-   "alt_ft": 3800,
-   "gs_kn": 51.2,
-   "track": 218.66,
-   "lat": 45.981125,
-   "lon": -123.020682
+   "alt_ft": 4250,
+   "gs_kn": 54.4,
+   "track": 197.1,
+   "lat": 45.943614,
+   "lon": -123.063629
   },
   {
    "hex": "a13e56",
    "callsign": "N18AC",
    "type": "C172",
-   "alt_ft": 3900,
-   "gs_kn": 76.0,
-   "track": 181.51,
-   "lat": 46.182083,
-   "lon": -122.931787
+   "alt_ft": 3600,
+   "gs_kn": 76.5,
+   "track": 186.75,
+   "lat": 46.106081,
+   "lon": -122.935295
   },
   {
    "hex": "a831b2",
    "callsign": "QXE2303",
    "type": "E75L",
-   "alt_ft": 34000,
-   "gs_kn": 491.9,
-   "track": 340.28,
-   "lat": 45.577881,
-   "lon": -122.743344
+   "alt_ft": 31725,
+   "gs_kn": 518.3,
+   "track": 358.01,
+   "lat": 46.084667,
+   "lon": -122.856056
   },
   {
    "hex": "c05f08",
    "callsign": "JZA651",
    "type": "DH8D",
-   "alt_ft": 6300,
-   "gs_kn": 224.2,
-   "track": 223.74,
-   "lat": 45.807868,
-   "lon": -122.65844
+   "alt_ft": 1600,
+   "gs_kn": 153.1,
+   "track": 123.27,
+   "lat": 45.636703,
+   "lon": -122.70248
+  },
+  {
+   "hex": "a8c489",
+   "callsign": "QXE2042",
+   "type": "E75L",
+   "alt_ft": 19050,
+   "gs_kn": 418.6,
+   "track": 352.45,
+   "lat": 46.154635,
+   "lon": -122.689682
+  },
+  {
+   "hex": "a9b70e",
+   "callsign": "TDY1288",
+   "type": "PC12",
+   "alt_ft": 3350,
+   "gs_kn": 164.5,
+   "track": 202.51,
+   "lat": 45.796234,
+   "lon": -122.647482
   }
  ]
 }
