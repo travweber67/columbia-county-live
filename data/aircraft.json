@@ -1,57 +1,67 @@
 {
- "fetched_at": "2026-12-28T02:36:19Z",
+ "fetched_at": "2026-12-28T02:38:36Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "a8abe6",
+   "callsign": "QXE2365",
+   "type": "E75L",
+   "alt_ft": 27000,
+   "gs_kn": 384.1,
+   "track": 181.19,
+   "lat": 46.189456,
+   "lon": -123.245728
+  },
+  {
    "hex": "a6157b",
    "callsign": "N491TC",
    "type": "DA40",
-   "alt_ft": 3000,
-   "gs_kn": 141.2,
-   "track": 327.44,
-   "lat": 45.943428,
-   "lon": -122.901443
+   "alt_ft": 2925,
+   "gs_kn": 89.5,
+   "track": 154.87,
+   "lat": 46.005016,
+   "lon": -122.943535
+  },
+  {
+   "hex": "a8268d",
+   "callsign": "QXE2029",
+   "type": "E75L",
+   "alt_ft": 32450,
+   "gs_kn": 471.8,
+   "track": 350.24,
+   "lat": 46.035599,
+   "lon": -122.662889
   },
   {
    "hex": "a2c992",
    "callsign": "SKW3913",
    "type": "E75L",
-   "alt_ft": 2450,
-   "gs_kn": 190.2,
-   "track": 148.98,
-   "lat": 45.673937,
-   "lon": -122.78849
+   "alt_ft": 475,
+   "gs_kn": 114.1,
+   "track": 118.81,
+   "lat": 45.60553,
+   "lon": -122.623164
   },
   {
-   "hex": "a5287c",
-   "callsign": "SKW3469",
-   "type": "E75L",
-   "alt_ft": 1400,
-   "gs_kn": 121.3,
-   "track": 119.1,
-   "lat": 45.629107,
-   "lon": -122.684532
+   "hex": "a5c4e2",
+   "callsign": "ASA1320",
+   "type": "B739",
+   "alt_ft": "ground",
+   "gs_kn": 18.5,
+   "track": null,
+   "lat": 45.594784,
+   "lon": -122.615712
   },
   {
-   "hex": "a35b0b",
-   "callsign": "SKW4124",
-   "type": "E75L",
-   "alt_ft": 22000,
-   "gs_kn": 359.5,
-   "track": 336.22,
-   "lat": 45.98053,
-   "lon": -122.677254
-  },
-  {
-   "hex": "a149c1",
-   "callsign": "SKW3148",
-   "type": "E75L",
-   "alt_ft": 29900,
-   "gs_kn": 454.7,
-   "track": 350.12,
-   "lat": 46.020984,
-   "lon": -122.659264
+   "hex": "a6045d",
+   "callsign": "UAL2279",
+   "type": "A320",
+   "alt_ft": 32950,
+   "gs_kn": 473.6,
+   "track": 350.4,
+   "lat": 45.830658,
+   "lon": -122.612111
   },
   {
    "hex": "a091fd",
@@ -60,8 +70,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.579692,
-   "lon": -122.610821
+   "lat": 45.579689,
+   "lon": -122.610822
   }
  ]
 }
