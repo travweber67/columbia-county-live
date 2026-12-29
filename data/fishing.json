@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T04:10:36Z",
+ "fetched_at": "2026-12-29T04:40:55Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -1468,7 +1468,7 @@
     {
      "label": "St. Helens",
      "state": "falling",
-     "cur_ft": 2.8,
+     "cur_ft": 2.7,
      "next": {
       "type": "L",
       "v": 0.43,
@@ -1478,7 +1478,7 @@
     {
      "label": "Wauna",
      "state": "falling",
-     "cur_ft": 4.3,
+     "cur_ft": 3.7,
      "next": {
       "type": "L",
       "v": -0.068,
@@ -1500,10 +1500,10 @@
    "status": "ok",
    "wind_now": {
     "mph": 16,
-    "gust_mph": 20,
-    "dir_deg": 200,
+    "gust_mph": 18,
+    "dir_deg": 190,
     "src": "buoy",
-    "t": 1798515600000
+    "t": 1798517400000
    },
    "wind_series": [
     {
@@ -2956,14 +2956,27 @@
    "wave_now": {
     "ft": 14.8,
     "dir_deg": 245,
-    "period_s": null,
+    "period_s": 11.0,
     "src": "buoy",
-    "t": 1798515600000
+    "t": 1798516200000
    },
    "wave_series": [],
    "tides": [],
    "river": null,
-   "zones": []
+   "zones": [
+    {
+     "name": "General Seas",
+     "text": "14 to 16 ft subsiding to 10 to 12 ft Tuesday morning, then building to 14 to 16 ft Tuesday evening."
+    },
+    {
+     "name": "First Ebb",
+     "text": "Ebb current of 5.27 kt at 758 PM Monday. Seas 12 to 14 ft."
+    },
+    {
+     "name": "Second Ebb",
+     "text": "Ebb current of 4.22 kt at 850 AM Tuesday. Seas 12 to 13 ft."
+    }
+   ]
   }
  ]
 }
