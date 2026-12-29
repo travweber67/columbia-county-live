@@ -1,47 +1,67 @@
 {
- "fetched_at": "2026-12-29T16:34:30Z",
+ "fetched_at": "2026-12-29T16:39:01Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "a8469e",
+   "callsign": "QXE2349",
+   "type": "E75L",
+   "alt_ft": 27000,
+   "gs_kn": 388.1,
+   "track": 181.18,
+   "lat": 46.196823,
+   "lon": -123.245299
+  },
+  {
    "hex": "a87de9",
    "callsign": "N6460M",
    "type": "C152",
-   "alt_ft": 4125,
-   "gs_kn": 75.7,
-   "track": 224.46,
-   "lat": 45.632505,
-   "lon": -123.154884
+   "alt_ft": 4425,
+   "gs_kn": 58.8,
+   "track": 138.45,
+   "lat": 45.583951,
+   "lon": -123.151382
   },
   {
-   "hex": "a390d3",
-   "callsign": "N329MA",
-   "type": "C82S",
-   "alt_ft": 2200,
-   "gs_kn": 139.9,
-   "track": 353.43,
-   "lat": 46.166611,
-   "lon": -122.878329
+   "hex": "a26f6f",
+   "callsign": "SKW4041",
+   "type": "E75L",
+   "alt_ft": 31475,
+   "gs_kn": 453.8,
+   "track": 350.1,
+   "lat": 46.081009,
+   "lon": -122.674144
   },
   {
-   "hex": "acdfa3",
-   "callsign": "ASA557",
-   "type": "B39M",
-   "alt_ft": 20000,
-   "gs_kn": 390.5,
-   "track": 351.31,
-   "lat": 46.128708,
-   "lon": -122.684594
+   "hex": "a0b52e",
+   "callsign": "N1449Q",
+   "type": "C150",
+   "alt_ft": 1500,
+   "gs_kn": 95.5,
+   "track": 342.32,
+   "lat": 45.641922,
+   "lon": -122.659473
   },
   {
    "hex": "a8042c",
    "callsign": "N61531",
    "type": "C172",
-   "alt_ft": 925,
-   "gs_kn": 69.0,
-   "track": 90.0,
-   "lat": 45.61975,
-   "lon": -122.647316
+   "alt_ft": "ground",
+   "gs_kn": 7.2,
+   "track": null,
+   "lat": 45.621193,
+   "lon": -122.659367
+  },
+  {
+   "hex": "a51968",
+   "callsign": "ASA217",
+   "type": "B739",
+   "alt_ft": 6075,
+   "gs_kn": 258.5,
+   "track": 299.94,
+   "lat": 45.705639,
+   "lon": -122.634819
   },
   {
    "hex": "adb6cb",
@@ -50,8 +70,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.581775,
-   "lon": -122.613413
+   "lat": 45.581787,
+   "lon": -122.613396
   }
  ]
 }
