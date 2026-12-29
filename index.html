@@ -36,7 +36,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="manifest" href="manifest.webmanifest?v=98">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=98">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=304">
+<link rel="stylesheet" href="style.css?v=305">
 <link rel="stylesheet" href="merch.css?v=6">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=98">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=98">
@@ -2111,25 +2111,31 @@ document.documentElement.setAttribute("data-theme",t);})();
   <a class="founding-cta ss-btn" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
 
+<!-- v305 (Travis, 2026-12-29): sponsor and weekend split into
+     separate section containers, 16px apart (stacked on phones,
+     side by side on desktop), no longer one shared dark container. -->
+<div class="featured-pair">
 <section class="featured-local photo-behind" id="featured-local" aria-label="Featured local businesses">
   <div class="card-bgphoto" aria-hidden="true"><img src="img/featured-vintage.jpg" alt="" loading="lazy" decoding="async"></div>
   <h2 class="featured-title">Local businesses that keep Columbia County Live free</h2>
-  <div class="featured-row">
-    <article class="featured-card invite">
+  <article class="featured-card invite">
       <img class="feat-ico" src="img/icons/icon-sponsor.png" alt="" aria-hidden="true">
       <p class="cell-eyebrow">Community Partner</p>
       <h3>Your business here</h3>
       <p>Community Partner: your card in the Partner section, directory listing included. $59/mo or $599/yr.</p>
       <a class="founding-cta" href="sponsor.html#partners">Claim this spot &rarr;</a>
     </article>
-    <article class="featured-card house">
+</section>
+<section class="featured-local weekend-local photo-behind" id="weekend-local" aria-label="This weekend in Columbia County">
+  <div class="card-bgphoto" aria-hidden="true"><img src="img/featured-vintage.jpg" alt="" loading="lazy" decoding="async"></div>
+  <article class="featured-card house">
       <p class="cell-eyebrow">From the site</p>
       <h3>This weekend in Columbia County</h3>
       <p>Markets, games, bazaars and boats, everything on the county&rsquo;s calendars for the next few days, in one list.</p>
       <a class="founding-cta alt" href="#events-card">See what&rsquo;s on &rarr;</a>
     </article>
-  </div>
 </section>
+</div>
 
 <div class="card photo-card" id="events-card">
       <div class="card-photo photo-courthouse"><img src="img/card-courthouse.jpg" alt="The historic Columbia County Courthouse in St. Helens, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/events-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
@@ -3194,7 +3200,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=304"></script>
+<script src="app.js?v=305"></script>
 <script src="merch.js?v=5" defer></script>
 <script data-goatcounter="https://columbiacountylive.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
