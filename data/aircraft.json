@@ -1,47 +1,57 @@
 {
- "fetched_at": "2026-12-29T02:28:25Z",
+ "fetched_at": "2026-12-29T02:33:25Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
-   "hex": "a14ad1",
-   "callsign": "UAL1337",
-   "type": "B738",
-   "alt_ft": 2925,
-   "gs_kn": 194.0,
-   "track": 144.02,
-   "lat": 45.662671,
-   "lon": -122.75972
-  },
-  {
    "hex": "a6157b",
    "callsign": "N491TC",
    "type": "DA40",
-   "alt_ft": 3275,
-   "gs_kn": 126.8,
-   "track": 318.52,
-   "lat": 45.855397,
-   "lon": -122.714401
+   "alt_ft": 3325,
+   "gs_kn": 112.6,
+   "track": 305.24,
+   "lat": 45.957779,
+   "lon": -122.896081
+  },
+  {
+   "hex": "a638ab",
+   "callsign": "N50MA",
+   "type": "C414",
+   "alt_ft": 500,
+   "gs_kn": 92.4,
+   "track": 170.03,
+   "lat": 45.76746,
+   "lon": -122.860863
   },
   {
    "hex": "acaec8",
    "callsign": "AAL2982",
    "type": "A321",
-   "alt_ft": 6950,
-   "gs_kn": 234.3,
-   "track": 296.89,
-   "lat": 45.70015,
-   "lon": -122.621825
+   "alt_ft": 3025,
+   "gs_kn": 162.0,
+   "track": 118.78,
+   "lat": 45.660095,
+   "lon": -122.789031
   },
   {
-   "hex": "a1460a",
-   "callsign": "SKW3073",
-   "type": "E75L",
-   "alt_ft": 325,
-   "gs_kn": 123.5,
-   "track": 119.05,
-   "lat": 45.594269,
-   "lon": -122.619212
+   "hex": "a48307",
+   "callsign": "ABX414",
+   "type": "B763",
+   "alt_ft": 19975,
+   "gs_kn": 414.7,
+   "track": 354.88,
+   "lat": 46.310259,
+   "lon": -122.718864
+  },
+  {
+   "hex": "a086d8",
+   "callsign": "FDX1216",
+   "type": "B763",
+   "alt_ft": "ground",
+   "gs_kn": 8.2,
+   "track": null,
+   "lat": 45.583497,
+   "lon": -122.613087
   },
   {
    "hex": "a091fd",
@@ -50,8 +60,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.57968,
-   "lon": -122.610821
+   "lat": 45.579678,
+   "lon": -122.610822
   }
  ]
 }
