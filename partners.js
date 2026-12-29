@@ -201,17 +201,18 @@
     return card;
   }
   // A banner replaces no County card. Its section name and premium card share one exclusive surface.
+  // Presenting banners sit at the TOP of their section (Travis, Dec 29):
+  // Events first on Events & News, News at the top of the Local News
+  // section on that page, Roads & Weather first on Travel & Directory.
+  // Never buried mid-page above a subsection card.
   const news=seat('presenting-news');
-  const newsRoot=$('news-card');
-  // Keep the native back control and headline in front of a News credit on phones.
-  if (!news.hidden) {
-    const intro=make('div','card pp-news-intro');
-    for (const el of newsRoot.querySelectorAll(':scope > button, :scope > .card-head, :scope > .card-note')) intro.append(el);
-    newsRoot.before(intro);
-  }
-  newsRoot.before(news);
+  const tabNews=$('tab-news-card');
+  if (tabNews) tabNews.before(news);
+  else $('news-card').before(news);
   const roads=seat('presenting-roads'), eventBanner=seat('presenting-events');
-  events.before(eventBanner); $('roads-card').before(roads);
+  const moreFirst=more.querySelector(':scope > :not(.rail-zone)');
+  if (moreFirst) moreFirst.before(eventBanner); else more.prepend(eventBanner);
+  travel.prepend(roads);
   // Only the two final expansion positions need additional service links on short pages.
   const extend=(after,first,second)=>resource(resource(after,...first),...second);
   const onRoad=['Road conditions','See Oregon TripCheck','https://www.tripcheck.com/'];
@@ -254,7 +255,8 @@
       cards[i].hidden=!visible[i];
       return marker;
     });
-    const first=view.querySelector(':scope > :not(.rail-zone)');
+    // Desktop sponsor area goes below a Presenting banner, never above it.
+    const first=view.querySelector(':scope > :not(.rail-zone):not([data-tier="presenting"])');
     layout.push(()=>{
       if(compact.matches) {
         grid.remove();
