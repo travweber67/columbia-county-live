@@ -36,7 +36,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="manifest" href="manifest.webmanifest?v=98">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=98">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=302">
+<link rel="stylesheet" href="style.css?v=303">
 <link rel="stylesheet" href="merch.css?v=6">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=98">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=98">
@@ -2041,20 +2041,6 @@ document.documentElement.setAttribute("data-theme",t);})();
     <span class="aec-arrow" aria-hidden="true">&rarr;</span>
   </a>
 
-<!-- REDESIGN ITEM 4k(4) (Travis, 2026-11-20 23:02): the Events & News
-     County Partner spot 1 MOVED up to here, directly under the
-     Add-an-event card, and restyled on the Keep It Local demo's
-     addstrip — a ribbon on one side, the pitch in the middle, the
-     claim button on the other side. Inventory of record:
-     SECTION_SPONSORS in app.js (more, spot 1). -->
-<article class="sponsor-strip section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot, Events and News, spot 1 of 4, open">
-  <span class="ss-ribbon">Open spot</span>
-  <div class="ss-main">
-    <h3 data-i18n="fs3h3">Your business here</h3>
-    <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the news and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
-  </div>
-  <a class="founding-cta ss-btn" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
-</article>
 
 <!-- REDESIGN ITEM 4k(5) (Travis, 2026-11-20 23:02): the Local news
      entry card that stood here is REMOVED — the News view is now
@@ -2109,6 +2095,41 @@ document.documentElement.setAttribute("data-theme",t);})();
      (Watchdog Dec 13, 2026). DOM above exists; cclShowView is only
      needed on click, by then app.js has run. -->
 <script src="tab-news.js?v=22"></script>
+
+<!-- v303 (Travis, 2026-12-29): Events & News order is Add-an-event,
+     Local News scroller, this County Partner spot 1 strip directly
+     under the scroller, Featured Local directly under it, then the
+     events calendar. Strip restyle is REDESIGN ITEM 4k(4)
+     (2026-11-20). Inventory of record: SECTION_SPONSORS in app.js
+     (more, spot 1). -->
+<article class="sponsor-strip section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot, Events and News, spot 1 of 4, open">
+  <span class="ss-ribbon">Open spot</span>
+  <div class="ss-main">
+    <h3 data-i18n="fs3h3">Your business here</h3>
+    <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the news and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+  </div>
+  <a class="founding-cta ss-btn" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
+</article>
+
+<section class="featured-local photo-behind" id="featured-local" aria-label="Featured local businesses">
+  <div class="card-bgphoto" aria-hidden="true"><img src="img/featured-vintage.jpg" alt="" loading="lazy" decoding="async"></div>
+  <h2 class="featured-title">Local businesses that keep Columbia County Live free</h2>
+  <div class="featured-row">
+    <article class="featured-card invite">
+      <img class="feat-ico" src="img/icons/icon-sponsor.png" alt="" aria-hidden="true">
+      <p class="cell-eyebrow">Community Partner</p>
+      <h3>Your business here</h3>
+      <p>Community Partner: your card in the Partner section, directory listing included. $59/mo or $599/yr.</p>
+      <a class="founding-cta" href="sponsor.html#partners">Claim this spot &rarr;</a>
+    </article>
+    <article class="featured-card house">
+      <p class="cell-eyebrow">From the site</p>
+      <h3>This weekend in Columbia County</h3>
+      <p>Markets, games, bazaars and boats, everything on the county&rsquo;s calendars for the next few days, in one list.</p>
+      <a class="founding-cta alt" href="#events-card">See what&rsquo;s on &rarr;</a>
+    </article>
+  </div>
+</section>
 
 <div class="card photo-card" id="events-card">
       <div class="card-photo photo-courthouse"><img src="img/card-courthouse.jpg" alt="The historic Columbia County Courthouse in St. Helens, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/events-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
@@ -2176,25 +2197,6 @@ document.documentElement.setAttribute("data-theme",t);})();
   </div>
 </article>
 
-<section class="featured-local photo-behind" id="featured-local" aria-label="Featured local businesses">
-  <div class="card-bgphoto" aria-hidden="true"><img src="img/featured-vintage.jpg" alt="" loading="lazy" decoding="async"></div>
-  <h2 class="featured-title">Local businesses that keep Columbia County Live free</h2>
-  <div class="featured-row">
-    <article class="featured-card invite">
-      <img class="feat-ico" src="img/icons/icon-sponsor.png" alt="" aria-hidden="true">
-      <p class="cell-eyebrow">Community Partner</p>
-      <h3>Your business here</h3>
-      <p>Community Partner: your card in the Partner section, directory listing included. $59/mo or $599/yr.</p>
-      <a class="founding-cta" href="sponsor.html#partners">Claim this spot &rarr;</a>
-    </article>
-    <article class="featured-card house">
-      <p class="cell-eyebrow">From the site</p>
-      <h3>This weekend in Columbia County</h3>
-      <p>Markets, games, bazaars and boats, everything on the county&rsquo;s calendars for the next few days, in one list.</p>
-      <a class="founding-cta alt" href="#events-card">See what&rsquo;s on &rarr;</a>
-    </article>
-  </div>
-</section>
 <!-- v95: County Partner (Slot B) — Events & News spot 1 of 4.
      REDESIGN ITEM 4k(4): this spot's invite MOVED up under the
      Add-an-event card as the KIL-style sponsor strip (same
@@ -3192,7 +3194,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=302"></script>
+<script src="app.js?v=303"></script>
 <script src="merch.js?v=5" defer></script>
 <script data-goatcounter="https://columbiacountylive.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

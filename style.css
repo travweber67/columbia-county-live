@@ -6215,3 +6215,16 @@ html[data-theme="dark"] .rail-card{
 #wf-lightbox img{display:block;max-width:100%;height:auto;margin:34px auto 10px;background:#fff}
 #wf-lightbox button{position:fixed;top:10px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:#f59e0b;color:#111;font-size:26px;line-height:1;cursor:pointer}
 .wf-lb-cap{color:#f3efe4;font:15px/1.5 Georgia,serif;max-width:860px;margin:0 auto 30px}
+
+/* v303 (Travis, 2026-12-29): ONE 16px rhythm on Today and
+   Events & News. Both views are flex columns with gap:16px, so a
+   card carrying its own top/bottom margin (add-event 16px, merch
+   and wall-teaser 14px, briefing 14px) stacked that margin ON the
+   gap and neighbours sat 30-32px apart while others sat 16px.
+   Direct children carry no top/bottom margin here; the 16px gap
+   is the only neighbour spacing. Left/right margins are untouched
+   on purpose: the glance strip's full-bleed margin-left
+   (calc(50% - 50vw)) must survive. Scoped to these two views only;
+   Travel/Outdoors keep their column margins. */
+#view-today>*,
+#view-more>*{margin-top:0;margin-bottom:0}
