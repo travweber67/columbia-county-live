@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T15:10:22Z",
+ "fetched_at": "2026-12-29T15:40:50Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -1468,7 +1468,7 @@
     {
      "label": "St. Helens",
      "state": "rising",
-     "cur_ft": 2.2,
+     "cur_ft": 2.4,
      "next": {
       "type": "H",
       "v": 2.813,
@@ -1478,7 +1478,7 @@
     {
      "label": "Wauna",
      "state": "falling",
-     "cur_ft": 6.6,
+     "cur_ft": 6.3,
      "next": {
       "type": "L",
       "v": 1.591,
@@ -1488,8 +1488,8 @@
    ],
    "river": {
     "label": "Columbia River at Port Westward",
-    "ft": 7.18,
-    "t": 1798548600000
+    "ft": 8.39,
+    "t": 1798552200000
    },
    "zones": []
   },
@@ -1499,11 +1499,11 @@
    "sub": "Buoy 10 and the river mouth \u2014 out here, the bar decides",
    "status": "ok",
    "wind_now": {
-    "mph": 31,
+    "mph": 29,
     "gust_mph": 38,
-    "dir_deg": 150,
+    "dir_deg": 160,
     "src": "buoy",
-    "t": 1798555200000
+    "t": 1798557000000
    },
    "wind_series": [
     {
@@ -2954,11 +2954,11 @@
     }
    ],
    "wave_now": {
-    "ft": 10.8,
-    "dir_deg": 257,
-    "period_s": 11.0,
+    "ft": 13.5,
+    "dir_deg": 271,
+    "period_s": null,
     "src": "buoy",
-    "t": 1798554000000
+    "t": 1798557000000
    },
    "wave_series": [],
    "tides": [],
@@ -2966,7 +2966,7 @@
    "zones": [
     {
      "name": "General Seas",
-     "text": "12 to 13 ft building to 12 to 15 ft Wednesday morning."
+     "text": "12 to 13 ft building to 115 to 18 ft Tuesday evening lowering to 12 to 15 ft Wednesday morning."
     },
     {
      "name": "First Ebb",
@@ -2974,7 +2974,7 @@
     },
     {
      "name": "Second Ebb",
-     "text": "Ebb current of 4.31 kt at 853 PM Tuesday. Seas 12 to 15 ft."
+     "text": "Ebb current of 4.31 kt at 853 PM Tuesday. Seas 15 to 17 ft."
     }
    ]
   }
