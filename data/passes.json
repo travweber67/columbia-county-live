@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-29T05:43:42Z",
+ "fetched_at": "2026-12-29T05:48:43Z",
  "status": "ok",
- "note": "Live from the ODOT TripCheck API (free key). Pass incidents returned HTTP 404.",
+ "note": "Live from the ODOT TripCheck API (free key).",
  "areas": [
   {
    "id": "govcamp",
@@ -78,7 +78,21 @@
      "image_url": "http://www.TripCheck.com/roadcams/cams/US26 at Ski Bowl West EB_pid4117.jpg"
     }
    ],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Snow flurries no longer white out conditions. Use caution",
+     "desc": "",
+     "impact": "No to Minimum Delay",
+     "place": "ORE173, Timberline Lodge",
+     "route": "OR173",
+     "milepost": 0.12,
+     "lat": 45.33053,
+     "lon": -121.70919,
+     "start": "2026-12-19T13:23:27.64-08:00",
+     "updated": "2026-12-21T01:15:07-08:00",
+     "source": "ODOT TripCheck"
+    }
+   ]
   },
   {
    "id": "santiam",
