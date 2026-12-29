@@ -6228,3 +6228,8 @@ html[data-theme="dark"] .rail-card{
    Travel/Outdoors keep their column margins. */
 #view-today>*,
 #view-more>*{margin-top:0;margin-bottom:0}
+/* the newsletter card carried margin:24px 0 (separation from paid
+   positions); at ID+class specificity it beat the rule above and
+   sat 40px from its neighbours. Same specificity, later in file:
+   it joins the 16px rhythm like every other neighbour. */
+#view-today>.newsletter-card{margin-top:0;margin-bottom:0}
