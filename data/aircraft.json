@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T14:04:18Z",
+ "fetched_at": "2026-12-29T14:08:59Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
@@ -7,31 +7,51 @@
    "hex": "a69f49",
    "callsign": "ASA593",
    "type": "B738",
-   "alt_ft": 10525,
-   "gs_kn": 265.2,
-   "track": 150.15,
-   "lat": 46.026306,
-   "lon": -123.269348
+   "alt_ft": 3950,
+   "gs_kn": 229.1,
+   "track": 136.06,
+   "lat": 45.75787,
+   "lon": -122.943398
   },
   {
-   "hex": "a602ab",
-   "callsign": "ASA710",
-   "type": "B739",
+   "hex": "a18b41",
+   "callsign": "SKW3109",
+   "type": "E75L",
    "alt_ft": 2775,
-   "gs_kn": 149.8,
-   "track": 122.74,
-   "lat": 45.65229,
-   "lon": -122.743927
+   "gs_kn": 168.7,
+   "track": 118.69,
+   "lat": 45.651312,
+   "lon": -122.76638
   },
   {
-   "hex": "acf48f",
-   "callsign": "ASA1412",
-   "type": "B39M",
-   "alt_ft": 1150,
-   "gs_kn": 132.9,
-   "track": 118.3,
-   "lat": 45.61016,
-   "lon": -122.660362
+   "hex": "a32ad5",
+   "callsign": "DAL1695",
+   "type": "BCS3",
+   "alt_ft": 18475,
+   "gs_kn": 409.1,
+   "track": 351.85,
+   "lat": 46.133011,
+   "lon": -122.684996
+  },
+  {
+   "hex": "a85ce8",
+   "callsign": "QXE2043",
+   "type": "E75L",
+   "alt_ft": 1050,
+   "gs_kn": 112.3,
+   "track": 118.16,
+   "lat": 45.606715,
+   "lon": -122.651299
+  },
+  {
+   "hex": "a4dd35",
+   "callsign": "SKW3305",
+   "type": "E75L",
+   "alt_ft": "ground",
+   "gs_kn": 15.5,
+   "track": null,
+   "lat": 45.594577,
+   "lon": -122.615164
   },
   {
    "hex": "a153c1",
@@ -40,8 +60,18 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.57968,
-   "lon": -122.610821
+   "lat": 45.579678,
+   "lon": -122.610822
+  },
+  {
+   "hex": "a43952",
+   "callsign": "UPS2973",
+   "type": "B763",
+   "alt_ft": "ground",
+   "gs_kn": 0.1,
+   "track": 0.0,
+   "lat": 45.583992,
+   "lon": -122.610621
   }
  ]
 }
