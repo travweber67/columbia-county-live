@@ -1,0 +1,120 @@
+/* Independent sponsor surfaces. Explicit tracks keep sold widths independent of occupancy. */
+.pp-area,.pp-features,.pp-jobs,.pp-resource,.pp-directory,.pp-card{column-span:all;min-width:0}
+.pp-area,.pp-features,.pp-openings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pp-area{align-items:start}
+.pp-card,.pp-sheet,.pp-directory,.pp-card *,.pp-sheet *,.pp-directory *{box-sizing:border-box}
+.pp-card[hidden],.pp-features:not(:has(>:not([hidden]))),.pp-area:empty{display:none!important}
+.pp-card,.pp-sheet,.pp-directory{--ink:#1d342f;--gold:#ffce76;--deep:#113b34;--cream:#fffcf5;color:var(--ink);font:15px/1.42 var(--sans,system-ui,sans-serif)}
+.pp-card{display:flex;flex-direction:column;position:relative;background:var(--cream);border-radius:17px;border:1px solid #c9c4b5;box-shadow:0 4px 14px #142f2b1a;width:100%;isolation:isolate;overflow-wrap:anywhere}
+.pp-card.pp-filled{cursor:pointer}
+.pp-card:is(:hover,:focus-within){box-shadow:0 7px 18px #12352e30}
+.pp-anchor{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.pp-copy{display:flex;flex-direction:column;gap:7px;align-items:flex-start;min-width:0;flex:1}
+.pp-card h3,.pp-sheet h2,.pp-sheet h3,.pp-directory h3,.pp-card p,.pp-detail p{color:inherit;margin:0;line-height:1.35}
+.pp-card h3,.pp-sheet h2{font:700 1.27rem/1.1 var(--display,Georgia,serif);letter-spacing:-.02em;text-wrap:balance}
+.pp-card .pp-label,.pp-detail .pp-label,.pp-listing .pp-label,.pp-directory h3{font:800 11px/1.35 var(--sans,system-ui,sans-serif);letter-spacing:.1em;text-transform:uppercase;color:#845022}
+.pp-card .pp-desc,.pp-card .pp-address{font-size:14px;color:#405049}
+.pp-card .pp-address{font-size:13px}
+.pp-card .pp-photo{display:block;width:100%;object-fit:cover;object-position:center 46%;border-radius:9px;background:#e1e8df;color:#30514a;text-align:center}
+.pp-card .pp-photo.pp-contain{object-fit:contain;background:#f1ece1}
+.pp-logo{display:flex;align-items:center;justify-content:center;background:white;border-radius:9px;padding:6px;min-width:0;box-shadow:0 0 0 1px #392d1917}
+.pp-logo img,.pp-mark img{display:block;max-height:100%;max-width:100%;height:100%;width:100%;object-fit:contain}
+.pp-card .pp-actions,.pp-detail .pp-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:auto;padding-top:4px}
+.pp-card .pp-action,.pp-detail .pp-action,.pp-listing .pp-action{background:#16483e;color:white;border:0;padding:10px 14px;border-radius:24px;display:inline-flex;align-items:center;justify-content:center;font:750 14px/1.3 var(--sans,system-ui,sans-serif);min-height:42px;cursor:pointer;text-decoration:none}
+.pp-card .pp-text,.pp-jobs .pp-text,.pp-resource .pp-text{color:#174c42;font-size:14px;text-decoration:underline;text-underline-offset:3px;font-weight:750}
+.pp-card[data-tier=community]{grid-column:span 1;padding:14px;gap:10px}
+.pp-card[data-tier=community] .pp-logo{height:64px}
+.pp-card[data-tier=community] .pp-photo{height:112px}
+.pp-card[data-tier=community].pp-filled{min-height:438px}
+.pp-card[data-tier=county]{grid-column:span 2;border:2px solid #ac712e;background:linear-gradient(150deg,#fffef8,#fff2d6);box-shadow:0 7px 20px #5c3b1826}
+.pp-band{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 16px;padding:13px 18px;border-radius:14px 14px 0 0;background:var(--deep);color:#ffdc96;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:800}
+.pp-card[data-tier=county].pp-filled{min-height:560px}
+.pp-card[data-tier=county] .pp-photo{height:256px;border-radius:0}
+.pp-card[data-tier=county] .pp-logo{width:51%;height:98px;margin:-32px 0 0 20px;z-index:1;box-shadow:0 3px 10px #3a2e1c22}
+.pp-card[data-tier=county] .pp-copy{padding:15px 20px 20px}
+.pp-card[data-tier=county] h3{font-size:1.85rem}
+.pp-card[data-tier=county] .pp-desc{font-size:16px;font-weight:650}
+.pp-card[data-tier=county] .pp-action,.pp-card[data-tier=presenting] .pp-action{background:#ffc76a;color:#213631;min-height:45px;padding-inline:18px}
+.pp-card[data-tier=presenting]{display:grid;grid-template-columns:1.15fr 1fr;color:white;background:#103b34;border:2px solid #c59243;min-height:410px;overflow:hidden}
+.pp-card[data-tier=presenting] .pp-band{grid-column:1/-1;padding:16px 22px;border-bottom:1px solid #ffdc9659;font-size:14px}
+.pp-card .pp-band strong{font-size:16px;color:white;letter-spacing:0;text-transform:none}
+.pp-card[data-tier=presenting] .pp-photo{height:100%;max-height:475px;min-height:290px;border-radius:0}
+.pp-card[data-tier=presenting] .pp-copy{padding:24px;gap:11px;justify-content:center}
+.pp-card[data-tier=presenting] .pp-logo{width:60%;height:88px}
+.pp-card[data-tier=presenting] h3{font-size:clamp(26px,2.5vw,37px);color:#fff}
+.pp-card[data-tier=presenting] .pp-copy p,.pp-card[data-tier=presenting] .pp-text{color:#fff7e6}
+.pp-card[data-tier=presenting] .pp-copy .pp-label{color:var(--gold)}
+.pp-card[data-tier=presenting] .pp-actions{margin-top:0}
+.pp-card.pp-vacant{justify-content:center;gap:12px;padding:18px;align-items:flex-start}
+.pp-card.pp-vacant .pp-copy{padding:0}
+.pp-card.pp-vacant[data-tier=county]{padding:24px;min-height:212px}
+.pp-card.pp-vacant[data-tier=county] h3{font-size:1.7rem}
+.pp-vacant p:not(.pp-label){font-size:14px;max-width:64ch}
+.pp-area .pp-vacant[data-tier=community]{min-height:158px}
+.pp-card .pp-action:hover,.pp-sheet .pp-action:hover{filter:brightness(.94)}
+.pp-sheet{position:fixed;inset:auto 0 0;max-width:600px;width:100%;margin:0 auto;max-height:90dvh;border:0;border-radius:22px 22px 0 0;padding:0;overflow:auto;overscroll-behavior:contain;background:#fffdf7;box-shadow:0 -8px 48px #1727233b}
+.pp-sheet::backdrop{background:#0d211fd1}
+body.pp-modal{overflow:hidden}
+.pp-detail{padding:25px 24px calc(28px + env(safe-area-inset-bottom));display:grid;gap:12px}
+.pp-detail h2{padding-right:24px;font-size:1.8rem}
+.pp-detail h3{font-size:1rem;margin-top:4px}
+.pp-close{position:absolute;right:10px;top:10px;border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:26px;background:#e9eee7;color:#103b34;border:none}
+.pp-detail-photo{display:block;object-fit:contain;width:100%;max-height:32vh;border-radius:12px;background:#f2efe6}
+.pp-directory{max-width:1160px;margin:18px auto;padding:16px;background:#fffdf6;border:1px solid #dfd6be;border-radius:14px;display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+.view>.pp-directory{width:100%;margin:0}
+.pp-marks{display:flex;gap:12px;flex-wrap:wrap;align-items:center;min-width:0}
+.pp-mark{display:grid;place-items:center;cursor:pointer;width:104px;height:66px;border-radius:8px;background:white;color:#18483d;font-weight:700;font-size:12px;padding:5px;border:1px solid #dedbcf;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+.pp-mark:hover{border-color:#846024}
+.pp-features,.pp-openings{grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));min-width:0}
+.pp-listing img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+.pp-features>.card,.pp-openings>.card{margin:0;min-width:0}
+.pp-features>#featured-event-slot[hidden]{display:none!important}
+.pp-openings>.pp-listing{box-shadow:none!important}
+.pp-resource h3,.pp-jobs h2,.pp-listing h3{margin:0 0 8px}
+@media(min-width:761px) and (max-width:1099px){
+ .pp-area{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .pp-area .pp-card[data-tier=county]{grid-column:span 3}
+ .pp-area .pp-card[data-tier=community]{grid-column:span 2}
+ .pp-card[data-tier=community].pp-filled{min-height:465px;padding:12px}
+ .pp-card[data-tier=county].pp-filled{min-height:590px}
+}
+@media(max-width:760px){
+ .pp-card[data-tier=community].pp-filled{min-height:392px}
+ .pp-card[data-tier=county].pp-filled{min-height:558px}
+ .pp-card[data-tier=county] .pp-photo{height:207px}
+ .pp-card[data-tier=county] .pp-logo{width:60%;height:92px}
+ .pp-card[data-tier=county] h3{font-size:1.68rem}
+ .pp-card[data-tier=presenting]{display:flex;min-height:620px}
+ .pp-card[data-tier=presenting] .pp-photo{height:210px;min-height:0}
+ .pp-card[data-tier=presenting] .pp-band{padding:13px 16px;font-size:12px}
+ .pp-card[data-tier=presenting] .pp-copy{gap:9px;padding:18px}
+ .pp-card[data-tier=presenting] .pp-logo{height:70px}
+}
+
+.pp-area:not(:has(.pp-filled)) .pp-vacant[data-tier=community]{align-self:end}
+.pp-area:has(.pp-filled) .pp-vacant{align-self:start}
+.pp-area:has(.pp-filled) .pp-vacant[data-tier=county]{min-height:180px}
+.pp-area .pp-card[hidden],.pp-features[hidden],.pp-card[hidden]{display:none!important}
+.pp-area .pp-card{margin:0}
+.pp-sheet .pp-actions .pp-action{color:white}
+.pp-card[data-tier=county] .pp-copy h3,.pp-card[data-tier=community] .pp-copy h3{color:var(--ink)}
+.pp-card .pp-band{letter-spacing:.09em}
+.pp-mark img{min-height:0;min-width:0}
+.pp-features .featured-event{margin:0}
+.pp-listing .pp-label{color:#753d12}
+.pp-card[data-tier=presenting] .pp-photo{min-width:0}
+@media(max-width:380px){.pp-card .pp-actions{gap:8px}.pp-card .pp-action{padding-inline:12px}}
+/* Keep the second row at the same height as seats fill. Only occupied areas reserve both rows. */
+.pp-area:has(.pp-filled){grid-template-rows:minmax(560px,auto)}
+.pp-area:has(.pp-filled) .pp-vacant{align-self:stretch}
+.pp-area:has(.pp-filled) .pp-vacant .pp-copy{flex:none}
+.pp-area:has(.pp-filled) .pp-vacant::before{content:"";flex:1;width:100%;border-radius:10px;background:linear-gradient(#14372d26,#14372d3d),url(img/bg/bg-day-1.jpg) center 54%/cover;filter:saturate(.66)}
+@media(min-width:761px) and (max-width:1099px){
+ .pp-area:has(.pp-filled){grid-template-rows:minmax(590px,auto)}
+}
+@media(min-width:1100px){
+ .pp-card[data-tier=presenting]{min-height:426px;grid-template-rows:auto 1fr}
+ .pp-card[data-tier=presenting] .pp-photo{contain:size}
+}
+@media(max-width:760px){.pp-card[data-tier=community] .pp-address{display:block}}
+@media(min-width:761px){.pp-card[data-tier=community] .pp-address{display:none}}

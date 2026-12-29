@@ -9303,68 +9303,7 @@ function initSponsorLink() {
 }
 initSponsorLink();
 
-/* ---------- v95: SECTION SPONSORS (Slot B) — the Partner tier inside
-   (repriced Dec. 17, 2026 to County Partner; the tier now
-   includes a Featured directory listing)
-   the views (Travis, 2026-11-16). Four spots woven through each of
-   Travel, Outdoors and Events & News (12 total), spread between the
-   content cards the way the founding house cells weave through Today.
-   No free month on any tier — the founding 30-day pilot was
-   dropped 2026-11-25 (Travis decision); offers already made keep
-   their terms. The cards themselves are static HTML in index.html (honest
-   open-invite state, no JS needed); this table is the inventory of
-   record. When a spot sells: set `business` here, and swap that
-   article's invite contents for a taken cell (logo box, name, line,
-   link) exactly like the founding panel cells, keeping the
-   data-section-sponsor / data-spot attributes so the spot stays
-   findable. Claim route: sponsor.html#partners. */
-const SECTION_SPONSORS = [
-  { section: 'travel', spot: 1, after: 'drive-card', business: null },
-  { section: 'travel', spot: 2, after: 'roads-card', business: null },
-  { section: 'travel', spot: 3, after: 'routeahead-card', business: null },
-  { section: 'travel', spot: 4, after: 'mthood-card', business: null },
-  { section: 'outdoors', spot: 1, after: 'forecast-card', business: null },
-  { section: 'outdoors', spot: 2, after: 'tidechart-card', business: null },
-  { section: 'outdoors', spot: 3, after: 'tracker-card', business: null },
-  { section: 'outdoors', spot: 4, after: 'air-card', business: null },
-  { section: 'more', spot: 1, after: 'events-card', business: null },
-  { section: 'more', spot: 2, after: 'freshness-card', business: null },
-  { section: 'more', spot: 3, after: 'share-card', business: null },
-  { section: 'more', spot: 4, after: 'about-card', business: null }
-];
-
-// Use the same nodes at every width so links, translations and dialog handlers survive resizing.
-(function arrangeSectionSponsors() {
-  const phone = window.matchMedia('(max-width: 760px)');
-  for (const section of ['travel', 'outdoors', 'more']) {
-    const view = document.getElementById('view-' + section);
-    if (!view) continue;
-    const slots = SECTION_SPONSORS.filter(s => s.section === section).map(s => ({
-      card: view.querySelector('[data-section-sponsor="' + section + '"][data-spot="' + s.spot + '"]'),
-      anchor: view.querySelector('#' + s.after)
-    }));
-    if (section === 'more') {
-      slots.unshift({card: view.querySelector('#featured-local'), anchor: view.querySelector('#tab-news-card')});
-    }
-    const grid = document.createElement('div');
-    grid.className = 'section-partners';
-    function layout() {
-      if (phone.matches) {
-        for (const {card, anchor} of slots) {
-          if (card && anchor && anchor.nextElementSibling !== card) anchor.after(card);
-        }
-        if (!grid.childElementCount) grid.remove();
-      } else {
-        view.querySelector(':scope > :not(.rail-zone)').before(grid);
-        for (const {card} of slots) if (card) grid.appendChild(card);
-      }
-    }
-    layout();
-    if (phone.addEventListener) phone.addEventListener('change', layout);
-    else phone.addListener(layout);
-  }
-})();
-
+// Section and banner inventory is handled by partners.js.
 
 /* EVENT SUBMISSIONS — the "Submit an Event" Google Form (v47). Same
    swap pattern as SPONSOR_FORM_URL / PHOTO_FORM_URL: the constant is
