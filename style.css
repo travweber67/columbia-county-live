@@ -6234,18 +6234,40 @@ html[data-theme="dark"] .rail-card{
    it joins the 16px rhythm like every other neighbour. */
 #view-today>.newsletter-card{margin-top:0;margin-bottom:0}
 
-/* v305 (Travis, 2026-12-29): sponsor / weekend split. The Community
-   Partner sponsor card and the house "This weekend" card no longer
-   share one dark container. Each sits in its own section container,
-   16px apart: stacked on phones, side by side on desktop. The pair
-   keeps the 16px neighbour rhythm with the sponsor strip above and
-   Events below (view flex gap; direct children carry no margins). */
-.featured-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin:0}
-@media (max-width:640px){.featured-pair{grid-template-columns:1fr}}
-.featured-pair>.featured-local{margin:0;min-width:0}
-.weekend-local .featured-card,html[data-theme="dark"] .weekend-local .featured-card{
-  background:linear-gradient(rgba(255,255,255,.45),rgba(255,255,255,.45)),url('img/founding-paint.jpg') center/cover,#fff8f0;
-  color:#2b211b}
-.weekend-local .featured-card h3{color:#241708}
-.weekend-local .featured-card p{color:#574433}
-.weekend-local .featured-card .cell-eyebrow{color:#7a3c00}
+/* Section partners share a grid only on wide screens. Span both newspaper columns. */
+.section-partners{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;
+  column-span:all;min-width:0;isolation:isolate;
+}
+@media (min-width:1100px){
+  .section-partners{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+.section-partners #featured-local{grid-column:1/-1}
+.section-partners .section-sponsor{padding:16px}
+.section-partners .ghost-logo{height:58px}
+.section-partners .founding-cell{box-shadow:0 4px 14px rgba(60,45,20,.16)}
+.section-partners .community-spot{
+  display:grid;grid-template-columns:minmax(168px,1fr) 2fr auto;align-items:center;gap:20px;
+}
+.section-partners .community-spot .founding-cta{align-self:center;margin:0}
+.community-spot .partner-copy{display:grid;gap:6px;min-width:0}
+#weekend-local{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+#weekend-local>*{margin:0}
+#weekend-local .cell-eyebrow,.view .section-sponsor .cell-eyebrow,
+#featured-local .community-spot .cell-eyebrow{color:#773b09}
+#featured-local .community-spot .otl-more{color:#793704!important;text-align:left}
+#featured-local .community-spot .otl-tel{font-weight:700;text-decoration:underline}
+#featured-local .community-spot.taken{cursor:pointer}
+.section-partners .community-spot.taken{grid-template-columns:1fr 1.3fr 1.5fr}
+.community-spot .partner-actions{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+.community-spot .partner-actions .otl-more{margin:0}
+.community-spot .partner-actions .founding-cta{margin:0}
+@media (max-width:899px){
+  #view-travel>*,#view-outdoors>*{margin-block:0}
+}
+@media (max-width:760px) and (max-height:760px){
+  .community-spot.taken{padding:14px}
+  .community-spot.taken .otl-logo-box{height:84px}
+  .community-spot.taken .otl-logo-box img{max-height:72px!important}
+  .community-spot.taken .dir-photo{height:118px!important}
+}

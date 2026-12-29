@@ -36,7 +36,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="manifest" href="manifest.webmanifest?v=98">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=98">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=305">
+<link rel="stylesheet" href="style.css?v=306">
 <link rel="stylesheet" href="merch.css?v=6">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=98">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=98">
@@ -704,16 +704,6 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div id="bridge-body" class="panel-body"><p class="loading">Loading Lewis &amp; Clark Bridge status…</p></div>
       
     </div>
-    <div class="card" id="cameras-card">
-      <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-camera.png" alt="" aria-hidden="true"><h2>Road cameras</h2>
-      </div>
-      <img class="inline-ico" src="img/icons/icon-camera.png" alt="" aria-hidden="true"><h3 class="subhead" data-i18n="myrouteh3">My Route, your commute cameras, in driving order</h3>
-      <div id="myroute-body" class="panel-body"><p class="loading">Loading route cameras…</p></div>
-      <h3 class="subhead" data-i18n="camerash3">Road cameras</h3>
-      <div id="cameras-body" class="panel-body"><p class="loading">Loading camera list…</p></div>
-      <p class="card-note small" data-i18n="roadsnote">Road data is collected by our fetcher from ODOT TripCheck and WSDOT every few minutes and shown with its snapshot time, it never pretends to be fresher than it is. Full official detail: <a href="https://www.tripcheck.com/" target="_blank" rel="noopener">TripCheck</a> · <a href="https://wsdot.com/traffic/" target="_blank" rel="noopener">WSDOT traffic</a>. Commuting to Portland? A US-30 closure usually means Cornelius Pass or the St. Johns Bridge, check before you leave, not after.</p>
-    </div>
     <!-- v95: County Partner (Slot B) — Travel spot 2 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
@@ -725,6 +715,16 @@ document.documentElement.setAttribute("data-theme",t);})();
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
+    <div class="card" id="cameras-card">
+      <div class="card-head">
+        <img class="card-ico" src="img/icons/icon-camera.png" alt="" aria-hidden="true"><h2>Road cameras</h2>
+      </div>
+      <img class="inline-ico" src="img/icons/icon-camera.png" alt="" aria-hidden="true"><h3 class="subhead" data-i18n="myrouteh3">My Route, your commute cameras, in driving order</h3>
+      <div id="myroute-body" class="panel-body"><p class="loading">Loading route cameras…</p></div>
+      <h3 class="subhead" data-i18n="camerash3">Road cameras</h3>
+      <div id="cameras-body" class="panel-body"><p class="loading">Loading camera list…</p></div>
+      <p class="card-note small" data-i18n="roadsnote">Road data is collected by our fetcher from ODOT TripCheck and WSDOT every few minutes and shown with its snapshot time, it never pretends to be fresher than it is. Full official detail: <a href="https://www.tripcheck.com/" target="_blank" rel="noopener">TripCheck</a> · <a href="https://wsdot.com/traffic/" target="_blank" rel="noopener">WSDOT traffic</a>. Commuting to Portland? A US-30 closure usually means Cornelius Pass or the St. Johns Bridge, check before you leave, not after.</p>
+    </div>
     
 
     <!-- v76: the incidents leave the Roads card — no card-within-card
@@ -752,15 +752,6 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div id="routeahead-body" class="panel-body"><p class="loading">Loading the corridor forecast…</p></div>
     </div>
 
-    <div class="card photo-card" id="ships-card">
-      <div class="card-photo"><img src="img/card-ship.jpg" alt="A car carrier ship passing under the Lewis and Clark Bridge on the Columbia River" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/ships-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
-      <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-ship.png" alt="" aria-hidden="true"><h2 data-i18n="shipsh2">Columbia River Traffic</h2>
-        <span class="updated" id="ships-updated"></span>
-      </div>
-      <div id="ships-body" class="panel-body"><p class="loading">Loading river traffic…</p></div>
-      <p class="card-note small" data-i18n="shipsnote">Ships sorted by when they'll pass your home town, St. Helens until you pick one under “Your town” on the Today tab. ETAs use each ship's current reported speed, so a ship that slows down arrives later. Live positions from AISStream, refreshed about every five minutes.</p>
-    </div>
     <!-- v95: County Partner (Slot B) — Travel spot 3 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
@@ -772,6 +763,15 @@ document.documentElement.setAttribute("data-theme",t);})();
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
+    <div class="card photo-card" id="ships-card">
+      <div class="card-photo"><img src="img/card-ship.jpg" alt="A car carrier ship passing under the Lewis and Clark Bridge on the Columbia River" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/ships-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
+      <div class="card-head">
+        <img class="card-ico" src="img/icons/icon-ship.png" alt="" aria-hidden="true"><h2 data-i18n="shipsh2">Columbia River Traffic</h2>
+        <span class="updated" id="ships-updated"></span>
+      </div>
+      <div id="ships-body" class="panel-body"><p class="loading">Loading river traffic…</p></div>
+      <p class="card-note small" data-i18n="shipsnote">Ships sorted by when they'll pass your home town, St. Helens until you pick one under “Your town” on the Today tab. ETAs use each ship's current reported speed, so a ship that slows down arrives later. Live positions from AISStream, refreshed about every five minutes.</p>
+    </div>
     <div class="card" id="aircraft-card">
       <div class="card-head">
         <img class="card-ico" src="img/icons/icon-plane.png" alt="" aria-hidden="true"><h2 data-i18n="aircrafth2">Aircraft Overhead</h2>
@@ -1869,15 +1869,6 @@ document.documentElement.setAttribute("data-theme",t);})();
       <div id="forecast-body" class="panel-body"><p class="loading">Loading forecast…</p></div>
     </div>
 
-    <div class="card band-card" id="sky-card">
-      <div class="card-band" aria-hidden="true"><img src="img/dusk/hero-night.jpg" alt="" loading="lazy" decoding="async"></div>
-      <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-sky.png" alt="" aria-hidden="true"><h2 data-i18n="skyh2">In the Sky Right Now</h2>
-      </div>
-      <div id="iss-body" class="panel-body iss-line"><p class="loading">Locating the space station…</p></div>
-      <div id="iss-passes" class="iss-passes"><p class="loading">Working out when the station passes over the county…</p></div>
-      <p class="card-note small" data-i18n="skynote">Aircraft: community ADS-B receivers via adsb.fi. ISS position: wheretheiss.at. Pass times are computed on this page from the station's published orbit. All refresh automatically.</p>
-    </div>
     <!-- v95: County Partner (Slot B) — Outdoors spot 1 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
@@ -1889,6 +1880,15 @@ document.documentElement.setAttribute("data-theme",t);})();
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
+    <div class="card band-card" id="sky-card">
+      <div class="card-band" aria-hidden="true"><img src="img/dusk/hero-night.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="card-head">
+        <img class="card-ico" src="img/icons/icon-sky.png" alt="" aria-hidden="true"><h2 data-i18n="skyh2">In the Sky Right Now</h2>
+      </div>
+      <div id="iss-body" class="panel-body iss-line"><p class="loading">Locating the space station…</p></div>
+      <div id="iss-passes" class="iss-passes"><p class="loading">Working out when the station passes over the county…</p></div>
+      <p class="card-note small" data-i18n="skynote">Aircraft: community ADS-B receivers via adsb.fi. ISS position: wheretheiss.at. Pass times are computed on this page from the station's published orbit. All refresh automatically.</p>
+    </div>
     <div class="card photo-card" id="rivers-card">
       <div class="card-photo photo-dock"><img src="img/card-dock.jpg" alt="A dock on the Columbia River at Rainier, Oregon, under a stormy sky, with a ship and the Lewis and Clark Bridge in the distance" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/rivers-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
       <div class="card-head">
@@ -1909,15 +1909,6 @@ document.documentElement.setAttribute("data-theme",t);})();
       <p class="card-note small" data-i18n="tchartnote2">Tide <em>predictions</em> from NOAA Tides &amp; Currents (St. Helens 9439201, Wauna 9439099), in feet above mean lower low water. A <strong>King tide</strong> tag marks a high tide in the top handful of the whole year for that station. Predictions, not measurements, a high river runs higher and later than the curve.</p>
     </div>
 
-    <div class="card" id="fishwx-card">
-      <div class="card-head">
-        <img class="card-ico" src="img/icons/icon-fish.png" alt="" aria-hidden="true"><h2 data-i18n="fishwxh2">Fishing Conditions</h2>
-        <span class="updated" id="fishwx-updated"></span>
-      </div>
-      <p class="card-note" data-i18n="fishwxnote">Before you launch: the wind, the waves and the tide in one place, the numbers that decide a fishing hour, laid out plain. The Columbia is a tidal river the whole way past St. Helens; the ocean reaches up the channel twice a day.</p>
-      <div id="fishwx-body" class="panel-body"><p class="loading">Loading wind, waves and tides…</p></div>
-      <p class="card-note small" data-i18n="fishwxnote2">Wind and wave forecasts from the National Weather Service, with the 10-day wind outlook from Open-Meteo; buoy readings from NOAA's National Data Buoy Center; tides from NOAA Tides &amp; Currents; the river gauge is USGS. A forecast is a plan, not a promise, read the bar report before you cross.</p>
-    </div>
     <!-- v95: County Partner (Slot B) — Outdoors spot 2 of 4, open.
          Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
          invite article for a taken cell, founding-panel style. -->
@@ -1929,6 +1920,15 @@ document.documentElement.setAttribute("data-theme",t);})();
       <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
     </article>
 
+    <div class="card" id="fishwx-card">
+      <div class="card-head">
+        <img class="card-ico" src="img/icons/icon-fish.png" alt="" aria-hidden="true"><h2 data-i18n="fishwxh2">Fishing Conditions</h2>
+        <span class="updated" id="fishwx-updated"></span>
+      </div>
+      <p class="card-note" data-i18n="fishwxnote">Before you launch: the wind, the waves and the tide in one place, the numbers that decide a fishing hour, laid out plain. The Columbia is a tidal river the whole way past St. Helens; the ocean reaches up the channel twice a day.</p>
+      <div id="fishwx-body" class="panel-body"><p class="loading">Loading wind, waves and tides…</p></div>
+      <p class="card-note small" data-i18n="fishwxnote2">Wind and wave forecasts from the National Weather Service, with the 10-day wind outlook from Open-Meteo; buoy readings from NOAA's National Data Buoy Center; tides from NOAA Tides &amp; Currents; the river gauge is USGS. A forecast is a plan, not a promise, read the bar report before you cross.</p>
+    </div>
     <div class="card band-card" id="fish-card">
       <div class="card-band" aria-hidden="true"><img src="img/dusk/band-river.jpg" alt="" loading="lazy" decoding="async"></div>
       <div class="card-head">
@@ -2015,11 +2015,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <section class="view" id="view-more" data-view="more" aria-label="Events and news" hidden>
 
-<!-- v4: sponsor rails (wide screens, sticky — same system as Today)
-     plus ONE sponsor card at the very top of the view, all widths.
-     Sold, the top card and both rails are paid placements. Unsold,
-     they carry house content only — this view's ONE paid-format
-     invitation stays the Community Partner card further down. -->
+<!-- House links in the wide desktop margins stay separate from section sponsors. -->
 <div class="rail-zone" aria-label="Sponsor spaces">
   <aside class="rail-card rail-left">
     <p class="cell-eyebrow">From the site</p>
@@ -2096,46 +2092,24 @@ document.documentElement.setAttribute("data-theme",t);})();
      needed on click, by then app.js has run. -->
 <script src="tab-news.js?v=22"></script>
 
-<!-- v303 (Travis, 2026-12-29): Events & News order is Add-an-event,
-     Local News scroller, this County Partner spot 1 strip directly
-     under the scroller, Featured Local directly under it, then the
-     events calendar. Strip restyle is REDESIGN ITEM 4k(4)
-     (2026-11-20). Inventory of record: SECTION_SPONSORS in app.js
-     (more, spot 1). -->
-<article class="sponsor-strip section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot, Events and News, spot 1 of 4, open">
-  <span class="ss-ribbon">Open spot</span>
-  <div class="ss-main">
-    <h3 data-i18n="fs3h3">Your business here</h3>
-    <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the news and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
-  </div>
-  <a class="founding-cta ss-btn" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
-</article>
-
-<!-- v305 (Travis, 2026-12-29): sponsor and weekend split into
-     separate section containers, 16px apart (stacked on phones,
-     side by side on desktop), no longer one shared dark container. -->
-<div class="featured-pair">
-<section class="featured-local photo-behind" id="featured-local" aria-label="Featured local businesses">
-  <div class="card-bgphoto" aria-hidden="true"><img src="img/featured-vintage.jpg" alt="" loading="lazy" decoding="async"></div>
-  <h2 class="featured-title">Local businesses that keep Columbia County Live free</h2>
-  <article class="featured-card invite">
-      <img class="feat-ico" src="img/icons/icon-sponsor.png" alt="" aria-hidden="true">
-      <p class="cell-eyebrow">Community Partner</p>
-      <h3>Your business here</h3>
-      <p>Community Partner: your card in the Partner section, directory listing included. $59/mo or $599/yr.</p>
-      <a class="founding-cta" href="sponsor.html#partners">Claim this spot &rarr;</a>
-    </article>
-</section>
-<section class="featured-local weekend-local photo-behind" id="weekend-local" aria-label="This weekend in Columbia County">
-  <div class="card-bgphoto" aria-hidden="true"><img src="img/featured-vintage.jpg" alt="" loading="lazy" decoding="async"></div>
-  <article class="featured-card house">
-      <p class="cell-eyebrow">From the site</p>
-      <h3>This weekend in Columbia County</h3>
-      <p>Markets, games, bazaars and boats, everything on the county&rsquo;s calendars for the next few days, in one list.</p>
-      <a class="founding-cta alt" href="#events-card">See what&rsquo;s on &rarr;</a>
-    </article>
-</section>
+<div id="featured-local">
+  <article class="founding-cell in-flow invite community-spot" aria-label="Community Partner, open">
+    <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
+    <div class="partner-copy">
+      <p class="cell-eyebrow" data-i18n="communityLabel">Community Partner</p>
+      <h3 data-i18n="fs3h3">Your business here</h3>
+      <p data-i18n="communityOffer">Community Partner: your card in the Partner section, directory listing included. $59/mo or $599/yr.</p>
+    </div>
+    <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
+  </article>
 </div>
+
+<article class="card" id="weekend-local">
+  <p class="cell-eyebrow">From the site</p>
+  <h2>This weekend in Columbia County</h2>
+  <p>Markets, games, bazaars and boats, everything on the county&rsquo;s calendars for the next few days, in one list.</p>
+  <a class="founding-cta" href="#events-card">See what&rsquo;s on &rarr;</a>
+</article>
 
 <div class="card photo-card" id="events-card">
       <div class="card-photo photo-courthouse"><img src="img/card-courthouse.jpg" alt="The historic Columbia County Courthouse in St. Helens, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/events-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
@@ -2157,6 +2131,17 @@ document.documentElement.setAttribute("data-theme",t);})();
      cultural baseline for the Columbia County Cultural Coalition —
      a hand-curated list (data/heritage.json, never fetcher-written)
      plus the fetcher-computed cultural counter (data/cultural-count.json). -->
+<!-- v95: County Partner (Slot B) — Events &amp; News spot 1 of 4, open.
+     Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
+     invite article for a taken cell, founding-panel style. -->
+<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot, Events &amp; News, spot 1 of 4, open">
+  <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
+  <p class="cell-eyebrow" data-i18n="ssm1">County Partner &middot; Events &amp; News, Open</p>
+  <h3 data-i18n="fs3h3">Your business here</h3>
+  <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the news and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+  <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
+</article>
+
 <div class="card" id="heritage-card">
       <div class="card-head">
         <img class="card-ico" src="img/icons/icon-events.png" alt="" aria-hidden="true"><h2 data-i18n="heritageh2">Heritage &amp; History</h2>
@@ -2203,11 +2188,15 @@ document.documentElement.setAttribute("data-theme",t);})();
   </div>
 </article>
 
-<!-- v95: County Partner (Slot B) — Events & News spot 1 of 4.
-     REDESIGN ITEM 4k(4): this spot's invite MOVED up under the
-     Add-an-event card as the KIL-style sponsor strip (same
-     data-section-sponsor / data-spot attributes; inventory of
-     record: SECTION_SPONSORS in app.js). -->
+<section class="card freshness-card" id="freshness-card">
+  <div class="card-head">
+    <img class="card-ico" src="img/icons/icon-clock.png" alt="" aria-hidden="true"><h2 data-i18n="freshh2">How fresh is this page?</h2>
+    <span class="updated" data-i18n="freshspan">ages update every 30 sec</span>
+  </div>
+  <p class="card-note" data-i18n="freshnote">Every number here names its source and its age. Green is fresh, amber is aging, red means treat the panel as stale and check the official source. If a feed ever goes quiet, this board shows it instead of hiding it.</p>
+  <div class="alert-more fresh-more"><div class="alert-more-in"><div id="freshness-body" class="panel-body"><p class="loading">Checking source ages…</p></div></div></div>
+  <button class="fresh-toggle" type="button" aria-expanded="false" aria-label="Show the source list"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label fresh-toggle-label">See more</span></button>
+</section>
 
 <!-- v95: County Partner (Slot B) — Events &amp; News spot 2 of 4, open.
      Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
@@ -2219,16 +2208,6 @@ document.documentElement.setAttribute("data-theme",t);})();
   <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the news and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
   <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
 </article>
-
-<section class="card freshness-card" id="freshness-card">
-  <div class="card-head">
-    <img class="card-ico" src="img/icons/icon-clock.png" alt="" aria-hidden="true"><h2 data-i18n="freshh2">How fresh is this page?</h2>
-    <span class="updated" data-i18n="freshspan">ages update every 30 sec</span>
-  </div>
-  <p class="card-note" data-i18n="freshnote">Every number here names its source and its age. Green is fresh, amber is aging, red means treat the panel as stale and check the official source. If a feed ever goes quiet, this board shows it instead of hiding it.</p>
-  <div class="alert-more fresh-more"><div class="alert-more-in"><div id="freshness-body" class="panel-body"><p class="loading">Checking source ages…</p></div></div></div>
-  <button class="fresh-toggle" type="button" aria-expanded="false" aria-label="Show the source list"><svg class="alert-chev" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5 12 11l7-6.5"/><path d="M5 12.5 12 19l7-6.5"/></svg><span class="alert-toggle-label fresh-toggle-label">See more</span></button>
-</section>
 
 <section class="card band-card watch-card" id="watch-card" aria-label="The county watch, get told when a warning posts, the bridge closes, or the ferry puts out an alert">
       <div class="card-band" aria-hidden="true"><img src="img/dusk/ships-night.jpg" alt="" loading="lazy" decoding="async"></div>
@@ -2245,17 +2224,6 @@ document.documentElement.setAttribute("data-theme",t);})();
   <ul class="watch-log" id="watch-log"></ul>
   <p class="card-note small" data-i18n="watchlimits">Honest limits: the watch only runs while this page is open on this device, closing the tab stops it, and a phone may pause a background tab. It's a convenience, never a replacement for the National Weather Service, NOAA Weather Radio, or Columbia County emergency alerts.</p>
 </section>
-<!-- v95: County Partner (Slot B) — Events &amp; News spot 3 of 4, open.
-     Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
-     invite article for a taken cell, founding-panel style. -->
-<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="3" aria-label="Section sponsor spot, Events &amp; News, spot 3 of 4, open">
-  <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
-  <p class="cell-eyebrow" data-i18n="ssm3">County Partner &middot; Events &amp; News, Open</p>
-  <h3 data-i18n="fs3h3">Your business here</h3>
-  <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the news and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
-  <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
-</article>
-
 <section class="share-bar" id="share-card" aria-label="Keep and share this page">
   <div class="share-copy">
     <h2 data-i18n="shareh2">Keep Columbia County Live handy</h2>
@@ -2291,6 +2259,17 @@ document.documentElement.setAttribute("data-theme",t);})();
     </div>
   </div>
 </section>
+
+<!-- v95: County Partner (Slot B) — Events &amp; News spot 3 of 4, open.
+     Inventory of record: SECTION_SPONSORS in app.js. A sale swaps this
+     invite article for a taken cell, founding-panel style. -->
+<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="3" aria-label="Section sponsor spot, Events &amp; News, spot 3 of 4, open">
+  <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
+  <p class="cell-eyebrow" data-i18n="ssm3">County Partner &middot; Events &amp; News, Open</p>
+  <h3 data-i18n="fs3h3">Your business here</h3>
+  <p data-i18n="ssmb">County Partner, your name and logo woven between the events, the news and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
+  <a class="founding-cta" href="sponsor.html#partners" data-i18n="sscta">Claim this spot &rarr;</a>
+</article>
 
 <section class="card saver-card photo-behind" id="saver-card" aria-label="The community screensaver, county photos and your pinned answers, made for TVs, tablets and waiting rooms">
   <div class="card-bgphoto" aria-hidden="true"><img src="img/bg/bg-dusk-2.jpg" alt="" loading="lazy" decoding="async"></div>
@@ -3200,7 +3179,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=305"></script>
+<script src="app.js?v=306"></script>
 <script src="merch.js?v=5" defer></script>
 <script data-goatcounter="https://columbiacountylive.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
