@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T07:25:37Z",
+ "fetched_at": "2026-12-30T07:30:38Z",
  "sources": [
   {
    "name": "ODOT TripCheck API",
@@ -111,9 +111,15 @@
  "odot_active_statewide": 106,
  "bridge": {
   "name": "Lewis & Clark Bridge (SR 433, Rainier <-> Longview)",
-  "alerts": [],
+  "alerts": [
+   {
+    "title": "Disabled vehicle blocking on SR 433 northbound at milepost 0 near Oregon Way / SR 432 beginning at 11:29 pm on December 29, 2026 until further notice. Please use caution",
+    "desc": "Disabled vehicle blocking on SR 433 northbound at milepost 0 near Oregon Way / SR 432 beginning at 11:29 pm on December 29, 2026 until further notice. Please use caution",
+    "updated": "/Date(1798615819750-0800)/"
+   }
+  ],
   "work_zones": [],
-  "status": "clear",
-  "note": "No WSDOT alerts or work zones found for the bridge in the latest snapshot."
+  "status": "alert",
+  "note": "WSDOT is reporting alert(s) affecting the bridge."
  }
 }
