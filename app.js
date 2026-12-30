@@ -3161,6 +3161,10 @@ function mergeCommunityInto(events, cSnap) {
            Storytime showed no library address or description). */
         if (ev.location && !ex.location) ex.location = ev.location;
         if (ev.note && !ex.note) ex.note = ev.note;
+        /* Hand-added entry also grants the 16-row cap exemption and
+           inline-note rendering, else a lent card past the cap (Family
+           Storytime Jan 2) never shows in the default list. */
+        ex.community = true;
       }
       return; // a calendar or FB-event entry already covers it
     }
