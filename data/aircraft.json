@@ -1,57 +1,67 @@
 {
- "fetched_at": "2026-12-30T23:27:00Z",
+ "fetched_at": "2026-12-30T23:32:00Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "a9a734",
+   "callsign": "AMF1992",
+   "type": "BE99",
+   "alt_ft": 8600,
+   "gs_kn": 135.5,
+   "track": 281.06,
+   "lat": 45.65062,
+   "lon": -123.378676
+  },
+  {
    "hex": "a034d4",
    "callsign": "GFY1124",
    "type": "DA42",
-   "alt_ft": 3300,
-   "gs_kn": 118.0,
-   "track": 187.31,
-   "lat": 45.938187,
-   "lon": -122.909144
+   "alt_ft": 1150,
+   "gs_kn": 87.9,
+   "track": 168.18,
+   "lat": 45.804795,
+   "lon": -122.871712
   },
   {
    "hex": "a04f7e",
    "callsign": "GFY1193",
    "type": "AS50",
-   "alt_ft": 1575,
-   "gs_kn": 106.6,
-   "track": 343.09,
-   "lat": 45.771973,
-   "lon": -122.845772
-  },
-  {
-   "hex": "a51968",
-   "callsign": "ASA511",
-   "type": "B739",
-   "alt_ft": 3525,
-   "gs_kn": 170.0,
-   "track": 207.32,
-   "lat": 45.727295,
-   "lon": -122.810334
+   "alt_ft": 2000,
+   "gs_kn": 118.8,
+   "track": 6.77,
+   "lat": 45.806983,
+   "lon": -122.803047
   },
   {
    "hex": "a9b70e",
    "callsign": "TDY1288",
    "type": "PC12",
-   "alt_ft": 4600,
-   "gs_kn": 157.7,
-   "track": 248.81,
-   "lat": 45.782543,
-   "lon": -122.625755
+   "alt_ft": 2925,
+   "gs_kn": 178.1,
+   "track": 118.15,
+   "lat": 45.652908,
+   "lon": -122.738655
   },
   {
-   "hex": "a1427f",
-   "callsign": "AAL2496",
-   "type": "A321",
-   "alt_ft": "ground",
-   "gs_kn": 18.5,
-   "track": null,
-   "lat": 45.594228,
-   "lon": -122.614288
+   "hex": "a61f05",
+   "callsign": "ASA1304",
+   "type": "B739",
+   "alt_ft": 30800,
+   "gs_kn": 493.4,
+   "track": 350.08,
+   "lat": 45.910904,
+   "lon": -122.632141
+  },
+  {
+   "hex": "a51968",
+   "callsign": "ASA511",
+   "type": "B739",
+   "alt_ft": 500,
+   "gs_kn": 144.1,
+   "track": 119.05,
+   "lat": 45.593033,
+   "lon": -122.616064
   }
  ]
 }
