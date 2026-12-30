@@ -3151,9 +3151,16 @@ function mergeCommunityInto(events, cSnap) {
          surviving card (image swap, Dec 2026): the calendar/FB entry that
          covers this date+title carries no image of its own, so lend it
          the community entry's photo instead of leaving a generic behind. */
-      if (ev.img && ev.img_origin && ev.img_origin !== 'generated') {
-        const ex = out.find(o => (o.date + '|' + normalizeEventTitle(o.title)) === key);
-        if (ex && !ex.img) { ex.img = ev.img; ex.img_origin = ev.img_origin; ex.img_credit = ev.img_credit || ''; }
+      const ex = out.find(o => (o.date + '|' + normalizeEventTitle(o.title)) === key);
+      if (ex) {
+        if (ev.img && ev.img_origin && ev.img_origin !== 'generated' && !ex.img) {
+          ex.img = ev.img; ex.img_origin = ev.img_origin; ex.img_credit = ev.img_credit || '';
+        }
+        /* The hand-added entry also lends its place and description when
+           the calendar entry carries neither (Dec 30, 2026: Family
+           Storytime showed no library address or description). */
+        if (ev.location && !ex.location) ex.location = ev.location;
+        if (ev.note && !ex.note) ex.note = ev.note;
       }
       return; // a calendar or FB-event entry already covers it
     }
