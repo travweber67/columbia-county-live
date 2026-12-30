@@ -1,37 +1,67 @@
 {
- "fetched_at": "2026-12-30T22:39:26Z",
+ "fetched_at": "2026-12-30T22:41:56Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "a034d4",
+   "callsign": "GFY1124",
+   "type": "DA42",
+   "alt_ft": 1150,
+   "gs_kn": 87.7,
+   "track": 154.31,
+   "lat": 45.762153,
+   "lon": -122.85894
+  },
+  {
    "hex": "a4493f",
    "callsign": "UAL2205",
    "type": "B39M",
-   "alt_ft": 3575,
-   "gs_kn": 155.3,
-   "track": 204.75,
-   "lat": 45.706284,
-   "lon": -122.815291
-  },
-  {
-   "hex": "a40455",
-   "callsign": "UPS2972",
-   "type": "B763",
-   "alt_ft": 2650,
-   "gs_kn": 145.0,
-   "track": 118.86,
-   "lat": 45.644143,
-   "lon": -122.747841
+   "alt_ft": 2800,
+   "gs_kn": 169.7,
+   "track": 119.28,
+   "lat": 45.649429,
+   "lon": -122.736578
   },
   {
    "hex": "a56866",
    "callsign": "ASA676",
    "type": "B739",
-   "alt_ft": 29950,
-   "gs_kn": 487.5,
-   "track": 349.96,
-   "lat": 45.875648,
-   "lon": -122.623352
+   "alt_ft": 26150,
+   "gs_kn": 455.5,
+   "track": 351.92,
+   "lat": 46.120926,
+   "lon": -122.682651
+  },
+  {
+   "hex": "a40455",
+   "callsign": "UPS2972",
+   "type": "B763",
+   "alt_ft": 1150,
+   "gs_kn": 137.9,
+   "track": 119.54,
+   "lat": 45.608484,
+   "lon": -122.65583
+  },
+  {
+   "hex": "ac3688",
+   "callsign": "SWA3821",
+   "type": "B38M",
+   "alt_ft": 31675,
+   "gs_kn": 493.4,
+   "track": 350.08,
+   "lat": 45.910981,
+   "lon": -122.631592
+  },
+  {
+   "hex": "a82a44",
+   "callsign": "QXE2144",
+   "type": "E75L",
+   "alt_ft": "ground",
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.595927,
+   "lon": -122.620674
   },
   {
    "hex": "a8aaf4",
@@ -40,8 +70,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.580124,
-   "lon": -122.611358
+   "lat": 45.580101,
+   "lon": -122.611341
   }
  ]
 }
