@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T12:41:01Z",
+ "fetched_at": "2026-12-31T13:10:38Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -12,15 +12,9 @@
     "gust_mph": 7,
     "dir_deg": 140,
     "src": "forecast",
-    "t": 1798718400000
+    "t": 1798722000000
    },
    "wind_series": [
-    {
-     "t": 1798718400000,
-     "mph": 2,
-     "gust_mph": 7,
-     "dir_deg": 140
-    },
     {
      "t": 1798722000000,
      "mph": 2,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1798808400000,
-     "mph": 4,
-     "gust_mph": 10,
-     "dir_deg": 161
+     "mph": 1,
+     "gust_mph": 3,
+     "dir_deg": 140
     },
     {
      "t": 1798812000000,
@@ -1460,6 +1454,12 @@
      "mph": 3,
      "gust_mph": 8,
      "dir_deg": 138
+    },
+    {
+     "t": 1799586000000,
+     "mph": 2,
+     "gust_mph": 6,
+     "dir_deg": 143
     }
    ],
    "wave_now": null,
@@ -1478,7 +1478,7 @@
     {
      "label": "Wauna",
      "state": "rising",
-     "cur_ft": 3.1,
+     "cur_ft": 3.9,
      "next": {
       "type": "H",
       "v": 7.001,
@@ -1499,19 +1499,13 @@
    "sub": "Buoy 10 and the river mouth \u2014 out here, the bar decides",
    "status": "ok",
    "wind_now": {
-    "mph": 18,
-    "gust_mph": 25,
-    "dir_deg": 160,
+    "mph": 13,
+    "gust_mph": 18,
+    "dir_deg": 150,
     "src": "buoy",
-    "t": 1798719000000
+    "t": 1798720200000
    },
    "wind_series": [
-    {
-     "t": 1798718400000,
-     "mph": 15,
-     "gust_mph": 18,
-     "dir_deg": 140
-    },
     {
      "t": 1798722000000,
      "mph": 15,
@@ -1658,9 +1652,9 @@
     },
     {
      "t": 1798808400000,
-     "mph": 8,
+     "mph": 15,
      "gust_mph": 20,
-     "dir_deg": 96
+     "dir_deg": 150
     },
     {
      "t": 1798812000000,
@@ -2951,14 +2945,20 @@
      "mph": 7,
      "gust_mph": 20,
      "dir_deg": 284
+    },
+    {
+     "t": 1799586000000,
+     "mph": 5,
+     "gust_mph": 19,
+     "dir_deg": 298
     }
    ],
    "wave_now": {
-    "ft": 14.8,
-    "dir_deg": 266,
+    "ft": 13.5,
+    "dir_deg": 268,
     "period_s": 14.0,
     "src": "buoy",
-    "t": 1798717800000
+    "t": 1798719600000
    },
    "wave_series": [],
    "tides": [],
