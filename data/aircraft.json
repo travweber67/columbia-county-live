@@ -1,27 +1,37 @@
 {
- "fetched_at": "2027-01-01T03:10:02Z",
+ "fetched_at": "2027-01-01T03:15:20Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B network, ODbL). The same feed family God's Eye View uses; direct browser access is CORS-blocked by every keyless ADS-B API tested, so aircraft ride the snapshot pipeline.",
  "aircraft": [
   {
+   "hex": "a0acdd",
+   "callsign": "UAL677",
+   "type": "B738",
+   "alt_ft": 37025,
+   "gs_kn": 435.1,
+   "track": 178.68,
+   "lat": 45.891037,
+   "lon": -123.179448
+  },
+  {
    "hex": "a527d5",
    "callsign": "N431LF",
    "type": "B429",
-   "alt_ft": 2550,
-   "gs_kn": 156.2,
-   "track": 14.84,
-   "lat": 45.650428,
-   "lon": -122.952324
+   "alt_ft": 2600,
+   "gs_kn": 158.2,
+   "track": 357.1,
+   "lat": 45.850184,
+   "lon": -122.917442
   },
   {
-   "hex": "a12d67",
-   "callsign": "SKW3469",
-   "type": "E75L",
-   "alt_ft": 1200,
-   "gs_kn": 133.8,
-   "track": 119.05,
-   "lat": 45.618865,
-   "lon": -122.68261
+   "hex": "a816d0",
+   "callsign": "LXJ620",
+   "type": "E550",
+   "alt_ft": 3025,
+   "gs_kn": 214.3,
+   "track": 51.63,
+   "lat": 45.649475,
+   "lon": -122.808994
   },
   {
    "hex": "a12ff9",
@@ -30,8 +40,8 @@
    "alt_ft": "ground",
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.579288,
-   "lon": -122.610269
+   "lat": 45.579284,
+   "lon": -122.610271
   }
  ]
 }
