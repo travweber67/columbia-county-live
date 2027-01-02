@@ -1,9 +1,9 @@
 {
- "fetched_at": "2027-01-02T15:10:44Z",
+ "fetched_at": "2027-01-02T15:40:45Z",
  "status": "ok",
- "note": "MRMS grids still fresh \u2014 reusing the last good pull",
+ "note": "MRMS basin rainfall current",
  "source": "NOAA MRMS radar-gauge rainfall (QPE), archived grids served by Iowa State University's IEM, averaged over each creek's basin",
- "valid_time": "2027-01-02T13:00:00Z",
+ "valid_time": "2027-01-02T14:00:00Z",
  "basins": {
   "wilson": {
    "p24_in": 0.0,
@@ -18,26 +18,26 @@
    "first_flush": false
   },
   "nf_nehalem": {
-   "p24_in": 0.01,
-   "p72_in": 0.57,
-   "days_since_flush": 7,
-   "first_flush": false
-  },
-  "big_creek": {
-   "p24_in": 0.0,
+   "p24_in": 0.02,
    "p72_in": 0.58,
    "days_since_flush": 7,
    "first_flush": false
   },
+  "big_creek": {
+   "p24_in": 0.03,
+   "p72_in": 0.61,
+   "days_since_flush": 7,
+   "first_flush": false
+  },
   "gnat_creek": {
-   "p24_in": 0.0,
-   "p72_in": 0.33,
+   "p24_in": 0.01,
+   "p72_in": 0.34,
    "days_since_flush": 9,
    "first_flush": false
   },
   "klaskanine": {
-   "p24_in": 0.02,
-   "p72_in": 0.86,
+   "p24_in": 0.04,
+   "p72_in": 0.88,
    "days_since_flush": 7,
    "first_flush": false
   },
