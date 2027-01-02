@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T09:11:53Z",
+ "fetched_at": "2027-01-02T09:41:48Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions \u00b7 USGS gauges",
  "places": [
   {
@@ -1478,7 +1478,7 @@
     {
      "label": "Wauna",
      "state": "falling",
-     "cur_ft": 3.1,
+     "cur_ft": 2.8,
      "next": {
       "type": "L",
       "v": 1.958,
@@ -1486,7 +1486,11 @@
      }
     }
    ],
-   "river": null,
+   "river": {
+    "label": "Columbia River at Port Westward",
+    "ft": 6.39,
+    "t": 1798872600000
+   },
    "zones": []
   },
   {
@@ -1495,11 +1499,11 @@
    "sub": "Buoy 10 and the river mouth \u2014 out here, the bar decides",
    "status": "ok",
    "wind_now": {
-    "mph": 13,
+    "mph": 11,
     "gust_mph": 18,
     "dir_deg": 320,
     "src": "buoy",
-    "t": 1798878000000
+    "t": 1798879800000
    },
    "wind_series": [
     {
@@ -2950,11 +2954,11 @@
     }
    ],
    "wave_now": {
-    "ft": 15.4,
-    "dir_deg": 291,
+    "ft": 14.4,
+    "dir_deg": 288,
     "period_s": 15.0,
     "src": "buoy",
-    "t": 1798878000000
+    "t": 1798879800000
    },
    "wave_series": [],
    "tides": [],
@@ -2966,11 +2970,11 @@
     },
     {
      "name": "First Ebb",
-     "text": "Ebb current of 2.22 kt at 1200 AM Saturday. Seas 12 to 14 ft."
+     "text": "Ebb current of 4.81 kt at 1239 PM Saturday. Seas 9 to 11 ft."
     },
     {
      "name": "Second Ebb",
-     "text": "Ebb current of 4.81 kt at 1239 PM Saturday. Seas 9 to 11 ft."
+     "text": "Ebb current of 2.04 kt at 102 AM Sunday. Seas 10 to 12 ft."
     }
    ]
   }
